@@ -11,7 +11,16 @@ params:
 
 ## Billets FIP 50
 
-Sur le site Web de Koleje Dolnośląskie, disponible uniquement en polonais, vous pouvez réserver en ligne des billets avec la réduction FIP 50 pour les trajets KD. Lors de l’achat, sélectionnez l’option de réduction « MIĘDZYNARODOWA KARTA ZNIŻEK FIP (50%) ».
+Sur le site Web de Koleje Dolnośląskie, disponible en polonais et en anglais, vous pouvez acheter des billets avec la réduction FIP 50 pour les trajets sur le réseau KD. Lors de l’achat du billet, sélectionnez l’option de réduction « INTERNATIONAL RAILWAY STAFF DISCOUNT CARD FIP (50%) » / « MIĘDZYNARODOWA KARTA ZNIŻEK FIP (50%) ».
 
-![Option réduction KD](kd_discount.webp)
+{{% columns %}}
+{{% column width="50%" %}}
+![Option de réduction KD (site Web en anglais)](kd_discount_en.webp)
+{{% /column %}}
+
+{{% column width="50%" %}}
+![Option de réduction KD (site Web en polonais)](kd_discount_pl.webp)
+{{% /column %}}
+{{% /columns %}}
+
 {{% /booking-section %}}
