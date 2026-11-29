@@ -3,6 +3,9 @@ import {
   closeOverlay,
   addOverlayClickListener,
 } from "./overlay.js";
+import { trapFocus } from "./focusTrap.js";
+
+let releaseFocusTrap;
 
 function initMobileMenu() {
   const menuButton = document.querySelector(".o-nav__menu-button");
@@ -18,9 +21,8 @@ function initMobileMenu() {
 
   addOverlayClickListener(closeMobileMenu);
 
-  // Close search on ESC
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
       closeMobileMenu();
     }
   });
@@ -29,9 +31,11 @@ function initMobileMenu() {
 function openMobileMenu() {
   const navContainer = document.querySelector(".o-header__nav");
   const menuButton = document.querySelector(".o-nav__menu-button");
+  const nav = navContainer.querySelector("nav");
 
   navContainer.classList.add("o-header__nav--open");
   menuButton.setAttribute("aria-expanded", true);
+  releaseFocusTrap = trapFocus(nav);
   openOverlay("mobileMenu");
 }
 
@@ -43,6 +47,8 @@ function closeMobileMenu() {
 
   navContainer.classList.remove("o-header__nav--open");
   menuButton.setAttribute("aria-expanded", false);
+  releaseFocusTrap?.();
+  releaseFocusTrap = undefined;
   closeOverlay();
 }
 
