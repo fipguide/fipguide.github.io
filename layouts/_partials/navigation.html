@@ -51,15 +51,19 @@
           -}}
         </li>
         <hr aria-hidden="true" />
-        {{ $generalSection := site.GetPage "section" "general" }}
         {{ partial "nav-dropdown" (dict
           "id" "navbar-generalinformation-selection"
           "key" "menu.generalinformation-dropdown"
-          "items" $generalSection.Pages.ByTitle
+          "items" (slice
+          (site.GetPage "general/generalinformation")
+          (site.GetPage "general/fip-validity")
+          (site.GetPage "general/taxation")
+          (site.GetPage "general/faq")
+          )
           "currentPage" $currentPage
           "vertical" true
           )
-        }}
+          }}
         <hr aria-hidden="true" />
       </menu>
     </li>
