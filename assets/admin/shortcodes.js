@@ -793,6 +793,7 @@ var bookingSectionFields = [
       "table",
       "dialog-trigger",
       "footnote-reference",
+      "columns",
     ],
   },
 ];
@@ -813,7 +814,7 @@ CMS.registerEditorComponent({
   toBlock: makeToBlock("booking-section", {
     fields: bookingSectionFields,
     bodyMode: "required",
-    bodySeparator: "\n",
+    bodySeparator: "\n\n",
   }),
   toPreview: function () {
     return "";
