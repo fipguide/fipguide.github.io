@@ -481,6 +481,10 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+## Lounge access
+
+DB Lounges at selected major stations are not accessible with FIP Coupons or FIP 50 Tickets. See the [DB Lounge information](https://www.bahn.de/service/zug/db-lounge).
+
 ## Recommendations
 
 Deutsche Bahn operates a wide variety of connections. For example, you can use the Thuringian Mountain Railway from Obstfelderschmiede to Cursdorf. Connections through the Black Forest (Black Forest Railway) or along the left Rhine route are also highly recommended.

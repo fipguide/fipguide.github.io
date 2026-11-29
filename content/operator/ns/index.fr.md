@@ -299,6 +299,10 @@ Cet opérateur fait partie de HOTNAT (Hop on the Next Available Train). [Plus d�
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+## Accès aux salons
+
+Les salons NS International – Regus Express se trouvent à Amsterdam Centraal et Rotterdam Centraal. L’accès FIP est possible avec un Coupon FIP ou un Billet FIP 50 valide de 1re classe pour un trajet international en ICE, EuroCity ou Eurocity Direct le jour du voyage. Consultez les [conditions d’accès aux salons NS International](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Recommandations
 
 {{% highlight tip %}}

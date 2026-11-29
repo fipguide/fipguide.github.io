@@ -481,6 +481,10 @@ Cet opérateur fait partie de HOTNAT (Hop on the Next Available Train). [Plus d�
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+## Accès aux salons
+
+Les salons DB de certaines grandes gares ne sont pas accessibles avec les Coupons FIP ni les Billets FIP 50. Consultez la [page d’information des salons DB](https://www.bahn.de/service/zug/db-lounge).
+
 ## Recommandations
 
 La Deutsche Bahn exploite une multitude de liaisons très variées. Par exemple, il est possible d’emprunter le Thüringer Bergbahn entre Obstfelderschmiede et Cursdorf. Les liaisons à travers la Forêt-Noire (Schwarzwaldbahn) ou la vallée du Rhin sur la rive gauche sont aussi très recommandées.

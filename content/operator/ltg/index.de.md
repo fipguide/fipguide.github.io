@@ -108,9 +108,11 @@ Eine Fahrtunterbrechung ist nicht vorgesehen, weil für jede Fahrt eine separate
 
 In allen Zügen ist eine Fahrradmitnahme möglich. In Zügen mit Reservierungspflicht gilt dies auch für die Fahrräder. Die Fahrradmitnahme kostet 45% des regulären Tarifs und ist an die Klasse der eigenen Fahrkarte gekoppelt (2. oder 3. Klasse). Fahrgäste der 1. Klasse dürfen kein Fahrrad mitnehmen (ist momentan trotzdem online buchbar, Stand 12/2025).
 
-## Empfehlungen
+## Loungezugang
 
-In Vilnius betreibt LTG-Link die einzige Lounge. Den Zugang erhält man bereits beim Kauf der Fahrkarte für Fahrten länger als eine Stunde für die 1. Klasse kostenlos, für die anderen Klassen gegen einen Aufpreis. Getränke etc. in der Lounge müssen aber ohnehin an den dortigen Automaten bezahlt werden.
+Die VIP-Lounge von LTG-Link am Bahnhof Vilnius ist mit einem FIP Freifahrtschein oder einem FIP 50 Ticket der 1. Klasse bei Fahrten ab einer Stunde kostenlos zugänglich. FIP Tickets anderer Klassen beinhalten keinen kostenlosen Zugang. Weitere Informationen bietet die [Informationsseite von LTG-Link zur Lounge](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+
+## Empfehlungen
 
 ## Quellen
 

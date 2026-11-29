@@ -198,10 +198,14 @@ FIP 50 Tickets können nicht zwischen Bahnhöfen im Großraum Kopenhagen oder im
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
 
+## Loungezugang
+
+DSB 1′ Lounges gibt es an den Bahnhöfen København H, Aarhus H und Odense. FIP Freifahrtscheine und FIP 50 Tickets der 1. Klasse berechtigen zum Zutritt. Weitere Informationen stehen auf der [Informationsseite zu den DSB 1′ Lounges](https://www.dsb.dk/en/all-about-the-journey/at-the-station/dsb1-lounge).[^2]
+
 ## Empfehlungen
 
 {{% highlight tip %}}
-Die DSB bietet einen zuverlässigen und komfortablen Service. Die 1. Klasse lohnt sich für FIP-Fahrten in Dänemark besonders, da hier jederzeit Tee, Kaffee, Wasser und Snacks zuschlagsfrei zur Verfügung stehen und morgens zwischen 05.00 und 09.30 Uhr ein kleines Frühstück serviert wird. Zudem erlaubt sie Zugang zur DSB Lounge in Kopenhagen, Odense und Aarhus. Außerdem besteht am Bahnhof bei 7/11 die Möglichkeit, ein kostenloses Getränk (Kaffee, Tee, Wasser) zu bekommen. [^2]
+Die DSB bietet einen zuverlässigen und komfortablen Service. Die 1. Klasse lohnt sich für FIP-Fahrten in Dänemark besonders, da hier jederzeit Tee, Kaffee, Wasser und Snacks zuschlagsfrei zur Verfügung stehen und morgens zwischen 05.00 und 09.30 Uhr ein kleines Frühstück serviert wird. Außerdem besteht am Bahnhof bei 7/11 die Möglichkeit, ein kostenloses Getränk (Kaffee, Tee, Wasser) zu bekommen. [^2]
 {{% /highlight %}}
 
 ## Quellen

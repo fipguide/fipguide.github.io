@@ -299,6 +299,10 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+## Lounge access
+
+NS International – Regus Express Lounges are located at Amsterdam Central and Rotterdam Central. FIP access is available with a valid 1st-class FIP Coupon or FIP 50 Ticket for an international journey on ICE, EuroCity, or Eurocity Direct on the day of travel. See the [NS International lounge conditions](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Recommendations
 
 {{% highlight tip %}}

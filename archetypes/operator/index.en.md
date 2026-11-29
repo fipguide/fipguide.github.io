@@ -185,6 +185,8 @@ Further important information can be added here.
   Description of the special condition, if there are special regulations on certain routes.
 -->
 
+## Lounge access
+
 ## Recommendations
 
 <!--

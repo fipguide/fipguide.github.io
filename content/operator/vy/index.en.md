@@ -327,6 +327,10 @@ The Flåm Railway between Myrdal and Flåm is operated by Vy, but is excluded fr
 
 The Ofoten Line between Narvik and Bjørnfjell is excluded from FIP Discounts.[^1]
 
+## Lounge access
+
+SJ plans to open a lounge at Oslo Central Station in January 2027. A reservation in one of the Premium, Premium Pluss, or Sleeper categories should grant access. Please share your experience in the [FIP Guide Community](https://discord.com/invite/5nWS9Eu9zz) so we can update this information. [SJ lounge announcement](https://www.sj.no/en/2026/09/07/sj-opens-norways-first-lounge-for-train-passengers-at-oslo-central-station/).
+
 ## Sources
 
 [^1]: [Entur – FIP travel in Norway](https://personalbillett.entur.no/fip-travel-in-norway)

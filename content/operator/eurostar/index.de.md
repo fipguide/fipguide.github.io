@@ -262,6 +262,12 @@ FIP Tickets nach London International CIV können vermutlich nur an Schaltern an
 
 Ohne FIP Ermäßigung ist die Buchung Online möglich über [Trainsplit](https://trainsplit.com/). Dazu muss die Option _Use Split Tickets_ deaktiviert werden. Anschließend kann ein Ticket von oder nach _London International (for Eurostar) (LNE)_ gebucht werden. Der Tarif muss aber zwingend _EURO_ im Namen enthalten, wenn eine Verbindung ausgewählt wurde. Andernfalls handelt es sich um ein normales Ticket nach London ohne Anschlusssicherung. [^3]
 
+## Loungezugang
+
+Eurostar Premier Lounges gibt es in London, Paris und Brüssel. FIP Tickets berechtigen nicht zum Zutritt zu diesen Lounges.
+
+Ein FIP Ticket der 1. Klasse für Eurostar Plus berechtigt am Reisetag jedoch zum Zutritt zu den [NS International – Regus Express Lounges in Amsterdam und Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Quellen
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782237-eurostar.html)
