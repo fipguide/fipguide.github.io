@@ -1,128 +1,61 @@
-import * as mq from "./mediaqueries";
-import {
-  openOverlay,
-  closeOverlay,
-  addOverlayClickListener,
-} from "./overlay.js";
+import Alpine from "alpinejs";
+import * as mq from "./mediaqueries.js";
+import { closeOverlay, openOverlay } from "./overlay.js";
 
-const isMobile = () => {
-  return window.matchMedia(mq.maxMD).matches;
-};
+Alpine.data("contentNavigation", () => ({
+  isOpen: false,
+  isMobile: window.matchMedia(mq.maxMD).matches,
+  isDragging: false,
+  startY: 0,
 
-const initAside = () => {
-  const aside = document.querySelector(".o-aside");
-  const asideContent = document.querySelector(".o-aside__content");
-  const handleBtn = document.querySelector(".o-aside__header");
+  open() {
+    if (this.isOpen) return;
 
-  if (!aside || !asideContent || !handleBtn) return;
-
-  let isClosed = true;
-
-  const closeSheet = () => {
-    if (isClosed) return;
-
-    isClosed = true;
-    aside.classList.remove("o-aside--open");
-    asideContent.removeAttribute("role");
-    asideContent.setAttribute("aria-hidden", "true");
-    asideContent.setAttribute("inert", "");
-    handleBtn.setAttribute("aria-expanded", "false");
-    closeOverlay();
-  };
-
-  const openSheet = () => {
-    isClosed = false;
-    aside.classList.add("o-aside--open");
-    asideContent.setAttribute("role", "dialog");
-    asideContent.setAttribute("aria-hidden", "false");
-    asideContent.removeAttribute("inert");
-    handleBtn.setAttribute("aria-expanded", "true");
+    this.isOpen = true;
     openOverlay("contentNavigation");
-  };
+  },
 
-  if (isMobile()) {
-    closeSheet();
-  }
+  close() {
+    if (!this.isOpen) return;
 
-  const toggleSheet = () => {
-    if (isClosed) {
-      openSheet();
-    } else {
-      closeSheet();
+    this.isOpen = false;
+    closeOverlay();
+  },
+
+  toggle() {
+    this.isOpen ? this.close() : this.open();
+  },
+
+  handleResize() {
+    const wasMobile = this.isMobile;
+    this.isMobile = window.matchMedia(mq.maxMD).matches;
+
+    if (wasMobile !== this.isMobile) this.close();
+  },
+
+  dragStart(event) {
+    this.startY = event.clientY || event.touches?.[0].clientY;
+    this.isDragging = true;
+  },
+
+  dragMove(event) {
+    if (!this.isDragging) return;
+
+    event.preventDefault();
+    const currentY = event.clientY || event.touches?.[0].clientY;
+    const deltaY = this.startY - currentY;
+
+    if (!this.isOpen && deltaY > 50) this.open();
+    if (this.isOpen && deltaY < -50) this.close();
+  },
+
+  dragEnd() {
+    this.isDragging = false;
+  },
+
+  handleClick(event) {
+    if (this.isMobile && event.target.closest(".o-aside__toc-link")) {
+      this.close();
     }
-  };
-
-  handleBtn.addEventListener("click", toggleSheet);
-  addOverlayClickListener(closeSheet);
-
-  // Drag support
-  let startY = 0;
-  let currentY = 0;
-  let isDragging = false;
-
-  const dragStart = (e) => {
-    startY = e.clientY || e.touches?.[0].clientY;
-    isDragging = true;
-  };
-
-  const dragging = (e) => {
-    if (!isDragging) return;
-    e.preventDefault();
-    currentY = e.clientY || e.touches?.[0].clientY;
-    const deltaY = startY - currentY;
-
-    if (isClosed && deltaY > 50) {
-      openSheet();
-    }
-
-    if (!isClosed && deltaY < -50) {
-      closeSheet();
-    }
-  };
-
-  const dragEnd = () => {
-    if (!isDragging) return;
-    isDragging = false;
-  };
-
-  handleBtn.addEventListener("mousedown", dragStart);
-  handleBtn.addEventListener("mousemove", dragging);
-  handleBtn.addEventListener("mouseup", dragEnd);
-
-  handleBtn.addEventListener("touchstart", dragStart);
-  handleBtn.addEventListener("touchmove", dragging);
-  handleBtn.addEventListener("touchend", dragEnd);
-
-  // close bottom-sheet if link is clicked
-  document.querySelectorAll(".o-aside__toc-link").forEach((link) => {
-    link.addEventListener("click", () => {
-      if (isMobile()) {
-        closeSheet();
-      }
-    });
-  });
-
-  let wasMobile = isMobile();
-
-  const handleResize = () => {
-    if (isMobile() && !wasMobile) {
-      wasMobile = true;
-      closeSheet();
-    }
-    if (wasMobile && !isMobile()) {
-      wasMobile = false;
-      closeSheet();
-    }
-  };
-
-  window.addEventListener("load", handleResize);
-  window.addEventListener("resize", handleResize);
-};
-
-if (document.readyState === "interactive") {
-  initAside();
-} else {
-  window.addEventListener("DOMContentLoaded", () => {
-    initAside();
-  });
-}
+  },
+}));

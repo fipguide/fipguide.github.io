@@ -8,10 +8,22 @@
   </head>
   <body>
     <div id="header">
-      <div class="o-container o-header">
-        <div id="overlay" aria-hidden="true"></div>
+      <div
+        class="o-container o-header"
+        x-data="mobileMenu"
+        x-on:keydown.escape.window="close"
+      >
+        <div
+          id="overlay"
+          aria-hidden="true"
+          x-on:click="close; $dispatch('overlay-click')"
+        ></div>
         <header>{{ partial "header.html" . }}</header>
-        <nav class="o-header__nav o-container">
+        <nav
+          class="o-header__nav o-container"
+          x-bind:class="{ 'o-header__nav--open': isOpen }"
+          x-on:resize.window="handleResize"
+        >
           {{ partial "navigation.html" . }}
         </nav>
       </div>

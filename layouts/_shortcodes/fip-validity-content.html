@@ -6,20 +6,31 @@
     {{- $issuers = $issuers | append $appPage -}}
   {{- end -}}
 {{- end -}}
-<div class="o-fip-validity__controls">
-  <span>
-    {{ T "fipValidity.selectIssuer" }}
-  </span>
-  {{ partial "fip-validity/issuer-dropdown" (dict
-    "id" "fip-validity-issuer"
-    "issuers" $issuers
-    )
-  }}
-</div>
-<p data-fip-select-first>{{ T "fipValidity.selectIssuerFirst" }}</p>
-
-{{- range $issuers -}}
-  <div data-fip-issuer="{{ .File.ContentBaseName }}" hidden>
-    {{ .Content | safeHTML }}
+<div
+  x-data="fipValidityComparison"
+  x-on:fip-issuer-change.window="if ($event.detail !== selectedIssuer) selectIssuer($event.detail, false)"
+>
+  <div class="o-fip-validity__controls">
+    <span>
+      {{ T "fipValidity.selectIssuer" }}
+    </span>
+    {{ partial "fip-validity/issuer-dropdown" (dict
+      "id" "fip-validity-issuer"
+      "issuers" $issuers
+      )
+    }}
   </div>
-{{- end -}}
+  <p data-fip-select-first x-bind:hidden="!!selectedIssuer">
+    {{ T "fipValidity.selectIssuerFirst" }}
+  </p>
+
+  {{- range $issuers -}}
+    <div
+      data-fip-issuer="{{ .File.ContentBaseName }}"
+      x-bind:hidden="selectedIssuer !== '{{ .File.ContentBaseName }}'"
+      hidden
+    >
+      {{ .Content | safeHTML }}
+    </div>
+  {{- end -}}
+</div>

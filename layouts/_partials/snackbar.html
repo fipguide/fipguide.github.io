@@ -4,12 +4,17 @@
   aria-live="polite"
   class="a-snackbar"
   aria-hidden="true"
+  x-data="snackbar"
+  x-on:copy-anchor-link.window="copyAnchorLink($event.detail)"
+  x-bind:class="{ 'a-snackbar--show': isOpen }"
+  x-bind:aria-hidden="!isOpen"
 >
   <span>{{ T "anchorLink.copied" }}</span>
   <button
     id="snackbar-button"
     title="{{ T "menu-close" }}"
     class="a-snackbar_button"
+    x-on:click="close"
   >
     {{ partial "icon" "close" }}
   </button>

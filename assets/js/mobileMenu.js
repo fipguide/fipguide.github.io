@@ -1,55 +1,25 @@
-import {
-  openOverlay,
-  closeOverlay,
-  addOverlayClickListener,
-} from "./overlay.js";
+import Alpine from "alpinejs";
+import * as mq from "./mediaqueries.js";
+import { closeOverlay, openOverlay } from "./overlay.js";
 
-function initMobileMenu() {
-  const menuButton = document.querySelector(".o-nav__menu-button");
-  const closeButton = document.querySelector(".o-nav__close-button");
+Alpine.data("mobileMenu", () => ({
+  isOpen: false,
 
-  menuButton.addEventListener("click", () => {
-    openMobileMenu();
-  });
+  open() {
+    if (this.isOpen) return;
 
-  closeButton.addEventListener("click", () => {
-    closeMobileMenu();
-  });
+    this.isOpen = true;
+    openOverlay("mobileMenu");
+  },
 
-  addOverlayClickListener(closeMobileMenu);
+  close() {
+    if (!this.isOpen) return;
 
-  // Close search on ESC
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeMobileMenu();
-    }
-  });
-}
+    this.isOpen = false;
+    closeOverlay();
+  },
 
-function openMobileMenu() {
-  const navContainer = document.querySelector(".o-header__nav");
-  const menuButton = document.querySelector(".o-nav__menu-button");
-
-  navContainer.classList.add("o-header__nav--open");
-  menuButton.setAttribute("aria-expanded", true);
-  openOverlay("mobileMenu");
-}
-
-function closeMobileMenu() {
-  const navContainer = document.querySelector(".o-header__nav");
-  const menuButton = document.querySelector(".o-nav__menu-button");
-
-  if (!navContainer.classList.contains("o-header__nav--open")) return;
-
-  navContainer.classList.remove("o-header__nav--open");
-  menuButton.setAttribute("aria-expanded", false);
-  closeOverlay();
-}
-
-if (document.readyState === "interactive") {
-  initMobileMenu();
-} else {
-  window.addEventListener("DOMContentLoaded", () => {
-    initMobileMenu();
-  });
-}
+  handleResize() {
+    if (window.matchMedia(mq.minMD).matches) this.close();
+  },
+}));

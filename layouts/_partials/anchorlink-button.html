@@ -2,6 +2,7 @@
   class="a-anchorlink__link"
   data-anchor="#{{ . }}"
   title="{{ T "anchorLink.copy" }}"
+  x-on:click="$dispatch('copy-anchor-link', $el.dataset.anchor)"
 >
   {{- partial "icon" "link" -}}
 </button>

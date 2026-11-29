@@ -1,9 +1,26 @@
-<aside id="aside" class="o-aside">
+<aside
+  id="aside"
+  class="o-aside"
+  x-data="contentNavigation"
+  x-on:click="handleClick($event)"
+  x-on:overlay-click.window="close"
+  x-on:keydown.escape.window="close"
+  x-on:resize.window="handleResize"
+  x-bind:class="{ 'o-aside--open': isOpen }"
+>
   <button
     class="o-aside__header"
     aria-label="{{ T "contentNavigation.button" }}"
     aria-controls="o-aside__content"
     aria-expanded="false"
+    x-on:click="toggle"
+    x-on:mousedown="dragStart($event)"
+    x-on:mousemove="dragMove($event)"
+    x-on:mouseup="dragEnd"
+    x-on:touchstart="dragStart($event)"
+    x-on:touchmove="dragMove($event)"
+    x-on:touchend="dragEnd"
+    x-bind:aria-expanded="isOpen"
   >
     <span class="o-aside__drag"></span>
     <span class="o-aside__logo">
@@ -19,6 +36,9 @@
     class="o-aside__content"
     id="o-aside__content"
     aria-label="{{ T "contentNavigation.title" }}"
+    x-bind:role="isMobile && isOpen ? 'dialog' : null"
+    x-bind:aria-hidden="isMobile ? !isOpen : null"
+    x-bind:inert="isMobile && !isOpen"
   >
     <div class="o-single__container">
       {{ if eq .Page.Type "operator" }}

@@ -1,18 +1,35 @@
-<div class="o-dropdown o-fip-validity__dropdown">
+<div
+  class="o-dropdown o-fip-validity__dropdown"
+  x-data="{ open: false }"
+  x-on:click.outside="open = false"
+  x-on:keydown.escape.window="open = false"
+  x-on:dropdown-close.window="if ($event.detail === '{{ .id }}') open = false"
+>
   <button
     id="{{ .id }}-button"
     class="o-dropdown__button o-fip-validity__dropdown-button"
+    x-on:click="open = !open"
     aria-expanded="false"
+    x-bind:aria-expanded="open"
     aria-haspopup="listbox"
     aria-controls="{{ .id }}-dropdown"
     data-fip-validity-button
     title="{{ T "fipValidity.selectIssuer" }}"
     style="anchor-name: --{{ .id }}-dropdown"
   >
-    <span data-fip-validity-logo></span>
+    <span data-fip-validity-logo>
+      <img
+        class="a-operator-logo"
+        alt=""
+        data-decorative="true"
+        hidden
+        x-bind:hidden="!selectedIssuerLogo"
+        x-bind:src="selectedIssuerLogo || null"
+      />
+    </span>
     <span
-      data-fip-validity-label
       data-fip-validity-placeholder="{{ T "fipValidity.selectIssuerPlaceholder" }}"
+      x-text="selectedIssuerLabel || $el.dataset.fipValidityPlaceholder"
     >
       {{ T "fipValidity.selectIssuerPlaceholder" }}
     </span>
@@ -25,15 +42,21 @@
     class="o-dropdown__menu o-dropdown__menu--below o-dropdown__menu--left"
     role="listbox"
     aria-hidden="true"
+    x-bind:aria-hidden="!open"
     style="position-anchor: --{{ .id }}-dropdown"
   >
     {{- range .issuers -}}
       {{- $slug := .File.ContentBaseName -}}
-      <li class="o-dropdown__item" aria-selected="false">
+      <li
+        class="o-dropdown__item"
+        aria-selected="false"
+        x-bind:aria-selected="selectedIssuer === '{{ $slug }}'"
+      >
         <button
           class="a-button a-button__internal"
           role="option"
           data-fip-option="{{ $slug }}"
+          x-on:click="selectIssuer($el.dataset.fipOption)"
         >
           {{ partial "operator-logo" (dict "operator" $slug) }}
           {{ .Title }}

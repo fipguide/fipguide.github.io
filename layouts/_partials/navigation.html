@@ -7,14 +7,20 @@
 <button
   class="o-nav__menu-button"
   title="{{ T "menu.open.title" }}"
+  x-on:click="open"
   aria-expanded="false"
+  x-bind:aria-expanded="isOpen"
   aria-haspopup="true"
 >
   <span>{{ T "menu.open.label" }}</span>
   {{ partial "icon" "menu" }}
 </button>
 <nav>
-  <button class="o-nav__close-button" title="{{ T "menu.close.title" }}">
+  <button
+    class="o-nav__close-button"
+    title="{{ T "menu.close.title" }}"
+    x-on:click="close"
+  >
     <span>{{ T "menu.close.label" }}</span>
     {{ partial "icon" "close" }}
   </button>
