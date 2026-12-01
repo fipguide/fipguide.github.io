@@ -730,9 +730,11 @@ In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
 
-## Empfehlungen
+## Loungezugang
 
-Die ČD Lounges in Praha hl. n., Olomouc hl. n., Břeclav und Brno hl. n. können mit einem FIP 50 Ticket oder FIP Freifahrtschein der 1. Klasse genutzt werden. Dies ist auch mit Fahrkarten der 2. Klasse in Kombination mit einer Sitzplatzreservierung möglich. [^2]
+Die ČD Lounges an ausgewählten Bahnhöfen sind mit FIP Freifahrtscheinen und FIP 50 Tickets der 1. Klasse zugänglich. FIP Tickets der 2. Klasse werden in Kombination mit einer Sitzplatzreservierung akzeptiert. Standorte finden sich in den [Informationen zu den ČD Lounges](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/).[^2]
+
+## Empfehlungen
 
 {{% highlight tip %}}
 Die České dráhy genießt einen guten Ruf bei Fahrgästen, da sie für zuverlässiges und meist komfortables Reisen mit einem sehr gutem Service steht. Die Beschäftigten der Bahn sind meistens sehr freundlich und helfen gerne weiter. Anschlüsse warten oft bei Verspätungen, außer in großen Knotenbahnhöfen wie Praha hl. n. Die Nutzung der App der ČD ("Můj vlak") kann sehr empfehlenswert sein, da hier neben Live-Daten auch die Wagenreihungen und weitere wichtige Informationen einfach eingesehen werden können.

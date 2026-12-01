@@ -1,3 +1,5 @@
+@use "styles";
+
 .o-booking-filters {
   display: flex;
   flex-wrap: wrap;
@@ -28,7 +30,7 @@
     background-color: var(--bg-neutral);
   }
 
-  @include focus-indicator(0.2rem);
+  @include styles.focus-indicator(0.2rem);
 
   &[aria-pressed="true"] {
     background-color: var(--chip-active-bg);

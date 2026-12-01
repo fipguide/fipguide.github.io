@@ -332,6 +332,10 @@ Die Flåmbahn zwischen Myrdal und Flåm wird von Vy betrieben, ist aber von FIP 
 
 Die Ofotbanen zwischen Narvik und Bjørnfjell ist von FIP Vergünstigungen ausgeschlossen.[^1]
 
+## Loungezugang
+
+SJ plant, im Januar 2027 eine Lounge am Osloer Hauptbahnhof zu eröffnen. Eine Reservierung in einer der Kategorien Premium, Premium Pluss oder Sleeper sollte zum Zutritt berechtigen. Erfahrungsberichte können gerne in der [FIP Guide Community](https://discord.com/invite/5nWS9Eu9zz) geteilt werden, damit wir diese Information aktualisieren können. [Ankündigung zur SJ Lounge](https://www.sj.no/en/2026/09/07/sj-opens-norways-first-lounge-for-train-passengers-at-oslo-central-station/).
+
 ## Quellen
 
 [^1]: [Entur – FIP travel in Norway](https://personalbillett.entur.no/fip-travel-in-norway)

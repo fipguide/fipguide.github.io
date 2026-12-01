@@ -404,6 +404,12 @@ Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere 
 
 In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
 
+## Loungezugang
+
+ÖBB betreibt Lounges an mehreren Bahnhöfen in Österreich. FIP Freifahrtscheine und FIP 50 Tickets werden für den Zutritt zu ÖBB Lounges nicht akzeptiert.
+
+Nightjet-Reisende mit einem FIP Freifahrtschein oder FIP 50 Ticket in Kombination mit einer Reservierung in der Schlafwagenklasse erhalten am Reisetag Zugang zu den [NS International – Regus Express Lounges in Amsterdam und Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Quellen
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782238-austria-and-lichtenstein.html)

@@ -739,12 +739,16 @@ La réduction est de 50 % sur le tarif adulte régulier.
 
 {{% /train-category %}}
 
+## Accès aux salons
+
+Les salons de 1re classe sont exploités par [Avanti West Coast](https://www.avantiwestcoast.co.uk/classes-of-travel/first-class/first-class-lounges), [Great Western Railway (GWR)](https://www.gwr.com/travelling-with-us/first-class/lounges), [London North Eastern Railway (LNER)](https://www.lner.co.uk/first-class-travel/lounges) et [ScotRail](https://www.scotrail.co.uk/tickets/first-class). Tous ces salons acceptent les Coupons FIP et les Billets FIP 50 / FIP 75 de 1re classe.[^1]
+
 ## Recommandations
 
 Il existe deux grands musées ferroviaires au Royaume-Uni. Le site principal se trouve à côté de la gare de York. Un second site, appelé Locomotion, se trouve à côté de la gare de Shildon. Les deux musées sont gratuits et offrent un bon aperçu de l’histoire du chemin de fer au Royaume-Uni. Plus d’informations sur le [musée ferroviaire de York](https://railwaymuseum.org.uk) et [Locomotion à Shildon](https://locomotion.org.uk).
 
 {{% highlight tip %}}
-Les trains longue distance au Royaume-Uni offrent souvent un service particulièrement qualitatif en première classe, comprenant snacks, repas et boissons (alcoolisées). À noter notamment Avanti sur la West Coast Main Line et LNER sur la East Coast Main Line. Dans les grandes gares, il existe souvent des salons accessibles avec un Coupon FIP ou un Billet FIP 50 / FIP 75 de première classe. On y sert également snacks, repas et boissons (alcoolisées) selon l’opérateur. Un Coupon FIP de première classe est donc particulièrement intéressant au Royaume-Uni.
+Les trains longue distance au Royaume-Uni offrent souvent un service particulièrement qualitatif en première classe, comprenant snacks, repas et boissons (alcoolisées). À noter notamment Avanti sur la West Coast Main Line et LNER sur la East Coast Main Line. Un Coupon FIP de première classe est donc particulièrement intéressant au Royaume-Uni.
 {{% /highlight %}}
 
 Le Royaume-Uni peut aussi être parcouru en trains de nuit :

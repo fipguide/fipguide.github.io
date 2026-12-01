@@ -43,7 +43,7 @@ Es existiert keine Reservierungspflicht, außer bei bestimmten grenzüberschreit
     reservation_possible=true
 %}}
 
-Der `ICE` ist ein Hochgeschwindigkeitszug und die höchste Zugkategorie der DB. Er verbindet große Städte in Deutschland mit bis zu 300 km/h und verkeht auch in einige Nachbarländer. Besonders schnelle Verbindungen mit wenigen Zwischenhalten werden als `ICE Sprinter` bezeichnet.
+Der `ICE` ist ein Hochgeschwindigkeitszug und die höchste Zugkategorie der DB. Er verbindet große Städte in Deutschland mit bis zu 300 km/h und verkehrt auch in einige Nachbarländer. Besonders schnelle Verbindungen mit wenigen Zwischenhalten werden als `ICE Sprinter` bezeichnet.
 
 #### Reservierungen
 
@@ -491,6 +491,10 @@ Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere 
 ### Schienenersatzverkehr
 
 In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.[^1]
+
+## Loungezugang
+
+DB Lounges an ausgewählten größeren Bahnhöfen sind mit FIP Freifahrtscheinen und FIP 50 Tickets nicht zugänglich. Weitere Informationen stehen auf der [Informationsseite zu den DB Lounges](https://www.bahn.de/service/zug/db-lounge).
 
 ## Empfehlungen
 

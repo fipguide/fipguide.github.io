@@ -113,9 +113,11 @@ A break of journey is not possible, as a separate ticket must be obtained for ea
 
 Bicycles can be taken on all trains. This also applies to bicycles on trains with mandatory reservations. Bicycle transport costs 45% of the regular fare and is linked to the class of your own ticket (2nd or 3rd class). 1st class passengers are not allowed to take bicycles (although it is currently still bookable online, as of 12/2025).
 
-## Recommendations
+## Lounge access
 
-LTG-Link operates the only lounge in Vilnius. Access is free for 1st class passengers on journeys longer than one hour, and available for other classes for an extra charge. Drinks etc. in the lounge must be paid for at the vending machines.
+LTG-Link’s VIP Lounge at Vilnius station is free with a 1st-class FIP Coupon or 1st-class FIP 50 Ticket for journeys of at least one hour. FIP tickets in other classes do not include free access. See the [LTG-Link lounge information](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+
+## Recommendations
 
 ## Sources
 

@@ -352,12 +352,6 @@ Reservierungen für die 1+ Klasse kosten 3.990 HUF und können unabhängig davon
 
 In RJ, RJX, IC, EC und EX-Zügen ist eine Reservierung im Inlandsverkehr grundsätzlich verpflichtend. Die Relation Budapest-Keleti – Budapest-Kelenföld ist hiervon ausgenommen. Die Regelung für den jeweiligen Zug sollte vor Fahrtantritt in der Verbindungsauskunft der MÁV geprüft werden.
 
-### Premium Lounge in Budapest-Keleti
-
-In Budapest-Keleti kann mit Schlafwagen-Reservierungen (Single, Double, Triple), auch im Kontext von FIP, die Lounge genutzt werden. Dies gilt vor der Abfahrt als auch bei Ankunft für eine Dauer von zwei Stunden.
-
-Die genauen Bedingungen sowie weitere Informationen sind auf der [Informationsseite zur Lounge](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/premium-lounge) zu finden.
-
 ### Fahrtunterbrechung
 
 Eine Fahrtunterbrechung ist bei MÁV ohne zusätzliche Formalitäten möglich.[^1]
@@ -365,6 +359,10 @@ Eine Fahrtunterbrechung ist bei MÁV ohne zusätzliche Formalitäten möglich.[^
 ### Schienenersatzverkehr
 
 In Bussen des Schienenersatzverkehrs gelten FIP-Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.[^1]
+
+## Loungezugang
+
+Die Premium Lounge am Bahnhof Budapest-Keleti ist mit FIP Freifahrtscheinen oder FIP 50 Tickets in Kombination mit einer entsprechenden Schlafwagenreservierung (Single, Double oder Triple) zugänglich. Der Zutritt ist jeweils für zwei Stunden vor der Abfahrt oder nach der Ankunft möglich. Weitere Informationen stehen auf der [offiziellen Informationsseite zur Lounge](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/premium-lounge).
 
 ## Empfehlungen
 

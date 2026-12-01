@@ -203,10 +203,14 @@ FIP 50 Tickets cannot be issued for trips between stations within the Copenhagen
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+## Lounge access
+
+DSB 1' Lounges are available at Copenhagen Central, Aarhus Central, and Odense stations. 1st-class FIP Coupons and 1st-class FIP 50 Tickets grant access. See the [DSB 1' Lounge information](https://www.dsb.dk/en/all-about-the-journey/at-the-station/dsb1-lounge) for details.[^2]
+
 ## Recommendations
 
 {{% highlight tip %}}
-DSB offers reliable and comfortable service. The 1st class is particularly worthwhile for FIP journeys in Denmark, as it provides complimentary tea, coffee, water, and snacks at all times, a small breakfast is served in the morning between 5.00 am and 9.30 am. It also grants access to the DSB Lounge in Copenhagen, Odense, and Aarhus. Additionally, a free drink (coffee, tea, water) can be obtained at 7/11 at the station. [^2]
+DSB offers reliable and comfortable service. The 1st class is particularly worthwhile for FIP journeys in Denmark, as it provides complimentary tea, coffee, water, and snacks at all times, a small breakfast is served in the morning between 5.00 am and 9.30 am. Additionally, a free drink (coffee, tea, water) can be obtained at 7/11 at the station. [^2]
 {{% /highlight %}}
 
 ## Sources

@@ -404,6 +404,12 @@ This operator is part of AJC (Agreement on Journey Continuation). [More informat
 
 On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
 
+## Lounge access
+
+ÖBB operates lounges at several stations in Austria. FIP Coupons and FIP 50 Tickets are not accepted for access to ÖBB Lounges.
+
+With a FIP Coupon or FIP 50 Ticket combined with a Sleeper-class reservation, Nightjet passengers can access the [NS International – Regus Express Lounges in Amsterdam and Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge) on the day of travel.
+
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782238-austria-and-lichtenstein.html)

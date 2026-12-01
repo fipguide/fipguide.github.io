@@ -353,12 +353,6 @@ Les réservations pour la 1+ classe coûtent 3.990 HUF et peuvent être effectu�
 
 Sur les trains RJ, RJX, IC, EC et EX, une réservation est généralement obligatoire pour le trafic intérieur. La relation Budapest-Keleti – Budapest-Kelenföld est exemptée de cette règle. Les réglementations pour le train respectif doivent être vérifiées dans l'information de connexion de MÁV avant de voyager.
 
-### Lounge Premium à Budapest-Keleti
-
-À Budapest-Keleti, l'accès au salon est possible avec les réservations de wagons-lits (Single, Double, Triple), également dans le contexte de la FIP. Cet accès est valable avant le départ et à l'arrivée, pour une durée de deux heures.
-
-Pour connaître les conditions générales et obtenir des informations complémentaires, veuillez consulter la [page d'information du Lounge Premium](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/premium-lounge).
-
 ### Possibilité d'interrompre le trajet
 
 Une interruption du trajet est possible chez MÁV sans formalités supplémentaires.[^1]
@@ -366,6 +360,10 @@ Une interruption du trajet est possible chez MÁV sans formalités supplémentai
 ### Service de substitution ferroviaire
 
 Sur les bus en service de substitution ferroviaire, les avantages FIP s'appliquent s'ils remplacent un train sur lequel FIP aurait été valable.[^1]
+
+## Accès aux salons
+
+Le Premium Lounge de la gare de Budapest-Keleti est accessible avec des Coupons FIP ou des Billets FIP 50 uniquement s’ils sont accompagnés d’une réservation admissible en voiture-lits (Single, Double ou Triple). L’accès est possible pendant deux heures avant le départ ou après l’arrivée. Consultez la [page d’information officielle du salon](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/premium-lounge).
 
 ## Recommandations
 

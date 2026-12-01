@@ -735,12 +735,16 @@ The discount is 50% off the regular adult fare.
 
 {{% /train-category %}}
 
+## Lounge access
+
+First-class lounges are operated by [Avanti West Coast](https://www.avantiwestcoast.co.uk/classes-of-travel/first-class/first-class-lounges), [Great Western Railway (GWR)](https://www.gwr.com/travelling-with-us/first-class/lounges), [London North Eastern Railway (LNER)](https://www.lner.co.uk/first-class-travel/lounges), and [ScotRail](https://www.scotrail.co.uk/tickets/first-class). All of these lounges accept 1st-class FIP Coupons and 1st-class FIP 50 / FIP 75 Tickets.[^1]
+
 ## Recommendations
 
 There are two major railway museums in Great Britain. The main site is next to York station. A second site is next to Shildon station and is called Locomotion. Both museums are free and offer a good insight into the history of railways in Great Britain. More information on the [Railway Museum in York](https://railwaymuseum.org.uk) and [Locomotion in Shildon](https://locomotion.org.uk).
 
 {{% highlight tip %}}
-Long-distance trains in Great Britain often offer particularly good service in First Class, including snacks, meals, and (alcoholic) drinks. Notably, Avanti on the West Coast Main Line and LNER on the East Coast Main Line. Larger stations often have lounges accessible with a FIP Coupon or FIP 50 / FIP 75 Ticket for First Class. These also offer snacks, meals, and (alcoholic) drinks depending on the operator. A First Class FIP Coupon is especially worthwhile in Great Britain.
+Long-distance trains in Great Britain often offer particularly good service in First Class, including snacks, meals, and (alcoholic) drinks. Notably, Avanti on the West Coast Main Line and LNER on the East Coast Main Line. A First Class FIP Coupon is especially worthwhile in Great Britain.
 {{% /highlight %}}
 
 Great Britain can also be explored by night trains:

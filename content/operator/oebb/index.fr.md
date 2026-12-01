@@ -404,6 +404,12 @@ Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus
 
 Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
 
+## Accès aux salons
+
+ÖBB exploite des salons dans plusieurs gares en Autriche. Les Coupons FIP et les Billets FIP 50 ne sont pas acceptés pour accéder aux salons ÖBB.
+
+Les voyageurs Nightjet munis d’un Coupon FIP ou d’un Billet FIP 50 accompagné d’une réservation en voiture-lits peuvent accéder le jour du voyage aux [salons NS International – Regus Express d’Amsterdam et de Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Sources
 
 [^1]: [Rail Delivery Group – Europe & FIP](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782238-austria-and-lichtenstein.html)

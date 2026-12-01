@@ -730,9 +730,11 @@ On rail replacement buses, FIP discounts apply when they replace a train on whic
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
-## Recommendations
+## Lounge access
 
-The ČD Lounges in Praha hl. n., Olomouc hl. n., Břeclav, and Brno hl. n. can be used with a first-class FIP 50 Ticket or a FIP Coupon. They can also be accessed with a second-class ticket in combination with a seat reservation. [^2]
+ČD Lounges at selected stations accept 1st-class FIP Coupons and 1st-class FIP 50 Tickets. 2nd-class FIP tickets are accepted when combined with a seat reservation. See the [ČD Lounge information](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/) for locations.[^2]
+
+## Recommendations
 
 {{% highlight tip %}}
 České dráhy enjoys a good reputation among passengers for reliable and mostly comfortable travel with very good service. Railway staff are usually very friendly and helpful. Connections often wait in case of delays, except at major hubs like Praha hl. n. Using the ČD app ("Můj vlak") is highly recommended, as it provides live data, coach compositions, and other important information.
