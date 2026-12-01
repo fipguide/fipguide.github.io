@@ -63,6 +63,7 @@ jobs:
           hugo \
             --gc \
             --minify \
+            --panicOnWarning \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
       - name: Initialize search index
         run: npx -y pagefind --site public
