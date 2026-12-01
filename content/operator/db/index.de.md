@@ -195,8 +195,7 @@ Einige Nightjet-Verbindungen werden mit [Intercity](#ic)-Sitzwagen geführt. Die
     title="Fähre Wangerooge – Harlesiel"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 DB Fernverkehr betreibt die Fährverbindung zwischen Wangerooge und Harlesiel in der Nordsee. FIP 50 Tickets und FIP Freifahrtscheine werden für die Überfahrt akzeptiert.

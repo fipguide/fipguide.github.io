@@ -195,8 +195,7 @@ Der variable Reservierungspreis enthält immer einen Aufschlag bei Nutzung mit F
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Internationale Schnellzüge der höchsten Kategorie auf der Strecke zwischen Frankfurt, Karlsruhe, Zürich und Mailand.

@@ -210,8 +210,7 @@ FIP gilt nur eingeschränkt in `RER` Zügen, siehe [Züge im Großraum Paris](#z
     title="Léman-Express (LEX / L)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     route_overview_url="https://www.lemanexpress.com/de/die-6-lex-linien/"
 %}}
 

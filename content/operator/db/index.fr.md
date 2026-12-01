@@ -189,8 +189,7 @@ Certains services Nightjet sont assurés par des voitures [Intercity](#ic). Ces 
     title="Ferry Wangerooge – Harlesiel"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 DB Fernverkehr exploite la liaison par ferry entre Wangerooge et Harlesiel en mer du Nord. Les billets FIP 50 et les Coupons FIP sont acceptés pour la traversée.

@@ -195,8 +195,7 @@ The variable reservation price always includes a surcharge when using a FIP Coup
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 International high-speed trains of the highest category on the route between Frankfurt, Karlsruhe, Zurich, and Milan.

@@ -210,8 +210,7 @@ FIP n’est valable que sur certains tronçons du RER, voir [Trains en Île-de-F
     title="Léman-Express (LEX / L)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     route_overview_url="https://www.lemanexpress.com/les-7-lignes-lex/"
 %}}
 

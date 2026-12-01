@@ -159,8 +159,7 @@ Trains stopping at all stations. In metropolitan areas also called S-Bahn.
     title="Léman-Express (RL)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     route_overview_url="https://www.lemanexpress.com/en/les-6-lignes-lex/"
 %}}
 

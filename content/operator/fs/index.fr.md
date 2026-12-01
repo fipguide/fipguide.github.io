@@ -195,8 +195,7 @@ Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains internationaux à grande vitesse de la catégorie la plus élevée sur la ligne entre Francfort, Karlsruhe, Zurich et Milan.
