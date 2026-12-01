@@ -176,7 +176,10 @@ menu > li > menu {
     border-left: var(--border);
 
     transform: translateX(100%);
-    transition: transform 0.3s ease-in-out;
+    transition:
+      transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1),
+      opacity 0.2s ease;
+    opacity: 0;
 
     @media (prefers-reduced-motion: reduce) {
       transition: none;
@@ -209,6 +212,7 @@ menu > li > menu {
 
   .o-header__nav--open nav {
     transform: translateX(0);
+    opacity: 1;
   }
 }
 
