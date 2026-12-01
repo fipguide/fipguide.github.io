@@ -198,10 +198,14 @@ Les Billets FIP 50 ne peuvent pas être émis pour des trajets uniquement intern
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+## Accès aux salons
+
+Les salons DSB 1′ se trouvent aux gares de Copenhague-Central, Aarhus-Central et Odense. Les Coupons FIP et les Billets FIP 50 de 1re classe donnent accès aux salons. Consultez la [page d’information des salons DSB 1′](https://www.dsb.dk/en/all-about-the-journey/at-the-station/dsb1-lounge) pour plus de détails.[^2]
+
 ## Recommandations
 
 {{% highlight tip %}}
-La DSB offre un service fiable et confortable. La 1ʳᵉ classe est particulièrement avantageuse pour les voyageurs FIP : boissons chaudes, eau, snacks à volonté, petit-déjeuner le matin entre 5 h et 9 h 30, et accès aux salons DSB à Copenhague, Odense et Aarhus. Une boisson gratuite (café, thé, eau) est aussi offerte dans les magasins 7/11 de gare. [^2]
+La DSB offre un service fiable et confortable. La 1ʳᵉ classe est particulièrement avantageuse pour les voyageurs FIP : boissons chaudes, eau, snacks à volonté et petit-déjeuner le matin entre 5 h et 9 h 30. Une boisson gratuite (café, thé, eau) est aussi offerte dans les magasins 7/11 de gare. [^2]
 {{% /highlight %}}
 
 ## Sources

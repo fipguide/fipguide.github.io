@@ -185,6 +185,8 @@ Hier können weitere wichtige Informationen ergänzt werden.
   Beschreibung der Besonderheit, wenn es auf bestimmten Routen z. B. Sonderregelungen gibt.
 -->
 
+## Loungezugang
+
 ## Empfehlungen
 
 <!--

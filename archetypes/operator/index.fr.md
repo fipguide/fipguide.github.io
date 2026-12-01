@@ -185,6 +185,8 @@ D’autres informations importantes peuvent être ajoutées ici.
   Description de la condition spéciale, s’il existe des réglementations particulières sur certains trajets.
 -->
 
+## Accès aux salons
+
 ## Recommandations
 
 <!--

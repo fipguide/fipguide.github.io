@@ -731,12 +731,16 @@ Der Rabatt beträgt 50% auf den regulären Fahrpreis für Erwachsene.
 
 {{% /train-category %}}
 
+## Loungezugang
+
+Lounges der 1. Klasse werden von [Avanti West Coast](https://www.avantiwestcoast.co.uk/classes-of-travel/first-class/first-class-lounges), [Great Western Railway (GWR)](https://www.gwr.com/travelling-with-us/first-class/lounges), [London North Eastern Railway (LNER)](https://www.lner.co.uk/first-class-travel/lounges) und [ScotRail](https://www.scotrail.co.uk/tickets/first-class) betrieben. Alle diese Lounges akzeptieren FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets der 1. Klasse.[^1]
+
 ## Empfehlungen
 
 In Großbritannien gibt es zwei verschiedene, große Eisenbahnmuseen. Der Hauptstandort befindet sich neben dem Bahnhof York. Ein zweiter Standort befindet sich neben dem Bahnhof Shildon und wird Locomotion genannt. Beide Museen sind kostenlos und bieten einen guten Einblick in die Geschichte der Eisenbahn in Großbritannien. Weitere Informationen auf der Website des [Eisenbahnmuseums in York](https://railwaymuseum.org.uk) und [Locomotion in Shildon](https://locomotion.org.uk).
 
 {{% highlight tip %}}
-Fernverkehrszüge in Großbritannien bieten in der 1. Klasse oftmals einen besonders guten Service, welcher Snacks, Speisen sowie (alkoholische) Getränke umfassen kann. Hervorzuheben sind insbesondere die Betreiber Avanti auf der West-Coast-Mainline sowie LNER auf der East-Coast-Mainline. An größeren Bahnhöfen gibt es zudem oftmals Lounges, die auch mit FIP Freifahrtschein und FIP 50 / FIP 75 Tickets der 1. Klasse zugänglich sind. Dort werden je nach Betreiber ebenfalls Snacks, Speisen sowie (alkoholische) Getränke serviert. Ein FIP Freifahrtschein der 1. Klasse lohnt sich daher in Großbritannien besonders.
+Fernverkehrszüge in Großbritannien bieten in der 1. Klasse oftmals einen besonders guten Service, welcher Snacks, Speisen sowie (alkoholische) Getränke umfassen kann. Hervorzuheben sind insbesondere die Betreiber Avanti auf der West-Coast-Mainline sowie LNER auf der East-Coast-Mainline. Ein FIP Freifahrtschein der 1. Klasse lohnt sich daher in Großbritannien besonders.
 {{% /highlight %}}
 
 Großbritannien kann auch mit Nachtzügen bereist werden:

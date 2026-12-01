@@ -487,6 +487,10 @@ Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere 
 
 In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.[^1]
 
+## Loungezugang
+
+DB Lounges an ausgewählten größeren Bahnhöfen sind mit FIP Freifahrtscheinen und FIP 50 Tickets nicht zugänglich. Weitere Informationen stehen auf der [Informationsseite zu den DB Lounges](https://www.bahn.de/service/zug/db-lounge).
+
 ## Empfehlungen
 
 Die Deutsche Bahn betreibt eine Vielzahl von Verbindungen, die sehr unterschiedlich sind. Beispielsweise besteht auch die Möglichkeit die Thüringer Bergbahn zu benutzen, die von Obstfelderschmiede nach Cursdorf fährt. Auch Verbindungen durch den Schwarzwald (Schwarzwaldbahn) oder durch das Rheintal an der linken Rheinstrecke sind sehr zu empfehlen.
