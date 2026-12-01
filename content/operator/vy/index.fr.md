@@ -327,6 +327,10 @@ Le chemin de fer de Flåm entre Myrdal et Flåm est exploité par Vy, mais est e
 
 La ligne d’Ofoten entre Narvik et Bjørnfjell est exclue des Réductions FIP.[^1]
 
+## Accès aux salons
+
+SJ prévoit d’ouvrir un salon à la gare centrale d’Oslo en janvier 2027. Une réservation dans l’une des catégories Premium, Premium Pluss ou Sleeper devrait donner accès au salon. Les retours d’expérience peuvent être partagés dans la [communauté FIP Guide](https://discord.com/invite/5nWS9Eu9zz) afin que nous puissions mettre cette information à jour. [Annonce de SJ sur le salon](https://www.sj.no/en/2026/09/07/sj-opens-norways-first-lounge-for-train-passengers-at-oslo-central-station/).
+
 ## Sources
 
 [^1]: [Entur – FIP travel in Norway](https://personalbillett.entur.no/fip-travel-in-norway)

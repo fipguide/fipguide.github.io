@@ -49,7 +49,7 @@ The `ICE` is a high-speed train and the highest train category of DB. It connect
 
 Reservation required for cross-border journeys to France.
 
-In the past, there was a reservation requirement for cross-border journeys in summer months to Austria, Belgium, Denmark and the Nederlands. This may change from year to year. A reservation requirement is indicated in the [DB journey planner](https://www.bahn.de).
+In the past, there was a reservation requirement for cross-border journeys in summer months to Austria, Belgium, Denmark and the Netherlands. This may change from year to year. A reservation requirement is indicated in the [DB journey planner](https://www.bahn.de).
 
 {{% /train-category %}}
 
@@ -480,6 +480,10 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 #### AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
+
+## Lounge access
+
+DB Lounges at selected major stations are not accessible with FIP Coupons or FIP 50 Tickets. See the [DB Lounge information](https://www.bahn.de/service/zug/db-lounge).
 
 ## Recommendations
 

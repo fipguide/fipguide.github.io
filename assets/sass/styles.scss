@@ -4,6 +4,10 @@ html {
   scroll-behavior: smooth;
 }
 
+html:has(#header :focus) {
+  scroll-padding-top: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

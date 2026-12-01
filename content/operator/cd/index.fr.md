@@ -725,9 +725,11 @@ Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lors
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
-## Recommandations
+## Accès aux salons
 
-Les salons ČD de Praha hl. n., Olomouc hl. n., Břeclav et Brno hl. n. peuvent être utilisés avec un Billet FIP 50 ou un Coupon FIP de première classe. Ils sont également accessibles avec un billet de seconde classe accompagné d’une réservation de siège. [^2]
+Les salons ČD de certaines gares acceptent les Coupons FIP et les Billets FIP 50 de 1re classe. Les billets FIP de 2e classe sont acceptés avec une réservation de siège. Consultez les [informations sur les salons ČD](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/) pour connaître les gares concernées.[^2]
+
+## Recommandations
 
 {{% highlight tip %}}
 České dráhy jouit d’une bonne réputation auprès des voyageurs pour sa fiabilité et son confort, avec un service de qualité. Le personnel est généralement très aimable et serviable. Les correspondances attendent souvent en cas de retard, sauf dans les grands nœuds comme Praha hl. n. L’utilisation de l’application ČD ("Můj vlak") est vivement recommandée pour accéder aux données en temps réel, compositions des trains et autres informations utiles.

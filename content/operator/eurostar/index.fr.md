@@ -262,6 +262,12 @@ Les Billets FIP vers London International CIV ne peuvent probablement être ache
 
 Sans réduction FIP, la réservation en ligne est possible via [Trainsplit](https://trainsplit.com/). Il faut désactiver l’option _Use Split Tickets_, puis réserver un billet depuis ou vers _London International (for Eurostar) (LNE)_. Le tarif sélectionné doit impérativement contenir _EURO_ dans le nom pour garantir la correspondance. Sinon, il s’agit d’un billet classique sans garantie de correspondance. [^3]
 
+## Accès aux salons
+
+Les salons Eurostar Premier se trouvent à Londres, Paris et Bruxelles. Les billets FIP ne donnent pas accès à ces salons.
+
+Un billet FIP de 1re classe pour Eurostar Plus donne toutefois accès le jour du voyage aux [salons NS International – Regus Express d’Amsterdam et de Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782237-eurostar.html)

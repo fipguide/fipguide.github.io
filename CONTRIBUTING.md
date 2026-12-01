@@ -117,3 +117,10 @@ Inside the OpenCode Terminal, you can ask any question, similarly to GitHub Copi
 - `/check {page}`: Check the page for common mistakes and report them. `{page}` can be the name of an operator, a country, a booking plattform, or a path to a file.
 
 That's the recommended way. However, you can still use other frontend ends like GitHub Copilot Chat and Claude Code. We provide an [`AGENTS.md`](https://agents.md/) file for these providers in the repository, but the custom commands are not available without OpenCode.
+
+## Technical Contributions
+
+### Coding guidelines
+
+- Use the [BEM methodology](https://getbem.com/) for CSS class names.
+- Organize reusable UI components according to Atomic Design, and use BEM for their class names.
