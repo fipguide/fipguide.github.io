@@ -157,7 +157,6 @@ Purchase on board the ships is not possible.
 | {{< icon "stroller" >}} 0–3 years    | Free of charge[^5]                 |
 | {{< icon "child_care" >}} 4–15 years | 50% discount on the adult fare[^2] |
 | {{< icon "person" >}} from 16 years  | Regular price[^2]                  |
-| {{< icon "person" >}} from 14 years  | Regular price[^2]                  |
 
 {{% highlight tip %}}
 Stena Line offers tickets that allow combined train and ferry travel at a reduced price. No additional FIP discount is available on these tickets.

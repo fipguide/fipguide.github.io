@@ -466,6 +466,10 @@ Sie kann als Orientierung genutzt werden, individuelle Angebote sollten jedoch Ã
 | THAMES ROVER 7 DAYS         | TR7        | I367 | 60.50  | X      |
 | Waterside Wander Ranger     | WRR        | I437 | 6.75   | X      |
 
+{{< highlight important >}}
+FOSW ROVER 8 IN 15 DAYS ist mit FIP 75 teurer.
+{{< /highlight >}}
+
 {{% /expander %}}
 
 - **Saisonfahrkarten und London-Fahrkarten:** \

@@ -162,7 +162,7 @@ Pour les trajets transfrontaliers en été vers la République tchèque, une obl
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation="required"
+    reservation="partially-required"
 %}}
 
 Trains de nuit de l’ÖBB en coopération avec la DB vers différents pays européens. Les trains proposent des voitures-lits, couchettes et places assises et sont exploités à l’étranger avec d’autres compagnies.

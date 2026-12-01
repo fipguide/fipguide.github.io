@@ -162,7 +162,7 @@ In the past, there was a reservation requirement for cross-border journeys in su
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation="required"
+    reservation="partially-required"
 %}}
 
 Night trains of ÖBB in cooperation with DB to various European countries. The trains offer sleeper, couchette, and seating cars and are operated abroad in cooperation with other railway companies.

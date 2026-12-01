@@ -73,37 +73,6 @@ Reservierungspflicht bei grenzüberschreitenden Fahrten nach Frankreich.
 {{% /train-category %}}
 
 {{% train-category
-    id="ece"
-    title="Eurocity-Express (ECE)"
-    type="highspeed"
-    fip_accepted=true
-    reservation="partially-required"
-%}}
-
-Internationale Schnellzüge der höchsten Kategorie.
-
-Sie werden betrieben von
-
-- der DSB in Kooperation mit der DB zwischen Hamburg und Kopenhagen;
-- der SBB in Kooperation mit der DB und Trenitalia auf der Strecke zwischen Frankfurt, Karlsruhe, Zürich und Mailand;
-- der SBB in Kooperation mit der DB und der ÖBB auf der Strecke zwischen München, Bregenz und Zürich.
-
-{{< highlight important >}}
-Die Züge Richtung Italien sind ab der italienischen Grenze aufschlags- und reservierungspflichtig. Günstiger ist die Fahrt Richtung Italien mit Umstieg in Chiasso ([siehe Anreise Italien](/country/switzerland#italien "Anreise Italien")). Der Zuschlag kann am DB oder SBB Ticketschalter oder im Zug erworben werden.
-
-**Aufschlag/Reservierung Italien:**
-
-- 1\. Klasse: 13 €
-- 2\. Klasse: 11 €
-  {{< /highlight >}}
-
-#### Reservierungen
-
-Reservierungspflicht bei grenzüberschreitenden Fahrten nach Italien und der Hochsaison nach Dänemark.
-
-{{% /train-category %}}
-
-{{% train-category
     id="rj"
     title="Railjet (RJ) / Railjet Xpress (RJX)"
     type="highspeed"
@@ -143,6 +112,37 @@ Für Railjets nach Italien ist ab der italienischen Grenze ein Zuschlag zu zahle
 Intercity-Züge sind eine wichtige Ergänzung zum ICE-Netz. Sie verkehren mit geringerer Geschwindigkeit als ICE-Züge, verbinden zahlreiche Städte und bedienen auch viele Urlaubs- und Ferienregionen.
 
 Einige [Nightjet](#nj)-Verbindungen werden mit `IC`-Sitzwagen geführt. Diese Sitzwagen können ohne Reservierung genutzt werden. Die `IC`-Verbindung wird in den Auskunftsmedien zusätzlich zum Nightjet dargestellt.
+
+{{% /train-category %}}
+
+{{% train-category
+    id="ece"
+    title="Eurocity-Express (ECE)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="partially-required"
+%}}
+
+Internationale Schnellzüge der höchsten Kategorie.
+
+Sie werden betrieben von
+
+- der DSB in Kooperation mit der DB zwischen Hamburg und Kopenhagen;
+- der SBB in Kooperation mit der DB und Trenitalia auf der Strecke zwischen Frankfurt, Karlsruhe, Zürich und Mailand;
+- der SBB in Kooperation mit der DB und der ÖBB auf der Strecke zwischen München, Bregenz und Zürich.
+
+{{< highlight important >}}
+Die Züge Richtung Italien sind ab der italienischen Grenze aufschlags- und reservierungspflichtig. Günstiger ist die Fahrt Richtung Italien mit Umstieg in Chiasso ([siehe Anreise Italien](/country/switzerland#italien "Anreise Italien")). Der Zuschlag kann am DB oder SBB Ticketschalter oder im Zug erworben werden.
+
+**Aufschlag/Reservierung Italien:**
+
+- 1\. Klasse: 13 €
+- 2\. Klasse: 11 €
+  {{< /highlight >}}
+
+#### Reservierungen
+
+Reservierungspflicht bei grenzüberschreitenden Fahrten nach Italien und der Hochsaison nach Dänemark.
 
 {{% /train-category %}}
 
@@ -456,6 +456,10 @@ Im Rahmen eines Probebetriebs bei der S-Bahn Mitteldeutschland im Zeitraum vom 1
 
 Am 01.08.2026 wurde die Regionalverkehre Start GmbH in die DB Regio AG integriert. Ab diesem Zeitpunkt werden FIP-Vergünstigungen auf den Verbindungen akzeptiert, auch wenn die Fahrzeuge noch die alte Beklebung haben sollten.
 
+### Schienenersatzverkehr
+
+In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.[^1]
+
 ### Anschlüsse
 
 #### HOTNAT
@@ -467,10 +471,6 @@ Dieser Betreiber ist Teil von HOTNAT (Hop on the Next Available Train). [Weitere
 #### AJC
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
-
-### Schienenersatzverkehr
-
-In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.[^1]
 
 ## Loungezugang
 

@@ -466,6 +466,10 @@ It can be used as guidance; however, individual offers should be verified via BR
 | THAMES ROVER 7 DAYS         | TR7        | I367 | 60.50  | X      |
 | Waterside Wander Ranger     | WRR        | I437 | 6.75   | X      |
 
+{{< highlight important >}}
+FOSW ROVER 8 IN 15 DAYS is more expensive with FIP 75.
+{{< /highlight >}}
+
 {{% /expander %}}
 
 - **Season Tickets and London Tickets:** \
