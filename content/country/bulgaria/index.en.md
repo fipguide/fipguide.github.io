@@ -3,6 +3,7 @@ title: Bulgaria
 params:
   operators_without_fip:
     - Optima Express
+    - Ivkoni Express
   border_points:
     - bg-ro
     - bg-tr
@@ -14,7 +15,9 @@ content_images:
 
 ## FIP Information
 
-In Bulgaria, FIP can be used relatively easily, but online booking options are very limited. The Bulgarian State Railways Balgarski Darschawni Schelesnizi ([BDŽ](/operator/bdz "BDZ")) is currently almost the only passenger rail operator in the country. FIP is accepted here. With a valid FIP Coupon, you only need to buy reservations for reservation-required trains at the ticket office. FIP 50 Tickets can also be purchased at the ticket office. For international journeys, the required tickets are only available at special international ticket counters at major stations.
+In Bulgaria, FIP can be used relatively easily, but online booking options are very limited. The Bulgarian state railway Balgarski Darzhavni Zheleznitsi ([BDZ](/operator/bdz "BDZ")) operates most of the services in the country. FIP is accepted here. With a valid FIP Coupon, you only need to buy reservations for reservation-required trains at the ticket office. FIP 50 Tickets can also be purchased at the ticket office. For international journeys, the required tickets are only available at special international ticket counters at major stations.
+
+Some services in the country are operated by Ivkoni Express. FIP concessions are not valid on these trains.
 
 {{< identify-operator sources="bdz-website,db-website,vagonweb" />}}
 

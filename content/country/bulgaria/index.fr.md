@@ -3,6 +3,7 @@ title: Bulgarie
 params:
   operators_without_fip:
     - Optima Express
+    - Ivkoni Express
   border_points:
     - bg-ro
     - bg-tr
@@ -14,7 +15,9 @@ content_images:
 
 ## Informations FIP
 
-En Bulgarie, la FIP est relativement simple à utiliser, mais les possibilités de réservation en ligne sont très limitées. Les chemins de fer nationaux bulgares Balgarski Darschawni Schelesnizi ([BDŽ](/operator/bdz "BDZ")) sont actuellement presque le seul opérateur de trains de voyageurs dans le pays. La FIP y est acceptée. Avec un Coupon FIP valide, il suffit d’acheter les réservations pour les trains à réservation obligatoire au guichet. Les Billets FIP 50 peuvent également être achetés au guichet. Pour les voyages internationaux, les billets nécessaires ne sont disponibles qu’aux guichets internationaux spécialisés dans les grandes gares.
+En Bulgarie, la FIP est relativement simple à utiliser, mais les possibilités de réservation en ligne sont très limitées. La compagnie ferroviaire nationale bulgare Balgarski Darzhavni Zheleznitsi ([BDZ](/operator/bdz "BDZ")) exploite la majorité des liaisons du pays. La FIP y est acceptée. Avec un Coupon FIP valide, il suffit d’acheter les réservations pour les trains à réservation obligatoire au guichet. Les Billets FIP 50 peuvent également être achetés au guichet. Pour les voyages internationaux, les billets nécessaires ne sont disponibles qu’aux guichets internationaux spécialisés dans les grandes gares.
+
+Certaines liaisons du pays sont exploitées par Ivkoni Express. Les réductions FIP ne sont pas valables dans ces trains.
 
 {{< identify-operator sources="bdz-website,db-website,vagonweb" />}}
 
