@@ -269,7 +269,7 @@ On nous a signalé qu'il n'est pas possible d'utiliser le FIP pour les voyages e
     reservation_possible=false
 %}}
 
-Le chemin de fer Lausanne–Echallens–Bercher (LEB) est une ligne privée à voie métrique dans le canton suisse de Vaud. Il relie le centre de Lausanne au Gros-de-Vaud.
+Le chemin de fer Lausanne–Echallens–Bercher (LEB) est une ligne privée à voie métrique dans le canton suisse de Vaud. Il relie le centre de Lausanne au Gros-de-Vaud. [^6]
 
 À Lausanne, le LEB part de la gare de Lausanne-Flon. Celle-ci se trouve à environ 12 minutes à pied, en montée, de la gare principale de Lausanne, mais peut aussi être rejointe avec le métro de Lausanne. Les réductions FIP ne sont toutefois pas valables dans le métro.
 

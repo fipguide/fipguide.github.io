@@ -269,7 +269,7 @@ Uns wurde berichtet, dass eine Nutzung von FIP bei Reisen in Wintersportausrüst
     reservation_possible=false
 %}}
 
-Die Lausanne-Echallens-Bercher-Bahn (LEB) ist eine meterspurige Privatbahn im Schweizer Kanton Waadt. Sie verbindet das Zentrum von Lausanne mit dem Gros-de-Vaud.
+Die Lausanne-Echallens-Bercher-Bahn (LEB) ist eine meterspurige Privatbahn im Schweizer Kanton Waadt. Sie verbindet das Zentrum von Lausanne mit dem Gros-de-Vaud. [^6]
 
 In Lausanne verkeht die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP vergünstigungen gültig.
 

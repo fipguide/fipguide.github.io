@@ -269,7 +269,7 @@ We have been informed that FIP cannot be used when traveling with winter sports 
     reservation_possible=false
 %}}
 
-The Lausanne-Echallens-Bercher Railway (LEB) is a metre-gauge private railway in the Swiss canton of Vaud. It connects the centre of Lausanne with the Gros-de-Vaud.
+The Lausanne-Echallens-Bercher Railway (LEB) is a metre-gauge private railway in the Swiss canton of Vaud. It connects the centre of Lausanne with the Gros-de-Vaud. [^6]
 
 In Lausanne, the LEB departs from Lausanne-Flon station. It is about a 12-minute walk uphill from Lausanne main station, but can also be reached by the Lausanne Metro. However, FIP discounts are not valid on the Metro.
 
