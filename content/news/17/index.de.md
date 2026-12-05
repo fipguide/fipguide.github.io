@@ -1,6 +1,6 @@
 ---
 date: 2026-12-07
-title: Schweiz: LEB wird neues FIP-Mitglied
+title: "Schweiz: LEB wird neues FIP-Mitglied"
 description: Die Lausanne-Echallens-Bercher-Bahn (LEB) gehört ab dem 01.01.2027 zu den Schweizer Privatbahnen (SP) und kann dann mit FIP genutzt werden.
 country:
   - switzerland
