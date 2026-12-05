@@ -168,7 +168,7 @@ Für grenzüberschreitende Fahrten in den Sommermonaten nach Tschechien gab es i
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation="partially-required"
+    reservation="required"
 %}}
 
 Nachtzüge der ÖBB `NJ` sowie anderer Bahnen `EN` in Kooperation mit der DB in verschiedene europäische Länder. Die Züge bieten Schlaf- und Liegewagen sowie Sitzwagen an.

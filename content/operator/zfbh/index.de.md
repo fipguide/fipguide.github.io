@@ -46,6 +46,7 @@ Uns ist aktuell nicht bekannt, ob Reservierungen angeboten werden und ob diese v
     title="Putnički (P)"
     type="regional"
     fip_accepted=true
+    reservation="not-possible"
 %}}
 Regionalzüge, die kurze Strecken rund um die Hauptstadt Sarajevo mit allen Zwischenhalten bedienen.
 {{% /train-category %}}

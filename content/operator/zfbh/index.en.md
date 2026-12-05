@@ -46,6 +46,7 @@ At present, we do not know whether reservations are offered and whether they are
     title="Putnički (P)"
     type="regional"
     fip_accepted=true
+    reservation="not-possible"
 %}}
 Regional trains that cover short distances around the capital Sarajevo with all intermediate stops.
 {{% /train-category %}}

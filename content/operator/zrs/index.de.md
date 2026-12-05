@@ -30,6 +30,7 @@ FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets sind auf Verbindungen der ŽRS 
     title="Putnički (P)"
     type="regional"
     fip_accepted=true
+    reservation="not-possible"
 %}}
 Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb der Entität sicherstellen.
 {{% /train-category %}}
@@ -39,6 +40,7 @@ Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb d
     title="Busse"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 Busse der ŽRS. FIP ist hier nicht gültig, außer es handelt sich um einen Schienenersatzverkehr.
 {{% /train-category %}}
