@@ -12,7 +12,7 @@ FIP Coupons for employees in Germany are considered _non-monetary compensation_ 
 
 The assessed value differs depending on the network length that can be covered with the respective coupon and is updated annually. A list of the current amounts is available in the [Tax Calculator](/general/taxation/), the DB Reisemarkt, or the meineDB.
 
-Each month, all taxable benefits are added together (including other non-monetary benefits such as national FIP discounts). If the sum exceeds the monthly threshold (€50 in 2026), the entire amount (not just what exceeds the threshold, but everything) is added to taxable income (usually gross salary). Accordingly, taxes and social contributions are higher that month.
+Each month, all taxable benefits are added together (including other non-monetary benefits such as national FIP discounts). If the sum exceeds the monthly threshold (€50 in 2027), the entire amount (not just what exceeds the threshold, but everything) is added to taxable income (usually gross salary). Accordingly, taxes and social contributions are higher that month.
 
 This rule constitutes an exemption limit (Freigrenze). This means that even a marginal excess results in full taxation.
 
@@ -38,21 +38,21 @@ Further information can be found in meineDB.
 
 {{% expander "Example of an exhausted discount allowance" info %}}
 
-Over the course of the year, an employee of DB Fernverkehr AG repeatedly redeems the TagesTicket M Fern F in 2nd class (non-cash benefit value of €49.96 each). The following table shows which portion falls under the annual discount allowance (€1,080), which portion is taxed individually, and from when the monthly exemption limit of €50 applies:
+Over the course of the year, an employee of DB Fernverkehr AG repeatedly redeems the TagesTicket M Fern F in 2nd class (non-cash benefit value of €49.81 each). The following table shows which portion falls under the annual discount allowance (€1,080), which portion is taxed individually, and from when the monthly exemption limit of €50 applies:
 
 | Ticket                                                                    | Non-cash benefit value | Annual discount allowance – €1,080 | Individual taxation | Monthly exemption limit (non-cash benefit) – €50 |
 | ------------------------------------------------------------------------- | ---------------------- | ---------------------------------- | ------------------- | ------------------------------------------------ |
-| 1st–21st TagesTicket M Fern F (2nd class)                                 | 21 × €49.96            | €1,049.16                          | –                   | –                                                |
-| 22nd TagesTicket M Fern F (2nd class)                                     | €49.96                 | €30.84                             | €19.12              | –                                                |
-| **same month:**<br>Further TagesTicket M Fern F (2nd class)               | €49.96 each            | –                                  | €49.96 each         | –                                                |
-| **from the following month:**<br>Further TagesTicket M Fern F (2nd class) | €49.96 each            | –                                  | –                   | €49.96 each                                      |
+| 1st–21st TagesTicket M Fern F (2nd class)                                 | 21 × €49.81            | €1,046.01                          | –                   | –                                                |
+| 22nd TagesTicket M Fern F (2nd class)                                     | €49.81                 | €33.99                             | €15.82              | –                                                |
+| **same month:**<br>Further TagesTicket M Fern F (2nd class)               | €49.81 each            | –                                  | €49.81 each         | –                                                |
+| **from the following month:**<br>Further TagesTicket M Fern F (2nd class) | €49.81 each            | –                                  | –                   | €49.81 each                                      |
 
 **Explanation:**
 
-- **Tickets 1–21:** The non-cash benefit value of 21 × €49.96 = €1,049.16 lies entirely within the annual discount allowance of €1,080. No taxation applies; afterward the discount allowance is used up except for €30.84.
-- **22nd ticket:** The non-cash benefit value of €49.96 is split. €30.84 is counted toward the remaining discount allowance (RFB then €0), and the exceeding €19.12 is taxed individually.
-- **Further tickets in the same month:** The discount allowance is exhausted. All further TagesTickets M Fern in the same month are taxed individually in full (€49.96 each). The monthly exemption limit does not apply in this month, because the discount allowance was exceeded within it.
-- **From the following month:** The variants of the TagesTicket M Fern F are now subject to the monthly exemption limit of €50, which also includes international travel benefits (e.g. FIP Coupons). At €49.96 a single ticket stays just below; if the limit is exceeded by additional benefits, the entire monthly amount is taxable.
+- **Tickets 1–21:** The non-cash benefit value of 21 × €49.81 = €1,046.01 lies entirely within the annual discount allowance of €1,080. No taxation applies; afterward the discount allowance is used up except for €33.99.
+- **22nd ticket:** The non-cash benefit value of €49.81 is split. €33.99 is counted toward the remaining discount allowance (RFB then €0), and the exceeding €15.82 is taxed individually.
+- **Further tickets in the same month:** The discount allowance is exhausted. All further TagesTickets M Fern in the same month are taxed individually in full (€49.81 each). The monthly exemption limit does not apply in this month, because the discount allowance was exceeded within it.
+- **From the following month:** The variants of the TagesTicket M Fern F are now subject to the monthly exemption limit of €50, which also includes international travel benefits (e.g. FIP Coupons). At €49.81 a single ticket stays just below; if the limit is exceeded by additional benefits, the entire monthly amount is taxable.
 
 {{% /expander %}}
 
