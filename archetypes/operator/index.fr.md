@@ -57,7 +57,7 @@ content_images:
   - `title` : Titre de la catégorie de train
   - `type` : `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` ou `ship`
   - `fip_accepted` : true, false, partially
-  - `reservation` : required, partially-required, possible, partially-possible, not-possible (peut être omis si aucune réservation ne s’applique)
+  - `reservation` : required, partially-required, possible, partially-possible, not-possible (ou peut être omis si aucune réservation ne s’applique)
   - `route_overview_url` : Lien vers une page avec un aperçu des lignes de cette catégorie (peut être omis si non disponible)
   - `additional_information_url` : Lien vers une page avec des informations supplémentaires sur cette catégorie (peut être omis si non disponible)
 -->
