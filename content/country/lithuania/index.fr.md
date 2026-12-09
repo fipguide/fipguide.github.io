@@ -14,7 +14,7 @@ content_images:
 
 ## Informations FIP
 
-La Lituanie est un pays relativement simple pour l’utilisation du Coupon FIP. [LTG-Link](/operator/ltg "LTG-Link") est le seul opérateur de transport de passagers et donc le seul fournisseur FIP dans le pays. LTG-Link est membre FIP depuis début 2024.
+La Lituanie est un pays relativement simple pour l’utilisation du Coupon FIP. [LTG Link](/operator/ltg "LTG Link") est le seul opérateur de transport de passagers et donc le seul fournisseur FIP dans le pays. LTG Link est membre FIP depuis début 2024.
 
 Pour utiliser un Coupon FIP, il est toutefois nécessaire d’obtenir un billet gratuit pour chaque trajet (par exemple en ligne).
 
@@ -48,7 +48,7 @@ Sur la ligne vers Turmantas, les anciennes automotrices DR1A d’origine soviét
 
 ### Lettonie
 
-Le trafic ferroviaire régulier entre la Lettonie et la Lituanie n’a repris qu’à la fin de 2023. LTG-Link circule le matin de Vilnius via Siauliai et Riga jusqu’à la gare frontière lettonne-estonienne de Valga, et le soir en sens inverse. Entre Vilnius et Riga, les réductions FIP de LTG-Link s’appliquent également ([voir Validité des Billets FIP](/operator/ltg#validité-des-billets-fip)). Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#online)).
+Le trafic ferroviaire régulier entre la Lettonie et la Lituanie n’a repris qu’à la fin de 2023. LTG Link circule le matin de Vilnius via Siauliai et Riga jusqu’à la gare frontière lettonne-estonienne de Valga, et le soir en sens inverse. Entre Vilnius et Riga, les réductions FIP de LTG Link s’appliquent également ([voir Validité des Billets FIP](/operator/ltg#validité-des-billets-fip)). Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#online)).
 
 Depuis l’été 2025, une extension des trains Vilnius – Turmantas jusqu’à Daugavpils (Lettonie) est en discussion.
 
@@ -60,10 +60,10 @@ Actuellement, aucun train ne circule entre la Lituanie et la Biélorussie.
 
 Il n’existe que très peu de trains transfrontaliers entre la Pologne et la Lituanie. Une paire de trains circule de Cracovie via Varsovie jusqu’à Vilnius. À la gare frontière de Mockava, une correspondance est nécessaire, mais le trajet est vendu comme un seul parcours. La correspondance se fait soit sur le même quai, soit via un passage de plain-pied vers le quai voisin. À Mockava, les trains en correspondance attendent en cas de retard. Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#online)). Pour les trajets transfrontaliers vers/depuis la Pologne, il faut disposer soit d’un Billet FIP 50 valable pour tout le trajet, soit de Coupons FIP des deux pays.
 
-Le nombre de billets est contingenté, car le voyage n’est possible qu’avec une place assise réservée. Depuis décembre 2025, une réservation de place fixe n’est attribuée que dans le train PKP `IC`, tandis que dans l’automotrice LTG-Link, le choix de la place est libre.
+Le nombre de billets est contingenté, car le voyage n’est possible qu’avec une place assise réservée. Depuis décembre 2025, une réservation de place fixe n’est attribuée que dans le train PKP `IC`, tandis que dans l’automotrice LTG Link, le choix de la place est libre.
 
 {{% highlight tip %}}
-LTG-Link propose uniquement des billets de 2e classe pour les liaisons transfrontalières. Par le biais des [canaux de vente de la PKP](/operator/pkp#achat-de-billets-et-réservations), il est possible d’acheter des billets de 1re classe pour la section polonaise du trajet (jusqu’à Mockava). Sur la section lituanienne du trajet, seule la 2e classe est généralement disponible. Lors de la combinaison de deux billets ou réservations séparés, il convient de noter que cela peut entraîner des restrictions sur les droits des passagers.
+LTG Link propose uniquement des billets de 2e classe pour les liaisons transfrontalières. Par le biais des [canaux de vente de la PKP](/operator/pkp#achat-de-billets-et-réservations), il est possible d’acheter des billets de 1re classe pour la section polonaise du trajet (jusqu’à Mockava). Sur la section lituanienne du trajet, seule la 2e classe est généralement disponible. Lors de la combinaison de deux billets ou réservations séparés, il convient de noter que cela peut entraîner des restrictions sur les droits des passagers.
 {{% /highlight %}}
 
 ### Russie
