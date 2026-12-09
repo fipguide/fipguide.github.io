@@ -50,7 +50,7 @@ On the route to Turmantas, the old DR1A trains from Soviet production are still 
 
 Regular train service between Latvia and Lithuania resumed only at the end of 2023. LTG-Link operates in the morning from Vilnius via Siauliai and Riga to the Latvian-Estonian border station Valga and returns in the evening. FIP discounts from LTG-Link also apply between Vilnius and Riga ([see Validity of FIP Tickets](/operator/ltg#validity-of-fip-tickets)). Tickets and reservations can be purchased online ([see Ticket and Reservation Purchase](/operator/ltg#online)).
 
-Since summer 2025, there have been negotiations to extend the Vilnius – Turmantas trains to Daugavpils in Latvia.
+Since December 2026, there has been a train connection Vilnius – Riga via Turmantas and Daugavpils. Unlike the connection via Valga, the Latvian section is operated by AS Pasažieru vilciens (Vivi). FIP discounts therefore only apply on the Lithuanian section, i.e. between Vilnius and Turmantas.
 
 ### Belarus
 

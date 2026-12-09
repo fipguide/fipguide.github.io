@@ -3,6 +3,7 @@ title: Lettland
 params:
   operators_without_fip:
     - Latvijas dzelzceļš (LDz)
+    - AS Pasažieru vilciens (Vivi)
   border_points:
     - lv-ee
     - lv-ru
@@ -30,7 +31,7 @@ Lettlands Eisenbahnnetz basiert auf der 1520 mm‑Breitspur. Der Personenverke
 
 ### Estland
 
-Von Tallin fahren Züge der estnischen Eisenbahngesellschaft Elron bis zum lettisch-estnischen Grenzbahnhof Valga. Von dort besteht Anschluss zu Zügen nach Riga und Vilnius. Sowohl auf der Strecke Riga - Valga als auch in Estland gelten keine FIP-Vergünstigungen.
+Von Tallinn fahren Züge der estnischen Eisenbahngesellschaft Elron bis zum lettisch-estnischen Grenzbahnhof Valga. Von dort besteht Anschluss zu Zügen nach Riga und Vilnius. Sowohl auf der Strecke Riga - Valga als auch in Estland gelten keine FIP-Vergünstigungen.
 
 ### Russland
 
@@ -42,6 +43,6 @@ Es verkehren aktuell keine Züge zwischen den beiden Ländern.
 
 ### Litauen
 
-Zwischen Lettland und Litauen besteht erst seit Ende 2023 wieder ein regelmäßiger Zugverkehr. LTG-Link verkehrt morgens von Vilnius über Siaulia und Riga bis zum lettisch-estnischen Grenzbahnhof Valga und abends wieder zurück. Zwischen Vilinus und Riga gelten auch FIP Vergünstigungen von LTG-Link ([siehe Gültigkeit FIP Tickets](/operator/ltg#gültigkeit-fip-tickets)). Tickets und Reservierungen können online erworben werden ([siehe Ticketkauf](/operator/ltg#online)).
+Zwischen Lettland und Litauen besteht erst seit Ende 2023 wieder ein regelmäßiger Zugverkehr. LTG-Link verkehrt morgens von Vilnius über Siaulia und Riga bis zum lettisch-estnischen Grenzbahnhof Valga und abends wieder zurück. Zwischen Vilnius und Riga gelten auch FIP Vergünstigungen von LTG-Link ([siehe Gültigkeit FIP Tickets](/operator/ltg#gültigkeit-fip-tickets)). Tickets und Reservierungen können online erworben werden ([siehe Ticketkauf](/operator/ltg#online)).
 
-Seit Sommer 2025 wird über eine Weiterführung der Züge Vilnius – Turmantas bis ins lettische Daugavpils verhandelt.
+Seit Dezember 2026 existiert eine Zugverbindung Vilnius – Riga über Turmantas und Daugavpils. Im Gegensatz zur Verbindung über Valga wird hierbei der lettische Abschnitt von AS Pasažieru vilciens (Vivi) betrieben. FIP Vergünstigungen gelten somit nur im litauischen Abschnitt, also zwischen Vilnius und Turmantas.
