@@ -209,7 +209,9 @@ Dans certains cas, les Cercanías ne sont accessibles que par des portiques. Sur
 ## Achat de billets et réservations
 
 {{% highlight important %}}
-Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes et dans les centres de services DB. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
+Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
+
+Depuis le 13.12.2026, les guichets DB ne vendent plus de Billets FIP pour l’Espagne.
 
 Vous pouvez suivre les prochaines mises à jour dans la [communauté FIP Guide](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
 {{% /highlight %}}
@@ -223,17 +225,6 @@ Les Billets FIP Global et FIP 50 ne peuvent pas être achetés en ligne.
 Non disponible – il faut se rendre au guichet Renfe.
 
 ### En gare
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### Tarif Global FIP
-
-Dans les centres de services DB, il est possible d’acheter des billets pour les trains à réservation obligatoire. Il est important de sélectionner la classe « T » (pour Turista) ou « P » (pour Preferente). Si l’on choisit « 1re classe » ou « 2de classe », l’émission du billet échoue avec un message d’erreur. Il a également été signalé que la réservation en classe « P » échoue parfois ; dans ce cas, la réservation en classe « T » fonctionne généralement. Aucun frais de réservation n’est appliqué.
-![Billet AVE exemple de Malaga à Madrid en classe T](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 

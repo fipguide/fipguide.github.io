@@ -181,6 +181,7 @@ Les bus sont exclus des réductions FIP. Dans les bus de remplacement ferroviair
 {{% booking id="zssk-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    fip_50=false
     subtitle="Sans IC & SC"
 /%}}
 

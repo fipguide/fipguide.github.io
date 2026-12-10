@@ -248,7 +248,9 @@ For reservations in seat, couchette or sleeper cars, a reservation fee must be p
 ### On-Site
 
 {{% booking id="entur-ticket-office" /%}}
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+/%}}
 
 FIP Discounts cannot be purchased from ticket machines.
 

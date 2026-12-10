@@ -281,7 +281,7 @@ Die Reservierung von einzelnen Zügen ohne Umstieg ist über die ÖBB günstiger
 {{% booking id="oebb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Inkl. Nightjet Buchung"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Österreich. Inkl. Nightjet Buchung"
 %}}
 Die Reservierung von einzelnen Zügen ohne Umstieg ist über die ÖBB günstiger.
 {{% /booking %}}

@@ -281,7 +281,7 @@ Reservations for direct trains are cheaper via ÖBB.
 {{% booking id="oebb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Incl. Nightjet Booking"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Austria. Incl. Nightjet Booking"
 %}}
 Reservations for direct trains are cheaper via ÖBB.
 {{% /booking %}}

@@ -158,7 +158,9 @@ Die S-Bahn Kopenhagen wird ebenfalls von der DSB betrieben und kann daher auch m
 
 {{% booking id="dsb-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Dänemark"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     reservations=nil

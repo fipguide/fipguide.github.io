@@ -897,7 +897,10 @@ Points de correspondance train-bateau :
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP."
+/%}}
 
 Il existe également des guichets des différentes compagnies SP, qui vendent généralement uniquement les billets de leur propre compagnie.
 

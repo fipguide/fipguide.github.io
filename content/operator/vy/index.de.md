@@ -248,7 +248,9 @@ Für die Reservierung im Sitz-, Liege- oder Schlafwagen ist unabhängig von der 
 ### Vor Ort
 
 {{% booking id="entur-ticket-office" /%}}
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+/%}}
 
 An Ticketautomaten können FIP Vergünstigungen nicht erworben werden.
 

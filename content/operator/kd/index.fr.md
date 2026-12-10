@@ -88,6 +88,7 @@ Les Billets FIP 50 peuvent être vendus uniquement pour les trajets nationaux.
 {{% booking id="kd-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne"
     reservations=nil
 /%}}
 

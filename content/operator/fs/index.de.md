@@ -332,22 +332,9 @@ Für den `ECE` Frankfurt – Mailand können durchgehende FIP 50 Tickets bis Mai
     subtitle="Für grenzüberschreitende Züge zwischen Slowenien und Italien" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Zusätzliche günstigere Optionen für grenzüberschreitende Züge zwischen der Schweiz und Italien"
+    subtitle="Nur ECE Züge von Mailand nach Deutschland bzw. EC Züge im Brennerverkehr zwischen Italien und Deutschland."
 %}}
-{{% highlight inofficial %}}
-Zur Zeit bekommen wir vermehrt das Feedback, dass die Buchung von FIP Tickets und Reservierungen an DB Ticketschaltern nicht möglich ist. Die Buchung ist nur über das alte Verkaufssystem möglich. Soweit möglich können Mitarbeitende im DB Reisezentrum auf dieses wechseln (siehe [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1498379195708084395)). Es ist nicht bekannt, ob die Einschränkungen vorübergehend oder dauerhaft sind. Bei Problemen während der Buchung, empfehlen wir den Kauf von FIP 50 Tickets und Reservierungen direkt an Trenitalia Ticketschaltern.
-{{% /highlight %}}
-Der Aufpreis bzw. Preis für die Reservierung für die grenzüberschreitenden `EC`/`ECE` Züge zwischen der Schweiz und Italien kostet im DB Reisezentrum nur 10 € (2. Klasse) bzw. 13 € (1. Klasse) und beinhaltet eine Sitzplatzreservierung (z. B. bis nach Frankfurt).
-
-{{% highlight inofficial %}}
-Nationale Fernverkehrstickets werden mit dem Aufschlag _DIRITTO AMMISSIONE_ ausgestellt. Dieser Aufschlag ist günstiger als der _CAMBIO SERVIZIO_ Aufschlag und offiziell nur für Dienstfahrten gültig, uns sind jedoch keine Probleme bei der Ticketkontrolle bekannt, wenn diese Tickets für Privatreisen verwendet werden.
-
-**Preise für _DIRITTO AMMISSIONE_:**
-
-Le Frecce (FR, FA, FB): 25 € (1./2. Klasse) \
-InterCity (IC): 3 € (1./2. Klasse) \
-InterCity Notte (ICN): 25 € (1./2. Klasse, Sitzwagen)
-{{% /highlight %}}
+Für den `ECE` Frankfurt – Mailand können durchgehende FIP 50 Tickets bis Mailand gebucht werden. Für die `EC` im Brennerverkehr zwischen München und Italien kann dies ebenfalls gemacht werden.
 {{% /booking %}}
 
 {{% booking id="sbb-ticket-office"
