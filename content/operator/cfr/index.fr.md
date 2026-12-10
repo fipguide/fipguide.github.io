@@ -163,7 +163,7 @@ Une réservation est nécessaire pour certains trains, indiqués par un _R_.
     fip_50=false
     subtitle="Uniquement des places pour certains trains au départ/à destination de la Hongrie et le train de nuit Vienne – Bucarest"
 %}}
-Au guichet DB, des réservations pour le train de nuit Vienne – Bucarest peuvent être achetées. Les réservations peuvent être effectuées 90 jours à l’avance. Des réservations sont disponibles pour les InterCity.
+Au guichet DB, des réservations de places pour certains trains au départ/à destination de la Hongrie ainsi que pour le train de nuit Vienne – Bucarest peuvent être achetées.
 {{% /booking %}}
 
 ### À bord du train

@@ -23,7 +23,7 @@ La liste des agences DB internationales est disponible sur le [site web de la De
 {{% /highlight %}}
 
 {{% highlight important %}}
-Depuis le 13.12.2026, les guichets DB ne vendent plus que des Billets FIP également disponibles [en ligne](/operator/db#db-website-fip-international). Ceux-ci doivent comporter au moins une partie du trajet en Allemagne. Pour toutes les autres liaisons, les Billets FIP ne sont plus disponibles.
+Depuis le 13 décembre 2026, les guichets DB ne vendent plus que des Billets FIP également disponibles [en ligne](/operator/db#db-website-fip-international). Ceux-ci doivent comporter au moins une partie du trajet en Allemagne. Pour toutes les autres liaisons, les Billets FIP ne sont plus disponibles.
 {{% /highlight %}}
 
 {{% booking-section "fip_50" %}}

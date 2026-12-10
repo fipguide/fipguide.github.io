@@ -305,13 +305,13 @@ For FIP 50 Tickets, the price is likewise made up of the supplement and a 50% di
 ### Online
 
 {{% booking id="db-website-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)"
 %}}
 For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munich and Italy, through FIP 50 Tickets to Milan can be booked.
 {{% /booking %}}
@@ -319,7 +319,7 @@ For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munic
 ### Telephone
 
 {{% booking id="db-phone-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
@@ -333,7 +333,7 @@ For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked
 /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. This is also possible for the `EC` on the Brenner route between Munich and Italy.
 {{% /booking %}}

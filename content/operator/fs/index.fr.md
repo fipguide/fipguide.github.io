@@ -305,13 +305,13 @@ Pour les Billets FIP 50, le prix se compose également du supplément et d’une
 ### En ligne
 
 {{% booking id="db-website-fip-db"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn"
 %}}
 Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Pour le `EC` sur la ligne du Brenner entre Munich et l’Italie, c’est également possible. Les deux ne sont pas valables sur la section allemande.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Pour les trajets nationaux et transfrontaliers. Billets FIP 50 transfrontaliers pour tout le trajet (non valables dans votre propre pays)."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Pour les trajets nationaux et transfrontaliers. Billets FIP 50 transfrontaliers pour tout le trajet (non valables dans votre propre pays)"
 %}}
 Pour le `ECE` Francfort – Milan ou le `EC` sur la ligne du Brenner entre Munich et l’Italie, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés.
 {{% /booking %}}
@@ -319,7 +319,7 @@ Pour le `ECE` Francfort – Milan ou le `EC` sur la ligne du Brenner entre Munic
 ### Par téléphone
 
 {{% booking id="db-phone-fip-db"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn"
 %}}
 Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Pour le `EC` sur la ligne du Brenner entre Munich et l’Italie, c’est également possible. Les deux ne sont pas valables sur la section allemande.
 {{% /booking %}}
@@ -333,7 +333,7 @@ Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan p
 /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne"
 %}}
 Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Cela est également possible pour les `EC` sur la ligne du Brenner entre Munich et l’Italie.
 {{% /booking %}}

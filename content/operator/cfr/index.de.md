@@ -163,7 +163,7 @@ Eine Reservierung ist für einige Züge erforderlich, diese sind mit _R_ gekennz
     fip_50=false
     subtitle="Nur Sitzplätze für einzelne Züge von/nach Ungarn und den Nachtzug Wien – Bukarest"
 %}}
-Im DB Reisezentrum können Reservierungen für den Nachtzug Wien – Bukarest erworben werden. Die Buchung ist 90 Tage im Voraus möglich. Für InterCitys sind Reservierungen erhältlich.
+Im DB Reisezentrum können Sitzplatzreservierungen für einzelne Züge von/nach Ungarn sowie für den Nachtzug Wien – Bukarest erworben werden.
 {{% /booking %}}
 
 ### Im Zug

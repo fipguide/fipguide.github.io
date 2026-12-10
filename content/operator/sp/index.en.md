@@ -880,7 +880,7 @@ Transfer points where you can change between rail and ship are:
 ### Online
 
 {{% booking id="sbb-website"
-    subtitle="Many SP journeys can also be booked via the SBB website."
+    subtitle="Many SP journeys can also be booked via the SBB website"
 /%}}
 
 {{% booking id="rhb-website"
@@ -888,7 +888,7 @@ Transfer points where you can change between rail and ship are:
 /%}}
 
 {{% booking id="db-website"
-    subtitle="Reservations can be purchased for selected SP connections."
+    subtitle="Reservations can be purchased for selected SP connections"
 /%}}
 
 ### On-Site
@@ -899,7 +899,7 @@ Transfer points where you can change between rail and ship are:
 
 {{% booking id="db-ticket-office"
     fip_50=false
-    subtitle="Reservations can be purchased for selected SP connections."
+    subtitle="Reservations can be purchased for selected SP connections"
 /%}}
 
 In addition, there are ticket offices of the individual SP railways, which usually sell only the tickets of their respective railway.

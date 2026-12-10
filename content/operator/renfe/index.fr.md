@@ -209,9 +209,9 @@ Dans certains cas, les Cercanías ne sont accessibles que par des portiques. Sur
 ## Achat de billets et réservations
 
 {{% highlight important %}}
-Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
+Depuis le 13 décembre 2026, les guichets DB ne vendent plus de Billets FIP pour l’Espagne.
 
-Depuis le 13.12.2026, les guichets DB ne vendent plus de Billets FIP pour l’Espagne.
+Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
 
 Vous pouvez suivre les prochaines mises à jour dans la [communauté FIP Guide](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
 {{% /highlight %}}

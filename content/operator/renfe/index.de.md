@@ -209,9 +209,9 @@ Teilweise sind die Cercanías nur über Zugangsschranken erreichbar. Vor Ort mus
 ## Ticket- und Reservierungskauf
 
 {{% highlight important %}}
-Die Renfe führt derzeit ein neues Ticketsystem ein. Dies hat auch Auswirkungen auf die Buchung von FIP Tickets über externe Agenturen. Derzeit wird von Einschränkungen bei der Buchung berichtet. Sobald uns konkrete Informationen vorliegen, werden wir diese Seite aktualisieren.
-
 Seit dem 13.12.2026 werden in DB Reisezentren keine FIP Tickets für Spanien mehr verkauft.
+
+Die Renfe führt derzeit ein neues Ticketsystem ein. Dies hat auch Auswirkungen auf die Buchung von FIP Tickets über externe Agenturen. Derzeit wird von Einschränkungen bei der Buchung berichtet. Sobald uns konkrete Informationen vorliegen, werden wir diese Seite aktualisieren.
 
 Weitere Updates kannst du in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424) verfolgen.
 {{% /highlight %}}

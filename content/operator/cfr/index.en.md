@@ -163,7 +163,7 @@ A reservation is required for some trains, indicated by an _R_.
     fip_50=false
     subtitle="Only seats for individual trains to/from Hungary and the Vienna – Bucharest night train"
 %}}
-At DB Ticket Offices, reservations for the Vienna – Bucharest night train can be purchased. Bookings can be made 90 days in advance. Reservations are available for InterCity trains.
+At DB Ticket Offices, seat reservations for individual trains to/from Hungary and for the Vienna – Bucharest night train can be purchased.
 {{% /booking %}}
 
 ### On the Train
