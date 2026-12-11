@@ -3,6 +3,7 @@ title: Lettonie
 params:
   operators_without_fip:
     - Latvijas dzelzceļš (LDz)
+    - AS Pasažieru vilciens (Vivi)
   border_points:
     - lv-ee
     - lv-ru
@@ -44,4 +45,4 @@ Il n’y a actuellement aucun train entre la Lettonie et la Biélorussie.
 
 Le trafic ferroviaire régulier entre la Lettonie et la Lituanie n’a repris qu’à la fin de 2023. LTG-Link assure un train le matin de Vilnius via Siauliai et Riga jusqu’à Valga, puis le soir en sens inverse. Entre Vilnius et Riga, les avantages FIP de LTG-Link s’appliquent ([voir Validité des Billets FIP](/operator/ltg#validité-des-billets-fip)). Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#en-ligne)).
 
-Depuis l’été 2025, une extension des trains Vilnius – Turmantas jusqu’à Daugavpils (Lettonie) est en discussion.
+Depuis décembre 2026, une liaison ferroviaire Vilnius – Riga existe via Turmantas et Daugavpils. Contrairement à la liaison via Valga, le tronçon letton est exploité par AS Pasažieru vilciens (Vivi). Les avantages FIP ne s’appliquent donc que sur le tronçon lituanien, c’est-à-dire entre Vilnius et Turmantas.
