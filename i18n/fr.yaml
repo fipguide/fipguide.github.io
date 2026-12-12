@@ -171,7 +171,6 @@ gallery:
   aria-label: Galerie d'images
   next: Image suivante
   previous: Image précédente
-general: Général
 highlight:
   confusion: Risque de confusion
   country-link: Ici, vous pouvez identifier l’opérateur ferroviaire.
@@ -264,6 +263,7 @@ support:
     Le Guide FIP est un projet Open Source. Les informations peuvent être
     modifiées directement via notre [dépôt
     GitHub](https://github.com/fipguide/fipguide.github.io).
+  title: Soutenez-nous
 taxation:
   add:
     admission: Ajouter un avantage imposable
