@@ -314,9 +314,9 @@ Nationale Verbindungen können online leider nicht erworben werden.
 /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Buchung nur für Mitarbeitende der SBB und SNCF möglich"
     classes.first="2 € / 16 €"
     classes.second="2 € / 11 €"
-    subtitle="Buchung nur für Mitarbeitende der SBB und SNCF möglich"
 /%}}
 
 {{% booking id="db-ticket-office"
@@ -449,6 +449,12 @@ Grenzüberschreitende `TGV` Lyria Verbindungen von Frankreich in die Schweiz sin
 
 {{% /train-category %}}
 
+### SNCF Région Nord
+
+Mitarbeitende der NS und SNCB können zusätzlich zum gesamten SNCF Netzwerk Freifahrtscheine für die Région Nord beantragen. Mehr Informationen dazu auf der Seite [FIP Application](/general/fip-validity/). Der Geltungsbereich kann der folgenden Karte entnommen werden.
+
+![Geltungsbereich der SNCF Région Nord\[^11]](sncf_nord.webp)
+
 ### Züge im Großraum Paris
 
 Île-de-France Mobilités (ÎDF Mobilités) ist die Behörde, die verschiedene Verkehrsunternehmen im Großraum Paris koordiniert und überwacht, darunter RATP (Régie Autonome des Transports Parisiens) und SNCF.
@@ -511,7 +517,6 @@ FIP Vergünstigungen gelten nicht in Straßenbahnen im Großraum Paris.[^3]
 Vergünstigte FIP Tickets für `RER` und Transilien-Züge können nur an Transilien Ticketschaltern gekauft werden. Bei Nutzung der Züge mit einem SNCF FIP Freifahrtschein muss pro Fahrt am Transilien Ticketschalter eine kostenlose _Contremarque de Passage_ (Temporäre Zugangskarte) abgeholt werden. Üblicherweise werden davon leider nur wenige auf einmal ausgegeben.
 
 Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an Automaten oder an Ticketschaltern, die von anderen Betreibern betrieben werden.
-
 {{% /float-image %}}
 
 {{% highlight tip %}}
@@ -567,3 +572,5 @@ Die SNCF ist nicht die einfachste Bahngesellschaft, was FIP betrifft, da in viel
 [^9]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
 
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
+
+[^11]: [FIP Guide Community - Geltungsbereich Région Nord](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
