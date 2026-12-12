@@ -533,7 +533,7 @@ Elles sont délivrées exclusivement aux guichets Transilien, et non aux distrib
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Même après la suppression des billets papier sur le réseau `RER` prévue pour décembre 2026, les _Contremarque de Passage_ devraient rester disponibles pour le moment aux guichets Transilien. Ces billets sont plutôt inhabituels et sont rarement délivrés par le personnel. Cependant, les agents ont pour consigne de les délivrer pour l’utilisation des lignes `RER`.
+Même après la suppression des billets papier sur le réseau `RER` prévue pour décembre 2026, les _Contremarques de Passage_ devraient rester disponibles pour le moment aux guichets Transilien. Ces billets sont plutôt inhabituels et sont rarement délivrés par le personnel. Cependant, les agents ont pour consigne de les délivrer pour l’utilisation des lignes `RER`.
 
 Plus d’informations dans la [Communauté FIP Guide](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

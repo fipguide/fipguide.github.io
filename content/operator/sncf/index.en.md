@@ -534,7 +534,7 @@ They are issued exclusively at Transilien ticket counters and not at machines or
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Even after the abolition of paper tickets on the `RER` network planned for December 2026, _Contremarque de Passages_ are expected to remain available at Transilien ticket counters for the time being. These tickets are rather unusual and are rarely issued by staff. However, staff are instructed to issue them for the use of `RER` lines.
+Even after the abolition of paper tickets on the `RER` network planned for December 2026, _Contremarques de Passage_ are expected to remain available at Transilien ticket counters for the time being. These tickets are rather unusual and are rarely issued by staff. However, staff are instructed to issue them for the use of `RER` lines.
 
 More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

@@ -529,12 +529,12 @@ FIP Vergünstigungen gelten nicht in Straßenbahnen im Großraum Paris.[^3]
 %}}
 Vergünstigte FIP Tickets für `RER` und Transilien-Züge können nur an Transilien Ticketschaltern gekauft werden. Bei Nutzung der Züge mit einem SNCF FIP Freifahrtschein muss pro Fahrt am Transilien Ticketschalter eine kostenlose _Contremarque de Passage_ (Temporäre Zugangskarte) abgeholt werden. Üblicherweise werden davon leider nur wenige auf einmal ausgegeben.
 
-Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an Automaten oder von anderen Betreibern betrieben Ticketschaltern.
+Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an Automaten oder an Ticketschaltern, die von anderen Betreibern betrieben werden.
 
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Auch nach der für Dezember 2026 geplanten Abschaffung der Papiertickets im `RER`-Netz sollen _Contremarque de Passages_ vorerst an den Transilien-Ticketschaltern erhältlich bleiben. Diese Tickets sind eher ungewöhnlich und werden vom Personal nur selten ausgegeben. Die Mitarbeitenden sind jedoch angehalten, sie für die Nutzung der `RER`-Linien auszugeben.
+Auch nach der für Dezember 2026 geplanten Abschaffung der Papiertickets im `RER`-Netz sollen _Contremarques de Passage_ vorerst an den Transilien-Ticketschaltern erhältlich bleiben. Diese Tickets sind eher ungewöhnlich und werden vom Personal nur selten ausgegeben. Die Mitarbeitenden sind jedoch angehalten, sie für die Nutzung der `RER`-Linien auszugeben.
 
 Weitere Informationen in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
