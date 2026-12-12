@@ -1,5 +1,5 @@
 ---
-date: 2026-12-05
+date: 2026-12-12
 title: "Bulgarie : Ivkoni Express reprend plusieurs lignes de la BDZ à partir du 13 décembre 2026"
 country:
   - bulgaria

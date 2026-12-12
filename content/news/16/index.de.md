@@ -1,5 +1,5 @@
 ---
-date: 2026-12-05
+date: 2026-12-12
 title: "Bulgarien: Ivkoni Express übernimmt ab 13. Dezember 2026 mehrere Strecken der BDŽ"
 description: In Bulgarien auf einigen Strecken kein FIP mehr gültig, da diese von Ivkoni Express übernommen werden.
 country:

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-05
+date: 2026-12-12
 title: "Bulgaria: Ivkoni Express takes over several BDZ routes from 13 December 2026"
 country:
   - bulgaria
