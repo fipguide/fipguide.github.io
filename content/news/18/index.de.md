@@ -1,11 +1,13 @@
 ---
 date: 2026-12-15
-title: "DB Reisezentren verkaufen nur noch FIP Tickets mit Teilabschnitt in Deutschland"
+title: DB Reisezentren verkaufen nur noch FIP Tickets mit Teilabschnitt in Deutschland
 description: Seit dem 13.12.2026 werden in DB Reisezentren nur noch FIP Tickets verkauft, die auch online erhältlich sind. Diese müssen mindestens einen Teilabschnitt in Deutschland enthalten.
 country:
   - germany
 operator:
   - db
+content_images:
+  - news_18.webp
 ---
 
 Seit dem 13.12.2026 werden in DB Reisezentren nur noch FIP Tickets verkauft, die bisher auch schon online über die [DB Website FIP (International)](/operator/db#db-website-fip-international) erhältlich waren. Diese müssen mindestens einen Teilabschnitt in Deutschland enthalten.

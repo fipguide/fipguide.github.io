@@ -1,11 +1,13 @@
 ---
 date: 2026-12-15
-title: "Les guichets DB ne vendent plus que des Billets FIP avec une partie du trajet en Allemagne"
+title: Les guichets DB ne vendent plus que des Billets FIP avec une partie du trajet en Allemagne
 description: Depuis le 13 décembre 2026, les guichets DB ne vendent plus que des Billets FIP également disponibles en ligne. Ceux-ci doivent comporter au moins une partie du trajet en Allemagne.
 country:
   - germany
 operator:
   - db
+content_images:
+  - news_18.webp
 ---
 
 Depuis le 13 décembre 2026, les guichets DB ne vendent plus que des Billets FIP qui étaient déjà disponibles en ligne auparavant via le [DB Website FIP (International)](/operator/db#db-website-fip-international). Ceux-ci doivent comporter au moins une partie du trajet en Allemagne.
