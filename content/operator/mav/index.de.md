@@ -6,6 +6,8 @@ country:
 content_images:
   - image.webp
 updates:
+  - message: "Zugang zur Premium-Lounge in Budapest-Keleti mit FIP-Tickets nur zusammen mit einer qualifizierenden Schlafwagenreservierung klargestellt."
+    date: 2026-12-01
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."
     date: 2026-09-19
   - message: "MÁV hinzugefügt."

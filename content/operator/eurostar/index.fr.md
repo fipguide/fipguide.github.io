@@ -17,6 +17,8 @@ aliases:
   - /booking/internationalrail-email
   - /booking/railtourguide-website
 updates:
+  - message: "Précisions sur l’accès aux salons : les titres FIP ne donnent pas accès aux salons Eurostar Premier ; les titres FIP de 1re classe pour Eurostar Plus donnent accès aux salons NS International d’Amsterdam et de Rotterdam."
+    date: 2026-12-01
   - message: "Ajout d’informations sur la réservation via SNCF Connect."
     date: 2026-10-22
   - message: "Ajout des âges limites et des règles pour les enfants."

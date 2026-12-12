@@ -16,6 +16,8 @@ aliases:
   - /booking/sncf-ticket-office
   - /booking/transilien-ticket-office
 updates:
+  - message: "FIP-Regeln für RER und Transilien präzisiert: ermäßigte Tickets und Contremarques de Passage nur an Transilien-Schaltern; Hinweise zur geplanten Abschaffung der Papiertickets ergänzt."
+    date: 2026-12-12
   - message: "SNCF-Nomad-Fahrkartenautomaten hinzugefügt."
     date: 2026-11-21
   - message: "Léman-Express-Zugkategorie und FIP-Regeln ergänzt."

@@ -10,6 +10,8 @@ aliases:
   - /booking/entur-phone
   - /booking/entur-ticket-office
 updates:
+  - message: "Ajout des conditions prévues pour le futur salon SJ à Oslo : accès avec une réservation en catégorie Premium, Premium Pluss ou Sleeper."
+    date: 2026-12-01
   - message: "Ajout des âges limites et des règles pour les enfants."
     date: 2026-09-19
   - message: "Ajout de la Norvège."

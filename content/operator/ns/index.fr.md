@@ -9,6 +9,8 @@ aliases:
   - /booking/ns-phone
   - /booking/ns-ticket-office
 updates:
+  - message: "Ajout de l’accès aux salons NS International avec un Coupon FIP ou un Billet FIP 50 de 1re classe valide pour un trajet international en ICE, EuroCity ou Eurocity Direct le jour du voyage."
+    date: 2026-12-01
   - message: "Ajout des modalités de paiement par carte du supplément ICD hors pointe."
     date: 2026-10-31
   - message: "Ajout des âges limites et des règles pour les enfants."

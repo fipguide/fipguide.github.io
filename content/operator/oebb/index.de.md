@@ -13,6 +13,8 @@ aliases:
   - /booking/oebb-ticket-office
   - /booking/oebb-website
 updates:
+  - message: "Ergänzt, dass FIP-Freifahrtscheine und FIP 50 Tickets keinen Zugang zu ÖBB-Lounges gewähren; Nightjet-Reisende mit Schlafwagenreservierung können NS-International-Lounges nutzen."
+    date: 2026-12-01
   - message: "Railjet-Klassenbeschreibung präzisiert und separate, doppelte Klassenkategorie in EN/FR entfernt."
     date: 2026-10-04
   - message: "Brennerzuschlag auf der ÖBB-Website ergänzt."

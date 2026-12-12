@@ -11,6 +11,8 @@ aliases:
   - /booking/db-website-fip-db
   - /booking/db-website-fip-international
 updates:
+  - message: "Ergänzt, dass FIP-Freifahrtscheine und FIP 50 Tickets keinen Zugang zu DB-Lounges ermöglichen."
+    date: 2026-12-01
   - message: "Buchungsinformationen zu SNCF Connect ergänzt."
     date: 2026-10-22
   - message: "Preise für grenzüberschreitende Reisen per ÖBB-Telefon aktualisiert."

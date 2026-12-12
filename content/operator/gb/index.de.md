@@ -10,6 +10,8 @@ aliases:
   - /booking/lner-website
   - /booking/national-rail-ticket-office
 updates:
+  - message: "Zugang zu den First-Class-Lounges von Avanti West Coast, GWR, LNER und ScotRail mit FIP-Tickets der 1. Klasse ergänzt."
+    date: 2026-12-01
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."
     date: 2026-09-19
   - message: "Stornierungsregeln für Fahrkarten in Großbritannien ergänzt."

@@ -9,6 +9,8 @@ aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
 updates:
+  - message: "Précisions sur l’accès aux salons ČD : les Coupons FIP et Billets FIP 50 de 1re classe sont acceptés ; une réservation de siège est requise avec un titre FIP de 2e classe."
+    date: 2026-12-01
   - message: "Ajout des âges limites et des règles pour les enfants."
     date: 2026-09-19
   - message: "Ajout de HOTNAT et d’AJC."

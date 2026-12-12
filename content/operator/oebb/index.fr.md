@@ -13,6 +13,8 @@ aliases:
   - /booking/oebb-ticket-office
   - /booking/oebb-website
 updates:
+  - message: "Précision : les Coupons FIP et Billets FIP 50 ne donnent pas accès aux salons ÖBB ; les voyageurs Nightjet avec une réservation en voiture-lits peuvent accéder aux salons NS International d’Amsterdam et de Rotterdam."
+    date: 2026-12-01
   - message: "Précision : les catégories de classes concernent les Railjet ; suppression de la section en double des pages EN/FR."
     date: 2026-10-04
   - message: "Précision : les catégories de classes concernent les Railjet ; suppression de la section en double des pages EN/FR."

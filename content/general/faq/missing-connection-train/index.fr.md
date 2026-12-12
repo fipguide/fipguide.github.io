@@ -1,6 +1,9 @@
 ---
 title: Que se passe-t-il si je rate ma correspondance ?
 weight: 17
+updates:
+  - message: "Ajout de la prolongation d’un jour de la validité des Coupons FIP lorsqu’une correspondance manquée ou une suppression de train empêche d’achever le voyage à temps."
+    date: 2026-12-05
 ---
 
 Il peut arriver que vous ratiez votre correspondance.

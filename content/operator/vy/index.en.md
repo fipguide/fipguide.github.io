@@ -10,6 +10,8 @@ aliases:
   - /booking/entur-phone
   - /booking/entur-ticket-office
 updates:
+  - message: "Added planned access to the SJ lounge in Oslo with a reservation in Premium, Premium Pluss or Sleeper categories."
+    date: 2026-12-01
   - message: "Added age limits and rules for children."
     date: 2026-09-19
   - message: "Added Norway."

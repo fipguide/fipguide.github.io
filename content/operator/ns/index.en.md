@@ -9,6 +9,8 @@ aliases:
   - /booking/ns-phone
   - /booking/ns-ticket-office
 updates:
+  - message: "Added that valid 1st-class FIP Coupons and FIP 50 Tickets grant access to NS International lounges for international ICE, EuroCity or Eurocity Direct travel on the day of travel."
+    date: 2026-12-01
   - message: "Added ICD off-peak supplement usage with debit or credit card."
     date: 2026-10-31
   - message: "Added age limits and rules for children."

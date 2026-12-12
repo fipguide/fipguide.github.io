@@ -11,6 +11,8 @@ aliases:
   - /booking/db-website-fip-db
   - /booking/db-website-fip-international
 updates:
+  - message: "Clarified that FIP Coupons and FIP 50 Tickets do not grant access to DB Lounges."
+    date: 2026-12-01
   - message: "Added SNCF Connect booking information."
     date: 2026-10-22
   - message: "Updated prices for cross-border travel booked by phone via ÖBB."

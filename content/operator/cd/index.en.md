@@ -9,6 +9,8 @@ aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
 updates:
+  - message: "Clarified ČD Lounge access: 1st-class FIP Coupons and FIP 50 Tickets are accepted; 2nd-class FIP tickets require a seat reservation."
+    date: 2026-12-01
   - message: "Added age limits and rules for children."
     date: 2026-09-19
   - message: "Added HOTNAT and AJC."

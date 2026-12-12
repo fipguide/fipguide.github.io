@@ -16,6 +16,8 @@ aliases:
   - /booking/sncf-ticket-office
   - /booking/transilien-ticket-office
 updates:
+  - message: "Précisions sur les règles FIP du RER et de Transilien : billets à tarif réduit et Contremarques de Passage disponibles uniquement aux guichets Transilien ; ajout d’informations sur la suppression prévue des billets papier."
+    date: 2026-12-12
   - message: "Ajout de distributeurs de billets SNCF Nomad."
     date: 2026-11-21
   - message: "Ajout de la catégorie de train Léman Express et des règles FIP."

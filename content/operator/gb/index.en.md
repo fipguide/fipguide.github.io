@@ -10,6 +10,8 @@ aliases:
   - /booking/lner-website
   - /booking/national-rail-ticket-office
 updates:
+  - message: "Added that 1st-class FIP Coupons and FIP 50 / FIP 75 Tickets grant access to first-class lounges operated by Avanti, GWR, LNER and ScotRail."
+    date: 2026-12-01
   - message: "Added age limits and rules for children."
     date: 2026-09-19
   - message: "Added ticket cancellation information for Great Britain."

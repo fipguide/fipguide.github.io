@@ -10,6 +10,8 @@ aliases:
   - /booking/dsb-ticket-office
   - /booking/dsb-website
 updates:
+  - message: "Added access to DSB 1' Lounges in Copenhagen, Aarhus and Odense with 1st-class FIP Coupons and FIP 50 Tickets."
+    date: 2026-12-01
   - message: "Removed the unverified claim that FIP Tickets are valid on Scandlines ferries."
     date: 2026-09-20
   - message: "Added age limits and rules for children."

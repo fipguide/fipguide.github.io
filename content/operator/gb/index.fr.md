@@ -10,6 +10,8 @@ aliases:
   - /booking/lner-website
   - /booking/national-rail-ticket-office
 updates:
+  - message: "Ajout de l’accès aux salons de première classe d’Avanti, GWR, LNER et ScotRail avec des Coupons FIP et Billets FIP 50 / FIP 75 de 1re classe."
+    date: 2026-12-01
   - message: "Ajout des âges limites et des règles pour les enfants."
     date: 2026-09-19
   - message: "Ajout d’informations sur l’annulation des billets en Grande-Bretagne."

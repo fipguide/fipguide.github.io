@@ -11,6 +11,8 @@ aliases:
   - /booking/db-website-fip-db
   - /booking/db-website-fip-international
 updates:
+  - message: "Précision : les Coupons FIP et les Billets FIP 50 ne donnent pas accès aux salons DB."
+    date: 2026-12-01
   - message: "Ajout d’informations sur la réservation via SNCF Connect."
     date: 2026-10-22
   - message: "Mise à jour des tarifs des voyages transfrontaliers réservés par téléphone auprès d’ÖBB."

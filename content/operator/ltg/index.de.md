@@ -9,6 +9,8 @@ content_images:
 aliases:
   - /booking/ltg-website
 updates:
+  - message: "Kostenfreien Zugang zur VIP-Lounge in Vilnius mit FIP-Tickets der 1. Klasse bei Reisen ab einer Stunde ergänzt."
+    date: 2026-12-01
   - message: "FIP-Tickets und Reservierungen sind bei LTG-Link nur im Zug erhältlich; Vorabkauf online, besonders für Vilnius–Klaipėda im Sommer, empfohlen."
     date: 2026-10-25
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."

@@ -10,6 +10,8 @@ aliases:
   - /booking/dsb-ticket-office
   - /booking/dsb-website
 updates:
+  - message: "Zugang zu den DSB 1' Lounges in Kopenhagen, Aarhus und Odense mit FIP-Tickets der 1. Klasse ergänzt."
+    date: 2026-12-01
   - message: "Unbestätigten Hinweis auf FIP-Gültigkeit auf Scandlines-Fähren entfernt."
     date: 2026-09-20
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."

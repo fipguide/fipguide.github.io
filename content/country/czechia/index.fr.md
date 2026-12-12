@@ -17,6 +17,8 @@ params:
 content_images:
   - image.webp
 updates:
+  - message: "Précisions sur les règles FIP pour les trains transfrontaliers via Schirnding, Selb et Vojtanov."
+    date: 2026-11-29
   - message: "Mise à jour des règles à la frontière Allemagne–Tchéquie."
     date: 2026-10-12
   - message: "Ajout d’AŽD comme opérateur sans FIP."

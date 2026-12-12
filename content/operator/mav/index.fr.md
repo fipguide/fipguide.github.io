@@ -6,6 +6,8 @@ country:
 content_images:
   - image.webp
 updates:
+  - message: "Précision : les Coupons FIP et Billets FIP 50 donnent accès au salon Premium de Budapest-Keleti uniquement avec une réservation admissible en voiture-lits."
+    date: 2026-12-01
   - message: "Ajout des âges limites et des règles pour les enfants."
     date: 2026-09-19
   - message: "Ajout de MÁV."

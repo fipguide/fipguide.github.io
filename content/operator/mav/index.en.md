@@ -6,6 +6,8 @@ country:
 content_images:
   - image.webp
 updates:
+  - message: "Clarified that FIP Coupons and FIP 50 Tickets grant access to the Budapest-Keleti Premium Lounge only with a qualifying sleeper reservation."
+    date: 2026-12-01
   - message: "Added age limits and rules for children."
     date: 2026-09-19
   - message: "MÁV added."

@@ -9,6 +9,8 @@ content_images:
 aliases:
   - /booking/ltg-website
 updates:
+  - message: "Ajout de l’accès gratuit au salon VIP de Vilnius avec un Coupon FIP ou un Billet FIP 50 de 1re classe pour les trajets d’au moins une heure."
+    date: 2026-12-01
   - message: "Précision : les Billets FIP et les réservations LTG-Link sont vendus uniquement à bord ; l’achat en ligne à l’avance est recommandé, surtout pour Vilnius–Klaipėda en été."
     date: 2026-10-25
   - message: "Ajout des âges limites et des règles pour les enfants."

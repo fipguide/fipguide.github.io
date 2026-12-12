@@ -16,6 +16,8 @@ aliases:
   - /booking/sncf-ticket-office
   - /booking/transilien-ticket-office
 updates:
+  - message: "Clarified RER and Transilien FIP rules: discounted tickets and Contremarques de Passage are available only at Transilien ticket offices; added guidance on the planned paper-ticket abolition."
+    date: 2026-12-12
   - message: "Added SNCF Nomad ticket machines."
     date: 2026-11-21
   - message: "Added the Léman Express train category and FIP rules."

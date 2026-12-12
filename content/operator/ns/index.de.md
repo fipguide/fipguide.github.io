@@ -9,6 +9,8 @@ aliases:
   - /booking/ns-phone
   - /booking/ns-ticket-office
 updates:
+  - message: "Zugang zu NS-International-Lounges am Reisetag mit gültigem FIP-Ticket der 1. Klasse für internationale ICE-, EuroCity- oder Eurocity-Direct-Fahrten ergänzt."
+    date: 2026-12-01
   - message: "Nutzung des ICD-Nebensaison-Zuschlags mit Debit- oder Kreditkarte ergänzt."
     date: 2026-10-31
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."

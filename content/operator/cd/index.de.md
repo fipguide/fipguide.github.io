@@ -9,6 +9,8 @@ aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
 updates:
+  - message: "Zugang zu ČD-Lounges: FIP-Freifahrtscheine und FIP 50 Tickets der 1. Klasse werden akzeptiert; für FIP-Tickets der 2. Klasse ist eine Sitzplatzreservierung erforderlich."
+    date: 2026-12-01
   - message: "Altersgrenzen und Regeln für Kinder ergänzt."
     date: 2026-09-19
   - message: "HOTNAT und AJC ergänzt."

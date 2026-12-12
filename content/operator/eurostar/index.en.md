@@ -17,6 +17,8 @@ aliases:
   - /booking/internationalrail-email
   - /booking/railtourguide-website
 updates:
+  - message: "Clarified lounge access: FIP tickets do not grant Eurostar Premier access; 1st-class FIP tickets for Eurostar Plus grant access to NS International lounges in Amsterdam and Rotterdam."
+    date: 2026-12-01
   - message: "Added SNCF Connect booking information."
     date: 2026-10-22
   - message: "Added age limits and rules for children."

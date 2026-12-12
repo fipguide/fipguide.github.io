@@ -13,6 +13,8 @@ aliases:
   - /booking/oebb-ticket-office
   - /booking/oebb-website
 updates:
+  - message: "Clarified that FIP Coupons and FIP 50 Tickets do not grant access to ÖBB Lounges; Nightjet passengers with a sleeper reservation can use NS International lounges in Amsterdam and Rotterdam."
+    date: 2026-12-01
   - message: "Clarified that the class categories apply to Railjets and removed the duplicate section from the EN/FR pages."
     date: 2026-10-04
   - message: "Clarified that the class categories apply to Railjets and removed the duplicate section from the EN/FR pages."

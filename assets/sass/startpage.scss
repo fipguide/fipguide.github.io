@@ -150,7 +150,7 @@
     margin: 2rem 0 0;
   }
 
-  @media (max-width: #{$breakpoint-md}) {
+  @media (max-width: #{variables.$breakpoint-md}) {
     h2 {
       margin-top: 0;
     }
@@ -183,7 +183,7 @@
     }
   }
 
-  @media (max-width: #{$breakpoint-md}) {
+  @media (max-width: #{variables.$breakpoint-md}) {
     height: auto;
     grid-template-rows: auto auto;
 
@@ -238,7 +238,7 @@
     min-height: 11rem;
   }
 
-  @media (max-width: #{$breakpoint-md}) {
+  @media (max-width: #{variables.$breakpoint-md}) {
     height: auto;
     min-height: 0;
     flex: initial;
