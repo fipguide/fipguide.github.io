@@ -16,7 +16,7 @@ content_images:
 
 The main railway company in Latvia is the state-owned Latvijas dzelzceļš (LDz). However, FIP discounts do not apply to this operator.
 
-Additionally, the Lithuanian railway company [LTG-Link](/operator/ltg) operates trains from the Lithuanian capital Vilnius via the Latvian capital Riga to Valga. FIP discounts are valid on the Latvian section up to Riga under the same conditions as in Lithuania.
+Additionally, the Lithuanian railway company [LTG Link](/operator/ltg) operates trains from the Lithuanian capital Vilnius via the Latvian capital Riga to Valga. FIP discounts are valid on the Latvian section up to Riga under the same conditions as in Lithuania.
 
 {{< identify-operator sources="ltg-website" />}}
 
@@ -42,6 +42,6 @@ There are currently no trains operating between the two countries.
 
 ### Lithuania
 
-Regular train service between Latvia and Lithuania resumed only at the end of 2023. LTG-Link operates a morning train from Vilnius via Siauliai and Riga to the Latvian-Estonian border station Valga, returning in the evening. FIP discounts from LTG-Link are also valid between Vilnius and Riga ([see Validity of FIP Tickets](/operator/ltg#validity-of-fip-tickets)). Tickets and reservations can be purchased online ([see Ticket and Reservation Purchase](/operator/ltg#online)).
+Regular train service between Latvia and Lithuania resumed only at the end of 2023. LTG Link operates a morning train from Vilnius via Siauliai and Riga to the Latvian-Estonian border station Valga, returning in the evening. FIP discounts from LTG Link are also valid between Vilnius and Riga ([see Validity of FIP Tickets](/operator/ltg#validity-of-fip-tickets)). Tickets and reservations can be purchased online ([see Ticket and Reservation Purchase](/operator/ltg#online)).
 
 Since summer 2025, there have been negotiations about extending the Vilnius – Turmantas trains to Daugavpils in Latvia.
