@@ -248,7 +248,9 @@ Pour la réservation en voiture assise, couchette ou voiture-lits, un frais de r
 ### En gare
 
 {{% booking id="entur-ticket-office" /%}}
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+/%}}
 
 Les Réductions FIP ne peuvent pas être achetées aux distributeurs de billets.
 

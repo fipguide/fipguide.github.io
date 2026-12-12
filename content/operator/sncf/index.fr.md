@@ -325,7 +325,7 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
     classes.second="nil"
     reservations=nil
 %}}
-Au DB Reisezentrum, il est possible d’acheter des Billets FIP 50 transfrontaliers pour TGV/ICE entre l’Allemagne et la France. On ne sait pas actuellement si la réservation de trains intérieurs français est possible.
+Au DB Reisezentrum, il est possible d’acheter des Billets FIP 50 transfrontaliers pour TGV/ICE entre l’Allemagne et la France.
 {{% /booking %}}
 
 ### À bord du train

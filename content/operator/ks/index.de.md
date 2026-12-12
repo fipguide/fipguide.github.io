@@ -77,6 +77,7 @@ FIP 50 Tickets können nur für nationale Verbindungen verkauft werden.
 {{% booking id="ks-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen"
     reservations=nil
 /%}}
 

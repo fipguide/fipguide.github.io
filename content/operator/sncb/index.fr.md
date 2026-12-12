@@ -189,7 +189,9 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
     subtitle="Uniquement pour les trajets intérieurs"
 /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Belgique"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     classes.first="6 CHF"

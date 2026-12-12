@@ -281,7 +281,7 @@ La réservation de trains directs (sans correspondance) est moins chère via ÖB
 {{% booking id="oebb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Incl. réservation Nightjet"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et l’Autriche. Incl. réservation Nightjet"
 %}}
 La réservation de trains directs (sans correspondance) est moins chère via ÖBB.
 {{% /booking %}}

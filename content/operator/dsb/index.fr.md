@@ -158,7 +158,9 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 
 {{% booking id="dsb-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et le Danemark"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     reservations=nil

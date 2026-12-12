@@ -22,15 +22,31 @@ La liste des agences DB internationales est disponible sur le [site web de la De
 
 {{% /highlight %}}
 
-{{% highlight tip %}}
-Avec le nouveau système de vente _VSPro_, seuls les Billets FIP 50 qui sont également disponibles [en ligne](/operator/db#db-website-fip-international) peuvent être vendus. Tous les autres Billets FIP doivent continuer à être vendus via l'ancien système de vente _VSP_. (À partir d'octobre 2026)
+{{% highlight important %}}
+Depuis le 13 décembre 2026, les guichets DB ne vendent plus que des Billets FIP également disponibles [en ligne](/operator/db#db-website-fip-international). Ceux-ci doivent comporter au moins une partie du trajet en Allemagne. Pour toutes les autres liaisons, les Billets FIP ne sont plus disponibles.
 {{% /highlight %}}
 
 {{% booking-section "fip_50" %}}
 
 ## Billets FIP 50
 
-Aux guichets DB, il est possible d’acheter des Billets FIP 50 pour des voyages en Allemagne et vers de nombreux pays européens.
+Aux guichets DB, il est possible d’acheter des Billets FIP 50 pour les pays suivants, à condition qu’une partie du trajet se fasse en Allemagne :
+
+<!-- prettier-ignore -->
+- Autriche
+- Belgique
+- République tchèque
+- Danemark
+- France \
+  <small>uniquement les trains régionaux entre l’Allemagne et la France</small>
+- Allemagne
+- Italie \
+  <small>uniquement la ligne du Brenner avec l’Autriche et le ECE Francfort – Milan</small>
+- Luxembourg
+- Pays-Bas
+- Pologne
+- Suisse
+{.o-section--columns-3}
 
 Il est également possible d’émettre des Billets FIP 50 ne couvrant que la partie hors d’Allemagne du trajet, un billet supplémentaire étant alors requis pour la section allemande. Cela est particulièrement important pour les employés de la DB, car les Billets FIP 50 ne sont pas valables dans leur propre pays.
 {{% /booking-section %}}

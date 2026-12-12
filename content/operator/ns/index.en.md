@@ -239,7 +239,9 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="ns-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and the Netherlands"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     subtitle="Booking of FIP 50 Tickets only possible for SBB and SNCF employees"
