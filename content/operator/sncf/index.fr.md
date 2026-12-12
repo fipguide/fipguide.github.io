@@ -448,6 +448,12 @@ Les trains TGV Lyria internationaux de la France vers la Suisse sont à réserva
 
 {{% /train-category %}}
 
+### SNCF Région Nord
+
+Les employés de la NS et de la SNCB peuvent demander des Coupons FIP pour la Région Nord en plus de ceux valables sur l’ensemble du réseau SNCF. Plus d’informations sont disponibles sur la page [Demande FIP](/general/fip-validity/). Le périmètre de validité est indiqué sur la carte suivante.
+
+![Périmètre de validité de la Région Nord SNCF[^11]](sncf_nord.webp)
+
 ### Trains en Île-de-France
 
 Île-de-France Mobilités (ÎDF Mobilités) coordonne différents opérateurs dans la région parisienne, dont la RATP et la SNCF.
@@ -566,3 +572,5 @@ La SNCF n’est pas la compagnie la plus simple pour FIP, car il faut souvent ac
 [^9]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
 
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
+
+[^11]: [Communauté FIP Guide – Périmètre de validité de la Région Nord SNCF](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
