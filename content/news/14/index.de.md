@@ -3,7 +3,7 @@ date: 2026-09-24
 title: "Jetzt für DB Mitarbeitende: FIP Steuerrechner"
 description: Der neue Steuerrechner für DB Mitarbeitende in Deutschland ist jetzt im FIP Guide verfügbar.
 content_images:
-  - falco-tax-office-233345.webp
+  - image.webp
 ---
 
 Der neue DB FIP Steuerrechner ist jetzt im FIP Guide verfügbar. Du findest ihn auf der Seite [DB Steuerrechner](/general/taxation/).

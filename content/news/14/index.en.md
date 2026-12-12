@@ -3,7 +3,7 @@ date: 2026-09-24
 title: "Now for DB employees: FIP tax calculator"
 description: The new tax calculator for DB employees in Germany is now available in the FIP Guide.
 content_images:
-  - falco-tax-office-233345.webp
+  - image.webp
 ---
 
 The new DB FIP tax calculator is now available in the FIP Guide. You can find it on the page [DB tax calculator](/general/taxation/).
