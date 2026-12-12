@@ -508,8 +508,17 @@ FIP discounts do not apply on trams in Greater Paris.[^3]
     width="60%"
     position="right"
 %}}
-Discounted FIP tickets for `RER` and Transilien trains can be purchased at Transilien ticket counters. When using these services with an SNCF FIP Coupon, a free _Contremarque de Passage_ (temporary access card) must be collected at the Transilien ticket counter for each journey. Usually, only a few are issued at a time.
+Discounted FIP tickets for `RER` and Transilien trains can only be purchased at Transilien ticket counters. When using these services with an SNCF FIP Coupon, a free _Contremarque de Passage_ (temporary access card) must be collected at the Transilien ticket counter for each journey. Usually, only a few are issued at a time.
+
+They are issued exclusively at Transilien ticket counters and not at machines or at ticket counters operated by other operators.
+
 {{% /float-image %}}
+
+{{% highlight tip %}}
+Even after the abolition of paper tickets on the `RER` network planned for December 2026, _Contremarques de Passage_ are expected to remain available at Transilien ticket counters for the time being. These tickets are rather unusual and are rarely issued by staff. However, staff are instructed to issue them for the use of `RER` lines.
+
+More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
+{{% /highlight %}}
 
 {{% highlight important %}}
 Many stations with ticket barriers are not staffed. While there are help intercoms, they work unreliably. Without the _Contremarque de Passage_ (temporary access card), there is often no way to gain access to the stations.
