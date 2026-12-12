@@ -1,6 +1,16 @@
 [build]
-  command = "FIPGUIDE_BRANCH=\"$HEAD\" npm run build:admin && echo 'resourceDir: /opt/build/cache/resources_cache' >> hugo.yaml && hugo --gc --minify -b $DEPLOY_PRIME_URL && npx -y pagefind --site public"
+  command = """\
+  curl -sfLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  mkdir -p "${HOME}/.local" && \
+  tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+  FIPGUIDE_BRANCH="$HEAD" npm run build:admin && \
+  echo 'resourceDir: /opt/build/cache/resources_cache' >> hugo.yaml && \
+  hugo --gc --minify -b "$DEPLOY_PRIME_URL" && \
+  npx -y pagefind --site public"""
   publish = "public"
 
 [build.environment]
+  DART_SASS_VERSION = "1.109.0"
   HUGO_VERSION = "0.172.1"
