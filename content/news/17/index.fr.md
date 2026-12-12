@@ -1,6 +1,6 @@
 ---
 date: 2026-12-07
-title: "Suisse : le LEB devient un nouveau membre FIP"
+title: "Suisse : le LEB devient un nouveau membre de la FIP"
 description: À partir du 01.01.2027, le chemin de fer Lausanne–Echallens–Bercher (LEB) fait partie des chemins de fer privés suisses (SP) et peut alors être utilisé avec la FIP.
 country:
   - switzerland

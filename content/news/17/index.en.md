@@ -1,7 +1,7 @@
 ---
 date: 2026-12-07
 title: "Switzerland: LEB becomes new FIP member"
-description: From 01.01.2027, the Lausanne-Echallens-Bercher Railway (LEB) belongs to the Swiss private railways (SP) and can then be used with FIP.
+description: From 01.01.2027, the Lausanne-Echallens-Bercher Railway (LEB) joins the Swiss private railways (SP) and can then be used with FIP.
 country:
   - switzerland
 operator:
@@ -10,7 +10,7 @@ content_images:
   - image.webp
 ---
 
-From January 1, 2027, the Lausanne-Echallens-Bercher Railway (LEB) belongs to the Swiss private railways (SP) and accepts FIP benefits from that date. [^1]
+From January 1, 2027, the Lausanne-Echallens-Bercher Railway (LEB) joins the Swiss private railways (SP) and accepts FIP benefits from that date. [^1]
 
 FIP 50 Tickets and FIP Coupons of the SP are valid on LEB trains.
 

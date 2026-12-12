@@ -10,13 +10,13 @@ content_images:
   - image.webp
 ---
 
-Die Lausanne-Echallens-Bercher-Bahn (LEB) zählt ab dem 1. Januar 2027 zu den Schweizer Privatbahnen (SP) und akzeptiert damit ab diesem Zeitpunkt FIP Vergünstigungen. [^1]
+Die Lausanne-Echallens-Bercher-Bahn (LEB) zählt ab dem 1. Januar 2027 zu den Schweizer Privatbahnen (SP) und akzeptiert damit ab diesem Zeitpunkt FIP-Vergünstigungen. [^1]
 
 In Zügen der LEB gelten FIP 50 Tickets sowie FIP Freifahrtscheine der SP.
 
 Die LEB ist eine meterspurige Privatbahn im Kanton Waadt. Auf einer Strecke von 23,6 km führt sie von Lausanne-Flon über Echallens nach Bercher. Die Bahn wurde 1873 eröffnet und war damit die erste Meterspurbahn der Schweiz. Den Betrieb führen die Transports publics de la région lausannoise (tl).
 
-In Lausanne verkeht die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP vergünstigungen gültig.
+In Lausanne verkehrt die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP-Vergünstigungen gültig.
 
 Auf gelegentlich verkehrenden Dampfsonderfahrten ist FIP unter Umständen nicht gültig.
 
