@@ -252,6 +252,29 @@ Uns wurde berichtet, dass eine Nutzung von FIP bei Reisen in Wintersportausrüst
 {{% /train-category %}}
 
 {{% train-category
+    id="leb"
+    title="Lausanne-Echallens-Bercher-Bahn (LEB)"
+    type="regional"
+    fip_accepted=true
+    reservation_required=false
+    reservation_possible=false
+%}}
+
+Die Lausanne-Echallens-Bercher-Bahn (LEB) ist eine meterspurige Privatbahn im Schweizer Kanton Waadt. Sie verbindet das Zentrum von Lausanne mit dem Gros-de-Vaud. [^6]
+
+In Lausanne verkeht die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP vergünstigungen gültig.
+
+{{< highlight >}}
+Auf gelegentlich verkehrenden Dampfsonderfahrten ist FIP eventuell nicht gültig.
+{{< /highlight >}}
+
+#### Strecken im Linienverkehr
+
+- Lausanne-Flon – Echallens – Bercher
+
+{{% /train-category %}}
+
+{{% train-category
     id="mbc"
     title="Transports de la région Morges-Bière-Cossonay (MBC)"
     type="regional"
@@ -971,3 +994,5 @@ Bei Fahrt mit einem Freifahrtschein ist es empfehlenswert, falls möglich auch d
 [^4]: [SBB – Fahrkarten und Abonnemente für Kinder und Jugendliche](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
 
 [^5]: [Information from Jungfraubahnen Management AG](https://github.com/fipguide/fipguide.github.io/issues/1128)
+
+[^6]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)
