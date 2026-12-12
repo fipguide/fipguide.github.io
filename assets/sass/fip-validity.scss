@@ -133,6 +133,10 @@
   }
 
   &__dropdown {
+    .o-dropdown__menu {
+      min-width: 24rem;
+    }
+
     .o-dropdown__item {
       margin: 0;
 
