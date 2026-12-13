@@ -1,5 +1,5 @@
 ---
-date: 2026-12-07
+date: 2026-12-13
 title: "Schweiz: LEB wird neues FIP-Mitglied"
 description: Die Lausanne-Echallens-Bercher-Bahn (LEB) gehört ab dem 01.01.2027 zu den Schweizer Privatbahnen (SP) und kann dann mit FIP genutzt werden.
 country:
@@ -19,7 +19,5 @@ Die LEB ist eine meterspurige Privatbahn im Kanton Waadt. Auf einer Strecke von 
 In Lausanne verkehrt die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP-Vergünstigungen gültig.
 
 Auf gelegentlich verkehrenden Dampfsonderfahrten ist FIP unter Umständen nicht gültig.
-
-Alle weiteren Informationen sind bei den [Schweizer Privatbahnen](/operator/sp#leb "Schweizer Privatbahnen") zu finden.
 
 [^1]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)
