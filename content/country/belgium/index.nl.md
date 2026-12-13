@@ -15,7 +15,7 @@ content_images:
 
 ## FIP-informatie
 
-In België kun je op grote schaal FIP 50 en FIP-coupons gebruiken. De Belgische nationale spoorwegmaatschappij [SNCB](/operator/sncb "SNCB") (Société nationale des chemins de fer belges), oftewel [NMBS](/operator/sncb "NMBS") (Nationale Maatschappij der Belgische Spoorwegen), exploiteert vrijwel alle openbare passagierstreinen en accepteert FIP. Let vooral op de toeslagen voor Brussels Airport Zaventem.
+In België kun je op grote schaal FIP 50 en FIP-coupons gebruiken. Het Belgische nationale spoorbedrijf [SNCB](/operator/sncb "SNCB") (Société nationale des chemins de fer belges), oftewel [NMBS](/operator/sncb "NMBS") (Nationale Maatschappij der Belgische Spoorwegen), exploiteert vrijwel alle openbare passagierstreinen en accepteert FIP. Let vooral op de toeslagen voor Brussels Airport Zaventem.
 
 Daarnaast rijden er internationale [Eurostar](/operator/eurostar "Eurostar")-treinen, waarvoor je met speciale FIP-tickets korting kunt krijgen. In de reisinformatie worden deze treinen aangeduid met treincategorie `EST`.
 
@@ -63,7 +63,7 @@ Je kunt vanuit Duitsland ook met Eurostar (voorheen Thalys) naar het SNCB-netwer
 
 #### Regionale treinen
 
-SNCB exploiteert de S41 tussen Aken en Liège-Saint-Lambert. Het is momenteel niet duidelijk geregeld of er bij Aachen Süd (Gr) een tariefwissel naar een andere spoorwegmaatschappij plaatsvindt wanneer je met de S41 reist. [^3] Daarom is het onduidelijk of je tussen Aachen Hbf en Aachen Süd (Gr) een DB-ticket nodig hebt, zoals een DB FIP-coupon, een nationale reiskorting voor DB-medewerkers of een FIP 50-ticket, of dat SNCB FIP-coupons al vanaf Aachen Hbf worden geaccepteerd.
+SNCB exploiteert de S41 tussen Aken en Liège-Saint-Lambert. Het is momenteel niet duidelijk geregeld of er bij Aachen Süd (Gr) een tariefwissel naar een ander spoorbedrijf plaatsvindt wanneer je met de S41 reist. [^3] Daarom is het onduidelijk of je tussen Aachen Hbf en Aachen Süd (Gr) een DB-ticket nodig hebt, zoals een DB FIP-coupon, een nationale reiskorting voor DB-medewerkers of een FIP 50-ticket, of dat SNCB FIP-coupons al vanaf Aachen Hbf worden geaccepteerd.
 
 {{% highlight tip %}}
 We raden aan om vóór vertrek contact op te nemen met het treinpersoneel.

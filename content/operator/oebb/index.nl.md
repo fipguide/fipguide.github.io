@@ -14,12 +14,12 @@ aliases:
   - /booking/oebb-website
 ---
 
-ÖBB (Oostenrijkse spoorwegen) is de nationale spoorwegmaatschappij van [Oostenrijk](/country/austria "Oostenrijk") en de belangrijkste spoorwegmaatschappij van het land. ÖBB exploiteert het grootste deel van het reizigersvervoer in Oostenrijk.
+ÖBB (Oostenrijkse spoorwegen) is het nationale spoorbedrijf van [Oostenrijk](/country/austria "Oostenrijk") en het belangrijkste spoorbedrijf van het land. ÖBB exploiteert het grootste deel van het reizigersvervoer in Oostenrijk.
 
 ## Samenvatting
 
 - ÖBB accepteert FIP-coupons en FIP 50-tickets.
-- Let op treinen van andere spoorwegmaatschappijen die FIP niet accepteren.
+- Let op treinen van andere spoorbedrijven die FIP niet accepteren.
 - FIP is niet geldig op de City Airport Train `CAT` naar de luchthaven van Wenen.
 - Voor treinen naar Italië, Nightjets en autotreinen gelden bijzondere regels.
 - De ÖBB FIP-coupon is ook geldig in Liechtenstein.
@@ -110,7 +110,7 @@ Vanaf augustus 2025 wordt InterRegio `IR` ingevoerd als nieuwe langeafstandscate
     reservation="possible"
 %}}
 
-Internationale treinen naar buurlanden, geëxploiteerd door ÖBB in samenwerking met andere spoorwegmaatschappijen. Sommige diensten worden ook aangeduid als `IC`.
+Internationale treinen naar buurlanden, geëxploiteerd door ÖBB in samenwerking met andere spoorbedrijven. Sommige diensten worden ook aangeduid als `IC`.
 
 Voor EuroCity-treinen naar Italië geldt vanaf de Italiaanse grens een toeslag. Zie [Bijzondere tariefvoorwaarden](#treinen-naar-italie).
 
@@ -124,7 +124,7 @@ Voor EuroCity-treinen naar Italië geldt vanaf de Italiaanse grens een toeslag. 
     reservation="required"
 %}}
 
-Nachttreinen van ÖBB naar verschillende Europese landen. Ze hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorwegmaatschappijen geëxploiteerd.
+Nachttreinen van ÖBB naar verschillende Europese landen. Ze hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorbedrijven geëxploiteerd.
 
 {{< highlight important >}}
 De nationale gratis reiskorting voor medewerkers van Deutsche Bahn wordt in Duitsland niet erkend. Als een deel van de Nightjet-reis in Duitsland ligt (vertrek, bestemming of transit), moeten DB-medewerkers voor de volledige route een ticket met FIP Global Fare kopen. Voor reizen buiten Duitsland met een FIP-coupon is een reservering/toeslag voor slaap- of couchette­rijtuigen verplicht.
@@ -135,7 +135,7 @@ _Tip:_ Reis je vanuit Duitsland naar Italië, gebruik dan de nationale gratis re
 
 #### Reserveringen
 
-Je kunt op Nightjet-treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorwegmaatschappijen waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
+Je kunt op Nightjet-treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorbedrijven waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
 
 **Kosten:** afhankelijk van de route, bezetting en rijtuigcategorie.
 
@@ -166,7 +166,7 @@ Je kunt op Nightjet-treinen reserveringen/toeslagen voor slaap- en couchette­ri
 Snelle regionale trein met weinig tussenstops en modern materieel.
 
 {{< confusion austria >}}
-Regionalexpress-treinen worden soms door andere particuliere spoorwegmaatschappijen geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
+Regionalexpress-treinen worden soms door andere particuliere spoorbedrijven geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
 {{< /confusion >}}
 
 {{% /train-category %}}
@@ -182,7 +182,7 @@ Regionalexpress-treinen worden soms door andere particuliere spoorwegmaatschappi
 Lokale trein die op de meeste stations stopt.
 
 {{< confusion austria >}}
-Regionale treinen worden soms door andere particuliere spoorwegmaatschappijen geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
+Regionale treinen worden soms door andere particuliere spoorbedrijven geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
 
 De aanduiding `R` (Regionalzug) wordt in de reisplanner van ÖBB ook gebruikt voor puur toeristische treinen waarop FIP-tickets niet geldig zijn. Deze treinen zijn gemarkeerd met voetnoten die verwijzen naar ‘special fare’.
 {{< /confusion >}}
@@ -200,7 +200,7 @@ De aanduiding `R` (Regionalzug) wordt in de reisplanner van ÖBB ook gebruikt vo
 Treinen die minstens elk uur rijden en op alle stations stoppen. Vergelijkbaar met een S-Bahn.
 
 {{< confusion austria >}}
-S-Bahn-diensten worden soms door andere particuliere spoorwegmaatschappijen geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
+S-Bahn-diensten worden soms door andere particuliere spoorbedrijven geëxploiteerd, die geen ÖBB FIP-tickets accepteren. Raadpleeg bij twijfel de website van de aanbieder of [bahn.de](https://int.bahn.de/en).
 
 Hieronder vallen:
 

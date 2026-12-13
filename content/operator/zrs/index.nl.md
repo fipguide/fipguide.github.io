@@ -7,7 +7,7 @@ content_images:
   - image.webp
 ---
 
-Željeznice Republike Srpske (ŽRS) is de spoorwegmaatschappij van de entiteit Republika Srpska in Bosnië en Herzegovina. Daarnaast is er [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in de Federatie van Bosnië en Herzegovina. ŽRS exploiteert momenteel slechts een beperkt aantal regionale treinen op het 418 km lange spoorwegnet.
+Željeznice Republike Srpske (ŽRS) is het spoorbedrijf van de entiteit Republika Srpska in Bosnië en Herzegovina. Daarnaast is er [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in de Federatie van Bosnië en Herzegovina. ŽRS exploiteert momenteel slechts een beperkt aantal regionale treinen op het 418 km lange spoorwegnet.
 
 ## Samenvatting
 

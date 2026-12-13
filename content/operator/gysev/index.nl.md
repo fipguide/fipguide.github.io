@@ -12,7 +12,7 @@ aliases:
   - /booking/mav-website
 ---
 
-Raab-Oedenburg-Ebenfurter Eisenbahn AG (Hongaars: Győr-Sopron-Ebenfurti Vasút Zrt.), afgekort GySEV of Raaberbahn, is een particuliere Hongaarse spoorwegmaatschappij die regionale treinen in Hongarije en [Oostenrijk](/country/austria "Oostenrijk") exploiteert. De treinen rijden vooral ten zuiden en oosten van het Neusiedler Meer in West-Hongarije, deels over eigen spoorlijnen.
+Raab-Oedenburg-Ebenfurter Eisenbahn AG (Hongaars: Győr-Sopron-Ebenfurti Vasút Zrt.), afgekort GySEV of Raaberbahn, is een particulier Hongaars spoorbedrijf dat regionale treinen in Hongarije en [Oostenrijk](/country/austria "Oostenrijk") exploiteert. De treinen rijden vooral ten zuiden en oosten van het Neusiedler Meer in West-Hongarije, deels over eigen spoorlijnen.
 
 ## Samenvatting
 
@@ -51,7 +51,7 @@ De volgende lijnen kunnen in Oostenrijk met de GySEV FIP-coupon worden gebruikt,
 GySEV exploiteert Scarbantia IC-treinen tussen Sopron en Boedapest.
 
 {{< confusion hungary >}}
-In Hongarije exploiteert ook de staatsspoorwegmaatschappij MÁV InterCity-treinen.
+In Hongarije exploiteert ook het staatsspoorbedrijf MÁV InterCity-treinen.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -176,7 +176,7 @@ Als je je reis onderbreekt, moet je je ticket laten afstempelen op het station w
 
 ### Aansluitingen – AJC
 
-Deze spoorwegmaatschappij neemt deel aan AJC (Agreement on Journey Continuation). [Meer informatie vind je in de veelgestelde vragen.](/general/faq/#ajc)
+Dit spoorbedrijf neemt deel aan AJC (Agreement on Journey Continuation). [Meer informatie vind je in de veelgestelde vragen.](/general/faq/#ajc)
 
 ### Vervangende treinen
 

@@ -22,9 +22,9 @@ content_images:
 
 ## FIP-informatie
 
-Polen is het land met de meeste verschillende spoorwegmaatschappijen waar FIP geldt. Welke maatschappijen je kunt gebruiken, hangt sterk af van de woiwodschappen (regio’s van Polen) waar je doorheen reist. De belangrijkste spoorwegmaatschappij is de staatsonderneming [PKP](/operator/pkp "PKP") (Polskie Koleje Państwowe). PKP en haar dochterondernemingen verzorgen vrijwel al het langeafstandsverkeer en een groot deel van het regionale treinverkeer. Naast PKP Intercity en Polregio omvat PKP ook de lokale spoorwegmaatschappij van Gdańsk (Driestad) en het regionale treinverkeer van Koleje Mazowieckie (KM).
+Polen is het land met de meeste verschillende spoorbedrijven waar FIP geldt. Welke maatschappijen je kunt gebruiken, hangt sterk af van de woiwodschappen (regio’s van Polen) waar je doorheen reist. Het belangrijkste spoorbedrijf is de staatsonderneming [PKP](/operator/pkp "PKP") (Polskie Koleje Państwowe). PKP en haar dochterondernemingen verzorgen vrijwel al het langeafstandsverkeer en een groot deel van het regionale treinverkeer. Naast PKP Intercity en Polregio omvat PKP ook het lokale spoorbedrijf van Gdańsk (Driestad) en het regionale treinverkeer van Koleje Mazowieckie (KM).
 
-De volgende regionaal opererende spoorwegmaatschappijen bieden afzonderlijk FIP aan:
+De volgende regionaal opererende spoorbedrijven bieden afzonderlijk FIP aan:
 
 - [Koleje Dolnośląskie (KD)](/operator/kd)
 - [Koleje Małopolskie (KMŁ)](/operator/kml)
@@ -32,7 +32,7 @@ De volgende regionaal opererende spoorwegmaatschappijen bieden afzonderlijk FIP 
 - [Koleje Wielkopolskie (KW)](/operator/kw)
 - [Łódzka Kolej Aglomeracyjna (ŁKA)](/operator/lka)
 
-Je kunt de lokale spoorwegmaatschappij in Warschau (Szybka Kolej Miejska w Warszawie) niet met FIP-tickets gebruiken. De afkorting is SKM, net als voor de spoorwegmaatschappij in Gdańsk. Ook Stowarzyszenie Kolejowych Przewozów Lokalnych (SKPL) accepteert geen FIP, behalve wanneer deze maatschappij rijdt in opdracht van een spoorwegmaatschappij die FIP wel accepteert.
+Je kunt het lokale spoorbedrijf in Warschau (Szybka Kolej Miejska w Warszawie) niet met FIP-tickets gebruiken. De afkorting is SKM, net als voor het spoorbedrijf in Gdańsk. Ook Stowarzyszenie Kolejowych Przewozów Lokalnych (SKPL) accepteert geen FIP, behalve wanneer deze maatschappij rijdt in opdracht van een spoorbedrijf dat FIP wel accepteert.
 
 Verder is FIP in Polen op een groot deel van het spoorwegnet geldig. Voor langeafstandstreinen is bij PKP Intercity soms een reservering verplicht. We raden reserveren ook aan omdat de treinen vaak erg druk zijn. In het regionale treinverkeer wordt doorgaans alleen de 2e klas aangeboden.
 
@@ -80,7 +80,7 @@ Andere grensoverschrijdende routes rijden alleen seizoensgebonden: Poprad-Tatry 
 
 ### Tsjechië
 
-Er rijden regelmatig langeafstands- en regionale treinen tussen Tsjechië en Polen. Via Bohumín en Zebrzydowice rijden EuroCity-treinen van Ostrava (soms vanuit Wenen) naar Katowice en Warschau of naar Krakau. Je kunt deze treinen gebruiken met FIP-tickets van PKP en ČD, plus een reservering. Regionale treinen via deze twee grensovergangen worden deels door PKP en deels door KŚ geëxploiteerd. Via Český Těšín rijden regionale treinen naar het Poolse Cieszyn; aan de Tsjechische kant worden deze door ČD geëxploiteerd, maar het is ons momenteel niet bekend welke spoorwegmaatschappij de treinen in Polen exploiteert.
+Er rijden regelmatig langeafstands- en regionale treinen tussen Tsjechië en Polen. Via Bohumín en Zebrzydowice rijden EuroCity-treinen van Ostrava (soms vanuit Wenen) naar Katowice en Warschau of naar Krakau. Je kunt deze treinen gebruiken met FIP-tickets van PKP en ČD, plus een reservering. Regionale treinen via deze twee grensovergangen worden deels door PKP en deels door KŚ geëxploiteerd. Via Český Těšín rijden regionale treinen naar het Poolse Cieszyn; aan de Tsjechische kant worden deze door ČD geëxploiteerd, maar het is ons momenteel niet bekend welk spoorbedrijf de treinen in Polen exploiteert.
 
 Hetzelfde geldt voor regionale treinen tussen Mikulovice en Krnov, die een korte omweg door Polen maken en stoppen in Głuchołazy. De grensovergang Harrachov is eenvoudiger: daar rijden regionale treinen tussen Szklarska Poręba en Liberec. Deze treinen worden aan de Poolse kant door KD en aan de Tsjechische kant door ČD geëxploiteerd.
 

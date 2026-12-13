@@ -7,7 +7,7 @@ content_images:
   - image.webp
 ---
 
-ŽPCG (Željeznički prevoz Crne Gore, Жељезнички превоз Црне Горе) is de nationale spoorwegmaatschappij voor reizigersvervoer in Montenegro.
+ŽPCG (Željeznički prevoz Crne Gore, Жељезнички превоз Црне Горе) is het nationale spoorbedrijf voor reizigersvervoer in Montenegro.
 
 ## Samenvatting
 

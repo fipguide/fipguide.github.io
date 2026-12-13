@@ -37,7 +37,7 @@ Je gebruikt het ‘Euskotren FIP Ticket’ om de toegangspoortjes naar de perron
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Sommige spoorwegmaatschappijen geven ook FIP-coupons voor Euskotren uit. Volgens onze informatie kun je deze niet gebruiken, omdat je er geen toegangspoortjes mee kunt openen. We raden aan het ticket ter plaatse te laten uitgeven.
+Sommige spoorbedrijven geven ook FIP-coupons voor Euskotren uit. Volgens onze informatie kun je deze niet gebruiken, omdat je er geen toegangspoortjes mee kunt openen. We raden aan het ticket ter plaatse te laten uitgeven.
 {{% /highlight %}}
 
 ## Treincategorieën en reserveringen

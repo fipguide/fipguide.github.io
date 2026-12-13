@@ -50,5 +50,5 @@ Je kunt zitplaatsreserveringen kopen via de website van Deutsche Bahn. Selecteer
 {{% /booking-section %}}
 
 {{% highlight "important" %}}
-Als er een fout optreedt bij het boeken van treinen waarvoor reserveren verplicht is, zijn reserveringen voor die verbinding mogelijk nog niet beschikbaar. Houd rekening met de relevante boekingstermijnen en probeer het later opnieuw, controleer de verbinding op de website van de spoorwegmaatschappij of gebruik een andere boekingsmethode.
+Als er een fout optreedt bij het boeken van treinen waarvoor reserveren verplicht is, zijn reserveringen voor die verbinding mogelijk nog niet beschikbaar. Houd rekening met de relevante boekingstermijnen en probeer het later opnieuw, controleer de verbinding op de website van het spoorbedrijf of gebruik een andere boekingsmethode.
 {{% /highlight %}}

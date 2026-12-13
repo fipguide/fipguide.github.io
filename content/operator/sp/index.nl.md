@@ -1,7 +1,7 @@
 ---
 title: Schweizer Privatbahnen
 shortName: SP
-description: Informatie over de FIP-voorwaarden bij de Zwitserse particuliere spoorwegmaatschappijen.
+description: Informatie over de FIP-voorwaarden bij de Zwitserse particuliere spoorbedrijven.
 country:
   - switzerland
   - italy
@@ -9,7 +9,7 @@ content_images:
   - image.webp
 ---
 
-In [Zwitserland](/country/switzerland "Zwitserland") is naast de nationale spoorwegmaatschappij [SBB CFF FFS](/operator/sbb "SBB CFF FFS") en de kleinere BLS ook een samenwerkingsverband actief van verschillende spoorwegmaatschappijen: de _Schweizer Privatbahnen_ (Zwitserse particuliere spoorwegmaatschappijen). Dit verband omvat zowel reguliere treinen op het Zwitserse spoorwegnet als meer toeristische diensten. Naast treinen vallen ook enkele boten, kabelbanen en buslijnen hieronder.
+In [Zwitserland](/country/switzerland "Zwitserland") is naast het nationale spoorbedrijf [SBB CFF FFS](/operator/sbb "SBB CFF FFS") en de kleinere BLS ook een samenwerkingsverband actief van verschillende spoorbedrijven: de _Schweizer Privatbahnen_ (Zwitserse particuliere spoorbedrijven). Dit verband omvat zowel reguliere treinen op het Zwitserse spoorwegnet als meer toeristische diensten. Naast treinen vallen ook enkele boten, kabelbanen en buslijnen hieronder.
 
 ## Samenvatting
 
@@ -23,7 +23,7 @@ In [Zwitserland](/country/switzerland "Zwitserland") is naast de nationale spoor
 
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
-FIP 50-tickets zijn geldig bij alle vermelde spoorwegmaatschappijen (zie [Spoorweg- en busmaatschappijen](#spoorweg--en-busmaatschappijen)) en bij de [scheepvaartmaatschappijen](#scheepvaartmaatschappijen). FIP-coupons zijn bijna overal geldig, met enkele uitzonderingen.
+FIP 50-tickets zijn geldig bij alle vermelde spoorbedrijven (zie [Spoorweg- en busmaatschappijen](#spoorweg--en-busmaatschappijen)) en bij de [scheepvaartmaatschappijen](#scheepvaartmaatschappijen). FIP-coupons zijn bijna overal geldig, met enkele uitzonderingen.
 
 ## Vervoerders en reserveringen
 
@@ -121,7 +121,7 @@ Baselland Transport AG exploiteert verschillende tramlijnen en bussen in de omge
     reservation="not-possible"
 %}}
 
-Chemins de fer du Jura is een spoorwegmaatschappij in de Jura in Zwitserland. Naast een normaalsporige lijn exploiteert CJ verschillende metersporige lijnen en busroutes.
+Chemins de fer du Jura is een spoorbedrijf in de Jura in Zwitserland. Naast een normaalsporige lijn exploiteert CJ verschillende metersporige lijnen en busroutes.
 
 Je kunt al deze diensten met FIP gebruiken.
 
@@ -207,7 +207,7 @@ Frauenfeld–Wil-Bahn is een meterspoorlijn tussen Wil in het kanton St. Gallen 
     reservation="not-possible"
 %}}
 
-Jungfrau Railways is een samenwerkingsverband van voormalige particuliere spoorwegmaatschappijen rond de Jungfrau. Het bestaat uit:
+Jungfrau Railways is een samenwerkingsverband van voormalige particuliere spoorbedrijven rond de Jungfrau. Het bestaat uit:
 
 - Grindelwald-First-Bahn (BGF)
 - Bergbahn Lauterbrunnen-Mürren (BLM)
@@ -365,7 +365,7 @@ MVR exploiteert verschillende smalspoorlijnen en kabelspoorwegen in en rond Mont
     reservation="not-possible"
 %}}
 
-NStCM is een spoorwegmaatschappij in het kanton Vaud. De maatschappij exploiteert alleen de meterspoorlijn van Nyon aan het Meer van Genève naar St-Cergue en verder naar de Franse grens bij La Cure.
+NStCM is een spoorbedrijf in het kanton Vaud. De maatschappij exploiteert alleen de meterspoorlijn van Nyon aan het Meer van Genève naar St-Cergue en verder naar de Franse grens bij La Cure.
 
 FIP is geldig op de volledige route.
 
@@ -383,7 +383,7 @@ FIP is geldig op de volledige route.
     reservation="not-possible"
 %}}
 
-OeBB (niet te verwarren met ÖBB) is een spoorwegmaatschappij in het kanton Solothurn. De maatschappij exploiteert alleen de 4 kilometer lange lijn van Oensingen naar Balsthal.
+OeBB (niet te verwarren met ÖBB) is een spoorbedrijf in het kanton Solothurn. De maatschappij exploiteert alleen de 4 kilometer lange lijn van Oensingen naar Balsthal.
 
 FIP is geldig op de volledige route.
 
@@ -401,7 +401,7 @@ FIP is geldig op de volledige route.
     reservation="not-possible"
 %}}
 
-RA is een spoorwegmaatschappij in het kanton Wallis en exploiteert verschillende regionale treindiensten.
+RA is een spoorbedrijf in het kanton Wallis en exploiteert verschillende regionale treindiensten.
 
 FIP is geldig op alle routes.
 
@@ -421,7 +421,7 @@ FIP is geldig op alle routes.
     reservation="not-possible"
 %}}
 
-Rigi Bahnen is een spoorwegmaatschappij die twee spoorlijnen en verschillende kabelbanen exploiteert.
+Rigi Bahnen is een spoorbedrijf dat twee spoorlijnen en verschillende kabelbanen exploiteert.
 
 FIP is slechts gedeeltelijk geldig op de hieronder vermelde routes. Op de andere routes zijn FIP-coupons en FIP 50-tickets niet geldig.
 
@@ -478,7 +478,7 @@ RBS is een regionale vervoersmaatschappij en exploiteert vier meterspoorlijnen i
     reservation="partially-required"
 %}}
 
-De Rhätische Bahn exploiteert voornamelijk spoorlijnen in het kanton Graubünden, maar rijdt ook naar Italië. De spoorwegmaatschappij is internationaal vooral bekend om de panoramatreinen Bernina Express en Glacier Express. RhB exploiteert ook busdiensten.
+De Rhätische Bahn exploiteert voornamelijk spoorlijnen in het kanton Graubünden, maar rijdt ook naar Italië. Het spoorbedrijf is internationaal vooral bekend om de panoramatreinen Bernina Express en Glacier Express. RhB exploiteert ook busdiensten.
 
 FIP is geldig op bijna alle diensten. FIP-kortingen gelden niet op autotreinen door de Albula- en Verainatunnel.
 
@@ -579,7 +579,7 @@ SZU exploiteert de twee Zürichse S-Bahn-lijnen S4 en S10. Deze rijden van Züri
     reservation="not-possible"
 %}}
 
-Thurbo AG is een spoorwegmaatschappij in Oost-Zwitserland en verzorgt ook grensoverschrijdend vervoer met Duitsland en Oostenrijk. De maatschappij exploiteert verschillende lijnen van de S-Bahn St. Gallen en de S-Bahn Zürich, naast enkele `RE`-diensten.
+Thurbo AG is een spoorbedrijf in Oost-Zwitserland en verzorgt ook grensoverschrijdend vervoer met Duitsland en Oostenrijk. De maatschappij exploiteert verschillende lijnen van de S-Bahn St. Gallen en de S-Bahn Zürich, naast enkele `RE`-diensten.
 
 FIP-coupons zijn geldig op alle routes binnen Zwitserland. De internationale trajecten worden in Duitsland geëxploiteerd door SBB GmbH en in Oostenrijk door ÖBB. Voor Oostenrijk heb je een aanvullende ÖBB-coupon nodig; routes naar Duitsland kun je niet met FIP gebruiken. Uitzonderingen zijn reizen van Zwitserland naar Konstanz en Waldshut, omdat deze als grensstations gelden. Je kunt FIP 50-tickets kopen voor alle routes binnen Zwitserland en voor de routes naar Oostenrijk, Konstanz en Waldshut.
 
@@ -924,7 +924,7 @@ Je kunt op de volgende plaatsen overstappen tussen trein en boot:
     subtitle="Reserveringen zijn beschikbaar voor geselecteerde SP-verbindingen"
 /%}}
 
-Daarnaast zijn er loketten van de afzonderlijke SP-spoorwegmaatschappijen. Deze verkopen meestal alleen tickets voor hun eigen spoorwegmaatschappij.
+Daarnaast zijn er loketten van de afzonderlijke SP-spoorbedrijven. Deze verkopen meestal alleen tickets voor hun eigen spoorbedrijf.
 
 ### In de trein
 
@@ -955,7 +955,7 @@ Met de _Day Pass for Children_ kunnen kinderen van 6 tot en met 15 jaar één da
 
 ### Glacier Express
 
-De Glacier Express rijdt op de route St. Moritz – Chur – Andermatt – Brig – Zermatt en wordt gezamenlijk geëxploiteerd door de SP-spoorwegmaatschappijen Rhätische Bahn (RhB) en Matterhorn Gotthard Bahn (MGB). Tijdens het zomerseizoen rijden er dagelijks meerdere treinen, soms ook slechts op delen van de route.
+De Glacier Express rijdt op de route St. Moritz – Chur – Andermatt – Brig – Zermatt en wordt gezamenlijk geëxploiteerd door de SP-spoorbedrijven Rhätische Bahn (RhB) en Matterhorn Gotthard Bahn (MGB). Tijdens het zomerseizoen rijden er dagelijks meerdere treinen, soms ook slechts op delen van de route.
 
 SP FIP-coupons en FIP 50-tickets zijn geldig, maar je moet daarnaast een zitplaatsreservering kopen. Deze kun je boeken via de [website van Glacier Express](https://glacierexpress.ch/de/price). We raden aan dit ruim van tevoren te doen, omdat treinen snel volgeboekt kunnen zijn.
 
@@ -984,7 +984,7 @@ Deze speciale aanbieding kan op elk moment zonder voorafgaande kennisgeving word
 ## Aanbevelingen
 
 {{% highlight tip %}}
-Met SP FIP-kortingen kun je veel internationaal bekende treinen in Zwitserland en zelfs daarbuiten gebruiken. Hoewel sommige spoorwegmaatschappijen beperkingen of speciale regels hanteren, is een FIP-coupon hier bijzonder voordelig. Aanraders zijn bijvoorbeeld de routes van de Rhätische Bahn (RhB), zoals naar St. Moritz, of de GoldenPass Panoramic van MOB. Voor indrukwekkende bergpanorama’s zijn de Rigi Bahnen (RB), die naar de top van de Rigi rijden, en de Matterhorn Gotthard Bahn (MGB), waar je de Matterhorn bijzonder goed kunt bewonderen, een uitstekende keuze.
+Met SP FIP-kortingen kun je veel internationaal bekende treinen in Zwitserland en zelfs daarbuiten gebruiken. Hoewel sommige spoorbedrijven beperkingen of speciale regels hanteren, is een FIP-coupon hier bijzonder voordelig. Aanraders zijn bijvoorbeeld de routes van de Rhätische Bahn (RhB), zoals naar St. Moritz, of de GoldenPass Panoramic van MOB. Voor indrukwekkende bergpanorama’s zijn de Rigi Bahnen (RB), die naar de top van de Rigi rijden, en de Matterhorn Gotthard Bahn (MGB), waar je de Matterhorn bijzonder goed kunt bewonderen, een uitstekende keuze.
 
 Als je met een coupon reist, is het raadzaam om indien mogelijk ook coupons van SBB en BLS bij je te hebben. Met alle drie kun je eenvoudig en goed door Zwitserland reizen. Zo kun je zowel de hoofdroutes tussen plaatsen als de bijzonder mooie toeristische routes verkennen.
 {{% /highlight %}}

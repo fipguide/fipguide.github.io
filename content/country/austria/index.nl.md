@@ -31,12 +31,12 @@ content_images:
 
 In Oostenrijk kun je met FIP-tickets reizen in treinen van de [Oostenrijkse spoorwegen (ÖBB)](/operator/oebb "ÖBB"). Naast ÖBB exploiteren ook WESTbahn en RegioJet langeafstandstreinen, maar deze kun je niet met FIP-tickets gebruiken. In reisplanners worden deze afgekort tot `IC` of `WB` (niet te verwarren met de `IC` van ÖBB).
 
-Er zijn ook andere regionale spoorwegmaatschappijen die lokale treinen exploiteren en FIP-tickets niet accepteren. Deze gebruiken dezelfde treincategorieën als ÖBB: `RE`, `REX` en `S`. Raadpleeg bij twijfel de website van de maatschappij of [Bahn.de](https://int.bahn.de/en) om te achterhalen wie de trein exploiteert.
+Er zijn ook andere regionale spoorbedrijven die lokale treinen exploiteren en FIP-tickets niet accepteren. Deze gebruiken dezelfde treincategorieën als ÖBB: `RE`, `REX` en `S`. Raadpleeg bij twijfel de website van de maatschappij of [Bahn.de](https://int.bahn.de/en) om te achterhalen wie de trein exploiteert.
 
 Ook [GySEV / Raaberbahn](/operator/gysev "GySEV") accepteert FIP-tickets in Oostenrijk en Hongarije. GySEV FIP-coupons zijn vooral bedoeld voor Hongarije en zijn maar beperkt geldig op routes van GySEV in Oostenrijk.
 
 {{< identify-operator sources="db-website,vagonweb" >}}
-In de [online dienstregeling van ÖBB](https://fahrplan.oebb.at/) worden alleen treincategorieën getoond, geen spoorwegmaatschappijen.
+In de [online dienstregeling van ÖBB](https://fahrplan.oebb.at/) worden alleen treincategorieën getoond, geen spoorbedrijven.
 {{< /identify-operator >}}
 
 ## Interessant

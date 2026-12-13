@@ -14,11 +14,11 @@ content_images:
 
 ## FIP-informatie
 
-Je kunt eenvoudig met zowel FIP 50 als FIP-coupons door Slowakije reizen. Onder FIP valt spoorwegmaatschappij ŽSR (Železnice Slovenskej republiky, vertaald: Spoorwegen van de Slowaakse Republiek). De treinen zelf worden geëxploiteerd door [ZSSK](/operator/zssk "ŽSR/ZSSK") (Železničná spoločnosť Slovensko); daarvoor zijn de FIP-tickets van ŽSR geldig.
+Je kunt eenvoudig met zowel FIP 50 als FIP-coupons door Slowakije reizen. Onder FIP valt spoorbedrijf ŽSR (Železnice Slovenskej republiky, vertaald: Spoorwegen van de Slowaakse Republiek). De treinen zelf worden geëxploiteerd door [ZSSK](/operator/zssk "ŽSR/ZSSK") (Železničná spoločnosť Slovensko); daarvoor zijn de FIP-tickets van ŽSR geldig.
 
 Let vooral op de reserveringsregels voor langeafstandstreinen en de uitgebreide regels voor gratis reizen van kinderen.
 
-Ook Leo Express en RegioJet rijden in Slowakije, maar je kunt deze treinen niet met FIP gebruiken. In reisinformatie worden ze afgekort tot `LE` en `RJ` (niet te verwarren met `RJ` voor Railjet). Raadpleeg bij twijfel de website van de betreffende spoorwegmaatschappij of [Bahn.de](https://int.bahn.de/en) om te achterhalen wie de trein exploiteert.
+Ook Leo Express en RegioJet rijden in Slowakije, maar je kunt deze treinen niet met FIP gebruiken. In reisinformatie worden ze afgekort tot `LE` en `RJ` (niet te verwarren met `RJ` voor Railjet). Raadpleeg bij twijfel de website van het betreffende spoorbedrijf of [Bahn.de](https://int.bahn.de/en) om te achterhalen wie de trein exploiteert.
 
 {{< identify-operator sources="zssk-website,db-website,vagonweb" />}}
 

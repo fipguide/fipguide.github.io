@@ -20,11 +20,11 @@ content_images:
 
 ## FIP-informatie
 
-In Nederland kun je FIP 50-tickets en FIP-coupons op een groot deel van het spoorwegnet gebruiken. De Nederlandse Spoorwegen ([NS](/operator/ns "NS")) is de nationale spoorwegmaatschappij en exploiteert de meeste hoofdlijnen. FIP wordt hier op grote schaal geaccepteerd, met enkele uitzonderingen voor bepaalde routes en treinen.
+In Nederland kun je FIP 50-tickets en FIP-coupons op een groot deel van het spoorwegnet gebruiken. De Nederlandse Spoorwegen ([NS](/operator/ns "NS")) is het nationale spoorbedrijf en exploiteert de meeste hoofdlijnen. FIP wordt hier op grote schaal geaccepteerd, met enkele uitzonderingen voor bepaalde routes en treinen.
 
 Daarnaast rijden er internationale [Eurostar](/operator/eurostar "Eurostar")-treinen. Je kunt hierop met speciale FIP Global Fares met korting reizen. In reisplanners worden deze treinen aangeduid met treincategorie `EST`.
 
-Andere spoorwegmaatschappijen, zoals Arriva Nederland, en de grensoverschrijdende `RE`-treinen Arnhem – Düsseldorf en Venlo – Hamm accepteren helaas geen FIP. Op de Drielandentrein (Maastricht – Heerlen – Aken) is FIP alleen geldig tussen Maastricht en Luik-Guillemins, waar de trein in opdracht van NS en SNCB rijdt. Tussen Maastricht en Aken is FIP niet geldig. Ook op alle bussen (behalve vervangende bussen), trams en metro’s is FIP niet geldig.
+Andere spoorbedrijven, zoals Arriva Nederland, en de grensoverschrijdende `RE`-treinen Arnhem – Düsseldorf en Venlo – Hamm accepteren helaas geen FIP. Op de Drielandentrein (Maastricht – Heerlen – Aken) is FIP alleen geldig tussen Maastricht en Luik-Guillemins, waar de trein in opdracht van NS en SNCB rijdt. Tussen Maastricht en Aken is FIP niet geldig. Ook op alle bussen (behalve vervangende bussen), trams en metro’s is FIP niet geldig.
 
 {{< identify-operator sources="ns-website,db-website" />}}
 

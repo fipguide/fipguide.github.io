@@ -17,7 +17,7 @@ aliases:
   - /booking/transilien-ticket-office
 ---
 
-SNCF (Société Nationale des Chemins de fer Français) is de Franse nationale spoorwegmaatschappij en de belangrijkste spoorwegmaatschappij in [Frankrijk](/country/france "Frankrijk"). SNCF exploiteert bijna alle langeafstands- en regionale treinen in Frankrijk.
+SNCF (Société Nationale des Chemins de fer Français) is het Franse nationale spoorbedrijf en het belangrijkste spoorbedrijf in [Frankrijk](/country/france "Frankrijk"). SNCF exploiteert bijna alle langeafstands- en regionale treinen in Frankrijk.
 
 ## Samenvatting
 
@@ -402,7 +402,7 @@ Voor reizen binnen Frankrijk gelden de gebruikelijke binnenlandse `TGV`-reserver
 
 Voor de rechtstreekse treinen tussen Frankfurt (Main) en Bordeaux in juli en augustus verkoopt DB geen FIP 50-/FIP 75-tickets voor het Franse traject. Reizen met een FIP-coupon en een SNCF-reservering is wel mogelijk. [^5]
 
-Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorwegmaatschappij vermeld; zie [Spoorwegmaatschappijen herkennen en verbindingen zoeken](/country/germany#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
+Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorbedrijf vermeld; zie [Spoorbedrijven herkennen en verbindingen zoeken](/country/germany#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
 
 {{% /train-category %}}
 
@@ -542,7 +542,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 ## Aanbevelingen
 
 {{% highlight tip %}}
-SNCF is niet de eenvoudigste spoorwegmaatschappij om met FIP te gebruiken, omdat reserveren vaak verplicht is. We raden aan reizen minstens enkele dagen van tevoren te plannen, omdat treinen volgeboekt kunnen zijn. SNCF staat echter bekend om de snelle verbindingen vanuit Parijs in alle richtingen. De 406 km tussen Parijs en Straatsburg wordt bijvoorbeeld in ongeveer 1 uur en 45 minuten afgelegd.
+SNCF is niet het eenvoudigste spoorbedrijf om met FIP te gebruiken, omdat reserveren vaak verplicht is. We raden aan reizen minstens enkele dagen van tevoren te plannen, omdat treinen volgeboekt kunnen zijn. SNCF staat echter bekend om de snelle verbindingen vanuit Parijs in alle richtingen. De 406 km tussen Parijs en Straatsburg wordt bijvoorbeeld in ongeveer 1 uur en 45 minuten afgelegd.
 {{% /highlight %}}
 
 ## Bronnen

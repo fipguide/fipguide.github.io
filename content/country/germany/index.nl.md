@@ -102,13 +102,13 @@ content_images:
 
 ## FIP-informatie
 
-In Duitsland zijn meer dan 80 verschillende spoorwegmaatschappijen actief, maar bij de meeste is FIP niet geldig. FIP-kortingen gelden bij de volgende vervoerders:
+In Duitsland zijn meer dan 80 verschillende spoorbedrijven actief, maar bij de meeste is FIP niet geldig. FIP-kortingen gelden bij de volgende vervoerders:
 
-- De staatsspoorwegmaatschappij [Deutsche Bahn (DB)](/operator/db) exploiteert een groot aantal langeafstands- en regionale lijnen.
+- Het staatsspoorbedrijf [Deutsche Bahn (DB)](/operator/db) exploiteert een groot aantal langeafstands- en regionale lijnen.
 - [Bodensee-Schiffsbetriebe](/operator/bsb) verzorgt veerdiensten over de Bodensee.
 - Met [Eurostar](/operator/eurostar) kun je reizen tussen het Verenigd Koninkrijk, Frankrijk, Nederland, België en Duitsland.
 
-Door het grote aantal spoorwegmaatschappijen is het verstandig je reis vooraf te plannen als je FIP wilt gebruiken. Met uitzondering van FlixTrain, WESTbahn en enkele nachttreinen kun je Duitse langeafstandstreinen gebruiken. In het regionale vervoer exploiteert DB veel lijnen, zodat je ook daar met FIP kunt reizen.
+Door het grote aantal spoorbedrijven is het verstandig je reis vooraf te plannen als je FIP wilt gebruiken. Met uitzondering van FlixTrain, WESTbahn en enkele nachttreinen kun je Duitse langeafstandstreinen gebruiken. In het regionale vervoer exploiteert DB veel lijnen, zodat je ook daar met FIP kunt reizen.
 
 {{< identify-operator sources="db-website" />}}
 
@@ -177,9 +177,9 @@ Op de route Karlovy Vary – Johanngeorgenstadt kun je bij Potůčky grensoversc
 
 Bij Cheb kunnen grensoverschrijdende treinen van DB Regio worden gebruikt met FIP-coupons van beide landen of één doorgaand FIP 50-ticket. Voor treinen van Agilis (aan de Tsjechische kant geëxploiteerd door ČD) moet je voor het Duitse traject een regulier ticket kopen. Een Deutschlandticket in combinatie met een FIP-ticket voor het Tsjechische traject volstaat ook.
 
-Hetzelfde geldt voor de noordelijke grensovergang bij Aš. Ook bij Furth im Wald kun je de grensoverschrijdende Regional-Express, die op het Tsjechische traject een `EC` is, op het Tsjechische traject met een ČD FIP-ticket gebruiken. Voor het Duitse traject heb je een regulier ticket of Deutschlandticket nodig. Met de dienstregelingswijziging in december 2026 wordt de spoorwegmaatschappij op het Tsjechische traject gewijzigd in Leo Express; daarna kun je deze trein niet meer met FIP-voordelen gebruiken.
+Hetzelfde geldt voor de noordelijke grensovergang bij Aš. Ook bij Furth im Wald kun je de grensoverschrijdende Regional-Express, die op het Tsjechische traject een `EC` is, op het Tsjechische traject met een ČD FIP-ticket gebruiken. Voor het Duitse traject heb je een regulier ticket of Deutschlandticket nodig. Met de dienstregelingswijziging in december 2026 wordt het spoorbedrijf op het Tsjechische traject gewijzigd in Leo Express; daarna kun je deze trein niet meer met FIP-voordelen gebruiken.
 
-Bij de grensovergangen Hrádek nad Nisou (route Liberec – Zittau), Varnsdorf (route Zittau – Seifhennersdorf), Vejprty (route Chomutov – Cranzahl; alleen in de zomer tijdens weekenden en feestdagen) en Vojtanov (route Cheb – Zwickau) heb je niets aan FIP. Aan beide kanten van de grens worden de treinen geëxploiteerd door particuliere spoorwegmaatschappijen die FIP niet accepteren.
+Bij de grensovergangen Hrádek nad Nisou (route Liberec – Zittau), Varnsdorf (route Zittau – Seifhennersdorf), Vejprty (route Chomutov – Cranzahl; alleen in de zomer tijdens weekenden en feestdagen) en Vojtanov (route Cheb – Zwickau) heb je niets aan FIP. Aan beide kanten van de grens worden de treinen geëxploiteerd door particuliere spoorbedrijven die FIP niet accepteren.
 
 ### Oostenrijk
 
@@ -238,7 +238,7 @@ Een goedkope optie om van Straatsburg naar Duitsland te reizen is de tram naar K
 {{% /highlight %}}
 
 {{% highlight important %}}
-Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorwegmaatschappij vermeld; zie [Spoorwegmaatschappijen herkennen en verbindingen zoeken](#fip-information). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
+Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorbedrijf vermeld; zie [Spoorbedrijven herkennen en verbindingen zoeken](#fip-information). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
 {{% /highlight %}}
 
 Naast langeafstandsverbindingen rijden er ook verschillende regionale treinen van DB en SNCF van Duitsland naar Frankrijk die je met FIP kunt gebruiken. In Duitsland zijn FIP-coupons van DB en reguliere FIP 50-tickets geldig; vanaf het grenspunt zijn SNCF FIP-coupons geldig. Voor deze verbindingen kun je FIP 50-tickets online kopen; zie [Boekingsmogelijkheden – Online](/operator/sncf#online "Boekingsmogelijkheden – Online").
@@ -266,7 +266,7 @@ Met Eurostar (voorheen Thalys) kun je vanuit België ook het DB-netwerk bereiken
 
 #### Regionale treinen
 
-SNCB exploiteert de S41 tussen Luik-Saint-Lambert en Aken. Het is momenteel niet duidelijk geregeld of er bij Aachen Süd (Gr) een tariefwissel naar een andere spoorwegmaatschappij plaatsvindt wanneer je met de S41 reist. [^5] Daarom is het onduidelijk of je tussen Aachen Süd (Gr) en Aachen Hbf een DB-ticket nodig hebt, zoals een DB FIP-coupon, een nationale reiskorting voor DB-medewerkers of een FIP 50-ticket, of dat SNCB FIP-coupons geldig zijn tot Aachen Hbf.
+SNCB exploiteert de S41 tussen Luik-Saint-Lambert en Aken. Het is momenteel niet duidelijk geregeld of er bij Aachen Süd (Gr) een tariefwissel naar een ander spoorbedrijf plaatsvindt wanneer je met de S41 reist. [^5] Daarom is het onduidelijk of je tussen Aachen Süd (Gr) en Aachen Hbf een DB-ticket nodig hebt, zoals een DB FIP-coupon, een nationale reiskorting voor DB-medewerkers of een FIP 50-ticket, of dat SNCB FIP-coupons geldig zijn tot Aachen Hbf.
 
 {{% highlight tip %}}
 We raden aan om contact op te nemen met het treinpersoneel. Vraag het bij twijfel vóór vertrek. Je kunt een ticket voor het korte Duitse traject bij het treinpersoneel tegen het reguliere tarief van € 2,20 kopen (1e/2e klas, stand maart 2026).

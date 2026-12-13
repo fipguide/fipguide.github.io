@@ -11,7 +11,7 @@ aliases:
   - /booking/sbb-website
 ---
 
-SBB (Schweizerische Bundesbahnen; Chemins de fer fédéraux suisses CFF; Ferrovie federali svizzere FFS) is de nationale spoorwegmaatschappij van [Zwitserland](/country/switzerland "Zwitserland"). SBB exploiteert het grootste deel van het Zwitserse spoorwegnet en staat bekend om zijn punctualiteit en betrouwbaarheid.
+SBB (Schweizerische Bundesbahnen; Chemins de fer fédéraux suisses CFF; Ferrovie federali svizzere FFS) is het nationale spoorbedrijf van [Zwitserland](/country/switzerland "Zwitserland"). SBB exploiteert het grootste deel van het Zwitserse spoorwegnet en staat bekend om zijn punctualiteit en betrouwbaarheid.
 
 SBB biedt online een [netwerkkaart van de routes](https://www.raildeliverygroup.com/files/Publications/services/rst/RST_SBB_Map.pdf).
 
@@ -253,7 +253,7 @@ Met de _Day Pass for Children_ kunnen kinderen van 6 tot en met 15 jaar één da
 
 ### Wederzijdse erkenning van SBB- en BLS-coupons
 
-De Zwitserse spoorwegmaatschappijen SBB en BLS accepteren elkaars FIP-coupons gedeeltelijk: [^2]
+De Zwitserse spoorbedrijven SBB en BLS accepteren elkaars FIP-coupons gedeeltelijk: [^2]
 
 - SBB FIP-coupons worden geaccepteerd op alle BLS-treinen.
 - BLS FIP-coupons worden geaccepteerd op SBB-treinen op routes waar ook BLS-treinen rijden, dus tussen twee stations die door zowel SBB als BLS worden bediend. De netwerkkaart van BLS is [online beschikbaar](https://www.bls.ch/-/media/bls/pdf/fahrplaene/bahn/netzplaene/netzplan-bls-bahn.pdf).

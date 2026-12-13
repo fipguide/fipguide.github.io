@@ -9,7 +9,7 @@ aliases:
   - /booking/cfr-ticket-office
 ---
 
-Societatea Națională de Transport Feroviar de Călători ‘CFR Călători’ S.A., kortweg CFR Călători, is de Roemeense staatsspoorwegmaatschappij en exploiteert het grootste deel van het reizigersvervoer op het [Roemeense](/country/romania "Roemenië") spoorwegnet.
+Societatea Națională de Transport Feroviar de Călători ‘CFR Călători’ S.A., kortweg CFR Călători, is het Roemeense staatsspoorbedrijf en exploiteert het grootste deel van het reizigersvervoer op het [Roemeense](/country/romania "Roemenië") spoorwegnet.
 
 ## Samenvatting
 
@@ -27,7 +27,7 @@ FIP-coupons en FIP 50-tickets zijn geldig op diensten van CFR Călători. Voor g
 
 ## Treincategorieën en reserveringen
 
-Andere spoorwegmaatschappijen in Roemenië gebruiken sommige treincategorieën ook. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Andere spoorbedrijven in Roemenië gebruiken sommige treincategorieën ook. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 
 {{% train-category
     id="ic"
@@ -40,7 +40,7 @@ Andere spoorwegmaatschappijen in Roemenië gebruiken sommige treincategorieën o
 Binnenlandse langeafstandstreinen met weinig tussenstops en relatief veel comfort. De meeste treinen vertrekken vanuit Boekarest in verschillende richtingen door het land.
 
 {{< confusion romania >}}
-Ook andere spoorwegmaatschappijen in Roemenië exploiteren sommige `IC`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Ook andere spoorbedrijven in Roemenië exploiteren sommige `IC`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -62,7 +62,7 @@ Een zitplaatsreservering is verplicht. Als de trein volgeboekt is, kun je een st
 Relatief snelle treinen die grote steden met weinig tussenstops verbinden. Sommige treinen rijden ook grensoverschrijdend, vooral naar Hongarije.
 
 {{< confusion romania >}}
-Ook andere spoorwegmaatschappijen in Roemenië exploiteren sommige `IR`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Ook andere spoorbedrijven in Roemenië exploiteren sommige `IR`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -86,7 +86,7 @@ Dit zijn voornamelijk internationale nachttreinen. In reisplanners van andere aa
 Deze treinen hebben doorgaans couchette- of slaaprijtuigen; hiervoor kun je een reservering kopen.
 
 {{< confusion romania >}}
-Ook andere spoorwegmaatschappijen in Roemenië exploiteren sommige `IRN`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Ook andere spoorbedrijven in Roemenië exploiteren sommige `IRN`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -112,7 +112,7 @@ Internationale treinen naar Bulgarije, Moldavië en Oekraïne hebben geen specif
 Deze treinen hebben vaak couchette- of slaaprijtuigen; hiervoor kun je een reservering kopen.
 
 {{< confusion romania >}}
-Ook andere spoorwegmaatschappijen in Roemenië exploiteren sommige van deze treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Ook andere spoorbedrijven in Roemenië exploiteren sommige van deze treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -136,7 +136,7 @@ Voor couchette- en slaaprijtuigen gelden op binnenlandse routes de volgende prij
 Regionale treinen die ook kleinere plaatsen bedienen. De verschillende treinen op een route stoppen vaak niet volgens hetzelfde patroon; kleinere stations worden soms alleen door bepaalde `R`-treinen bediend.
 
 {{< confusion romania >}}
-Ook andere spoorwegmaatschappijen in Roemenië exploiteren sommige `R`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
+Ook andere spoorbedrijven in Roemenië exploiteren sommige `R`-treinen. Controleer daarom of de trein door CFR Călători wordt geëxploiteerd voordat je FIP gebruikt.
 {{< /confusion >}}
 
 #### Reserveringen

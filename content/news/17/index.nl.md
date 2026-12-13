@@ -1,7 +1,7 @@
 ---
 date: 2026-12-13
 title: "Zwitserland: LEB wordt nieuw FIP-lid"
-description: Vanaf 01-01-2027 sluit de Lausanne-Echallens-Bercher-spoorweg (LEB) zich aan bij de Zwitserse particuliere spoorwegmaatschappijen (SP). Vanaf dan kun je er met FIP reizen.
+description: Vanaf 01-01-2027 sluit de Lausanne-Echallens-Bercher-spoorweg (LEB) zich aan bij de Zwitserse particuliere spoorbedrijven (SP). Vanaf dan kun je er met FIP reizen.
 country:
   - switzerland
 operator:
@@ -10,7 +10,7 @@ content_images:
   - image.webp
 ---
 
-Vanaf 1 januari 2027 sluit de Lausanne-Echallens-Bercher-spoorweg (LEB) zich aan bij de Zwitserse particuliere spoorwegmaatschappijen (SP) en accepteert deze FIP-voordelen. [^1]
+Vanaf 1 januari 2027 sluit de Lausanne-Echallens-Bercher-spoorweg (LEB) zich aan bij de Zwitserse particuliere spoorbedrijven (SP) en accepteert deze FIP-voordelen. [^1]
 
 FIP 50-tickets en FIP-coupons van SP zijn geldig in LEB-treinen.
 

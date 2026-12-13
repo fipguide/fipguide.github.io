@@ -9,7 +9,7 @@ aliases:
   - /booking/bls-ticket-office
 ---
 
-BLS (voorheen Bern-Lötschberg-Simplon-Bahn) is een openbare spoorwegmaatschappij in [Zwitserland](/country/switzerland "Zwitserland"). BLS exploiteert veel trein-, bus- en bootverbindingen, voornamelijk in het kanton Bern.
+BLS (voorheen Bern-Lötschberg-Simplon-Bahn) is een openbaar spoorbedrijf in [Zwitserland](/country/switzerland "Zwitserland"). BLS exploiteert veel trein-, bus- en bootverbindingen, voornamelijk in het kanton Bern.
 
 Op de website staat een [netwerkkaart van de routes](https://www.bls.ch/-/media/bls/pdf/fahrplaene/bahn/netzplaene/netzplan-bls-bahn.pdf).
 
@@ -174,7 +174,7 @@ FIP is niet geldig op kabelbanen en kabelspoorwegen die door BLS worden geëxplo
 
 ### Wederzijdse erkenning van coupons tussen SBB en BLS
 
-De Zwitserse spoorwegmaatschappijen SBB en BLS accepteren elkaars FIP-coupons gedeeltelijk: [^2]
+De Zwitserse spoorbedrijven SBB en BLS accepteren elkaars FIP-coupons gedeeltelijk: [^2]
 
 - SBB FIP-coupons worden geaccepteerd op alle BLS-treinen.
 - BLS FIP-coupons worden geaccepteerd op SBB-treinen op routes waar ook BLS-treinen rijden, dus tussen twee stations die door zowel SBB als BLS worden bediend. Het BLS-netwerk staat [online](https://www.bls.ch/-/media/bls/pdf/fahrplaene/bahn/netzplaene/netzplan-bls-bahn.pdf).
@@ -192,7 +192,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 ## Aanbevelingen
 
 {{% highlight tip %}}
-Bij sommige spoorwegmaatschappijen hebben gezinsleden geen recht op SBB FIP-coupons. Met BLS-coupons kun je samen met gezinsleden toch grote delen van Zwitserland verkennen.
+Bij sommige spoorbedrijven hebben gezinsleden geen recht op SBB FIP-coupons. Met BLS-coupons kun je samen met gezinsleden toch grote delen van Zwitserland verkennen.
 {{% /highlight %}}
 
 ## Bronnen

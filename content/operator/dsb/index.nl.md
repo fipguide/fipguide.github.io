@@ -11,7 +11,7 @@ aliases:
   - /booking/dsb-website
 ---
 
-DSB (Danske Statsbaner) is de staatsspoorwegmaatschappij van [Denemarken](/country/denmark "Denemarken"). DSB exploiteert het grootste deel van het reizigersvervoer op het Deense spoorwegnet. Sinds 1 september 2026 exploiteert DSB onder de naam ‘DSB Vores Tog’ ook treindiensten in Midden- en West-Jutland en op Funen. [^4]
+DSB (Danske Statsbaner) is het staatsspoorbedrijf van [Denemarken](/country/denmark "Denemarken"). DSB exploiteert het grootste deel van het reizigersvervoer op het Deense spoorwegnet. Sinds 1 september 2026 exploiteert DSB onder de naam ‘DSB Vores Tog’ ook treindiensten in Midden- en West-Jutland en op Funen. [^4]
 
 ## Samenvatting
 
@@ -101,7 +101,7 @@ Regionale treinen verzorgen lokale verbindingen tussen verschillende plaatsen. B
 Sinds 1 september 2026 kun je ook reizen op de routes van DSB Vores Tog (voorheen GoCollective) in Midden- en West-Jutland en op Funen. [^4]
 
 {{< confusion denmark >}}
-Ook treinen van andere spoorwegmaatschappijen worden als `R` weergegeven. Controleer daarom altijd vooraf of de trein door DSB wordt geëxploiteerd. \
+Ook treinen van andere spoorbedrijven worden als `R` weergegeven. Controleer daarom altijd vooraf of de trein door DSB wordt geëxploiteerd. \
 Treinen met de aanduiding `RA` worden niet door DSB geëxploiteerd en vallen daarom niet onder FIP. \
 Treinen met de aanduiding `RE` worden meestal door DSB geëxploiteerd.
 {{< /confusion >}}

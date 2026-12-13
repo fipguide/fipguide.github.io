@@ -10,7 +10,7 @@ aliases:
   - /booking/ht-website
 ---
 
-Hellenic Train S.A. (Ελληνικοί Σιδηρόδρομοι Α.Ε.) exploiteert alle staatspassagierstreinen op het Griekse normaalsporige netwerk. De maatschappij verzorgt langeafstands-, regionale en voorstadstreinen (Proastiakos). Sinds 2017 is Hellenic Train een volledige dochteronderneming van de Italiaanse staatsspoorwegmaatschappij Ferrovie dello Stato Italiane (FS).
+Hellenic Train S.A. (Ελληνικοί Σιδηρόδρομοι Α.Ε.) exploiteert alle staatspassagierstreinen op het Griekse normaalsporige netwerk. De maatschappij verzorgt langeafstands-, regionale en voorstadstreinen (Proastiakos). Sinds 2017 is Hellenic Train een volledige dochteronderneming van het Italiaanse staatsspoorbedrijf Ferrovie dello Stato Italiane (FS).
 
 ## Samenvatting
 

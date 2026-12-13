@@ -9,7 +9,7 @@ aliases:
   - /booking/bdz-ticket-office
 ---
 
-Balgarski Darschawni Schelesnizi (BDŽ) is de staatsspoorwegmaatschappij van [Bulgarije](/country/bulgaria "Bulgarije") en exploiteert momenteel bijna alle passagierstreinen op het Bulgaarse spoorwegnet.
+Balgarski Darschawni Schelesnizi (BDŽ) is het staatsspoorbedrijf van [Bulgarije](/country/bulgaria "Bulgarije") en exploiteert momenteel bijna alle passagierstreinen op het Bulgaarse spoorwegnet.
 
 ## Samenvatting
 

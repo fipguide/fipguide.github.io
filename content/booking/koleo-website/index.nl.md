@@ -12,7 +12,7 @@ params:
 
 ## FIP 50-tickets
 
-Op de website van Koleo kun je online tickets met FIP 50-korting kopen voor veel Poolse spoorwegmaatschappijen. Voeg hiervoor eerst eenmalig FIP 50 als korting toe aan je Koleo-account via [deze pagina](https://koleo.pl/de/my/account).
+Op de website van Koleo kun je online tickets met FIP 50-korting kopen voor veel Poolse spoorbedrijven. Voeg hiervoor eerst eenmalig FIP 50 als korting toe aan je Koleo-account via [deze pagina](https://koleo.pl/de/my/account).
 
 Log eerst in bij je Koleo-account en open daarna de instellingen via het tandwielpictogram rechtsboven.
 
@@ -25,6 +25,6 @@ Voeg vervolgens onder _My Account / Moje konto_ bij _Discount / Zniżka_ de kort
 Daarna wordt de kortingsprijs direct weergegeven bij het zoeken naar verbindingen.
 
 {{< highlight important >}}
-We raden je aan vóór de aankoop de prijs ook te controleren wanneer je niet bent ingelogd, om te zien of de FIP 50-prijs daadwerkelijk is berekend. Bij enkele spoorwegmaatschappijen zijn in het verleden prijzen onjuist berekend zonder FIP 50-korting.
+We raden je aan vóór de aankoop de prijs ook te controleren wanneer je niet bent ingelogd, om te zien of de FIP 50-prijs daadwerkelijk is berekend. Bij enkele spoorbedrijven zijn in het verleden prijzen onjuist berekend zonder FIP 50-korting.
 {{< /highlight >}}
 {{% /booking-section %}}

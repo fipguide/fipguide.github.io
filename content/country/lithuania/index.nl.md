@@ -14,7 +14,7 @@ content_images:
 
 ## FIP-informatie
 
-Litouwen is een relatief eenvoudig land om met FIP te bereizen. [LTG Link](/operator/ltg "LTG Link") is de enige spoorwegmaatschappij die passagiers vervoert en daarmee ook de enige FIP-aanbieder in het land. LTG Link is sinds begin 2024 lid van FIP.
+Litouwen is een relatief eenvoudig land om met FIP te bereizen. [LTG Link](/operator/ltg "LTG Link") is het enige spoorbedrijf dat passagiers vervoert en daarmee ook de enige FIP-aanbieder in het land. LTG Link is sinds begin 2024 lid van FIP.
 
 Als je FIP-coupons gebruikt, moet je voor elke reis een gratis ticket aanvragen, bijvoorbeeld online.
 
@@ -36,7 +36,7 @@ De punctualiteit is uitzonderlijk hoog. Sinds de zomer van 2025 worden ook ticke
 Roken en fotograferen zijn op alle stations strikt verboden. Bij overtreding van het fotografieverbod kan je camera of smartphone in beslag worden genomen. Sinds het voorjaar van 2022 geldt in Litouwen de noodtoestand. De politie, grenswacht en het leger mogen daarom op elk moment en overal identiteitsbewijzen controleren. De grens met Belarus is sinds het najaar van 2025 volledig gesloten.
 {{% /highlight %}}
 
-De hogesnelheidslijn Rail Baltica wordt momenteel aangelegd en zal vanaf de jaren 2030 Warschau verbinden met Kaunas (met een zijtak naar Vilnius), Riga en Tallinn. Sinds eind 2023 stemmen de Baltische spoorwegmaatschappijen hun dienstregelingen af op de route Vilnius – Riga – Tallinn.
+De hogesnelheidslijn Rail Baltica wordt momenteel aangelegd en zal vanaf de jaren 2030 Warschau verbinden met Kaunas (met een zijtak naar Vilnius), Riga en Tallinn. Sinds eind 2023 stemmen de Baltische spoorbedrijven hun dienstregelingen af op de route Vilnius – Riga – Tallinn.
 
 Hoewel bussen in Litouwen tot nu toe het belangrijkste vervoermiddel voor reizen tussen steden waren, wint de trein aan populariteit en reizigers. Dit komt vooral door modern materieel en steeds kortere reistijden. Het land heeft ook enkele bijzondere stations, bijvoorbeeld in Vilnius. Treinen en voorzieningen worden uitstekend onderhouden. Ook als je maar één nacht in Vilnius verblijft, kun je daar mooie treinreizen maken, bijvoorbeeld naar het waterkasteel in Trakai of naar Kaunas.
 

@@ -10,7 +10,7 @@ content_images:
   - image.webp
 ---
 
-In Tsjechië heeft České dráhy (ČD) de voorwaarden voor het gebruik van FIP-voordelen verder aangescherpt. Dit hangt samen met nieuwe openbare aanbestedingen en de toenemende concurrentie van particuliere spoorwegmaatschappijen zoals Leo Express en RegioJet.
+In Tsjechië heeft České dráhy (ČD) de voorwaarden voor het gebruik van FIP-voordelen verder aangescherpt. Dit hangt samen met nieuwe openbare aanbestedingen en de toenemende concurrentie van particuliere spoorbedrijven zoals Leo Express en RegioJet.
 
 ### Overzicht van de wijzigingen
 
@@ -23,4 +23,4 @@ De regels voor FIP in Tsjechië zijn aanzienlijk ingewikkelder geworden. We rade
 
 Bekijk voor een snel en eenvoudig overzicht ook de [FIP-geldigheidskaart voor Tsjechië](/operator/cd#validity-of-fip-tickets). De nieuwe beperkingen zijn daarin al verwerkt.
 
-Bij de dienstregelingswijziging aan het einde van 2026 worden naar verwachting nog meer beperkingen op FIP-geldigheid ingevoerd, omdat op enkele routes in Tsjechië andere spoorwegmaatschappijen gaan rijden.
+Bij de dienstregelingswijziging aan het einde van 2026 worden naar verwachting nog meer beperkingen op FIP-geldigheid ingevoerd, omdat op enkele routes in Tsjechië andere spoorbedrijven gaan rijden.

@@ -9,7 +9,7 @@ content_images:
 
 ## FIP-informatie
 
-In Montenegro accepteert spoorwegmaatschappij [ŽPCG (Željeznički prevoz Crne Gore)](/operator/zpcg) FIP 50-tickets en FIP-coupons. Deze zijn geldig op het volledige spoorwegnet.
+In Montenegro accepteert spoorbedrijf [ŽPCG (Željeznički prevoz Crne Gore)](/operator/zpcg) FIP 50-tickets en FIP-coupons. Deze zijn geldig op het volledige spoorwegnet.
 
 {{< identify-operator sources="zpcg-website,vagonweb" />}}
 

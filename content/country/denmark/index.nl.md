@@ -17,17 +17,17 @@ content_images:
 
 ## FIP-informatie
 
-In Denemarken kun je met FIP 50 en FIP-coupons over de hoofdroutes door het hele land reizen. Danske Statsbaner ([DSB](/operator/dsb "DSB")) exploiteert een doorlopend netwerk. Sommige zijlijnen worden geëxploiteerd door particuliere spoorwegmaatschappijen, zoals GoCollective, waar FIP niet wordt geaccepteerd.
+In Denemarken kun je met FIP 50 en FIP-coupons over de hoofdroutes door het hele land reizen. Danske Statsbaner ([DSB](/operator/dsb "DSB")) exploiteert een doorlopend netwerk. Sommige zijlijnen worden geëxploiteerd door particuliere spoorbedrijven, zoals GoCollective, waar FIP niet wordt geaccepteerd.
 
 FIP-kortingen gelden ook niet voor nachttreinen die door Denemarken rijden en worden geëxploiteerd door SJ en Snälltåget. Ook verbindingen vanuit Kopenhagen naar Zweden vallen buiten FIP.
 
 {{< identify-operator sources="db-website" >}}
-In de [online dienstregeling van DSB](https://www.dsb.dk/en/) worden alleen treincategorieën getoond, geen spoorwegmaatschappijen.
+In de [online dienstregeling van DSB](https://www.dsb.dk/en/) worden alleen treincategorieën getoond, geen spoorbedrijven.
 {{< /identify-operator >}}
 
 ## Interessant
 
-Denemarken heeft een relatief dicht spoorwegnet dat zowel het vasteland van Jutland als de eilanden Falster, Seeland en Funen met elkaar verbindt. Het netwerk is onderling verbonden. Voor tarieven maakt het land onderscheid tussen regionale en langeafstandstreinen. Daarnaast gelden er vaak speciale tarieven per spoorwegmaatschappij, bijvoorbeeld een speciale dagkaart voor het weekend op het netwerk van GoCollective, maar je kunt ook tickets kopen die bij meerdere maatschappijen geldig zijn.
+Denemarken heeft een relatief dicht spoorwegnet dat zowel het vasteland van Jutland als de eilanden Falster, Seeland en Funen met elkaar verbindt. Het netwerk is onderling verbonden. Voor tarieven maakt het land onderscheid tussen regionale en langeafstandstreinen. Daarnaast gelden er vaak speciale tarieven per spoorbedrijf, bijvoorbeeld een speciale dagkaart voor het weekend op het netwerk van GoCollective, maar je kunt ook tickets kopen die bij meerdere maatschappijen geldig zijn.
 
 De belangrijkste routes in Denemarken zijn:
 

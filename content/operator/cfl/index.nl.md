@@ -10,7 +10,7 @@ aliases:
   - /booking/cfl-ticket-office
 ---
 
-CFL (Société nationale des chemins de fer luxembourgeois) is de Luxemburgse staatsspoorwegmaatschappij en de belangrijkste spoorwegmaatschappij in [Luxemburg](/country/luxembourg "Luxemburg").
+CFL (Société nationale des chemins de fer luxembourgeois) is het Luxemburgse staatsspoorbedrijf en het belangrijkste spoorbedrijf in [Luxemburg](/country/luxembourg "Luxemburg").
 
 ## Samenvatting
 

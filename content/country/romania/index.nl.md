@@ -20,7 +20,7 @@ content_images:
 
 ## FIP-informatie
 
-Over het algemeen kun je goed met FIP reizen in Roemenië. Op de hoofdroutes worden de meeste treinen geëxploiteerd door de Roemeense staatsspoorwegmaatschappij [CFR Călători](/operator/cfr "CFR"); daar worden zowel FIP-coupons als FIP 50-tickets geaccepteerd. Houd er rekening mee dat op sommige routes ook treinen van andere spoorwegmaatschappijen rijden, die je niet met FIP kunt gebruiken.
+Over het algemeen kun je goed met FIP reizen in Roemenië. Op de hoofdroutes worden de meeste treinen geëxploiteerd door het Roemeense staatsspoorbedrijf [CFR Călători](/operator/cfr "CFR"); daar worden zowel FIP-coupons als FIP 50-tickets geaccepteerd. Houd er rekening mee dat op sommige routes ook treinen van andere spoorbedrijven rijden, die je niet met FIP kunt gebruiken.
 
 Voor de meeste routes is reserveren verplicht, maar de kosten zijn relatief laag. FIP 50-tickets en reserveringen zijn vaak alleen verkrijgbaar bij een loket. Voor internationale verbindingen zijn de benodigde tickets alleen te koop bij speciale internationale loketten op grote stations.
 

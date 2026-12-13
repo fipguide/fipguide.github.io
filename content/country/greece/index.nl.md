@@ -17,7 +17,7 @@ content_images:
 
 ## FIP-informatie
 
-In Griekenland accepteert de staatsspoorwegmaatschappij [Hellenic Train](/operator/ht) FIP 50-tickets en FIP-coupons. Deze gelden op bijna het volledige netwerk van Hellenic Train, waaronder langeafstands-, regionale en voorstadstreinen (Proastiakos).
+In Griekenland accepteert het staatsspoorbedrijf [Hellenic Train](/operator/ht) FIP 50-tickets en FIP-coupons. Deze gelden op bijna het volledige netwerk van Hellenic Train, waaronder langeafstands-, regionale en voorstadstreinen (Proastiakos).
 
 Je kunt FIP-voordelen ook gebruiken op schepen die worden geëxploiteerd door [Attica](/operator/attica).
 

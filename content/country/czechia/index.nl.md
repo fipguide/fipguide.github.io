@@ -20,9 +20,9 @@ content_images:
 
 ## FIP-informatie
 
-Tsjechië is niet het eenvoudigste land om met FIP te bereizen, maar reizen met FIP is zeker mogelijk. De Tsjechische staatsspoorwegmaatschappij České dráhy ([ČD](/operator/cd "ČD")) is de enige spoorwegmaatschappij in het land die FIP accepteert, maar exploiteert wel een groot deel van het spoorwegnet.
+Tsjechië is niet het eenvoudigste land om met FIP te bereizen, maar reizen met FIP is zeker mogelijk. Het Tsjechische staatsspoorbedrijf České dráhy ([ČD](/operator/cd "ČD")) is het enige spoorbedrijf in het land dat FIP accepteert, maar exploiteert wel een groot deel van het spoorwegnet.
 
-Houd er rekening mee dat FIP niet langer geldig is op alle routes die door ČD worden geëxploiteerd. Op sommige _commerciële treindiensten_ moet je een toeslag betalen. Als je FIP-coupons gebruikt, moet je met al deze uitzonderingen rekening houden. Bij FIP 50-tickets die door ČD worden verkocht, is doorgaans duidelijker op welke treinen ze geldig zijn. Particuliere spoorwegmaatschappijen zoals Arriva en Die Länderbahn accepteren FIP helemaal niet, maar tickets in Tsjechië zijn over het algemeen vrij goedkoop.
+Houd er rekening mee dat FIP niet langer geldig is op alle routes die door ČD worden geëxploiteerd. Op sommige _commerciële treindiensten_ moet je een toeslag betalen. Als je FIP-coupons gebruikt, moet je met al deze uitzonderingen rekening houden. Bij FIP 50-tickets die door ČD worden verkocht, is doorgaans duidelijker op welke treinen ze geldig zijn. Particuliere spoorbedrijven zoals Arriva en Die Länderbahn accepteren FIP helemaal niet, maar tickets in Tsjechië zijn over het algemeen vrij goedkoop.
 
 {{< identify-operator sources="db-website,cd-website,vagonweb" />}}
 
@@ -68,6 +68,6 @@ Op de route Johanngeorgenstadt – Karlovy Vary kun je bij Potůčky grensoversc
 
 Bij Cheb (grensovergang Schirnding) kun je grensoverschrijdende treinen van DB Regio gebruiken met FIP-coupons van beide landen of één doorgaand FIP 50-ticket. Voor treinen die ook door Agilis (via Selb) en Vogtlandbahn (via Vojtanov) worden geëxploiteerd en aan de Tsjechische kant door ČD rijden, moet je voor het Duitse traject een regulier ticket kopen. Een Deutschlandticket in combinatie met een FIP-ticket voor het Tsjechische traject volstaat ook.
 
-Hetzelfde geldt voor de noordelijke grensovergang bij Aš. Ook bij Furth im Wald kun je de grensoverschrijdende Regional-Express, die op het Tsjechische traject een `EC` is, in Tsjechië met een ČD FIP-ticket gebruiken. Voor het Duitse traject heb je een regulier ticket of Deutschlandticket nodig. Met de dienstregelingswijziging in december 2026 wordt de spoorwegmaatschappij op het Tsjechische traject gewijzigd in Leo Express; daarna kun je deze trein niet meer met FIP-voordelen gebruiken.
+Hetzelfde geldt voor de noordelijke grensovergang bij Aš. Ook bij Furth im Wald kun je de grensoverschrijdende Regional-Express, die op het Tsjechische traject een `EC` is, in Tsjechië met een ČD FIP-ticket gebruiken. Voor het Duitse traject heb je een regulier ticket of Deutschlandticket nodig. Met de dienstregelingswijziging in december 2026 wordt het spoorbedrijf op het Tsjechische traject gewijzigd in Leo Express; daarna kun je deze trein niet meer met FIP-voordelen gebruiken.
 
-Bij de grensovergangen Hrádek nad Nisou (route Zittau – Liberec), Varnsdorf (route Seifhennersdorf – Zittau) en Vejprty (route Cranzahl – Chomutov; alleen in de zomer tijdens weekenden en feestdagen) heb je niets aan FIP, omdat de treinen aan beide kanten van de grens worden geëxploiteerd door particuliere spoorwegmaatschappijen die FIP niet accepteren.
+Bij de grensovergangen Hrádek nad Nisou (route Zittau – Liberec), Varnsdorf (route Seifhennersdorf – Zittau) en Vejprty (route Cranzahl – Chomutov; alleen in de zomer tijdens weekenden en feestdagen) heb je niets aan FIP, omdat de treinen aan beide kanten van de grens worden geëxploiteerd door particuliere spoorbedrijven die FIP niet accepteren.

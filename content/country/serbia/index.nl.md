@@ -17,7 +17,7 @@ content_images:
 
 ## FIP-informatie
 
-In Servië kun je met FIP-tickets reizen in treinen van de staatsspoorwegmaatschappij [Srbija Voz](/operator/sv "SV"). Dit is vrijwel de enige spoorwegmaatschappij in het land en verzorgt daarom het grootste deel van het reizigersvervoer per spoor. Afgezien van de verplichte reservering op bepaalde treincategorieën of verbindingen, is reizen met FIP relatief eenvoudig.
+In Servië kun je met FIP-tickets reizen in treinen van het staatsspoorbedrijf [Srbija Voz](/operator/sv "SV"). Dit is vrijwel het enige spoorbedrijf in het land en verzorgt daarom het grootste deel van het reizigersvervoer per spoor. Afgezien van de verplichte reservering op bepaalde treincategorieën of verbindingen, is reizen met FIP relatief eenvoudig.
 
 Servië beschouwt Kosovo als onderdeel van het land, maar daar rijden alleen treinen van Trainkos, die FIP niet accepteren. Je kunt daarom niet met FIP-korting naar Kosovo reizen.
 
@@ -37,7 +37,7 @@ De treinen in Servië zijn buiten de hoofdroutes meestal ouder en minder modern.
 
 ### Hongarije
 
-Vanuit Boedapest kun je Belgrado met twee overstappen bereiken, in Szeged en Subotica. Het grensoverschrijdende traject van Szeged in Hongarije naar Subotica in Servië wordt als regionaal treinverkeer uitgevoerd. Het traject wordt geëxploiteerd door de Hongaarse spoorwegen MÁV en door SV in Servië. Voor grensoverschrijdende reizen heb je een doorgaand FIP-kortingsticket of FIP-coupons van beide spoorwegmaatschappijen nodig. In de toekomst moeten er doorgaande treinen rijden op de hogesnelheidslijn tussen Boedapest en Belgrado, waarvan sommige uit Wenen komen.
+Vanuit Boedapest kun je Belgrado met twee overstappen bereiken, in Szeged en Subotica. Het grensoverschrijdende traject van Szeged in Hongarije naar Subotica in Servië wordt als regionaal treinverkeer uitgevoerd. Het traject wordt geëxploiteerd door de Hongaarse spoorwegen MÁV en door SV in Servië. Voor grensoverschrijdende reizen heb je een doorgaand FIP-kortingsticket of FIP-coupons van beide spoorbedrijven nodig. In de toekomst moeten er doorgaande treinen rijden op de hogesnelheidslijn tussen Boedapest en Belgrado, waarvan sommige uit Wenen komen.
 
 ### Roemenië
 
@@ -63,7 +63,7 @@ Vanuit Montenegro kun je de grensoverschrijdende verbinding via Bijelo Polje geb
 
 ### Bosnië en Herzegovina
 
-Station Štrpci is momenteel het enige station in Bosnië en Herzegovina met een grensoverschrijdende verbinding naar Servië. Het station ligt in het uiterste oosten van het land aan de Servische binnenlandse lijn van Belgrado naar Prijepolje Teretna, die deels doorrijdt naar Montenegro en slechts kort door Bosnië loopt. Hier worden grenscontroles doorgaans achterwege gelaten. Een FIP-coupon of FIP-kortingsticket van SV is voldoende, omdat de spoorwegmaatschappij op dit korte grensoverschrijdende traject niet verandert. Het station is niet aangesloten op de rest van het Bosnische spoorwegnet.
+Station Štrpci is momenteel het enige station in Bosnië en Herzegovina met een grensoverschrijdende verbinding naar Servië. Het station ligt in het uiterste oosten van het land aan de Servische binnenlandse lijn van Belgrado naar Prijepolje Teretna, die deels doorrijdt naar Montenegro en slechts kort door Bosnië loopt. Hier worden grenscontroles doorgaans achterwege gelaten. Een FIP-coupon of FIP-kortingsticket van SV is voldoende, omdat het spoorbedrijf op dit korte grensoverschrijdende traject niet verandert. Het station is niet aangesloten op de rest van het Bosnische spoorwegnet.
 
 ### Kroatië
 

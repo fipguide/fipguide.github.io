@@ -1,5 +1,5 @@
 ---
-title: Spoorwegmaatschappij herkennen
+title: Spoorbedrijf herkennen
 cascade:
   - build:
       list: false

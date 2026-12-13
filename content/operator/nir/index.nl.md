@@ -10,7 +10,7 @@ aliases:
   - /booking/translink-whatsapp
 ---
 
-Northern Ireland Railways (NIR) is de staatsspoorwegmaatschappij van Noord-Ierland en maakt deel uit van Translink, een staatsbedrijf voor vervoer. Het spoorwegnet is compact en bestaat voornamelijk uit verbindingen van en naar Belfast.
+Northern Ireland Railways (NIR) is het staatsspoorbedrijf van Noord-Ierland en maakt deel uit van Translink, een staatsbedrijf voor vervoer. Het spoorwegnet is compact en bestaat voornamelijk uit verbindingen van en naar Belfast.
 
 ## Samenvatting
 

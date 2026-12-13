@@ -172,7 +172,7 @@ Voor internationale verbindingen gelden andere prijzen. [Meer informatie](https:
 Regionale treinverbindingen die op de meeste stations stoppen en door Polregio worden geëxploiteerd. Deze treinen hebben geen 1e klas.
 
 {{< confusion poland >}}
-Regionale treinen in Polen worden soms ook geëxploiteerd door spoorwegmaatschappijen buiten Polregio. Deze bieden soms hun eigen FIP-kortingen aan. [Zie Polen](/country/poland "Polen").
+Regionale treinen in Polen worden soms ook geëxploiteerd door spoorbedrijven buiten Polregio. Deze bieden soms hun eigen FIP-kortingen aan. [Zie Polen](/country/poland "Polen").
 {{< /confusion >}}
 
 {{% /train-category %}}

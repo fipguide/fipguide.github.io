@@ -10,7 +10,7 @@ aliases:
   - /booking/ltg-website
 ---
 
-LTG is de staatsspoorwegmaatschappij van de Republiek Litouwen. Via dochteronderneming LTG Link exploiteert het bedrijf alle passagierstreinen op het Litouwse spoorwegnet en de internationale verbindingen.
+LTG is het staatsspoorbedrijf van de Republiek Litouwen. Via dochteronderneming LTG Link exploiteert het bedrijf alle passagierstreinen op het Litouwse spoorwegnet en de internationale verbindingen.
 
 LTG Link biedt online een [overzichtskaart van het routenetwerk](https://ltglink.lt/en/route-map).
 
