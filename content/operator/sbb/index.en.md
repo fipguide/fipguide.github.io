@@ -222,7 +222,11 @@ Through FIP 50 Tickets, continuous journeys on the `ECE` Frankfurt – Milan rou
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Switzerland"
+%}}
+Through FIP 50 Tickets, continuous journeys on the `ECE` Frankfurt – Milan route can be booked up to Milan.
+{{% /booking %}}
 
 ### On the Train
 

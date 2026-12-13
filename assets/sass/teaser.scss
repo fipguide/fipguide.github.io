@@ -50,6 +50,15 @@
       @media (max-width: #{variables.$breakpoint-md}) {
         border-radius: var(--border-radius-l) var(--border-radius-l) 0 0;
         width: 100%;
+        position: relative;
+        inset: auto;
+        height: auto;
+
+        img {
+          position: static;
+          inset: auto;
+          height: auto;
+        }
       }
     }
   }
@@ -86,15 +95,28 @@
 }
 
 .m-teaser__image {
+  position: relative;
+  min-width: 0;
+
   figure {
     border-radius: var(--border-radius-l) var(--border-radius-l) 0 0;
+    position: absolute;
+    inset: 0;
+    width: 100%;
     height: 100%;
   }
 
   img {
+    position: absolute;
+    inset: 0;
     object-fit: cover;
+    width: 100%;
     height: 100%;
   }
+}
+
+.o-startpage__news .m-teaser__image {
+  aspect-ratio: 16 / 9;
 }
 
 .m-teaser__dateline {

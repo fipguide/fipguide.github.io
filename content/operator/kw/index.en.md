@@ -65,6 +65,7 @@ FIP 50 Tickets are available for domestic and international connections. For int
 {{% booking id="kw-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Poland"
     reservations=nil
 /%}}
 

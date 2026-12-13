@@ -189,7 +189,9 @@ Domestic journeys unfortunately cannot be purchased online.
     subtitle="For domestic journeys only"
 /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Belgium"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     classes.first="CHF 6"
