@@ -1,10 +1,12 @@
 ---
-date: 2026-12-12
+date: 2026-12-13
 title: "Bulgarie : Ivkoni Express reprend plusieurs lignes de la BDZ à partir du 13 décembre 2026"
 country:
   - bulgaria
 operator:
   - bdz
+content_images:
+  - image.webp
 ---
 
 Lors du changement d'horaires du 13 décembre 2026, l'entreprise Ivkoni Express reprendra en Bulgarie neuf lignes jusqu'ici exploitées par la BDZ.
@@ -23,6 +25,7 @@ Dans le sud, Ivkoni Express desservira à l'avenir les lignes suivantes :
 - Karlovo–Burgas
 - Plovdiv–Karlovo
 - Plovdiv–Asenovgrad
+- Stara Zagora–Simeonovgrad
 
 Nous partons du principe que les réductions FIP ne seront alors plus valables sur ces lignes dans les trains d'Ivkoni Express.
 

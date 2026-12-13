@@ -1,10 +1,12 @@
 ---
-date: 2026-12-12
+date: 2026-12-13
 title: "Bulgaria: Ivkoni Express takes over several BDZ routes from 13 December 2026"
 country:
   - bulgaria
 operator:
   - bdz
+content_images:
+  - image.webp
 ---
 
 With the timetable change on 13 December 2026, the company Ivkoni Express will take over nine routes in Bulgaria that were previously operated by BDZ.
@@ -23,6 +25,7 @@ In the south, Ivkoni Express will run on the following lines:
 - Karlovo–Burgas
 - Plovdiv–Karlovo
 - Plovdiv–Asenovgrad
+- Stara Zagora–Simeonovgrad
 
 We assume that FIP concessions will no longer be valid on these routes on Ivkoni Express trains.
 
