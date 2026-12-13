@@ -9,7 +9,7 @@ content_images:
   - image.webp
 ---
 
-Lors du changement d'horaires du 13 décembre 2026, l'entreprise Ivkoni Express reprendra en Bulgarie neuf lignes jusqu'ici exploitées par la BDZ.
+Lors du changement d'horaires du 13 décembre 2026, l'entreprise Ivkoni Express reprendra en Bulgarie dix lignes jusqu'ici exploitées par la BDZ.
 
 Dans le nord, cela concerne les lignes suivantes :
 
