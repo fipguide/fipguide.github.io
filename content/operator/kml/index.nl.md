@@ -8,9 +8,9 @@ aliases:
   - /booking/kml-ticket-office
 ---
 
-Koleje Małopolskie, afgekort KMŁ, is een Poolse spoorwegmaatschappij die voornamelijk regionale treinen in de woiwodschap Klein-Polen exploiteert. Het is een van de vijf spoorwegmaatschappijen in [Polen](/country/poland) waar FIP geldt.
+Koleje Małopolskie, afgekort KMŁ, is een Pools spoorbedrijf dat voornamelijk regionale treinen in de woiwodschap Klein-Polen exploiteert. Het is een van de vijf spoorbedrijven in [Polen](/country/poland) waar FIP geldt.
 
-Op de website van KMŁ staat een [overzicht van de geëxploiteerde lijnen](https://kolejemalopolskie.com.pl/pl/rozklad-jazdy/rozklady-kolejowe). Houd er rekening mee dat sommige routes ook parallel door andere spoorwegmaatschappijen worden bediend.
+Op de website van KMŁ staat een [overzicht van de geëxploiteerde lijnen](https://kolejemalopolskie.com.pl/pl/rozklad-jazdy/rozklady-kolejowe). Houd er rekening mee dat sommige routes ook parallel door andere spoorbedrijven worden bediend.
 
 ## Samenvatting
 
@@ -25,7 +25,7 @@ Op de website van KMŁ staat een [overzicht van de geëxploiteerde lijnen](https
 
 FIP-coupons en FIP 50-tickets zijn geldig bij KMŁ.
 
-Voor reizen met verschillende spoorwegmaatschappijen binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
+Voor reizen met verschillende spoorbedrijven binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
 
 ## Treincategorieën en reserveringen
 
@@ -60,7 +60,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 ## Aanbevelingen
 
 {{% highlight tip %}}
-Het nieuwe FIP-lid KMŁ is een goede aanvulling op het Poolse spoorwegnet. Hoewel er nog niet veel bekend is over het gebruik van FIP, zou dit net zo eenvoudig moeten zijn als bij andere regionale spoorwegmaatschappijen in het land. Op sommige routes rijden ook treinen van PKP Intercity en Polregio. Als je een FIP-coupon gebruikt, is een aanvullende FIP-coupon van PKP daarom erg handig om voldoende treinen te kunnen kiezen.
+Het nieuwe FIP-lid KMŁ is een goede aanvulling op het Poolse spoorwegnet. Hoewel er nog niet veel bekend is over het gebruik van FIP, zou dit net zo eenvoudig moeten zijn als bij andere regionale spoorbedrijven in het land. Op sommige routes rijden ook treinen van PKP Intercity en Polregio. Als je een FIP-coupon gebruikt, is een aanvullende FIP-coupon van PKP daarom erg handig om voldoende treinen te kunnen kiezen.
 
 Met KMŁ kun je onder meer naar het bekende attractiepark Energylandia (station Zator Park Rozrywki) en de zoutmijn van Wieliczka (station Wieliczka-Rynek-Kopalnia) reizen.
 {{% /highlight %}}

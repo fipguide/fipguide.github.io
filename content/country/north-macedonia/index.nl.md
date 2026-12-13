@@ -11,7 +11,7 @@ content_images:
 
 ## FIP-informatie
 
-Het spoorvervoer in Noord-Macedonië wordt geëxploiteerd door de staatsspoorwegmaatschappij [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm).
+Het spoorvervoer in Noord-Macedonië wordt geëxploiteerd door het staatsspoorbedrijf [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm).
 
 {{< identify-operator sources="zrsm-website" >}}
 {{< /identify-operator >}}

@@ -10,7 +10,7 @@ aliases:
   - /booking/renfe-ticket-office
 ---
 
-Renfe Operadora is de staatsspoorwegmaatschappij van [Spanje](/country/spain "Spanje"). De maatschappij exploiteert comfortabele hogesnelheidstreinen, verschillende regionale treinen en voorstadstreinen.
+Renfe Operadora is het staatsspoorbedrijf van [Spanje](/country/spain "Spanje"). De maatschappij exploiteert comfortabele hogesnelheidstreinen, verschillende regionale treinen en voorstadstreinen.
 
 ## Samenvatting
 
@@ -131,7 +131,7 @@ Passagierstreinen tussen regionale en hogesnelheidsdiensten (tot 250 km/u). FIP-
     reservation="required"
 %}}
 
-Celta is een internationale samenwerkingstrein van Renfe en de Portugese spoorwegmaatschappij CP tussen Porto en Vigo. FIP-coupons worden niet geaccepteerd.
+Celta is een internationale samenwerkingstrein van Renfe en het Portugese spoorbedrijf CP tussen Porto en Vigo. FIP-coupons worden niet geaccepteerd.
 
 **FIP Global Fare (ongeacht de afstand):** € 4
 
@@ -267,7 +267,7 @@ Renfe neemt deel aan AJC (Agreement on Journey Continuation). [Meer informatie v
 Op de website Zugpost staat een [interessant reisverslag over het FEVE-netwerk (alleen in het Duits)](https://zugpost.org/feve-schmalspurbahn/).
 
 {{% highlight tip %}}
-Renfe lijkt vaak meer op een luchtvaartmaatschappij dan op een andere spoorwegmaatschappij. Op langeafstandsroutes zijn bagagecontroles gebruikelijk en kun je niet vaak spontaan instappen. Daarom is een FIP-coupon maar beperkt bruikbaar. Op veel stations moet je personeel vragen de toegangspoortjes met je FIP-coupon te openen. Uit ervaring blijkt dat vooral in de regio Madrid de optie voor gratis reizen soms niet wordt herkend en je de toegang wordt geweigerd.
+Renfe lijkt vaak meer op een luchtvaartmaatschappij dan op een ander spoorbedrijf. Op langeafstandsroutes zijn bagagecontroles gebruikelijk en kun je niet vaak spontaan instappen. Daarom is een FIP-coupon maar beperkt bruikbaar. Op veel stations moet je personeel vragen de toegangspoortjes met je FIP-coupon te openen. Uit ervaring blijkt dat vooral in de regio Madrid de optie voor gratis reizen soms niet wordt herkend en je de toegang wordt geweigerd.
 {{% /highlight %}}
 
 ## Bronnen

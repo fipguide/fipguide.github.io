@@ -22,7 +22,7 @@ content_images:
 
 In Hongarije worden FIP-coupons en FIP 50-tickets vooral geaccepteerd door [MÁV](/operator/mav "MÁV") en op de Hongaarse routes van [GySEV](/operator/gysev "GySEV"). Bij MÁV zijn, afhankelijk van de treincategorie, toeslagen en/of reserveringen verplicht, vooral in het langeafstandsverkeer.
 
-Naast MÁV en GySEV rijden er in Hongarije ook particuliere spoorwegmaatschappijen, zoals RegioJet, die FIP niet accepteren.
+Naast MÁV en GySEV rijden er in Hongarije ook particuliere spoorbedrijven, zoals RegioJet, die FIP niet accepteren.
 
 {{< identify-operator sources="mav-plusz-website,db-website,vagonweb" />}}
 
@@ -48,7 +48,7 @@ De meeste internationale verbindingen van Roemenië naar Hongarije rijden. Er zi
 
 ### Servië
 
-Vanuit Belgrado kun je Boedapest met twee overstappen bereiken, in Subotica en Szeged. Het grensoverschrijdende traject van Subotica in Servië naar Szeged in Hongarije wordt als regionaal treinverkeer uitgevoerd. De verbindingen worden in Hongarije door MÁV en in Servië door SV geëxploiteerd. Voor grensoverschrijdende reizen heb je een doorgaand FIP-kortingsticket of FIP-coupons van beide spoorwegmaatschappijen nodig. In de toekomst moeten er doorgaande treinen rijden op de hogesnelheidslijn tussen Belgrado en Boedapest; sommige zullen doorrijden naar Wenen.
+Vanuit Belgrado kun je Boedapest met twee overstappen bereiken, in Subotica en Szeged. Het grensoverschrijdende traject van Subotica in Servië naar Szeged in Hongarije wordt als regionaal treinverkeer uitgevoerd. De verbindingen worden in Hongarije door MÁV en in Servië door SV geëxploiteerd. Voor grensoverschrijdende reizen heb je een doorgaand FIP-kortingsticket of FIP-coupons van beide spoorbedrijven nodig. In de toekomst moeten er doorgaande treinen rijden op de hogesnelheidslijn tussen Belgrado en Boedapest; sommige zullen doorrijden naar Wenen.
 
 ### Kroatië
 
@@ -60,7 +60,7 @@ Voor deze routes heb je voor reizen met FIP een FIP-kortingsticket of FIP-coupon
 
 Hongarije en Slovenië zijn per spoor alleen rechtstreeks verbonden via de grensovergang Hodoš. Dagelijks rijden één of twee langeafstandstreinen van Boedapest naar Ljubljana, soms met een vervolg naar de Adriatische kust bij Koper. Op het Hongaarse traject worden deze treinen door MÁV geëxploiteerd en op het Sloveense traject door SŽ.
 
-Voor een doorgaande reis heb je een FIP-kortingsticket of FIP-coupons van beide spoorwegmaatschappijen nodig. Controleer vooraf of de trein daadwerkelijk via Hodoš rijdt, want er zijn ook rechtstreekse verbindingen van Slovenië naar Hongarije via Oostenrijk. In dat geval heb je naast de coupons ook een ÖBB-coupon nodig. Daarnaast rijden er regionale treinen van het Sloveense Hodoš naar het Hongaarse Zalaegerszeg, geëxploiteerd door GySEV en SŽ. In tegenstelling tot de hierboven beschreven langeafstandstreinen heb je voor het Hongaarse traject van deze treinen een GySEV FIP-coupon nodig.
+Voor een doorgaande reis heb je een FIP-kortingsticket of FIP-coupons van beide spoorbedrijven nodig. Controleer vooraf of de trein daadwerkelijk via Hodoš rijdt, want er zijn ook rechtstreekse verbindingen van Slovenië naar Hongarije via Oostenrijk. In dat geval heb je naast de coupons ook een ÖBB-coupon nodig. Daarnaast rijden er regionale treinen van het Sloveense Hodoš naar het Hongaarse Zalaegerszeg, geëxploiteerd door GySEV en SŽ. In tegenstelling tot de hierboven beschreven langeafstandstreinen heb je voor het Hongaarse traject van deze treinen een GySEV FIP-coupon nodig.
 
 ### Oostenrijk
 

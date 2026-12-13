@@ -14,11 +14,11 @@ content_images:
 
 ## FIP-informatie
 
-In Noorwegen kun je FIP gebruiken op de openbare reizigerstreinen van spoorwegmaatschappijen die in opdracht van de staat rijden.
+In Noorwegen kun je FIP gebruiken op de openbare reizigerstreinen van spoorbedrijven die in opdracht van de staat rijden.
 De Noorse ministeries van Transport en Communicatie gunnen de vervoerspakketten via aanbestedingen.
 
 Op de FIP-kaart en FIP-coupons staat Vy Group AS vermeld, maar je kunt reizen met treinen van Vy Tog, SJ Nord en Go-Ahead Nordic.
-Meer informatie vind je op de [pagina van de spoorwegmaatschappij](/operator/vy).
+Meer informatie vind je op de [pagina van het spoorbedrijf](/operator/vy).
 
 {{< identify-operator sources="entur-website,db-website" />}}
 

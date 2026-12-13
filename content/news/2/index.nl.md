@@ -12,7 +12,7 @@ content_images:
   - image.webp
 ---
 
-De Belgische spoorwegmaatschappij SNCB / NMBS biedt nu naast reguliere grensoverschrijdende tickets ook tickets met FIP-korting aan via de [internationale ticketwebsite](https://www.b-europe.com/EN). Dit maakt het kopen van tickets voor reizen buiten België aanzienlijk eenvoudiger. Voorheen moesten deze tickets aan een loket in België of in bepaalde buurlanden, zoals Duitsland of Nederland, worden gekocht.
+Het Belgische spoorbedrijf SNCB / NMBS biedt nu naast reguliere grensoverschrijdende tickets ook tickets met FIP-korting aan via de [internationale ticketwebsite](https://www.b-europe.com/EN). Dit maakt het kopen van tickets voor reizen buiten België aanzienlijk eenvoudiger. Voorheen moesten deze tickets aan een loket in België of in bepaalde buurlanden, zoals Duitsland of Nederland, worden gekocht.
 
 ## Beschikbare tickets
 

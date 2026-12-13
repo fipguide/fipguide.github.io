@@ -23,7 +23,7 @@ content_images:
 
 ## FIP-informatie
 
-In Frankrijk kun je met FIP op bijna het volledige spoorwegnet reizen, omdat de meeste treinen worden geëxploiteerd door de staatsspoorwegmaatschappij [SNCF](/operator/sncf "SNCF"). Voor langeafstandstreinen is echter altijd een reservering verplicht. FIP-kortingen gelden helemaal niet op de budgetdiensten [OUIGO](/operator/sncf#long-distance "OUIGO") van SNCF.
+In Frankrijk kun je met FIP op bijna het volledige spoorwegnet reizen, omdat de meeste treinen worden geëxploiteerd door het staatsspoorbedrijf [SNCF](/operator/sncf "SNCF"). Voor langeafstandstreinen is echter altijd een reservering verplicht. FIP-kortingen gelden helemaal niet op de budgetdiensten [OUIGO](/operator/sncf#long-distance "OUIGO") van SNCF.
 
 Op internationale routes kun je met speciale FIP Global Fares reizen op [Eurostar](/operator/eurostar "Eurostar")-treinen naar het Verenigd Koninkrijk, België, Nederland en Duitsland. Internationale `TGV`-treinen bieden ook Global Fares aan, behalve naar Duitsland. Daarnaast kun je FIP Global Fare-tickets gebruiken op AVE-treinen van de Spaanse Renfe naar Spanje. Frecciarossa-treinen van [Trenitalia](/operator/fs "Trenitalia") naar Italië kun je in Frankrijk niet met FIP gebruiken.
 
@@ -76,7 +76,7 @@ Een goedkope optie om van Duitsland naar Straatsburg te reizen is de Ortenau S-B
 {{% /highlight %}}
 
 {{% highlight important %}}
-Sommige `TGV`-treinen rijden van Freiburg naar Parijs en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorwegmaatschappij vermeld; zie [Spoorwegmaatschappijen herkennen en verbindingen zoeken](#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
+Sommige `TGV`-treinen rijden van Freiburg naar Parijs en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorbedrijf vermeld; zie [Spoorbedrijven herkennen en verbindingen zoeken](#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
 {{% /highlight %}}
 
 Daarnaast rijden er verschillende regionale treinen van DB en SNCF van Duitsland naar Frankrijk die je met FIP kunt gebruiken. In Duitsland zijn reguliere FIP 50-tickets en FIP-coupons van DB geldig; vanaf het grenspunt zijn SNCF FIP-coupons geldig. Voor deze verbindingen kun je FIP 50-tickets online kopen; zie [Boekingsmogelijkheden – Online](/operator/sncf#online "Boekingsmogelijkheden – Online").
@@ -111,7 +111,7 @@ Vanuit tarieftechnisch oogpunt zijn er geen grenspunten tussen beide landen, omd
 
 Rechtstreekse `TGV`-treinen van de Franse SNCF rijden van Barcelona naar Parijs. Renfe exploiteert ook grensoverschrijdende diensten tussen Barcelona en Lyon en tussen Madrid en Marseille.
 
-Bij beide spoorwegmaatschappijen zijn FIP Global Fares beschikbaar, maar bij SNCF kunnen deze erg duur zijn (zie [TGV-treinen naar Italië, Spanje en België](/operator/sncf#tgv-italy-spain-belgium)). Voor door Renfe geëxploiteerde `AVE`-treinen zijn FIP Global Fare-tickets verkrijgbaar voor € 25 / € 28 (stand mei 2026); zie [Renfe – AVE](/operator/renfe#ave "Renfe – AVE"). Deze tickets kun je kopen bij Renfe-loketten in Spanje. [^1]
+Bij beide spoorbedrijven zijn FIP Global Fares beschikbaar, maar bij SNCF kunnen deze erg duur zijn (zie [TGV-treinen naar Italië, Spanje en België](/operator/sncf#tgv-italy-spain-belgium)). Voor door Renfe geëxploiteerde `AVE`-treinen zijn FIP Global Fare-tickets verkrijgbaar voor € 25 / € 28 (stand mei 2026); zie [Renfe – AVE](/operator/renfe#ave "Renfe – AVE"). Deze tickets kun je kopen bij Renfe-loketten in Spanje. [^1]
 
 Met [Euskotren](/operator/euskotren) kun je met het speciale FIP-ticket tot Hendaye aan de Atlantische kust reizen.
 

@@ -12,13 +12,13 @@ aliases:
   - /booking/db-website-fip-international
 ---
 
-Deutsche Bahn (DB) is de grootste spoorwegmaatschappij in [Duitsland](/country/germany "Duitsland") en exploiteert de meeste langeafstandstreinen en veel regionale verbindingen.
+Deutsche Bahn (DB) is het grootste spoorbedrijf in [Duitsland](/country/germany "Duitsland") en exploiteert de meeste langeafstandstreinen en veel regionale verbindingen.
 
 ## Samenvatting
 
 - FIP 50-tickets en FIP-coupons worden geaccepteerd.
 - Voor binnenlandse reizen is reserveren niet verplicht.
-- Veel particuliere spoorwegmaatschappijen in het regionale vervoer accepteren geen FIP.
+- Veel particuliere spoorbedrijven in het regionale vervoer accepteren geen FIP.
 
 ## Geldigheid van FIP-tickets
 
@@ -63,7 +63,7 @@ In het verleden gold tijdens de zomermaanden ook een reserveringsplicht voor gre
 Grensoverschrijdende hogesnelheidstreinen van SNCF in samenwerking met DB. Ze rijden van Frankfurt, Mannheim, Karlsruhe, Saarbrücken, Stuttgart en München naar Parijs.
 
 {{< confusion germany >}}
-Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorwegmaatschappij vermeld; zie [Spoorwegmaatschappijen herkennen en verbindingen zoeken](#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
+Sommige `TGV`-treinen rijden van Parijs naar Freiburg en worden volledig door SNCF geëxploiteerd, ook in Duitsland. Voor deze treinen wordt alleen SNCF als spoorbedrijf vermeld; zie [Spoorbedrijven herkennen en verbindingen zoeken](#fip-informatie). DB-coupons en nationale reiskortingen voor DB-medewerkers zijn op deze treinen niet geldig in Duitsland. Je kunt in plaats daarvan SNCF FIP Global Fare-tickets kopen.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -148,7 +148,7 @@ Voor grensoverschrijdende reizen naar Italië en tijdens het hoogseizoen naar De
     reservation="partially-required"
 %}}
 
-EuroCity-treinen zijn internationale langeafstandstreinen die Duitsland met andere Europese landen verbinden. Ze zijn vergelijkbaar met Intercity-treinen, maar bestaan vaak uit rijtuigen van verschillende spoorwegmaatschappijen, waaronder Deutsche Bahn en buitenlandse partners. Op sommige verbindingen, bijvoorbeeld van Berlijn naar Polen, rijden buitenlandse restauratierijtuigen mee.
+EuroCity-treinen zijn internationale langeafstandstreinen die Duitsland met andere Europese landen verbinden. Ze zijn vergelijkbaar met Intercity-treinen, maar bestaan vaak uit rijtuigen van verschillende spoorbedrijven, waaronder Deutsche Bahn en buitenlandse partners. Op sommige verbindingen, bijvoorbeeld van Berlijn naar Polen, rijden buitenlandse restauratierijtuigen mee.
 
 #### Reserveringen
 
@@ -165,7 +165,7 @@ In het verleden gold tijdens de zomermaanden ook een reserveringsplicht voor gre
     reservation="partially-required"
 %}}
 
-Nachttreinen van ÖBB in samenwerking met DB naar verschillende Europese landen. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorwegmaatschappijen geëxploiteerd.
+Nachttreinen van ÖBB in samenwerking met DB naar verschillende Europese landen. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorbedrijven geëxploiteerd.
 
 {{< highlight important >}}
 De nationale gratis reiskorting voor DB-medewerkers wordt in Duitsland niet erkend. Als een deel van de Nightjet-reis in Duitsland ligt (vertrek, bestemming of transit), moeten DB-medewerkers voor de volledige route een ticket met FIP Global Fare kopen. Voor reizen buiten Duitsland met een FIP-coupon is een reservering/toeslag verplicht.
@@ -176,7 +176,7 @@ _Tip:_ Reis je vanuit Duitsland naar Italië, gebruik dan de nationale gratis re
 
 #### Reserveringen
 
-Je kunt op Nightjet-treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorwegmaatschappijen waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
+Je kunt op Nightjet-treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorbedrijven waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
 
 Sommige Nightjet-diensten rijden met [Intercity](#ic)-rijtuigen. Je kunt deze rijtuigen zonder reservering gebruiken. In reisinformatiesystemen wordt naast de Nightjet ook de `IC`-dienst weergegeven.
 
@@ -200,7 +200,7 @@ Alleen langeafstandstickets zijn geldig; tickets voor lokaal vervoer, zoals het 
 
 ### Lokaal vervoer
 
-Lokale treinen worden vaak geëxploiteerd door andere maatschappijen die FIP niet accepteren. In de [reisplanner van DB](https://www.bahn.de) staan treinen van alle maatschappijen. Je kunt alleen treinen met FIP gebruiken waarbij _DB_ als spoorwegmaatschappij in de _reisdetails_ staat.
+Lokale treinen worden vaak geëxploiteerd door andere maatschappijen die FIP niet accepteren. In de [reisplanner van DB](https://www.bahn.de) staan treinen van alle maatschappijen. Je kunt alleen treinen met FIP gebruiken waarbij _DB_ als spoorbedrijf in de _reisdetails_ staat.
 
 {{% highlight tip %}}
 [Overzichtskaarten](https://www.schienennahverkehr.de/veroeffentlichungen/spnv-karten/) tonen welke maatschappijen op welke lijnen rijden. Op deze kaart zijn DB-verbindingen rood gemarkeerd en aangeduid met _DB - DB Regio AG_.
@@ -217,7 +217,7 @@ Lokale treinen worden vaak geëxploiteerd door andere maatschappijen die FIP nie
 Regionalexpress-treinen verbinden steden en dorpen en stoppen op de belangrijkste stations. Soms rijden deze treinen ook langeafstandsroutes.
 
 {{< confusion germany >}}
-Treinen in de categorie `RE` worden vaak door andere spoorwegmaatschappijen geëxploiteerd.
+Treinen in de categorie `RE` worden vaak door andere spoorbedrijven geëxploiteerd.
 {{< /confusion >}}
 
 {{% /train-category %}}
@@ -233,7 +233,7 @@ Treinen in de categorie `RE` worden vaak door andere spoorwegmaatschappijen geë
 Regionale treinen verbinden steden en dorpen en stoppen op bijna alle stations.
 
 {{< confusion germany >}}
-Treinen in de categorie `RB` worden vaak door andere spoorwegmaatschappijen geëxploiteerd.
+Treinen in de categorie `RB` worden vaak door andere spoorbedrijven geëxploiteerd.
 {{< /confusion >}}
 
 {{% /train-category %}}
@@ -249,7 +249,7 @@ Treinen in de categorie `RB` worden vaak door andere spoorwegmaatschappijen geë
 Lokale treinen in grote steden en stedelijke regio’s die op alle stations stoppen.
 
 {{< confusion germany >}}
-Treinen in de categorie `S` worden vaak door andere spoorwegmaatschappijen geëxploiteerd.
+Treinen in de categorie `S` worden vaak door andere spoorbedrijven geëxploiteerd.
 {{< /confusion >}}
 
 {{% /train-category %}}
@@ -265,7 +265,7 @@ Treinen in de categorie `S` worden vaak door andere spoorwegmaatschappijen geëx
 Regionale treinen die Stuttgart en omgeving verbinden. Buiten de omgeving van Stuttgart stoppen `MEX`-treinen op veel stations; in het S-Bahn-gebied stoppen ze slechts op enkele stations.
 
 {{< highlight confusion >}}
-Treinen in de categorie `MEX` worden vaak door andere spoorwegmaatschappijen geëxploiteerd.
+Treinen in de categorie `MEX` worden vaak door andere spoorbedrijven geëxploiteerd.
 {{< /highlight >}}
 
 {{% /train-category %}}
@@ -390,11 +390,11 @@ Er is een [kaart](https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Linienne
 
 ### DB Regio Bayern
 
-Treinen van DB Regio Bayern tussen Nürnberg Hbf en Regensburg Hbf rijden in opdracht van spoorwegmaatschappij agilis. Daarom worden op dit traject geen FIP-kortingen erkend. Op andere lijnen van DB Regio Bayern geldt FIP wel. [^2]
+Treinen van DB Regio Bayern tussen Nürnberg Hbf en Regensburg Hbf rijden in opdracht van spoorbedrijf agilis. Daarom worden op dit traject geen FIP-kortingen erkend. Op andere lijnen van DB Regio Bayern geldt FIP wel. [^2]
 
 ### Reizen binnen vervoersverenigingen
 
-Duitsland is verdeeld in zogenoemde _Verkehrsverbünde_ (vervoersverenigingen). Dit zijn openbare organisaties die het lokale vervoer in een regio voor alle spoorwegmaatschappijen organiseren. Ze zijn ook verantwoordelijk voor de ticketprijzen en tarieven. Reizen met FIP-korting binnen één vervoersvereniging is doorgaans niet toegestaan. Je reis moet minstens twee vervoersverenigingen omvatten, omdat er in dat geval tarieven en tickets van spoorwegmaatschappijen kunnen gelden. Er kunnen uitzonderingen zijn; controleer dit bij de betreffende vervoersvereniging of een lokaal loket. [^1]
+Duitsland is verdeeld in zogenoemde _Verkehrsverbünde_ (vervoersverenigingen). Dit zijn openbare organisaties die het lokale vervoer in een regio voor alle spoorbedrijven organiseren. Ze zijn ook verantwoordelijk voor de ticketprijzen en tarieven. Reizen met FIP-korting binnen één vervoersvereniging is doorgaans niet toegestaan. Je reis moet minstens twee vervoersverenigingen omvatten, omdat er in dat geval tarieven en tickets van spoorbedrijven kunnen gelden. Er kunnen uitzonderingen zijn; controleer dit bij de betreffende vervoersvereniging of een lokaal loket. [^1]
 
 Voor FIP 50-tickets moeten de vertrek- en bestemmingsstations bij verschillende vervoersverenigingen liggen. Dit geldt ook voor reizen met FIP-coupons.
 

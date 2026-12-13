@@ -10,7 +10,7 @@ aliases:
   - /booking/irish-rail-website
 ---
 
-Córas Iompair Éireann (CIE) is de Ierse staatsspoorwegmaatschappij en het moederbedrijf van Irish Rail (Iarnród Éireann). De dochteronderneming exploiteert het grootste deel van het reizigersvervoer per spoor in de Republiek Ierland, waaronder de hoofdroutes tussen Dublin, Cork, Galway en Limerick en regionale verbindingen in de omgeving van Dublin en Cork.
+Córas Iompair Éireann (CIE) is het Ierse staatsspoorbedrijf en het moederbedrijf van Irish Rail (Iarnród Éireann). De dochteronderneming exploiteert het grootste deel van het reizigersvervoer per spoor in de Republiek Ierland, waaronder de hoofdroutes tussen Dublin, Cork, Galway en Limerick en regionale verbindingen in de omgeving van Dublin en Cork.
 
 Op de website van Irish Rail staat een [overzichtskaart van de routes](https://www.irishrail.ie/en-ie/travel-information/station-and-route-maps/ireland-rail-map).
 

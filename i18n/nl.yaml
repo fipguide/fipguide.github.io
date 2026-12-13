@@ -60,7 +60,7 @@ contact:
       voor specifieke termen.
 
       Gedetailleerde informatie vind je op de [landpagina’s](/country) en
-      [pagina’s van spoorwegmaatschappijen](/operator).
+      [pagina’s van spoorbedrijven](/operator).
 
       Specifieke vragen worden beantwoord door de community en het FIP
       Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
@@ -75,7 +75,7 @@ contact:
       Gebruik de zoekfunctie om relevante informatie voor je reis te vinden.
 
       Gedetailleerde informatie vind je op de [landpagina’s](/country) en
-      [pagina’s van spoorwegmaatschappijen](/operator).
+      [pagina’s van spoorbedrijven](/operator).
 
       Specifieke vragen worden beantwoord door de community en het FIP
       Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
@@ -88,20 +88,20 @@ contact:
     note: >-
       We kunnen geen tickets of reserveringen voor treinen verkopen.
 
-      Informatie over boekingsmogelijkheden vind je op de [pagina van de
-      spoorwegmaatschappij](/operator).
+      Informatie over boekingsmogelijkheden vind je op de [pagina van het
+      spoorbedrijf](/operator).
 
       Specifieke vragen worden beantwoord door de community en het FIP
       Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
   topicLabel: 'Categorie:'
 contentNavigation:
   button: Inhoudsoverzicht openen en sluiten
-  relatedCountries: Landen waar de spoorwegmaatschappij actief is
+  relatedCountries: Landen waar het spoorbedrijf actief is
   title: Inhoudsoverzicht
 countries:
   descriptionTemplate: >-
-    Informatie over de FIP-voorwaarden voor %s en over spoorwegmaatschappijen
-    die kortingen aanbieden, zoals FIP 50-tickets en FIP-coupons.
+    Informatie over de FIP-voorwaarden voor %s en over spoorbedrijven die
+    kortingen aanbieden, zoals FIP 50-tickets en FIP-coupons.
   overview: Landen waar FIP wordt geaccepteerd
   without-fip: Landen waar FIP niet wordt geaccepteerd
 country:
@@ -130,18 +130,17 @@ fipValidity:
   fip-global-fare: FIP Global Fare
   fip-reduced-ticket: FIP-kortingsticket
   fip-reduced-ticket-description: >-
-    Spoorwegmaatschappijen bieden doorgaans korting met FIP, ook bekend als FIP
-    50 of FIP 75. De korting is meestal 50% en soms 75%. Selecteer eerst de
-    uitgever van je FIP-kaart om te zien welke korting voor jou geldt. Een
-    overzicht van alle kortingen vind je op de pagina
-    [FIP-aanvraag](/general/fip-validity).
+    Spoorbedrijven bieden doorgaans korting met FIP, ook bekend als FIP 50 of
+    FIP 75. De korting is meestal 50% en soms 75%. Selecteer eerst de uitgever
+    van je FIP-kaart om te zien welke korting voor jou geldt. Een overzicht van
+    alle kortingen vind je op de pagina [FIP-aanvraag](/general/fip-validity).
   general: Algemeen
   issuer: Uitgever van de FIP-kaart
   national-discountsHeading: Nationale kortingen (niet-FIP)
   national-discountsMissingInfo: >-
     We hebben momenteel geen informatie over nationale kortingen die kunnen
     helpen bij reizen naar het buitenland.
-  noIssuers: Helaas is er nog geen informatie beschikbaar voor deze spoorwegmaatschappij.
+  noIssuers: Helaas is er nog geen informatie beschikbaar voor dit spoorbedrijf.
   retired: Gepensioneerden
   retired-relatives: Gezinsleden van gepensioneerden
   rules: Regels
@@ -162,7 +161,7 @@ gallery:
   previous: Vorige afbeelding
 highlight:
   confusion: Risico op verwarring
-  country-link: Hier kun je de spoorwegmaatschappij identificeren.
+  country-link: Hier kun je het spoorbedrijf identificeren.
   important: Belangrijke informatie
   inofficial: Niet-officiële informatie
   success: Gelukt
@@ -170,10 +169,10 @@ highlight:
 home-page-text: FIP Guide-homepagina
 identify-operator:
   learn-more: Naar de website
-  title: Spoorwegmaatschappijen herkennen en verbindingen zoeken
+  title: Spoorbedrijven herkennen en verbindingen zoeken
 information-disclaimer-short: >-
   De informatie is niet-officieel en wordt zonder garantie verstrekt. Er bestaat
-  geen juridische band met FIP of spoorwegmaatschappijen.
+  geen juridische band met FIP of spoorbedrijven.
 interactiveMap:
   legend:
     available: Informatie beschikbaar in FIP Guide
@@ -205,10 +204,10 @@ menu:
     label: Menu
     title: Menu openen
   operator-dropdown:
-    aria-label: Menu Spoorwegmaatschappijen openen
-    dropdown-label: Beschikbare spoorwegmaatschappijen
-    label: Spoorwegmaatschappijen
-    title: Menu Spoorwegmaatschappijen openen
+    aria-label: Menu Spoorbedrijven openen
+    dropdown-label: Beschikbare spoorbedrijven
+    label: Spoorbedrijven
+    title: Menu Spoorbedrijven openen
   theme:
     switch-to-auto: Automatische modus inschakelen
     switch-to-dark: Donkere modus inschakelen
@@ -223,14 +222,14 @@ operators:
   descriptionTemplate: >-
     Informatie over FIP-voorwaarden bij %s: geldigheid, aankoop van tickets en
     reserveringen, bijzondere tariefvoorwaarden
-  listTitle: Spoorwegmaatschappijen die FIP accepteren
-  withoutFIP: Spoorwegmaatschappijen zonder FIP
+  listTitle: Spoorbedrijven die FIP accepteren
+  withoutFIP: Spoorbedrijven zonder FIP
 related:
-  booking: Te gebruiken bij deze spoorwegmaatschappijen
+  booking: Te gebruiken bij deze spoorbedrijven
   countries: Gerelateerde landen
   news: Gerelateerd nieuws
-  operators: Gerelateerde spoorwegmaatschappijen
-  operators-nearby: Naburige spoorwegmaatschappijen
+  operators: Gerelateerde spoorbedrijven
+  operators-nearby: Naburige spoorbedrijven
 reportError: Fout melden
 satellite:
   content: >-
@@ -256,7 +255,7 @@ taxation:
     admission: Belastbaar voordeel toevoegen
     month: Maand toevoegen
     national: Nationale korting toevoegen
-    operator: Spoorwegmaatschappij toevoegen
+    operator: Spoorbedrijf toevoegen
   card-persons:
     plural: '{{ .Count }} personen'
     single: 1 persoon
@@ -287,9 +286,9 @@ taxation:
   person: Persoon
   person-limit: Aantal personen
   person-limit-not-supported-warning: >-
-    Voor een of meer geselecteerde spoorwegmaatschappijen worden geen coupons
-    voor gezinsleden uitgegeven. Voor deze maatschappijen wordt de berekening
-    met één persoon uitgevoerd.
+    Voor een of meer geselecteerde spoorbedrijven worden geen coupons voor
+    gezinsleden uitgegeven. Voor deze maatschappijen wordt de berekening met één
+    persoon uitgevoerd.
   person-one: Persoon
   person-other: Personen
   planning: Plannen en optimaliseren

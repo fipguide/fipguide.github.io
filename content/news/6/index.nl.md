@@ -12,7 +12,7 @@ content_images:
 
 De Rigi-Bahnen exploiteren verschillende bergspoorwegen naar de Rigi, ook wel de ‘Koningin van de bergen’ genoemd. Het bedrijf omvat zowel tandradbanen als kabelbanen en verbindt verschillende plaatsen aan het Vierwoudstrekenmeer met deze populaire toeristische bestemming. De Vitznau-Rigi-Bahn was in 1871 de eerste bergspoorweg van Europa.
 
-Sinds 1 januari 2025 accepteren de Rigi-Bahnen in Zwitserland FIP-voordelen. Je kunt voordelige FIP 50-tickets kopen of de FIP-coupon voor Zwitserse particuliere spoorwegmaatschappijen (SP) gebruiken.
+Sinds 1 januari 2025 accepteren de Rigi-Bahnen in Zwitserland FIP-voordelen. Je kunt voordelige FIP 50-tickets kopen of de FIP-coupon voor Zwitserse particuliere spoorbedrijven (SP) gebruiken.
 
 FIP-voordelen zijn geldig op de volgende routes van de Rigi-Bahnen [^1]:
 

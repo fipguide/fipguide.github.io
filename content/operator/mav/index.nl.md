@@ -7,7 +7,7 @@ content_images:
   - image.webp
 ---
 
-MÁV (Magyar Államvasutak, Hongaarse Staatsspoorwegen) is de belangrijkste spoorwegmaatschappij in [Hongarije](/country/hungary) en exploiteert het grootste deel van het langeafstands- en regionale treinverkeer.
+MÁV (Magyar Államvasutak, Hongaarse Staatsspoorwegen) is het belangrijkste spoorbedrijf in [Hongarije](/country/hungary) en exploiteert het grootste deel van het langeafstands- en regionale treinverkeer.
 
 Een overzicht van het vervoersaanbod vind je op de [netwerkkaart van Hongarije](https://www.mavcsoport.hu/sites/default/files/upload/page/trkp_mav_palyahalozat_2023_a0_1211_web.pdf) en de [lijnkaart van MÁV](https://www.mavcsoport.hu/sites/default/files/res/vasuthalozat_trkp_hu_2022_a3_0701_web.pdf).
 

@@ -6,13 +6,13 @@ content_images:
 
 ## FIP-informatie
 
-De spoorwegen in Monaco worden geëxploiteerd door de Franse nationale spoorwegmaatschappij [SNCF](/operator/sncf "SNCF"). Alle SNCF-tickets zijn hier geldig, waaronder FIP 50-tickets en FIP-coupons voor SNCF. Ook de FIP-voorwaarden van SNCF gelden in Monaco.
+De spoorwegen in Monaco worden geëxploiteerd door het Franse nationale spoorbedrijf [SNCF](/operator/sncf "SNCF"). Alle SNCF-tickets zijn hier geldig, waaronder FIP 50-tickets en FIP-coupons voor SNCF. Ook de FIP-voorwaarden van SNCF gelden in Monaco.
 
 {{< identify-operator sources="sncf-connect,db-website" />}}
 
 ## Interessant
 
-De enige spoorlijn door Monaco maakt deel uit van de internationale verbinding Marseille – Nice – Monaco – Ventimiglia (Italië) en wordt geëxploiteerd door de Franse nationale spoorwegmaatschappij SNCF. Het enige station van het land, Monaco-Monte-Carlo, ligt centraal in de stad en wordt bediend door veel regionale treinen.
+De enige spoorlijn door Monaco maakt deel uit van de internationale verbinding Marseille – Nice – Monaco – Ventimiglia (Italië) en wordt geëxploiteerd door het Franse nationale spoorbedrijf SNCF. Het enige station van het land, Monaco-Monte-Carlo, ligt centraal in de stad en wordt bediend door veel regionale treinen.
 
 ## Aankomst en grenspunten
 

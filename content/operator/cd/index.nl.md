@@ -10,7 +10,7 @@ aliases:
   - /booking/cd-website
 ---
 
-České dráhy (ČD) is de staatsspoorwegmaatschappij van de [Tsjechische Republiek](/country/czechia "Tsjechische Republiek") en exploiteert een groot deel van het reizigersvervoer op het Tsjechische spoorwegnet.
+České dráhy (ČD) is het staatsspoorbedrijf van de [Tsjechische Republiek](/country/czechia "Tsjechische Republiek") en exploiteert een groot deel van het reizigersvervoer op het Tsjechische spoorwegnet.
 
 ## Samenvatting
 
@@ -82,7 +82,7 @@ Er zijn meestal drie klassen:
 De treinen hebben modern materieel in de stijl van de ÖBB Railjet, maar met een blauwe buitenkant. Fietsen, kinderwagens en andere grote bagage mogen mee aan boord. Eten en drinken zijn verkrijgbaar in het restauratierijtuig of via bediening aan de zitplaats. Reizigers in de 1e klas krijgen gratis een fles water en een krant; in Business Class krijgen ze ook een welkomstdrankje en een tegoedbon van 50 CZK voor het restaurant (alleen binnen Tsjechië). Voor kinderen is er een speciale kinderbioscoop.
 
 {{< confusion czechia >}}
-Verwar deze treinen niet met treinen van RegioJet, die soms ook als `RJ` worden aangeduid. Deze particuliere spoorwegmaatschappij accepteert geen FIP-tickets.
+Verwar deze treinen niet met treinen van RegioJet, die soms ook als `RJ` worden aangeduid. Deze particuliere spoorbedrijf accepteert geen FIP-tickets.
 {{< /confusion >}}
 
 #### Reserveringen
@@ -100,7 +100,7 @@ Zitplaatsreserveringen zijn mogelijk en verplicht in Business Class.
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
 
-Internationale langeafstandstreinen met veel comfort en een regelmatige dienstregeling. De rijtuigen met airconditioning zijn afkomstig van verschillende spoorwegmaatschappijen en hebben vaak een populair restauratierijtuig.
+Internationale langeafstandstreinen met veel comfort en een regelmatige dienstregeling. De rijtuigen met airconditioning zijn afkomstig van verschillende spoorbedrijven en hebben vaak een populair restauratierijtuig.
 
 {{< highlight important >}}
 Voor sommige treinen geldt een toeslag (zie [Commerciële diensten van ČD](#commerciële-diensten-van-čd-toeslag-verplicht)).
@@ -210,9 +210,9 @@ Voor sommige treinen geldt een toeslag (zie [Commerciële diensten van ČD](#com
     route_overview_url="https://www.cd.cz/en/nase-vlaky/nocni-vlaky/-27543/"
 %}}
 
-Nachttreinen verbinden Tsjechië met Duitsland, Oostenrijk, Polen, Zwitserland, Slowakije en Hongarije. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorwegmaatschappijen geëxploiteerd.
+Nachttreinen verbinden Tsjechië met Duitsland, Oostenrijk, Polen, Zwitserland, Slowakije en Hongarije. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland in samenwerking met andere spoorbedrijven geëxploiteerd.
 
-Voor Nightjet-treinen kun je reserveringen/toeslagen voor slaap- en couchetterijtuigen boeken. Je hebt hiervoor FIP-coupons nodig voor de landen/spoorwegmaatschappijen waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
+Voor Nightjet-treinen kun je reserveringen/toeslagen voor slaap- en couchetterijtuigen boeken. Je hebt hiervoor FIP-coupons nodig voor de landen/spoorbedrijven waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
 
 {{< highlight important >}}
 De nationale gratis reiskorting voor medewerkers van Deutsche Bahn wordt in Duitsland niet erkend. Als een deel van de Nightjet-reis in Duitsland ligt (vertrek, bestemming of transit), moeten DB-medewerkers voor de volledige route een ticket met FIP Global Fare kopen. Voor reizen buiten Duitsland met een FIP-coupon is voor slaap- en couchetterijtuigen een reservering/toeslag verplicht. De enige uitzondering is wanneer de trein op het Duitse traject ook als IC of EC rijdt; dat traject kan dan met de gratis reiskorting van DB worden gebruikt.
@@ -713,7 +713,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 
 ### Aansluitingen – AJC
 
-Deze spoorwegmaatschappij neemt deel aan AJC (Agreement on Journey Continuation). [Meer informatie vind je in de FAQ.](/general/faq/#ajc)
+Dit spoorbedrijf neemt deel aan AJC (Agreement on Journey Continuation). [Meer informatie vind je in de FAQ.](/general/faq/#ajc)
 
 ## Toegang tot lounges
 

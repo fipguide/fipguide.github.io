@@ -11,7 +11,7 @@ aliases:
   - /booking/kd-website
 ---
 
-Koleje Dolnośląskie (KD) is een Poolse spoorwegmaatschappij die regionale treinen in de woiwodschap Neder-Silezië exploiteert. Het is een van de vijf spoorwegmaatschappijen in [Polen](/country/poland) waar FIP geldt.
+Koleje Dolnośląskie (KD) is een Pools spoorbedrijf dat regionale treinen in de woiwodschap Neder-Silezië exploiteert. Het is een van de vijf spoorbedrijven in [Polen](/country/poland) waar FIP geldt.
 
 Op de website van KD staat een [overzichtskaart van de routes](https://kolejedolnoslaskie.pl/wp-content/uploads/2025/12/Schemat-UMWD-2025-2026-1.1.pdf).
 
@@ -29,7 +29,7 @@ Op de website van KD staat een [overzichtskaart van de routes](https://kolejedol
 
 FIP-coupons en FIP 50-tickets zijn geldig bij KD.
 
-Voor grensoverschrijdende reizen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide spoorwegmaatschappijen in de twee landen nodig. Een uitzondering geldt tussen Zgorzelec en Görlitz; op dit korte traject heb je geen aanvullend ticket nodig (zie [Treinen tussen Zgorzelec en Görlitz](#trains-between-zgorzelec-and-görlitz)). Voor reizen met verschillende spoorwegmaatschappijen binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
+Voor grensoverschrijdende reizen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide spoorbedrijven in de twee landen nodig. Een uitzondering geldt tussen Zgorzelec en Görlitz; op dit korte traject heb je geen aanvullend ticket nodig (zie [Treinen tussen Zgorzelec en Görlitz](#trains-between-zgorzelec-and-görlitz)). Voor reizen met verschillende spoorbedrijven binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
 
 ## Treincategorieën en reserveringen
 

@@ -13,9 +13,9 @@ content_images:
 
 ## FIP-informatie
 
-In Portugal kun je op het grootste deel van het spoorwegnet FIP 50-tickets en FIP-coupons gebruiken. De meeste lijnen worden geëxploiteerd door de [staatsspoorwegmaatschappij CP](/operator/cp "CP"); FIP is daar over het algemeen goed te gebruiken, met enkele uitzonderingen. Voor hogesnelheidsdiensten is een reservering verplicht en in de stedelijke regio van Lissabon zijn sommige stations voorzien van toegangspoortjes.
+In Portugal kun je op het grootste deel van het spoorwegnet FIP 50-tickets en FIP-coupons gebruiken. De meeste lijnen worden geëxploiteerd door de [staatsspoorbedrijf CP](/operator/cp "CP"); FIP is daar over het algemeen goed te gebruiken, met enkele uitzonderingen. Voor hogesnelheidsdiensten is een reservering verplicht en in de stedelijke regio van Lissabon zijn sommige stations voorzien van toegangspoortjes.
 
-De particuliere spoorwegmaatschappij Fertagus exploiteert de `R`-lijn tussen Lisboa Roma-Areeiro en Setúbal. FIP is helaas niet geldig op deze route. In de [reisplanner van CP](https://www.cp.pt/en) worden treinen van Fertagus niet getoond; op Google Maps staan ze onder de lijnnaam `Setúbal`.
+Het particuliere spoorbedrijf Fertagus exploiteert de `R`-lijn tussen Lisboa Roma-Areeiro en Setúbal. FIP is helaas niet geldig op deze route. In de [reisplanner van CP](https://www.cp.pt/en) worden treinen van Fertagus niet getoond; op Google Maps staan ze onder de lijnnaam `Setúbal`.
 
 {{< identify-operator sources="cp-website,db-website" />}}
 

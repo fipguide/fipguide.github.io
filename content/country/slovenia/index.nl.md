@@ -14,7 +14,7 @@ content_images:
 
 ## FIP-informatie
 
-Slovenië is relatief eenvoudig met FIP te bereizen, omdat alle spoorlijnen worden geëxploiteerd door de staatsspoorwegmaatschappij [Slovenske železnice](/operator/sz "SŽ"). FIP-coupons en FIP 50-tickets worden daar geaccepteerd.
+Slovenië is relatief eenvoudig met FIP te bereizen, omdat alle spoorlijnen worden geëxploiteerd door het staatsspoorbedrijf [Slovenske železnice](/operator/sz "SŽ"). FIP-coupons en FIP 50-tickets worden daar geaccepteerd.
 
 Voor sommige treincategorieën is reserveren verplicht, maar de reserveringskosten zijn ter plaatse relatief laag. Voor bepaalde treincategorieën geldt ook een toeslag; deze kun je nog aan boord kopen. FIP-kortingstickets en reserveringen zijn verkrijgbaar bij loketten. Als een station geen loket heeft, kun je ook zonder toeslag aan boord een ticket kopen. Voor internationale routes zijn de benodigde tickets verkrijgbaar bij speciaal aangewezen internationale loketten op grote stations.
 
@@ -58,4 +58,4 @@ Vanuit Graz kun je Maribor elk uur rechtstreeks bereiken met langeafstands- en r
 
 Hongarije en Slovenië zijn per spoor alleen rechtstreeks verbonden via de grensovergang Hodoš. Dagelijks rijden één of twee langeafstandstreinen van Boedapest naar Ljubljana, soms met een vervolg naar de Adriatische kust bij Koper. Deze treinen worden op het Hongaarse traject geëxploiteerd door MÁV en op het Sloveense traject door SŽ.
 
-Voor een doorgaande reis heb je een FIP-kortingsticket of FIP-coupons van beide spoorwegmaatschappijen nodig. Controleer of de treinen daadwerkelijk via Hodoš rijden, want er zijn ook rechtstreekse treinen van Hongarije naar Slovenië via Oostenrijk. In dat geval heb je ook een ÖBB FIP-coupon nodig voor het Oostenrijkse traject. Daarnaast rijden er regionale treinen van Zalaegerszeg in Hongarije naar Hodoš in Slovenië, geëxploiteerd door GySEV en SŽ. Voor deze treinen heb je voor het Hongaarse traject een GySEV FIP-coupon nodig.
+Voor een doorgaande reis heb je een FIP-kortingsticket of FIP-coupons van beide spoorbedrijven nodig. Controleer of de treinen daadwerkelijk via Hodoš rijden, want er zijn ook rechtstreekse treinen van Hongarije naar Slovenië via Oostenrijk. In dat geval heb je ook een ÖBB FIP-coupon nodig voor het Oostenrijkse traject. Daarnaast rijden er regionale treinen van Zalaegerszeg in Hongarije naar Hodoš in Slovenië, geëxploiteerd door GySEV en SŽ. Voor deze treinen heb je voor het Hongaarse traject een GySEV FIP-coupon nodig.

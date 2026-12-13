@@ -21,10 +21,10 @@ content_images:
 
 ## FIP-informatie
 
-In Zwitserland kun je FIP-coupons en FIP 50-tickets kopen voor drie verschillende spoorwegmaatschappijen:
+In Zwitserland kun je FIP-coupons en FIP 50-tickets kopen voor drie verschillende spoorbedrijven:
 
-- De staatsspoorwegmaatschappij [SBB CFF FFS](/operator/sbb "SBB CFF FFS") (Zwitserse federale spoorwegen), die de meeste hoofdlijnen exploiteert.
-- Een samenwerkingsverband van Zwitserse particuliere spoorwegmaatschappijen [(SP – Schweizer Privatbahnen)](/operator/sp "SP").
+- Het staatsspoorbedrijf [SBB CFF FFS](/operator/sbb "SBB CFF FFS") (Zwitserse federale spoorwegen), dat de meeste hoofdlijnen exploiteert.
+- Een samenwerkingsverband van Zwitserse particuliere spoorbedrijven [(SP – Schweizer Privatbahnen)](/operator/sp "SP").
 - [BLS](/operator/bls).
 
 Samen bestrijken deze maatschappijen bijna het volledige Zwitserse spoorwegnet, waaronder enkele vervoersmiddelen die in Europa bijzonder zijn voor FIP, zoals kabelbanen en bepaalde buslijnen.

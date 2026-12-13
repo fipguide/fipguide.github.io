@@ -7,7 +7,7 @@ content_images:
   - image.webp
 ---
 
-Željeznice Federacije Bosne i Hercegovine (ŽFBH) is de spoorwegmaatschappij van de Federatie van Bosnië en Herzegovina. Daarnaast is er [Željeznice Republike Srpske (ŽRS)](/operator/zrs), de spoorwegmaatschappij van de entiteit Republika Srpska. ŽFBH exploiteert momenteel slechts enkele verbindingen op een deel van het 608 km lange spoorwegnet.
+Željeznice Federacije Bosne i Hercegovine (ŽFBH) is het spoorbedrijf van de Federatie van Bosnië en Herzegovina. Daarnaast is er [Željeznice Republike Srpske (ŽRS)](/operator/zrs), het spoorbedrijf van de entiteit Republika Srpska. ŽFBH exploiteert momenteel slechts enkele verbindingen op een deel van het 608 km lange spoorwegnet.
 
 ## Samenvatting
 

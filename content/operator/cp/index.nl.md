@@ -9,7 +9,7 @@ aliases:
   - /booking/cp-ticket-office
 ---
 
-CP (Comboios de Portugal) is de Portugese staatsspoorwegmaatschappij en de belangrijkste spoorwegmaatschappij in [Portugal](/country/portugal "Portugal").
+CP (Comboios de Portugal) is het Portugese staatsspoorbedrijf en het belangrijkste spoorbedrijf in [Portugal](/country/portugal "Portugal").
 
 ## Samenvatting
 

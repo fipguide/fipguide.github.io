@@ -9,7 +9,7 @@ aliases:
   - /booking/lka-ticket-office
 ---
 
-Łódzka Kolej Aglomeracyjna, afgekort ŁKA, is een Poolse spoorwegmaatschappij die voornamelijk regionaal vervoer in de woiwodschap Łódź aanbiedt. Het is een van de vijf spoorwegmaatschappijen in [Polen](/country/poland) waar FIP geldt.
+Łódzka Kolej Aglomeracyjna, afgekort ŁKA, is een Pools spoorbedrijf dat voornamelijk regionaal vervoer in de woiwodschap Łódź aanbiedt. Het is een van de vijf spoorbedrijven in [Polen](/country/poland) waar FIP geldt.
 
 Op de website van ŁKA staat een [overzichtskaart van de routes](https://lka.lodzkie.pl/kolejowa-komunikacja-autobusowa/).
 
@@ -27,7 +27,7 @@ Op de website van ŁKA staat een [overzichtskaart van de routes](https://lka.lod
 
 FIP-coupons en FIP 50-tickets zijn geldig bij ŁKA.
 
-Voor reizen met verschillende spoorwegmaatschappijen binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
+Voor reizen met verschillende spoorbedrijven binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
 
 ## Treincategorieën en reserveringen
 

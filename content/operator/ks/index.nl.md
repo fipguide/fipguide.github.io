@@ -11,7 +11,7 @@ aliases:
   - /booking/ks-website
 ---
 
-Koleje Śląskie, afgekort KŚ, is een Poolse spoorwegmaatschappij die voornamelijk regionaal vervoer in de woiwodschap Silezië aanbiedt. Het is een van de vijf spoorwegmaatschappijen in [Polen](/country/poland) waar FIP geldt.
+Koleje Śląskie, afgekort KŚ, is een Pools spoorbedrijf dat voornamelijk regionaal vervoer in de woiwodschap Silezië aanbiedt. Het is een van de vijf spoorbedrijven in [Polen](/country/poland) waar FIP geldt.
 
 Op de website van KŚ staat een [overzichtskaart van de routes](https://www.kolejeslaskie.pl/rozklad_jazdy/schemat-linii-komunikacyjnych/).
 
@@ -30,7 +30,7 @@ Op de website van KŚ staat een [overzichtskaart van de routes](https://www.kole
 
 FIP-coupons en FIP 50-tickets zijn geldig bij KŚ.
 
-Voor grensoverschrijdende reizen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide spoorwegmaatschappijen in de twee landen nodig. Voor reizen met verschillende spoorwegmaatschappijen binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
+Voor grensoverschrijdende reizen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide spoorbedrijven in de twee landen nodig. Voor reizen met verschillende spoorbedrijven binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
 
 ## Treincategorieën en reserveringen
 
@@ -124,7 +124,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 ## Aanbevelingen
 
 {{% highlight tip %}}
-Net als bij andere regionale spoorwegmaatschappijen in Polen die FIP accepteren, is reizen met FIP bij KŚ eenvoudig en gemakkelijk, met enkele uitzonderingen. Zo kun je met regionaal vervoer eenvoudig door het stedelijke gebied rond Katowice reizen. Liefhebbers van KŚ kunnen ook souvenirs kopen bij het reiscentrum van KŚ op het station van Katowice.
+Net als bij andere regionale spoorbedrijven in Polen die FIP accepteren, is reizen met FIP bij KŚ eenvoudig en gemakkelijk, met enkele uitzonderingen. Zo kun je met regionaal vervoer eenvoudig door het stedelijke gebied rond Katowice reizen. Liefhebbers van KŚ kunnen ook souvenirs kopen bij het reiscentrum van KŚ op het station van Katowice.
 {{% /highlight %}}
 
 ## Bronnen

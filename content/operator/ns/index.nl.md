@@ -10,7 +10,7 @@ aliases:
   - /booking/ns-ticket-office
 ---
 
-Nederlandse Spoorwegen (NS) is de staatsspoorwegmaatschappij van [Nederland](/country/netherlands "Nederland") en exploiteert het grootste deel van het reizigersvervoer op het Nederlandse spoorwegnet.
+Nederlandse Spoorwegen (NS) is het staatsspoorbedrijf van [Nederland](/country/netherlands "Nederland") en exploiteert het grootste deel van het reizigersvervoer op het Nederlandse spoorwegnet.
 
 ## Samenvatting
 

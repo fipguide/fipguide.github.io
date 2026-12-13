@@ -11,7 +11,7 @@ aliases:
   - /booking/zssk-website
 ---
 
-ŽSR (Železnice Slovenskej republiky) en de bijbehorende spoorwegmaatschappij ZSSK (Železničná spoločnosť Slovensko) vormen de Slowaakse staatsspoorwegen en zijn de belangrijkste spoorwegmaatschappij in [Slowakije](/country/slovakia "Slowakije").
+ŽSR (Železnice Slovenskej republiky) en het bijbehorende spoorbedrijf ZSSK (Železničná spoločnosť Slovensko) vormen de Slowaakse staatsspoorwegen en zijn het belangrijkste spoorbedrijf in [Slowakije](/country/slovakia "Slowakije").
 
 ## Samenvatting
 

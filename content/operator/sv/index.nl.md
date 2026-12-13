@@ -7,7 +7,7 @@ content_images:
   - image.webp
 ---
 
-Srbija Voz (Србија Воз) is de Servische staatsspoorwegmaatschappij en exploiteert het grootste deel van het reizigersvervoer per spoor in het land.
+Srbija Voz (Србија Воз) is het Servische staatsspoorbedrijf en exploiteert het grootste deel van het reizigersvervoer per spoor in het land.
 
 ## Samenvatting
 

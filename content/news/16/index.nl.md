@@ -29,4 +29,4 @@ In het zuiden gaat Ivkoni Express op de volgende routes rijden:
 
 We verwachten dat FIP-voordelen op deze routes niet meer geldig zijn in treinen van Ivkoni Express.
 
-De dienstregelingen staan op de [website van Ivkoni Express](https://ivkoni-express.com/en/timetables). De spoorwegmaatschappij geeft aan dat de details vóór de start nog kunnen wijzigen.
+De dienstregelingen staan op de [website van Ivkoni Express](https://ivkoni-express.com/en/timetables). Het spoorbedrijf geeft aan dat de details vóór de start nog kunnen wijzigen.

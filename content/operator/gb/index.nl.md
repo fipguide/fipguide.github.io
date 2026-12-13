@@ -11,11 +11,11 @@ aliases:
   - /booking/national-rail-ticket-office
 ---
 
-Er zijn veel verschillende spoorwegmaatschappijen in [Groot-Brittannië](/country/united-kingdom "Groot-Brittannië"), die samen bekendstaan als _National Rail_. Elke maatschappij exploiteert eigen routes, meestal in een specifieke regio van het land.
+Er zijn veel verschillende spoorbedrijven in [Groot-Brittannië](/country/united-kingdom "Groot-Brittannië"), die samen bekendstaan als _National Rail_. Elke maatschappij exploiteert eigen routes, meestal in een specifieke regio van het land.
 
 ## Samenvatting
 
-- FIP 50-/FIP 75-tickets en FIP-coupons zijn geldig bij alle [spoorwegmaatschappijen](#treincategorieen-en-reserveringen) die deel uitmaken van National Rail.
+- FIP 50-/FIP 75-tickets en FIP-coupons zijn geldig bij alle [spoorbedrijven](#treincategorieen-en-reserveringen) die deel uitmaken van National Rail.
 - Alleen op nachttreinen is reserveren verplicht.
 - FIP 50-/FIP 75-korting geldt meestal alleen op Anytime- en Off-Peak-tickets.
 - London Overground en Elizabeth Line maken deel uit van National Rail en kunnen met FIP worden gebruikt.
@@ -27,11 +27,11 @@ Er zijn veel verschillende spoorwegmaatschappijen in [Groot-Brittannië](/countr
 
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50 / FIP 75" >}}
 
-FIP-coupons en FIP 50-/FIP 75-tickets zijn geldig bij alle vermelde spoorwegmaatschappijen; zie [Treincategorieën en reserveringen](#treincategorieen-en-reserveringen).
+FIP-coupons en FIP 50-/FIP 75-tickets zijn geldig bij alle vermelde spoorbedrijven; zie [Treincategorieën en reserveringen](#treincategorieen-en-reserveringen).
 
 ## Treincategorieën en reserveringen
 
-Groot-Brittannië kent geen klassieke treincategorieën. In plaats daarvan wordt het treinverkeer door veel verschillende spoorwegmaatschappijen geëxploiteerd. Alleen op nachttreinen is reserveren verplicht, maar voor lange reizen wordt reserveren soms aangeraden. FIP wordt geaccepteerd door de volgende maatschappijen:
+Groot-Brittannië kent geen klassieke treincategorieën. In plaats daarvan wordt het treinverkeer door veel verschillende spoorbedrijven geëxploiteerd. Alleen op nachttreinen is reserveren verplicht, maar voor lange reizen wordt reserveren soms aangeraden. FIP wordt geaccepteerd door de volgende maatschappijen:
 
 {{% train-category
     id="avanti-west-coast"
@@ -471,7 +471,7 @@ De FOSW ROVER 8 IN 15 DAYS is duurder met FIP 75.
 
 Afhankelijk van het tickettype gelden verschillende voorwaarden voor annulering. Meer informatie vind je op de [website van National Rail](https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/changing-cancelling-and-getting-a-refund-for-tickets/).
 
-Op sommige routes rijden treinen van verschillende spoorwegmaatschappijen. Voor deze routes worden verschillende Anytime- en Off-Peak-tickets verkocht. Deze tickets zijn alleen geldig op treinen van de betreffende maatschappij of op alle maatschappijen op de route (_Any Route_). Op [BR Fares](https://www.brfares.com/) vind je een overzicht van de beschikbare tickets per route. Advance-tickets zijn altijd gebonden aan een specifieke trein.
+Op sommige routes rijden treinen van verschillende spoorbedrijven. Voor deze routes worden verschillende Anytime- en Off-Peak-tickets verkocht. Deze tickets zijn alleen geldig op treinen van de betreffende maatschappij of op alle maatschappijen op de route (_Any Route_). Op [BR Fares](https://www.brfares.com/) vind je een overzicht van de beschikbare tickets per route. Advance-tickets zijn altijd gebonden aan een specifieke trein.
 
 {{% highlight tip %}}
 Met de app _[Seatfrog](https://seatfrog.com/)_ kun je upgrades naar de 1e klas kopen voor FIP 50-/FIP 75-tickets en FIP-coupons voor de 2e klas. [^5]
@@ -514,7 +514,7 @@ Tickets met FIP-korting worden niet in de trein verkocht, behalve in bepaalde la
 
 ## Kortingen
 
-National Rail wijkt af van andere spoorwegmaatschappijen: de FIP 50-/FIP 75-korting kan ook worden toegepast op kindertarieven. De kinderkorting kan dus worden gecombineerd met 50% of 75% FIP-korting op reguliere tickets.
+National Rail wijkt af van andere spoorbedrijven: de FIP 50-/FIP 75-korting kan ook worden toegepast op kindertarieven. De kinderkorting kan dus worden gecombineerd met 50% of 75% FIP-korting op reguliere tickets.
 
 De geldende prijzen voor kindertickets met FIP kun je ook controleren op BR Fares; zie [Aankoop van tickets en reserveringen](#aankoop-van-tickets-en-reserveringen).
 
@@ -580,9 +580,9 @@ Met FIP 50-/FIP 75-tickets van National Rail waarvoor je tussen Londense station
 
 ### Museumspoorwegen / historische reizen
 
-Sommige museumspoorwegen geven houders van een FIP-kaart korting. De korting bedraagt 50% op het normale volwassenentarief. Deze korting is gebaseerd op een vrijwillige overeenkomst en wordt door elke spoorwegmaatschappij als tegemoetkoming aangeboden. De korting kan zonder voorafgaande kennisgeving worden ingetrokken. [^1]
+Sommige museumspoorwegen geven houders van een FIP-kaart korting. De korting bedraagt 50% op het normale volwassenentarief. Deze korting is gebaseerd op een vrijwillige overeenkomst en wordt door elk spoorbedrijf als tegemoetkoming aangeboden. De korting kan zonder voorafgaande kennisgeving worden ingetrokken. [^1]
 
-Museumspoorwegen rijden meestal volgens seizoensdienstregelingen en maken onderscheid tussen reguliere rijdagen en speciale evenementen. Op evenementdagen wordt de FIP-korting mogelijk niet verleend. Op de websites van de betreffende spoorwegmaatschappijen vind je actuele dienstregelingen en informatie over beschikbare ritten.
+Museumspoorwegen rijden meestal volgens seizoensdienstregelingen en maken onderscheid tussen reguliere rijdagen en speciale evenementen. Op evenementdagen wordt de FIP-korting mogelijk niet verleend. Op de websites van de betreffende spoorbedrijven vind je actuele dienstregelingen en informatie over beschikbare ritten.
 
 Reguliere kindertickets kunnen goedkoper zijn dan tickets met FIP-korting.
 

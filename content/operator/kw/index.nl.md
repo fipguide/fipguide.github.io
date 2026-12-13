@@ -10,9 +10,9 @@ aliases:
   - /booking/kw-website
 ---
 
-Koleje Wielkopolskie, afgekort KW, is een Poolse spoorwegmaatschappij die voornamelijk regionaal vervoer in de woiwodschap Groot-Polen aanbiedt. Het is een van de vijf spoorwegmaatschappijen in [Polen](/country/poland) waar FIP geldt.
+Koleje Wielkopolskie, afgekort KW, is een Pools spoorbedrijf dat voornamelijk regionaal vervoer in de woiwodschap Groot-Polen aanbiedt. Het is een van de vijf spoorbedrijven in [Polen](/country/poland) waar FIP geldt.
 
-Op de website van KW vind je een [overzicht van de lijnen die momenteel volgens de reguliere dienstregeling worden geëxploiteerd](https://koleje-wielkopolskie.com.pl/rozklad-jazdy/liniowe-rozklady-jazdy/). Houd er rekening mee dat andere spoorwegmaatschappijen vaak parallel op dezelfde routes rijden.
+Op de website van KW vind je een [overzicht van de lijnen die momenteel volgens de reguliere dienstregeling worden geëxploiteerd](https://koleje-wielkopolskie.com.pl/rozklad-jazdy/liniowe-rozklady-jazdy/). Houd er rekening mee dat andere spoorbedrijven vaak parallel op dezelfde routes rijden.
 
 ## Samenvatting
 
@@ -28,7 +28,7 @@ Op de website van KW vind je een [overzicht van de lijnen die momenteel volgens 
 
 FIP-coupons en FIP 50-tickets zijn geldig bij KW.
 
-Voor reizen met verschillende spoorwegmaatschappijen binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
+Voor reizen met verschillende spoorbedrijven binnen Polen heb je een doorgaand FIP 50-ticket of FIP-coupons van beide maatschappijen nodig.
 
 ## Treincategorieën en reserveringen
 
@@ -113,7 +113,7 @@ Op vervangende bussen gelden FIP-kortingen als deze een trein vervangen waarop F
 ## Aanbevelingen
 
 {{% highlight tip %}}
-Net als bij andere regionale spoorwegmaatschappijen in Polen die FIP accepteren, is reizen met FIP bij KW eenvoudig en gemakkelijk, met enkele uitzonderingen. Op veel routes rijden ook treinen van PKP Intercity en Polregio. Als je een FIP-coupon gebruikt, is een aanvullende PKP FIP-coupon daarom erg handig om voldoende treinen te kunnen kiezen.
+Net als bij andere regionale spoorbedrijven in Polen die FIP accepteren, is reizen met FIP bij KW eenvoudig en gemakkelijk, met enkele uitzonderingen. Op veel routes rijden ook treinen van PKP Intercity en Polregio. Als je een FIP-coupon gebruikt, is een aanvullende PKP FIP-coupon daarom erg handig om voldoende treinen te kunnen kiezen.
 {{% /highlight %}}
 
 ## Bronnen

@@ -5,7 +5,7 @@ weight: 17
 
 Het kan gebeuren dat je je aansluiting mist.
 
-Heb je een flexibel ticket en is voor de volgende trein geen reservering of toeslag nodig? Dan kun je gewoon de volgende trein nemen, mits je deze ook met FIP mag gebruiken. Controleer dit op de betreffende [pagina van de spoorwegmaatschappij](/operator). Op sommige pagina’s van spoorwegmaatschappijen vind je ook meer informatie over gemiste aansluitingen en de bijbehorende regels.
+Heb je een flexibel ticket en is voor de volgende trein geen reservering of toeslag nodig? Dan kun je gewoon de volgende trein nemen, mits je deze ook met FIP mag gebruiken. Controleer dit op de betreffende [pagina van het spoorbedrijf](/operator). Op sommige pagina’s van spoorbedrijven vind je ook meer informatie over gemiste aansluitingen en de bijbehorende regels.
 
 Als je aansluitende ticket aan een specifieke trein is gebonden en je geen doorgaand ticket hebt, zijn er twee mogelijkheden om je reis voort te zetten:
 

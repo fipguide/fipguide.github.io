@@ -12,10 +12,10 @@ content_images:
 
 ## FIP-informatie
 
-Het spoorwegnet in Ierland wordt geëxploiteerd door de staatsspoorwegmaatschappij [Irish Rail](/operator/cie) (Iarnród Éireann). FIP-kortingen gelden voor alle treinen van Irish Rail.
+Het spoorwegnet in Ierland wordt geëxploiteerd door het staatsspoorbedrijf [Irish Rail](/operator/cie) (Iarnród Éireann). FIP-kortingen gelden voor alle treinen van Irish Rail.
 
 {{< identify-operator sources="irish-rail-website,db-website" >}}
-Met uitzondering van speciale treindiensten is Irish Rail de enige spoorwegmaatschappij die reguliere treindiensten in Ierland exploiteert.
+Met uitzondering van speciale treindiensten is Irish Rail het enige spoorbedrijf dat reguliere treindiensten in Ierland exploiteert.
 {{< /identify-operator >}}
 
 ## Interessant

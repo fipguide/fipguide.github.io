@@ -11,12 +11,12 @@ aliases:
   - /booking/entur-ticket-office
 ---
 
-Vy Group (voorheen Norges Statsbaner) is de staatsspoorwegmaatschappij van [Noorwegen](/country/norway). Samen met dochterondernemingen exploiteert de maatschappij het grootste deel van het Noorse reizigersvervoer per spoor.
+Vy Group (voorheen Norges Statsbaner) is het staatsspoorbedrijf van [Noorwegen](/country/norway). Samen met dochterondernemingen exploiteert de maatschappij het grootste deel van het Noorse reizigersvervoer per spoor.
 Naast Vy rijden ook SJ Nord en Go-Ahead Nordic in Noorwegen.
 
 {{% highlight important %}}
 In Noorwegen worden spoorwegdiensten door het ministerie van Transport en Communicatie via aanbestedingen in verschillende pakketten gegund.
-Anders dan bij de meeste andere FIP-leden worden FIP-kortingen niet alleen door Vy geaccepteerd, maar ook door SJ Nord en Go-Ahead Nordic. De FIP-coupon ‘Vy Group’ is eveneens geldig bij deze spoorwegmaatschappijen. [^2]
+Anders dan bij de meeste andere FIP-leden worden FIP-kortingen niet alleen door Vy geaccepteerd, maar ook door SJ Nord en Go-Ahead Nordic. De FIP-coupon ‘Vy Group’ is eveneens geldig bij deze spoorbedrijven. [^2]
 {{% /highlight %}}
 
 Je kunt online de [netwerkkaart van Vy](https://www.vy.no/files/eyx1eny7/vyno-production/1e6de6b67ae9aa2f456b4845da049a9998ea0047.pdf) en de [netwerkkaart van Oslo](https://www.vy.no/files/eyx1eny7/vyno-production/9dade0562e68cb1ec14644cdb1f443be1b29115c.pdf) bekijken.
@@ -33,7 +33,7 @@ Je kunt online de [netwerkkaart van Vy](https://www.vy.no/files/eyx1eny7/vyno-pr
 
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
-De drie spoorwegmaatschappijen Vy, SJ Nord en Go-Ahead Nordic accepteren FIP-kortingen.
+De drie spoorbedrijven Vy, SJ Nord en Go-Ahead Nordic accepteren FIP-kortingen.
 Op de FIP-kaart en FIP-coupons staat echter alleen **Vy Group AS** vermeld.
 
 ## Treincategorieën en reserveringen
@@ -77,7 +77,7 @@ Op de lijnen F4, F5, F6 en F7 is reserveren verplicht:
 {{< highlight tip >}}
 **Nachttrein: overnachten, douchen en ontbijten**
 
-De spoorwegmaatschappijen werken samen met lokale hotels.
+De spoorbedrijven werken samen met lokale hotels.
 Met een ticket voor de nachttrein kun je tot vertrek in de hotellobby verblijven. Na aankomst kun je bij het hotel tegen een goede prijs-kwaliteitverhouding ontbijten en/of douchen.
 {{< /highlight >}}
 
@@ -196,7 +196,7 @@ Vy exploiteert een netwerk van langeafstandsbusroutes. Deze kun je niet met FIP 
 
 ## Klassecategorieën
 
-De klassen verschillen per spoorwegmaatschappij en treincategorie.
+De klassen verschillen per spoorbedrijf en treincategorie.
 
 **Vy:**
 

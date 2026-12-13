@@ -55,6 +55,10 @@ translations:
     en: "Break of journey"
     fr: "Possibilité d'interrompre le trajet"
     nl: "Reisonderbreking"
+  - de: "Betreiber"
+    en: "Operators"
+    fr: "Opérateurs"
+    nl: "Spoorbedrijven"
 
 headlines:
   - de: "FIP Nutzung"

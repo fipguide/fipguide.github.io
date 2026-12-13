@@ -15,9 +15,9 @@ content_images:
 
 ## FIP-informatie
 
-De belangrijkste spoorwegmaatschappij in Letland is Latvijas dzelzceļš (LDz), die eigendom is van de staat. FIP-kortingen gelden echter niet bij deze maatschappij.
+Het belangrijkste spoorbedrijf in Letland is Latvijas dzelzceļš (LDz), dat eigendom is van de staat. FIP-kortingen gelden echter niet bij deze maatschappij.
 
-Daarnaast exploiteert de Litouwse spoorwegmaatschappij [LTG Link](/operator/ltg) treinen van de Litouwse hoofdstad Vilnius via de Letse hoofdstad Riga naar Valga. Op het Letse traject tot Riga gelden FIP-kortingen onder dezelfde voorwaarden als in Litouwen.
+Daarnaast exploiteert het Litouwse spoorbedrijf [LTG Link](/operator/ltg) treinen van de Litouwse hoofdstad Vilnius via de Letse hoofdstad Riga naar Valga. Op het Letse traject tot Riga gelden FIP-kortingen onder dezelfde voorwaarden als in Litouwen.
 
 {{< identify-operator sources="ltg-website" />}}
 
@@ -31,7 +31,7 @@ Het Letse spoorwegnet is aangelegd op breedspoor (1.520 mm). Het personenvervoer
 
 ### Estland
 
-Treinen van de Estse spoorwegmaatschappij Elron rijden van Tallinn naar het grensstation Valga op de grens tussen Letland en Estland. Vanaf daar zijn er verbindingen naar Riga en Vilnius. Op de route Riga–Valga en in Estland gelden geen FIP-kortingen.
+Treinen van het Estse spoorbedrijf Elron rijden van Tallinn naar het grensstation Valga op de grens tussen Letland en Estland. Vanaf daar zijn er verbindingen naar Riga en Vilnius. Op de route Riga–Valga en in Estland gelden geen FIP-kortingen.
 
 ### Rusland
 

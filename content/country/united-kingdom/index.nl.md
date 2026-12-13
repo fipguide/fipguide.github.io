@@ -30,9 +30,9 @@ content_images:
 
 ## FIP-informatie
 
-In Engeland, Schotland en Wales wordt FIP geaccepteerd door alle spoorwegmaatschappijen die deel uitmaken van [National Rail](/operator/gb "National Rail"). Hieronder vallen ook enkele stedelijke spoorwegmaatschappijen in grote steden, zoals London Overground en de Elizabeth Line. Andere vormen van vervoer, zoals metro’s en trams, vallen net als bij FIP gebruikelijk niet onder FIP. Alle spoorwegmaatschappijen die FIP accepteren staan in het [overzicht van spoorwegmaatschappijen](/operator/gb#treincategorieen-en-reserveringen "Overzicht van spoorwegmaatschappijen").
+In Engeland, Schotland en Wales wordt FIP geaccepteerd door alle spoorbedrijven die deel uitmaken van [National Rail](/operator/gb "National Rail"). Hieronder vallen ook enkele stedelijke spoorbedrijven in grote steden, zoals London Overground en de Elizabeth Line. Andere vormen van vervoer, zoals metro’s en trams, vallen net als bij FIP gebruikelijk niet onder FIP. Alle spoorbedrijven die FIP accepteren staan in het [overzicht van spoorbedrijven](/operator/gb#treincategorieen-en-reserveringen "Overzicht van spoorbedrijven").
 
-Noord-Ierland heeft een eigen spoorwegmaatschappij ([NIR](/operator/nir)); FIP-kortingen zijn daar uitdrukkelijk geldig. Veerboten tussen Groot-Brittannië en Noord-Ierland van [Stena Line Limited](/operator/sll) kunnen met FIP worden gebruikt.
+Noord-Ierland heeft een eigen spoorbedrijf ([NIR](/operator/nir)); FIP-kortingen zijn daar uitdrukkelijk geldig. Veerboten tussen Groot-Brittannië en Noord-Ierland van [Stena Line Limited](/operator/sll) kunnen met FIP worden gebruikt.
 
 Daarnaast rijden er [Eurostar](/operator/eurostar "Eurostar")-treinen naar continentaal Europa, die je met FIP Global Fares kunt gebruiken. Je kunt ook met FIP reizen op veerboten naar Nederland tussen Harwich en Hoek van Holland of op veerboten naar Ierland.
 
@@ -42,7 +42,7 @@ Gebruik voor verbindingen in Groot-Brittannië de website van National Rail en v
 
 ## Interessant
 
-Het Verenigd Koninkrijk is de bakermat van de spoorwegen en heeft een lange spoorweggeschiedenis. Het spoorwegnet beslaat het hele land en biedt veel rechtstreekse verbindingen naar alle regio’s. De kwaliteit van treinen en stations verschilt sterk, omdat veel spoorwegmaatschappijen zelfstandig opereren. Sommige bieden moderne en comfortabele treinen aan, terwijl andere nog oudere modellen gebruiken.
+Het Verenigd Koninkrijk is de bakermat van de spoorwegen en heeft een lange spoorweggeschiedenis. Het spoorwegnet beslaat het hele land en biedt veel rechtstreekse verbindingen naar alle regio’s. De kwaliteit van treinen en stations verschilt sterk, omdat veel spoorbedrijven zelfstandig opereren. Sommige bieden moderne en comfortabele treinen aan, terwijl andere nog oudere modellen gebruiken.
 
 Er zijn ook veel grote historische stations, zoals London Paddington, London King’s Cross, London St Pancras, Bristol Temple Meads en York. Talrijke [museumspoorwegen](/operator/gb#heritage-railways--historic-journeys "Museumspoorwegen") bieden korting aan FIP-reizigers.
 
@@ -81,7 +81,7 @@ Vanuit Dublin rijdt ook de Enterprise-trein naar Belfast in Noord-Ierland; je ku
 
 ### Reizen tussen Groot-Brittannië en Noord-Ierland
 
-Noord-Ierland maakt deel uit van het Verenigd Koninkrijk, maar heeft een eigen spoorwegmaatschappij ([NIR](/operator/nir)). Omdat de Ierse Zee de regio van Groot-Brittannië scheidt, zijn er geen rechtstreekse treinverbindingen tussen Noord-Ierland en Groot-Brittannië. In plaats daarvan kun je [veerboten van Stena Line Limited](/operator/sll) gebruiken; daarop is FIP geldig.
+Noord-Ierland maakt deel uit van het Verenigd Koninkrijk, maar heeft een eigen spoorbedrijf ([NIR](/operator/nir)). Omdat de Ierse Zee de regio van Groot-Brittannië scheidt, zijn er geen rechtstreekse treinverbindingen tussen Noord-Ierland en Groot-Brittannië. In plaats daarvan kun je [veerboten van Stena Line Limited](/operator/sll) gebruiken; daarop is FIP geldig.
 
 Vanuit Belfast varen veerboten van Stena Line Limited naar Cairnryan in Schotland en Liverpool in Engeland. Op deze verbindingen krijg je korting met FIP-coupons van Stena Line Limited of FIP 50-tickets.
 

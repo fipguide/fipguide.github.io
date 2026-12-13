@@ -69,7 +69,7 @@ params:
         [Je naam]
 ---
 
-Ffestiniog Travel heeft rechtstreeks toegang tot de boekingssystemen van veel spoorwegmaatschappijen en kan tickets aanbieden voor veel treinen in Europa. [^1]
+Ffestiniog Travel heeft rechtstreeks toegang tot de boekingssystemen van veel spoorbedrijven en kan tickets aanbieden voor veel treinen in Europa. [^1]
 Uitzonderingen zijn Frankrijk (SNCF) en Noorwegen (Vy Group).
 
 Op verzoek stelt een medewerker een passend reisaanbod samen:

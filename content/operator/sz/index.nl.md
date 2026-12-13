@@ -8,7 +8,7 @@ content_images:
   - image2.webp
 ---
 
-Slovenske železnice (SŽ) is de staatsspoorwegmaatschappij van [Slovenië](/country/slovenia "Slovenië") en exploiteert het grootste deel van het reizigersvervoer op het Sloveense spoorwegnet.
+Slovenske železnice (SŽ) is het staatsspoorbedrijf van [Slovenië](/country/slovenia "Slovenië") en exploiteert het grootste deel van het reizigersvervoer op het Sloveense spoorwegnet.
 
 ## Samenvatting
 
@@ -104,11 +104,11 @@ Reserveren is niet verplicht, maar voor FIP-kortingstickets geldt een toeslag va
     reservation="required"
 %}}
 
-Internationale nachttreinen naar Kroatië, Oostenrijk en Duitsland. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland samen met andere spoorwegmaatschappijen geëxploiteerd.
+Internationale nachttreinen naar Kroatië, Oostenrijk en Duitsland. De treinen hebben slaap-, couchette- en zitrijtuigen en worden in het buitenland samen met andere spoorbedrijven geëxploiteerd.
 
 #### Reserveringen
 
-Je kunt op EuroNight-treinen reserveringen en toeslagen voor slaap- en couchetteplaatsen kopen. Je hebt FIP-coupons nodig voor de landen en spoorwegmaatschappijen waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de hele reis een ticket met FIP Global Fare kopen.
+Je kunt op EuroNight-treinen reserveringen en toeslagen voor slaap- en couchetteplaatsen kopen. Je hebt FIP-coupons nodig voor de landen en spoorbedrijven waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de hele reis een ticket met FIP Global Fare kopen.
 
 **Kosten:** afhankelijk van de route, bezetting en rijtuigcategorie.
 

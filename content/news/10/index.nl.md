@@ -10,7 +10,7 @@ content_images:
   - image.webp
 ---
 
-Vanaf 1 juli 2026 stopt de Belgische spoorwegmaatschappij SNCB / NMBS met de verkoop van tickets in de trein. Zo moeten alle reizigers vóór het instappen een geldig ticket hebben.
+Vanaf 1 juli 2026 stopt het Belgische spoorbedrijf SNCB / NMBS met de verkoop van tickets in de trein. Zo moeten alle reizigers vóór het instappen een geldig ticket hebben.
 
 ### Wat dit betekent voor FIP
 

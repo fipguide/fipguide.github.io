@@ -38,7 +38,7 @@ De andere grensovergangen worden momenteel niet door treinen bediend. Een mogeli
 
 ### Servië
 
-Station Štrpci is momenteel het enige station in Bosnië en Herzegovina met een grensoverschrijdende verbinding naar Servië. Het station ligt in het uiterste oosten van het land aan de Servische binnenlandse lijn van Belgrado naar Prijepolje Teretna, die deels doorrijdt naar Montenegro en slechts kort door Bosnië loopt. Hier worden grenscontroles doorgaans achterwege gelaten. Je hebt een FIP-coupon of FIP-kortingsticket van de Servische spoorwegmaatschappij [SV](/operator/sv) nodig, omdat de spoorwegmaatschappij op dit korte grensoverschrijdende traject niet verandert. Het station is niet aangesloten op de rest van het Bosnische spoorwegnet.
+Station Štrpci is momenteel het enige station in Bosnië en Herzegovina met een grensoverschrijdende verbinding naar Servië. Het station ligt in het uiterste oosten van het land aan de Servische binnenlandse lijn van Belgrado naar Prijepolje Teretna, die deels doorrijdt naar Montenegro en slechts kort door Bosnië loopt. Hier worden grenscontroles doorgaans achterwege gelaten. Je hebt een FIP-coupon of FIP-kortingsticket van het Servische spoorbedrijf [SV](/operator/sv) nodig, omdat het spoorbedrijf op dit korte grensoverschrijdende traject niet verandert. Het station is niet aangesloten op de rest van het Bosnische spoorwegnet.
 
 ### Montenegro
 

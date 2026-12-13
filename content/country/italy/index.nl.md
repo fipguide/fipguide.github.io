@@ -26,7 +26,7 @@ content_images:
 
 In Italië worden regionale treinen meestal geëxploiteerd door [Trenitalia](/operator/fs "Trenitalia") en kun je ze met FIP-tickets gebruiken. Uitzonderingen zijn treinen van Trenord in Noord-Italië en Ferrovie Sud Est, ook als de treinen het logo van Trenitalia dragen. In de omgeving van Napels worden sommige smalspoorlijnen niet door Trenitalia geëxploiteerd; deze kun je niet met FIP-tickets gebruiken.
 
-Voor langeafstandsreizen kun je de Frecce-treinen van Trenitalia alleen gebruiken met dure reserveringen, inclusief toeslag. Daarnaast zijn treinen van de particuliere spoorwegmaatschappij Italo niet met FIP-tickets te gebruiken.
+Voor langeafstandsreizen kun je de Frecce-treinen van Trenitalia alleen gebruiken met dure reserveringen, inclusief toeslag. Daarnaast zijn treinen van het particuliere spoorbedrijf Italo niet met FIP-tickets te gebruiken.
 
 {{< identify-operator sources="fs-website,db-website" />}}
 

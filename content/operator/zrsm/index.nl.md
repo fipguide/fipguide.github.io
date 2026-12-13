@@ -6,7 +6,7 @@ content_images:
   - image.webp
 ---
 
-Železnici na Republika Severna Makedonija (ŽRSM) is de staatsspoorwegmaatschappij van Noord-Macedonië. De dochteronderneming ŽRSM Transport verzorgt het reizigersvervoer per spoor in het land.
+Železnici na Republika Severna Makedonija (ŽRSM) is het staatsspoorbedrijf van Noord-Macedonië. De dochteronderneming ŽRSM Transport verzorgt het reizigersvervoer per spoor in het land.
 
 ## Samenvatting
 

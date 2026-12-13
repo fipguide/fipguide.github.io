@@ -11,7 +11,7 @@ aliases:
   - /booking/sncb-website
 ---
 
-SNCB (Société nationale des chemins de fer belges), oftewel NMBS (Nationale Maatschappij der Belgische Spoorwegen), is de Belgische nationale spoorwegmaatschappij en de belangrijkste spoorwegmaatschappij in [België](/country/belgium "België").
+SNCB (Société nationale des chemins de fer belges), oftewel NMBS (Nationale Maatschappij der Belgische Spoorwegen), is het Belgische nationale spoorbedrijf en het belangrijkste spoorbedrijf in [België](/country/belgium "België").
 
 ## Samenvatting
 

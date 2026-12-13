@@ -12,7 +12,7 @@ params:
   type: onsite
 ---
 
-Loketten in Groot-Brittannië worden doorgaans beheerd door de spoorwegmaatschappij van het betreffende station. De verschillende spoorwegmaatschappijen verkopen echter ook tickets en reserveringen voor treinen van andere maatschappijen in het land.
+Loketten in Groot-Brittannië worden doorgaans beheerd door het spoorbedrijf van het betreffende station. De verschillende spoorbedrijven verkopen echter ook tickets en reserveringen voor treinen van andere maatschappijen in het land.
 
 {{% booking-section "fip_50" %}}
 

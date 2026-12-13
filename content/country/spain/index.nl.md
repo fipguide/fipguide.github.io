@@ -16,7 +16,7 @@ content_images:
 
 Reizen met FIP in Spanje is niet altijd eenvoudig: je kunt zelden zomaar instappen en reizen. Op de meeste routes moet je vooraf een ticket met FIP Global Fare boeken. Omdat er maar evenveel tickets worden verkocht als er zitplaatsen beschikbaar zijn, moet je niet tot het laatste moment wachten met boeken, ook niet voor regionale treinen.
 
-[Renfe](/operator/renfe "Renfe") is de grootste spoorwegmaatschappij van Spanje en accepteert FIP. Op lucratieve routes concurreert Renfe met particuliere aanbieders zoals [OUIGO](/operator/sncf#long-distance "OUIGO") en Iryo, die FIP niet accepteren. In Baskenland is ook [Euskotren](/operator/euskotren) actief; ook daar kun je FIP gebruiken.
+[Renfe](/operator/renfe "Renfe") is het grootste spoorbedrijf van Spanje en accepteert FIP. Op lucratieve routes concurreert Renfe met particuliere aanbieders zoals [OUIGO](/operator/sncf#long-distance "OUIGO") en Iryo, die FIP niet accepteren. In Baskenland is ook [Euskotren](/operator/euskotren) actief; ook daar kun je FIP gebruiken.
 
 {{< identify-operator sources="renfe-website,renfe-commuter-website,euskotren-website,db-website" />}}
 

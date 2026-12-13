@@ -11,7 +11,7 @@ aliases:
   - /booking/fs-website
 ---
 
-Ferrovie dello Stato Italiane (FS) is de Italiaanse staatsspoorwegmaatschappij. FIP-kortingen gelden in [Italië](/country/italy "Italië") alleen bij dochteronderneming Trenitalia.
+Ferrovie dello Stato Italiane (FS) is het Italiaanse staatsspoorbedrijf. FIP-kortingen gelden in [Italië](/country/italy "Italië") alleen bij dochteronderneming Trenitalia.
 
 ## Samenvatting
 
@@ -46,7 +46,7 @@ Voor langeafstandstreinen is reserveren met toeslag verplicht.
 De hoogste Italiaanse treincategorie voor langeafstandstreinen op hoge snelheid. Frecciarossa 1000-treinen zijn geschikt voor hogere snelheden en bieden extra voorzieningen.
 
 {{< confusion italy >}}
-Ook treinen van de particuliere spoorwegmaatschappij Italo worden aangeduid als AV, maar je kunt deze niet met FIP gebruiken.
+Ook treinen van het particuliere spoorbedrijf Italo worden aangeduid als AV, maar je kunt deze niet met FIP gebruiken.
 {{< /confusion >}}
 
 Prijzen: [zie Aankoop van tickets en reserveringen](#aankoop-van-tickets-en-reserveringen)
@@ -68,7 +68,7 @@ Als je een FIP-coupon gebruikt, geldt voor deze treinen een toeslag. De toeslag 
 Hogesnelheidskantelbaktreinen.
 
 {{< confusion italy >}}
-Ook treinen van de particuliere spoorwegmaatschappij Italo worden aangeduid als AV, maar je kunt deze niet met FIP gebruiken.
+Ook treinen van het particuliere spoorbedrijf Italo worden aangeduid als AV, maar je kunt deze niet met FIP gebruiken.
 {{< /confusion >}}
 
 Prijzen: [zie Aankoop van tickets en reserveringen](#aankoop-van-tickets-en-reserveringen)
@@ -186,7 +186,7 @@ _Tip:_ Reis je vanuit Duitsland naar Italië, gebruik dan de nationale gratis re
 
 #### Reserveringen
 
-Je kunt op deze treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorwegmaatschappijen waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
+Je kunt op deze treinen reserveringen/toeslagen voor slaap- en couchette­rijtuigen boeken. Je hebt FIP-coupons nodig voor de landen/spoorbedrijven waar je doorheen reist. Als je geen FIP-coupon gebruikt, kun je voor de volledige route een ticket met FIP Global Fare kopen.
 
 **Kosten:** de prijs hangt af van de route, bezetting en rijtuigcategorie.
 

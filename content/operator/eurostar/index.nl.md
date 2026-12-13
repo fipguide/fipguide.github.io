@@ -247,7 +247,7 @@ Je kunt de beschikbaarheid controleren op [BR Fares](https://www.brfares.com/) d
 
 Tickets van of naar _London International CIV_ vallen voor de volledige reis onder de internationale vervoersvoorwaarden (CIV, Convention Internationale pour le transport des Voyageurs), niet onder de Britse National Rail-voorwaarden voor reizen.
 
-Dit biedt bescherming als een Britse trein vertraging heeft en je daardoor je Eurostar-aansluiting mist. Eurostar moet je dan zonder extra kosten omboeken naar de eerstvolgende beschikbare trein. Ook als Eurostar op de terugreis te laat in Londen aankomt en je daardoor je aansluitende Britse trein mist, moet de Britse spoorwegmaatschappij je op de eerstvolgende beschikbare trein toelaten, zelfs als je ticket aan een specifieke trein is gebonden.
+Dit biedt bescherming als een Britse trein vertraging heeft en je daardoor je Eurostar-aansluiting mist. Eurostar moet je dan zonder extra kosten omboeken naar de eerstvolgende beschikbare trein. Ook als Eurostar op de terugreis te laat in Londen aankomt en je daardoor je aansluitende Britse trein mist, moet het Britse spoorbedrijf je op de eerstvolgende beschikbare trein toelaten, zelfs als je ticket aan een specifieke trein is gebonden.
 
 ##### London Underground
 
