@@ -589,7 +589,8 @@ FIP-Freifahrtscheine sind auf allen Strecken innerhalb der Schweiz gültig. Die 
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (einzelne Züge: – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -599,7 +600,7 @@ FIP-Freifahrtscheine sind auf allen Strecken innerhalb der Schweiz gültig. Die 
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-Die S5 fährt nur stündlich bis St. Margrethen, ansonsten endet sie in St. Gallen. Die S7 verkehrt stündlich zwischen Weinfelden und Rorschach und wird vereinzelt über St. Margrethen bis Lindau-Insel verlängert. Ab St. Margrethen (Grenzbahnhof) sind FIP Freifahrtscheine der ÖBB erforderlich.
+Die S5 verkehrt stündlich zwischen Weinfelden und St. Gallen. In der anderen halben Stunde verkehrt stattdessen die S3, ebenfalls stündlich, auf der Strecke Weinfelden – St. Gallen – St. Margrethen – Bregenz. Die S7 verkehrt stündlich zwischen Weinfelden und Rorschach und wird vereinzelt über St. Margrethen bis Lindau-Insel verlängert. Ab St. Margrethen (Grenzbahnhof) sind FIP Freifahrtscheine der ÖBB erforderlich.
 
 ##### Linien im Raum Zürich
 
@@ -610,9 +611,9 @@ Die S5 fährt nur stündlich bis St. Margrethen, ansonsten endet sie in St. Gall
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-Dazu kommen noch Nachtlinien in beiden Regionen, die die normalen S-Bahn Linien in den nächtlichen Stunden ersetzen, die auch mit FIP genutzt werden können.
+Dazu kommen noch Nachtlinien (Nightliner) in beiden Regionen, die in den Nächten auf Samstag und Sonntag (Freitag/Samstag und Samstag/Sonntag) sowie vor einigen wichtigen Feiertagen verkehren und auch mit FIP genutzt werden können.
 
-Ab dem Fahrplanwechsel im Dezember 2026 wird die S5 zur S3 und verkehrt stündlich auf der Strecke Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+Zwischen Winterthur und St. Gallen verkehren die Züge im Halbstundentakt.
 
 {{% /train-category %}}
 
@@ -943,6 +944,10 @@ Im Zug ist kein Kauf von FIP-Tickets möglich. Es wird eine Strafgebühr erhoben
 ### Junior-Karte
 
 Zusätzlich gibt es die Möglichkeit eine _Junior-Karte_ für 30 CHF zu erwerben. Diese berechtigt eigene Kinder bis einschließlich 15 Jahre zur Fahrt in Begleitung eines Elternteils. Der mitreisende Elternteil benötigt für die Fahrt eine eigene gültige Fahrkarte (z. B. FIP Freifahrtschein oder FIP 50 Ticket). Die Junior-Karte kann vor Ort an Verkaufsstellen des öffentlichen Verkehrs in der Schweiz erworben werden. Siehe SBB Website: [Junior-Karte](https://www.sbb.ch/de/angebote/junior-karte).
+
+### Kinder-Mitfahrkarte
+
+Als familienunabhängige Alternative gibt es die _Kinder-Mitfahrkarte_ für Kinder von 6 bis 15 Jahren. Sie kostet ebenfalls 30 CHF für ein Jahr.
 
 ### Kinder-Tageskarte
 
