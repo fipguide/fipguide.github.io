@@ -75,6 +75,8 @@ Es gibt teilweise bis zu drei Wagenklassen:
 
 Eine Reservierung ist verpflichtend.
 
+Einige IC-Züge sind Hybridzüge, die aus einem reservierungspflichtigen IC-Teil und einem Nahverkehrsteil (meist Gattung `Sz`) ohne Reservierungspflicht bestehen. In der Fahrplanauskunft werden dann häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen werden von den Zugbegleitern teils beanstandet. Diese Besonderheiten sind auch in den [PDF-Kursbuchtabellen der MÁV](https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/2025-2026-evi-belfoldi-vasuti-menetrend) verzeichnet.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -167,6 +169,8 @@ In Verbindungsauskunftsystemen außerhalb der MÁV werden die Züge ggf. als `IC
 %}}
 
 Klassische Regionalzüge, die an allen Unterwegsbahnhöfen halten.
+
+Einige `Sz`-Wagen sind Teil von Hybridzügen, die gemeinsam mit einem reservierungspflichtigen IC-Teil verkehren. Im `Sz`-Teil besteht keine Reservierungspflicht. In der Fahrplanauskunft werden häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen werden von den Zugbegleitern teils beanstandet. Weitere Informationen finden sich im Abschnitt [InterCity](#ic).
 
 {{< confusion hungary >}}
 `SZ` Züge in Ungarn werden teilweise auch von [GySEV](/operator/gysev#sz) betrieben.
