@@ -10,7 +10,7 @@ content_images:
   - image.webp
 ---
 
-Zum Fahrplanwechsel am 13. Dezember 2026 übernimmt das Unternehmen Ivkoni Express in Bulgarien neun Strecken, die bisher von BDŽ bedient wurden.
+Zum Fahrplanwechsel am 13. Dezember 2026 übernimmt das Unternehmen Ivkoni Express in Bulgarien zehn Strecken, die bisher von BDŽ bedient wurden.
 
 Im Norden umfasst das die folgende Linien:
 
@@ -18,7 +18,7 @@ Im Norden umfasst das die folgende Linien:
 - Ruse–Stara Zagora
 - Ruse–Varna
 - Varna–Karnobat
-- Varna–Dobrich–Kardam.
+- Varna–Dobrich–Kardam
 
 Im Süden fährt Ivkoni Express künftig auf den Linien:
 

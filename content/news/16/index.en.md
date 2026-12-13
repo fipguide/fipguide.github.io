@@ -9,7 +9,7 @@ content_images:
   - image.webp
 ---
 
-With the timetable change on 13 December 2026, the company Ivkoni Express will take over nine routes in Bulgaria that were previously operated by BDZ.
+With the timetable change on 13 December 2026, the company Ivkoni Express will take over ten routes in Bulgaria that were previously operated by BDZ.
 
 In the north, this covers the following lines:
 
