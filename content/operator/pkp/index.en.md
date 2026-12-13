@@ -258,7 +258,7 @@ Alternatively, you can also book directly through the [Polregio website](https:/
 {{% booking id="pkp-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Except EIP"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Poland. Except EIP"
 /%}}
 
 {{% booking id="sbb-ticket-office"

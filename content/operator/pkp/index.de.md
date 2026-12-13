@@ -258,7 +258,7 @@ Alternativ kann auch direkt über die [Website von Polregio](https://bilety.polr
 {{% booking id="pkp-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Außer EIP"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen. Außer EIP"
 /%}}
 
 {{% booking id="sbb-ticket-office"

@@ -77,6 +77,7 @@ FIP 50 Tickets can only be sold for domestic connections.
 {{% booking id="ks-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Poland"
     reservations=nil
 /%}}
 

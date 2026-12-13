@@ -222,7 +222,11 @@ Avec les Billets FIP 50, il est possible de réserver des trajets continus sur l
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse"
+%}}
+Avec les Billets FIP 50, il est possible de réserver des trajets continus sur la ligne `ECE` Francfort – Milan jusqu’à Milan.
+{{% /booking %}}
 
 ### À bord du train
 

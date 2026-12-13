@@ -239,7 +239,9 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
 
 {{% booking id="ns-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et les Pays-Bas"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et de la SNCF"

@@ -189,7 +189,9 @@ Nationale Verbindungen können online leider nicht erworben werden.
     subtitle="Nur für nationale Verbindungen"
 /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Belgien"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     classes.first="6 CHF"

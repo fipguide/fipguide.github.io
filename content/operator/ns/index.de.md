@@ -239,7 +239,9 @@ Nationale Verbindungen können online leider nicht erworben werden.
 
 {{% booking id="ns-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und den Niederlanden"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und SNCF möglich"

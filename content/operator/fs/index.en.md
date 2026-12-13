@@ -305,13 +305,13 @@ For FIP 50 Tickets, the price is likewise made up of the supplement and a 50% di
 ### Online
 
 {{% booking id="db-website-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)"
 %}}
 For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munich and Italy, through FIP 50 Tickets to Milan can be booked.
 {{% /booking %}}
@@ -319,7 +319,7 @@ For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munic
 ### Telephone
 
 {{% booking id="db-phone-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
@@ -333,22 +333,9 @@ For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked
 /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Additional cheaper options for cross-border trains between Switzerland and Italy"
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany"
 %}}
-{{% highlight inofficial %}}
-We are currently receiving increasing feedback that booking FIP Tickets and reservations at DB ticket offices is not possible. Booking is only possible via the old sales system. Where possible, staff at the DB Reisezentrum can switch to this system (see [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1498379195708084395)). It is not known to us whether the restrictions are temporary or permanent. If you experience problems during booking, we recommend purchasing FIP 50 Tickets and reservations directly at Trenitalia ticket offices.
-{{% /highlight %}}
-The surcharge or reservation price for cross-border `EC`/`ECE` trains between Switzerland and Italy at the DB Reisezentrum (ticket office) is only € 10 (2nd class) or € 13 (1st class) and includes a seat reservation (e.g., to Frankfurt).
-
-{{% highlight inofficial %}}
-National long-distance tickets are issued with the _DIRITTO AMMISSIONE_ supplement. This supplement is cheaper than the _CAMBIO SERVIZIO_ supplement and is officially only valid for duty travel, but we are not aware of any issues during ticket inspections when using these tickets for private travel.
-
-**Prices for _DIRITTO AMMISSIONE_:**
-
-Le Frecce (FR, FA, FB): € 25 (1st/2nd class) \
-InterCity (IC): € 3 (1st/2nd class) \
-InterCity Notte (ICN): € 25 (1st/2nd class, seat car)
-{{% /highlight %}}
+For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. This is also possible for the `EC` on the Brenner route between Munich and Italy.
 {{% /booking %}}
 
 {{% booking id="sbb-ticket-office"
