@@ -75,6 +75,8 @@ There are sometimes up to three car classes:
 
 A reservation is mandatory.
 
+Some IC trains are hybrid trains consisting of an IC part that requires a reservation and a local transport part (usually category `Sz`) that does not. The journey planner therefore often shows two connections with identical times but different prices: the IC variant (with seat reservation included) and the variant without reservation. Care must be taken to board the correct part of the train. Train staff sometimes object to passengers in the wrong carriage. These special features are also listed in the [PDF timetables of MÁV](https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/2025-2026-evi-belfoldi-vasuti-menetrend).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -167,6 +169,8 @@ In connection information systems outside of MÁV, the trains may be listed as `
 %}}
 
 Classic regional trains that stop at all intermediate stations.
+
+Some `Sz` carriages are part of hybrid trains that run together with an IC part that requires a reservation. No reservation is required in the `Sz` part. The journey planner therefore often shows two connections with identical times but different prices: the IC variant (with seat reservation included) and the variant without reservation. Care must be taken to board the correct part of the train. Train staff sometimes object to passengers in the wrong carriage. More information can be found in the section [InterCity](#ic).
 
 {{< confusion hungary >}}
 `SZ` trains in Hungary are sometimes also operated by [GySEV](/operator/gysev#sz).
