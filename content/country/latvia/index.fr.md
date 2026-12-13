@@ -17,7 +17,7 @@ content_images:
 
 La principale compagnie ferroviaire en Lettonie est Latvijas dzelzceļš (LDz), la compagnie nationale lettone. Cependant, aucun avantage FIP n’est accordé sur cette compagnie.
 
-De plus, la compagnie ferroviaire lituanienne [LTG-Link](/operator/ltg) assure des liaisons entre la capitale lituanienne Vilnius, la capitale lettone Riga et Valga. Les avantages FIP sont valables sur la section lettone jusqu’à Riga, selon les mêmes conditions qu’en Lituanie.
+De plus, la compagnie ferroviaire lituanienne [LTG Link](/operator/ltg) assure des liaisons entre la capitale lituanienne Vilnius, la capitale lettone Riga et Valga. Les avantages FIP sont valables sur la section lettone jusqu’à Riga, selon les mêmes conditions qu’en Lituanie.
 
 {{< identify-operator sources="ltg-website" />}}
 
@@ -43,6 +43,6 @@ Il n’y a actuellement aucun train entre la Lettonie et la Biélorussie.
 
 ### Lituanie
 
-Le trafic ferroviaire régulier entre la Lettonie et la Lituanie n’a repris qu’à la fin de 2023. LTG-Link assure un train le matin de Vilnius via Siauliai et Riga jusqu’à Valga, puis le soir en sens inverse. Entre Vilnius et Riga, les avantages FIP de LTG-Link s’appliquent ([voir Validité des Billets FIP](/operator/ltg#validité-des-billets-fip)). Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#en-ligne)).
+Le trafic ferroviaire régulier entre la Lettonie et la Lituanie n’a repris qu’à la fin de 2023. LTG Link assure un train le matin de Vilnius via Siauliai et Riga jusqu’à Valga, puis le soir en sens inverse. Entre Vilnius et Riga, les avantages FIP de LTG Link s’appliquent ([voir Validité des Billets FIP](/operator/ltg#validité-des-billets-fip)). Les billets et réservations peuvent être achetés en ligne ([voir Achat de billets](/operator/ltg#en-ligne)).
 
 Depuis décembre 2026, une liaison ferroviaire Vilnius – Riga existe via Turmantas et Daugavpils. Contrairement à la liaison via Valga, le tronçon letton est exploité par AS Pasažieru vilciens (Vivi). Les avantages FIP ne s’appliquent donc que sur le tronçon lituanien, c’est-à-dire entre Vilnius et Turmantas.

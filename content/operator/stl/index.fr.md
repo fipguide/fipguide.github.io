@@ -35,8 +35,7 @@ Les liaisons maritimes sur la mer d’Irlande sont exploitées comme opérateur 
     title="Ferry (traversée de jour)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Un ferry circule dans chaque direction :
@@ -62,8 +61,7 @@ Une cabine peut être réservée en option.
     title="Ferry (traversée de nuit)"
     type="ship"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Un ferry circule dans chaque direction :
@@ -159,7 +157,6 @@ L’achat à bord des navires n’est pas possible.
 | {{< icon "stroller" >}} 0–3 ans          | Gratuit[^5]                               |
 | {{< icon "child_care" >}} 4–15 ans       | Réduction de 50 % sur le tarif adulte[^2] |
 | {{< icon "person" >}} à partir de 16 ans | Tarif normal[^2]                          |
-| {{< icon "person" >}} à partir de 14 ans | Tarif normal[^2]                          |
 
 {{% highlight tip %}}
 Stena Line propose des billets permettant un voyage combiné train et ferry à prix réduit. Aucun rabais FIP supplémentaire n’est accordé sur ces billets.
