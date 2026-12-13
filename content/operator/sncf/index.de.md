@@ -325,7 +325,7 @@ Nationale Verbindungen können online leider nicht erworben werden.
     classes.second="nil"
     reservations=nil
 %}}
-Im DB Reisezentrum können grenzüberschreitende FIP 50 Tickets für grenzüberschreitende `TGV`/`ICE` Züge zwischen Deutschland und Frankreich gekauft werden. Ob auch eine Buchung von französischen Inlandszügen möglich ist, ist uns derzeit nicht bekannt.
+Im DB Reisezentrum können grenzüberschreitende FIP 50 Tickets für grenzüberschreitende `TGV`/`ICE` Züge zwischen Deutschland und Frankreich gekauft werden.
 {{% /booking %}}
 
 ### Im Zug

@@ -209,7 +209,9 @@ In some cases, the Cercanías can only be accessed via access gates. On site, st
 ## Ticket and Reservation Purchase
 
 {{% highlight important %}}
-Renfe is currently introducing a new ticketing system. This also affects the booking of FIP Tickets through external agencies and bookings through DB Reisezentrum. Booking restrictions are currently being reported. We will update this page as soon as concrete information is available.
+Since 13 December 2026, DB ticket offices no longer sell FIP Tickets for Spain.
+
+Renfe is currently introducing a new ticketing system. This also affects the booking of FIP Tickets through external agencies. Booking restrictions are currently being reported. We will update this page as soon as concrete information is available.
 
 You can follow further updates in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
 {{% /highlight %}}
@@ -223,17 +225,6 @@ It is not possible to book reservations, FIP Global Fare or FIP 50 online.
 It seems to be not possible to book FIP-Tickets by telephone with Renfe. The hotline asks you to use the on-site ticket counters.
 
 ### On-Site
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### FIP Global Fare
-
-Tickets for trains requiring reservations can be sold at DB Reisezentrum (ticket office). Please ensure that either "T" (for Elige Estándar / Turista) or "P" (for Elige Confort) is specified as the class. If 1st class or 2nd class is selected as the class, tickets will not be issued with an error message. A booking of Premium class tickets is not possible through Deutsche Bahn's sales channels. It has also been reported that the booking of class "P" sometimes fails, in which case a booking of class "T" often works. There is no booking fee.
-![Example ticket AVE from Malaga to Madrid](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 

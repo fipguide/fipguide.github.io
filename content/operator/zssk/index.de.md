@@ -181,6 +181,7 @@ Busse sind von FIP-Rabatten ausgeschlossen. In Bussen des Schienenersatzverkehrs
 {{% booking id="zssk-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    fip_50=false
     subtitle="Außer IC & SC"
 /%}}
 

@@ -325,7 +325,7 @@ Domestic journeys unfortunately cannot be purchased online.
     classes.second="nil"
     reservations=nil
 %}}
-At DB Reisezentrum, cross-border FIP 50 Tickets for TGV/ICE trains between Germany and France can be purchased. It is currently unknown if booking for domestic French trains is possible.
+At DB Reisezentrum, cross-border FIP 50 Tickets for TGV/ICE trains between Germany and France can be purchased.
 {{% /booking %}}
 
 ### On the Train

@@ -903,7 +903,7 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
 ### Online
 
 {{% booking id="sbb-website"
-    subtitle="Über die SBB Website können auch viele SP-Fahrten gebucht werden."
+    subtitle="Über die SBB Website können auch viele SP-Fahrten gebucht werden"
 /%}}
 
 {{% booking id="rhb-website"
@@ -911,7 +911,7 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
 /%}}
 
 {{% booking id="db-website"
-    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden."
+    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden"
 /%}}
 
 ### Vor Ort
@@ -920,7 +920,10 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden"
+/%}}
 
 Dazu kommen noch Ticketschalter der einzelnen SP-Bahnen, die meist nur die Tickets der jeweiligen Bahn verkaufen.
 

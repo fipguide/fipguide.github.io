@@ -903,7 +903,7 @@ Points de correspondance train-bateau :
 ### En ligne
 
 {{% booking id="sbb-website"
-    subtitle="Le site des CFF permet aussi de réserver de nombreux trajets SP."
+    subtitle="Le site des CFF permet aussi de réserver de nombreux trajets SP"
 /%}}
 
 {{% booking id="rhb-website"
@@ -911,7 +911,7 @@ Points de correspondance train-bateau :
 /%}}
 
 {{% booking id="db-website"
-    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP."
+    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP"
 /%}}
 
 ### En gare
@@ -920,7 +920,10 @@ Points de correspondance train-bateau :
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP"
+/%}}
 
 Il existe également des guichets des différentes compagnies SP, qui vendent généralement uniquement les billets de leur propre compagnie.
 

@@ -255,7 +255,7 @@ Alternativement, vous pouvez aussi réserver directement via le [site web de Pol
 {{% booking id="pkp-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Sauf EIP"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne. Sauf EIP"
 /%}}
 
 {{% booking id="sbb-ticket-office"

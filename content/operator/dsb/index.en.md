@@ -158,7 +158,9 @@ The Copenhagen S-train is also operated by DSB and can therefore be used with FI
 
 {{% booking id="dsb-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Denmark"
+/%}}
 
 {{% booking id="sbb-ticket-office"
     reservations=nil
