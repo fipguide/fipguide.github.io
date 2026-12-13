@@ -840,6 +840,7 @@ lv-ee:
       label: Estland
   points:
     - Valga
+    - Turmantas
 lv-ru:
   a:
     country:

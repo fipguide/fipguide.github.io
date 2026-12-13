@@ -1,5 +1,5 @@
 ---
-title: LTG-Link
+title: LTG Link
 shortName: LTG
 country:
   - lithuania
@@ -10,9 +10,9 @@ aliases:
   - /booking/ltg-website
 ---
 
-LTG est la compagnie ferroviaire nationale de la République de Lituanie et, avec sa filiale LTG-Link, exploite toutes les liaisons de transport de passagers sur le réseau ferroviaire lituanien ainsi qu’à l’étranger.
+LTG est la compagnie ferroviaire nationale de la République de Lituanie et, avec sa filiale LTG Link, exploite toutes les liaisons de transport de passagers sur le réseau ferroviaire lituanien ainsi qu’à l’étranger.
 
-LTG-Link publie en ligne une [vue d’ensemble du réseau](https://ltglink.lt/en/route-map).
+LTG Link publie en ligne une [vue d’ensemble du réseau](https://ltglink.lt/en/route-map).
 
 ## Résumé
 
@@ -30,12 +30,12 @@ LTG-Link publie en ligne une [vue d’ensemble du réseau](https://ltglink.lt/en
 Pour tous les trajets avec un Coupon FIP, un billet gratuit ou une réservation doit être obtenu avant chaque voyage ([voir Catégories de trains et réservations](#catégories-de-trains-et-réservations)).
 {{% /highlight %}}
 
-Les Coupons FIP et Billets FIP 50 sont valables sur les liaisons de LTG-Link. Pour les trajets transfrontaliers vers/depuis la Pologne, il faut soit un Billet FIP 50 continu, soit des Coupons FIP des deux pays ; pour les trajets vers/depuis la Lettonie, seul un Coupon FIP lituanien ou un Billet FIP 50 est requis, car la Lettonie n’est pas membre FIP.
+Les Coupons FIP et Billets FIP 50 sont valables sur les liaisons de LTG Link. Pour les trajets transfrontaliers vers/depuis la Pologne, il faut soit un Billet FIP 50 continu, soit des Coupons FIP des deux pays ; pour les trajets vers/depuis la Lettonie, seul un Coupon FIP lituanien ou un Billet FIP 50 est requis, car la Lettonie n’est pas membre FIP.
 
 {{% highlight tip %}}
-Les Billets FIP 50 et Coupons FIP de LTG-Link sont également valables dans les trains LTG-Link sur la ligne Vilnius – Riga.[^1]
+Les Billets FIP 50 et Coupons FIP de LTG Link sont également valables dans les trains LTG Link sur la ligne Vilnius – Riga.[^1]
 
-À partir de Riga jusqu’à Valga, les trains LTG-Link circulent pour le compte de Vivi (Latvian Railways). Les avantages FIP n’y sont donc pas valables. Lors de la réservation, il convient de réserver séparément ce tronçon afin que les avantages FIP soient pris en compte pour le reste du trajet (Lituanie – Riga).
+À partir de Riga jusqu’à Valga, les trains LTG Link circulent pour le compte de Vivi (Latvian Railways). Les avantages FIP n’y sont donc pas valables. Lors de la réservation, il convient de réserver séparément ce tronçon afin que les avantages FIP soient pris en compte pour le reste du trajet (Lituanie – Riga).
 {{% /highlight %}}
 
 ## Catégories de trains et réservations
@@ -43,7 +43,7 @@ Les Billets FIP 50 et Coupons FIP de LTG-Link sont également valables dans les 
 En Lituanie, il n’y a pas de distinction entre différentes catégories de trains.
 
 {{% highlight important %}}
-LTG-Link exige une réservation de siège obligatoire et gratuite dans les trains longue distance. Une liste des liaisons est disponible sur le [site de LTG-Link](https://ltglink.lt/en/passengers-with-interrail-eurail-passes). Les prix indiqués sont à ignorer, car ils sont réduits à 0 euro avec FIP. Avec un Coupon FIP, il faut également obtenir un billet gratuit même dans les trains sans obligation de réservation.
+LTG Link exige une réservation de siège obligatoire et gratuite dans les trains longue distance. Une liste des liaisons est disponible sur le [site de LTG Link](https://ltglink.lt/en/passengers-with-interrail-eurail-passes). Les prix indiqués sont à ignorer, car ils sont réduits à 0 euro avec FIP. Avec un Coupon FIP, il faut également obtenir un billet gratuit même dans les trains sans obligation de réservation.
 
 Les trains avec réservation obligatoire sont parfois complets plusieurs jours à l’avance. En haute saison et pendant les jours fériés, les trains entre Vilnius et Klaipeda ou Riga sont parfois complets 2 à 3 semaines à l’avance.
 
@@ -66,7 +66,7 @@ Les trains comportent des voitures de 1re, 2e et 3e classe. À l’exception de 
 
 ### En gare
 
-LTG-Link ne dispose pas de guichets dans les gares où des billets FIP et des réservations pourraient être vendus. [^5]
+LTG Link ne dispose pas de guichets dans les gares où des billets FIP et des réservations pourraient être vendus. [^5]
 
 Les billets FIP ne peuvent pas non plus être achetés aux distributeurs de billets. [^5]
 
@@ -75,7 +75,7 @@ Les billets FIP ne peuvent pas non plus être achetés aux distributeurs de bill
 À bord du train, il est possible d’acheter des Billets FIP 50 et des réservations (ou des billets gratuits pour les trains sans obligation de réservation). [^5]
 
 {{% highlight tip %}}
-LTG-Link recommande vivement d’acheter les billets et réservations à l’avance en ligne via le [site Web](#en-ligne), afin de garantir une place dans les trains avec obligation de réservation.
+LTG Link recommande vivement d’acheter les billets et réservations à l’avance en ligne via le [site Web](#en-ligne), afin de garantir une place dans les trains avec obligation de réservation.
 
 Cela vaut particulièrement pour la ligne Vilnius – Klaipėda pendant les mois d’été, car les trains peuvent y être complets.
 {{% /highlight %}}
@@ -92,13 +92,13 @@ Cela vaut particulièrement pour la ligne Vilnius – Klaipėda pendant les mois
 
 ### Autres réductions
 
-Les personnes de plus de 18 ans paient le plein tarif normal, mais de nombreuses autres réductions existent. Un aperçu est disponible sur le [site de LTG-Link](https://ltglink.lt/en/discount-for-children-and-pupils).
+Les personnes de plus de 18 ans paient le plein tarif normal, mais de nombreuses autres réductions existent. Un aperçu est disponible sur le [site de LTG Link](https://ltglink.lt/en/discount-for-children-and-pupils).
 
 ## Conditions tarifaires spéciales
 
 ### Trains spéciaux et historiques
 
-En été, LTG-Link exploite des trains directs entre Vilnius et la mer Baltique sous le nom de _Seaside Express_ ou _Palangos Link_ vers Kretinga. À Kretinga, correspondance en bus pour Palanga. FIP est valable dans ces trains et les bus de correspondance. Plus d’informations sont disponibles sur le [site de LTG-Link](https://ltg.lt/en/naujienos/2026/from-city-to-seaside-with-one-ticket/).[^3]<sup>, </sup>[^5]
+En été, LTG Link exploite des trains directs entre Vilnius et la mer Baltique sous le nom de _Seaside Express_ ou _Palangos Link_ vers Kretinga. À Kretinga, correspondance en bus pour Palanga. FIP est valable dans ces trains et les bus de correspondance. Plus d’informations sont disponibles sur le [site de LTG Link](https://ltg.lt/en/naujienos/2026/from-city-to-seaside-with-one-ticket/).[^3]<sup>, </sup>[^5]
 
 ### Possibilité d’interrompre le trajet
 
@@ -110,18 +110,18 @@ Le transport de vélos est possible dans tous les trains. Dans les trains avec r
 
 ## Accès aux salons
 
-Le salon VIP de LTG-Link à la gare de Vilnius est accessible gratuitement avec un Coupon FIP ou un Billet FIP 50 de 1re classe pour les trajets d’au moins une heure. Les billets FIP des autres classes ne donnent pas accès gratuitement au salon. Consultez la [page d’information de LTG-Link sur le salon](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+Le salon VIP de LTG Link à la gare de Vilnius est accessible gratuitement avec un Coupon FIP ou un Billet FIP 50 de 1re classe pour les trajets d’au moins une heure. Les billets FIP des autres classes ne donnent pas accès gratuitement au salon. Consultez la [page d’information de LTG Link sur le salon](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
 
 ## Recommandations
 
 ## Sources
 
-[^1]: [LTG-Link Mail Feedback Strecke Vilnius – Riga](https://github.com/fipguide/fipguide.github.io/issues/517)
+[^1]: [LTG Link Mail Feedback Strecke Vilnius – Riga](https://github.com/fipguide/fipguide.github.io/issues/517)
 
-[^2]: [LTG-Link Mail Feedback Verpflichtende Reservierung](https://github.com/fipguide/fipguide.github.io/issues/553)
+[^2]: [LTG Link Mail Feedback Verpflichtende Reservierung](https://github.com/fipguide/fipguide.github.io/issues/553)
 
 [^3]: [Feedback: LTG Link Sea Side Express](https://github.com/fipguide/fipguide.github.io/issues/817)
 
-[^4]: [LTG-Link – Réduction pour les enfants et les élèves](https://ltglink.lt/en/discount-for-children-and-pupils)
+[^4]: [LTG Link – Réduction pour les enfants et les élèves](https://ltglink.lt/en/discount-for-children-and-pupils)
 
-[^5]: [LTG-Link Mail Feedback Guichet et réservations](https://github.com/fipguide/fipguide.github.io/issues/543)
+[^5]: [LTG Link Mail Feedback Guichet et réservations](https://github.com/fipguide/fipguide.github.io/issues/543)

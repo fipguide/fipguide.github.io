@@ -507,8 +507,17 @@ Les réductions FIP ne sont pas valables dans les tramways de la région parisie
     width="60%"
     position="right"
 %}}
-Les Billets FIP à tarif réduit pour `RER` et Transilien peuvent être achetés aux guichets Transilien. Lors de l’utilisation de ces services avec un Coupon FIP SNCF, il faut retirer une _Contremarque de Passage_ (carte d’accès temporaire) gratuite au guichet Transilien pour chaque trajet. Généralement, seules quelques cartes sont délivrées à la fois.
+Les Billets FIP à tarif réduit pour `RER` et Transilien ne peuvent être achetés qu’aux guichets Transilien. Lors de l’utilisation de ces services avec un Coupon FIP SNCF, il faut retirer une _Contremarque de Passage_ (carte d’accès temporaire) gratuite au guichet Transilien pour chaque trajet. Généralement, seules quelques cartes sont délivrées à la fois.
+
+Elles sont délivrées exclusivement aux guichets Transilien, et non aux distributeurs ni aux guichets exploités par d’autres opérateurs.
+
 {{% /float-image %}}
+
+{{% highlight tip %}}
+Même après la suppression des billets papier sur le réseau `RER` prévue pour décembre 2026, les _Contremarques de Passage_ devraient rester disponibles pour le moment aux guichets Transilien. Ces billets sont plutôt inhabituels et sont rarement délivrés par le personnel. Cependant, les agents ont pour consigne de les délivrer pour l’utilisation des lignes `RER`.
+
+Plus d’informations dans la [Communauté FIP Guide](https://discord.com/channels/1250522473188032512/1574356292934303764)
+{{% /highlight %}}
 
 {{% highlight important %}}
 De nombreuses gares équipées de portillons ne sont pas surveillées par du personnel. Il existe des interphones d’assistance, mais ils fonctionnent de manière peu fiable. Sans la _Contremarque de Passage_ (carte d’accès temporaire), il n’est donc souvent pas possible d’accéder aux gares.
