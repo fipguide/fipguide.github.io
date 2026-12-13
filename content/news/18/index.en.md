@@ -1,5 +1,5 @@
 ---
-date: 2026-12-15
+date: 2026-12-13
 title: DB ticket offices now only sell FIP Tickets with a section in Germany
 description: Since 13 December 2026, DB ticket offices only sell FIP Tickets that are also available online. These must include at least one section in Germany.
 country:
