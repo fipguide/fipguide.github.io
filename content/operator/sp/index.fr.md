@@ -252,6 +252,29 @@ On nous a signalé qu'il n'est pas possible d'utiliser le FIP pour les voyages e
 {{% /train-category %}}
 
 {{% train-category
+    id="leb"
+    title="Lausanne–Echallens–Bercher (LEB)"
+    type="regional"
+    fip_accepted=true
+    reservation_required=false
+    reservation_possible=false
+%}}
+
+Le chemin de fer Lausanne–Echallens–Bercher (LEB) est une ligne privée à voie métrique dans le canton suisse de Vaud. Il relie le centre de Lausanne au Gros-de-Vaud. [^6]
+
+À Lausanne, le LEB part de la gare de Lausanne-Flon. Celle-ci se trouve à environ 12 minutes à pied, en montée, de la gare principale de Lausanne, mais peut aussi être rejointe avec le métro de Lausanne. Les réductions FIP ne sont toutefois pas valables dans le métro.
+
+{{< highlight >}}
+Le FIP peut ne pas être valable sur les trains spéciaux à vapeur circulant occasionnellement.
+{{< /highlight >}}
+
+#### Lignes régulières
+
+- Lausanne-Flon – Echallens – Bercher
+
+{{% /train-category %}}
+
+{{% train-category
     id="mbc"
     title="Transports de la région Morges–Bière–Cossonay (MBC)"
     type="regional"
@@ -566,7 +589,8 @@ Les Coupons FIP sont valables sur toutes les lignes en Suisse. Les sections inte
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (certains trains : – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -576,7 +600,7 @@ Les Coupons FIP sont valables sur toutes les lignes en Suisse. Les sections inte
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-La S5 circule une fois par heure seulement jusqu’à St. Margrethen, sinon elle a son terminus à St. Gallen. La S7 circule une fois par heure entre Weinfelden et Rorschach et est ponctuellement prolongée via St. Margrethen jusqu’à Lindau-Insel. À partir de St. Margrethen (gare frontière), des Coupons FIP de l’ÖBB sont nécessaires.
+La S5 circule toutes les heures entre Weinfelden et St. Gallen. Pendant l’autre demi-heure, la S3 circule à la place, également toutes les heures, sur la ligne Weinfelden – St. Gallen – St. Margrethen – Bregenz. La S7 circule une fois par heure entre Weinfelden et Rorschach et est ponctuellement prolongée via St. Margrethen jusqu’à Lindau-Insel. À partir de St. Margrethen (gare frontière), des Coupons FIP de l’ÖBB sont nécessaires.
 
 ##### Lignes dans la région de Zurich
 
@@ -587,9 +611,7 @@ La S5 circule une fois par heure seulement jusqu’à St. Margrethen, sinon elle
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-Il existe également des lignes de nuit dans les deux régions, remplaçant les lignes RER habituelles pendant les heures nocturnes, également utilisables avec le FIP.
-
-À partir du changement d’horaire de décembre 2026, le S5 deviendra S3 et circulera toutes les heures sur la ligne Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+Il existe également des lignes de nuit (Nightliner) dans les deux régions, circulant les nuits de vendredi à samedi et de samedi à dimanche ainsi que avant certains jours fériés importants, également utilisables avec le FIP. Entre Winterthur et St. Gallen, les trains circulent déjà toutes les demi-heures.
 
 {{% /train-category %}}
 
@@ -884,7 +906,7 @@ Points de correspondance train-bateau :
 /%}}
 
 {{% booking id="rhb-website"
-    subtitle="Uniquement pour la Berninabahn (Tirano – St. Moritz)"
+    subtitle="Pour l’ensemble du réseau principal de la RhB, y compris la Berninabahn (Tirano – St. Moritz)"
 /%}}
 
 {{% booking id="db-website"
@@ -920,6 +942,10 @@ L’achat de billets FIP à bord n’est pas possible. Des frais de pénalité s
 ### Carte Junior
 
 En outre, il est possible d’acheter une _Carte Junior_ pour 30 CHF. Elle permet à ses propres enfants jusqu’à 15 ans inclus de voyager lorsqu’ils sont accompagnés par un parent. Le parent accompagnateur doit disposer de son propre titre de transport valable pour le trajet (par ex. Coupon FIP ou Billet FIP 50). La Carte Junior peut être achetée sur place auprès des points de vente des transports publics en Suisse. Voir le site web des CFF : [Carte Junior](https://www.sbb.ch/fr/offres/carte-junior).
+
+### Carte d’accompagnement pour enfants
+
+En alternative indépendante de la famille, il existe la _Carte d’accompagnement pour enfants_ pour les enfants de 6 à 15 ans. Elle coûte également 30 CHF pour un an.
 
 ### Carte journalière Enfant
 
@@ -974,3 +1000,5 @@ Lors d’un voyage avec un Coupon, il est conseillé, si possible, de disposer �
 [^4]: [SBB – Billets et abonnements pour les enfants et les jeunes](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
 
 [^5]: [Information from Jungfraubahnen Management AG](https://github.com/fipguide/fipguide.github.io/issues/1128)
+
+[^6]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)

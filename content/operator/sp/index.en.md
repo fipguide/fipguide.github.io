@@ -252,6 +252,29 @@ We have been informed that FIP cannot be used when traveling with winter sports 
 {{% /train-category %}}
 
 {{% train-category
+    id="leb"
+    title="Lausanne-Echallens-Bercher (LEB)"
+    type="regional"
+    fip_accepted=true
+    reservation_required=false
+    reservation_possible=false
+%}}
+
+The Lausanne-Echallens-Bercher Railway (LEB) is a metre-gauge private railway in the Swiss canton of Vaud. It connects the centre of Lausanne with the Gros-de-Vaud. [^6]
+
+In Lausanne, the LEB departs from Lausanne-Flon station. It is about a 12-minute walk uphill from Lausanne main station, but can also be reached by the Lausanne Metro. However, FIP discounts are not valid on the Metro.
+
+{{< highlight >}}
+FIP may not be valid on occasional special steam services.
+{{< /highlight >}}
+
+#### Scheduled routes
+
+- Lausanne-Flon – Echallens – Bercher
+
+{{% /train-category %}}
+
+{{% train-category
     id="mbc"
     title="Transports de la région Morges-Bière-Cossonay (MBC)"
     type="regional"
@@ -566,7 +589,8 @@ FIP Coupons are valid on all routes within Switzerland. The international sectio
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (selected trains: – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -576,7 +600,7 @@ FIP Coupons are valid on all routes within Switzerland. The international sectio
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-The S5 runs only hourly to St. Margrethen; otherwise it terminates in St. Gallen. The S7 runs hourly between Weinfelden and Rorschach and is occasionally extended via St. Margrethen to Lindau-Insel. From St. Margrethen (Border Point), ÖBB FIP Coupons are required.
+The S5 runs hourly between Weinfelden and St. Gallen. In the other half hour, the S3 runs instead, also hourly, on the route Weinfelden – St. Gallen – St. Margrethen – Bregenz. The S7 runs hourly between Weinfelden and Rorschach and is occasionally extended via St. Margrethen to Lindau-Insel. From St. Margrethen (Border Point), ÖBB FIP Coupons are required.
 
 ##### Lines in the Zurich area
 
@@ -587,9 +611,7 @@ The S5 runs only hourly to St. Margrethen; otherwise it terminates in St. Gallen
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-There are also night lines in both regions, replacing regular S-Bahn lines during night hours, which can also be used with FIP.
-
-From the timetable change in December 2026, the S5 will become S3 and run hourly on the route Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+There are also night lines (Nightliner) in both regions, running on the nights of Friday/Saturday and Saturday/Sunday as well as before some major public holidays, which can also be used with FIP. Between Winterthur and St. Gallen, trains already run every half hour.
 
 {{% /train-category %}}
 
@@ -884,7 +906,7 @@ Transfer points where you can change between rail and ship are:
 /%}}
 
 {{% booking id="rhb-website"
-    subtitle="Only for the Berninabahn (Tirano – St. Moritz)"
+    subtitle="For the entire RhB core network including the Berninabahn (Tirano – St. Moritz)"
 /%}}
 
 {{% booking id="db-website"
@@ -920,6 +942,10 @@ FIP tickets cannot be purchased on the train. A penalty fee will be charged for 
 ### Junior Travelcard
 
 In addition, there is the option to purchase a _Junior Travelcard_ for CHF 30. This allows your own children up to and including 15 years of age to travel when accompanied by a parent. The accompanying parent must hold their own valid ticket for the journey (e.g. FIP Coupon or FIP 50 Ticket). The Junior Travelcard can be purchased on-site at public transport points of sale in Switzerland. See the SBB website: [Junior Travelcard](https://www.sbb.ch/en/offers/junior-travelcard).
+
+### Child Companion Card
+
+As a family-independent alternative, there is the _Child Companion Card_ for children aged 6 to 15. It also costs CHF 30 for one year.
 
 ### Day Pass for Children
 
@@ -974,3 +1000,5 @@ When traveling with a Coupon, it is advisable, if possible, also to have the Cou
 [^4]: [SBB – Tickets and travelcards for children and young people](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
 
 [^5]: [Information from Jungfraubahnen Management AG](https://github.com/fipguide/fipguide.github.io/issues/1128)
+
+[^6]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)
