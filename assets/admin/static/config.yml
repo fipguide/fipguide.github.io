@@ -35,7 +35,7 @@ display_url: https://fipguide.org/
 
 i18n:
   structure: multiple_files
-  locales: [en, de, fr]
+  locales: [en, de, fr, nl]
   default_locale: en
 
 x_fip_validity_target_fields_coupon: &fip_validity_target_fields_coupon
@@ -509,6 +509,13 @@ collections:
                 minimal: true
               - label: "Français"
                 name: "fr"
+                widget: "markdown"
+                editor_components:
+                  - "icon"
+                  - "footnote-reference"
+                minimal: true
+              - label: "Nederlands"
+                name: "nl"
                 widget: "markdown"
                 editor_components:
                   - "icon"
@@ -1121,6 +1128,9 @@ singletons:
           - label: "Français"
             name: "fr"
             widget: "string"
+          - label: "Nederlands"
+            name: "nl"
+            widget: "string"
       - label: "Headlines"
         name: "headlines"
         widget: "list"
@@ -1133,4 +1143,7 @@ singletons:
             widget: "string"
           - label: "Français"
             name: "fr"
+            widget: "string"
+          - label: "Nederlands"
+            name: "nl"
             widget: "string"
