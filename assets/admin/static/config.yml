@@ -1082,3 +1082,48 @@ singletons:
             widget: "list"
             i18n: true
             hint: "One name per crossing, shown in both country tables."
+  - name: "styleguide"
+    label: "Styleguide"
+    editor:
+      second_pane: false
+    file: "styleguides/{{locale}}.md"
+    i18n: true
+    fields:
+      - label: "Styleguide"
+        name: "body"
+        widget: "markdown"
+        i18n: true
+  - name: "translations"
+    label: "Translations"
+    editor:
+      second_pane: false
+    file: "styleguides/translation.yaml"
+    extension: "yaml"
+    format: "yaml"
+    fields:
+      - label: "Translations"
+        name: "translations"
+        widget: "list"
+        fields:
+          - label: "Deutsch"
+            name: "de"
+            widget: "string"
+          - label: "English"
+            name: "en"
+            widget: "string"
+          - label: "Français"
+            name: "fr"
+            widget: "string"
+      - label: "Headlines"
+        name: "headlines"
+        widget: "list"
+        fields:
+          - label: "Deutsch"
+            name: "de"
+            widget: "string"
+          - label: "English"
+            name: "en"
+            widget: "string"
+          - label: "Français"
+            name: "fr"
+            widget: "string"
