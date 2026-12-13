@@ -566,7 +566,8 @@ FIP Coupons are valid on all routes within Switzerland. The international sectio
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (selected trains: – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -576,7 +577,7 @@ FIP Coupons are valid on all routes within Switzerland. The international sectio
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-The S5 runs only hourly to St. Margrethen; otherwise it terminates in St. Gallen. The S7 runs hourly between Weinfelden and Rorschach and is occasionally extended via St. Margrethen to Lindau-Insel. From St. Margrethen (Border Point), ÖBB FIP Coupons are required.
+The S5 runs hourly between Weinfelden and St. Gallen. In the other half hour, the S3 runs instead, also hourly, on the route Weinfelden – St. Gallen – St. Margrethen – Bregenz. The S7 runs hourly between Weinfelden and Rorschach and is occasionally extended via St. Margrethen to Lindau-Insel. From St. Margrethen (Border Point), ÖBB FIP Coupons are required.
 
 ##### Lines in the Zurich area
 
@@ -587,9 +588,7 @@ The S5 runs only hourly to St. Margrethen; otherwise it terminates in St. Gallen
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-There are also night lines in both regions, replacing regular S-Bahn lines during night hours, which can also be used with FIP.
-
-From the timetable change in December 2026, the S5 will become S3 and run hourly on the route Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+There are also night lines (Nightliner) in both regions, running on the nights of Friday/Saturday and Saturday/Sunday as well as before some major public holidays, which can also be used with FIP. Between Winterthur and St. Gallen, trains already run every half hour.
 
 {{% /train-category %}}
 
@@ -920,6 +919,10 @@ FIP tickets cannot be purchased on the train. A penalty fee will be charged for 
 ### Junior Travelcard
 
 In addition, there is the option to purchase a _Junior Travelcard_ for CHF 30. This allows your own children up to and including 15 years of age to travel when accompanied by a parent. The accompanying parent must hold their own valid ticket for the journey (e.g. FIP Coupon or FIP 50 Ticket). The Junior Travelcard can be purchased on-site at public transport points of sale in Switzerland. See the SBB website: [Junior Travelcard](https://www.sbb.ch/en/offers/junior-travelcard).
+
+### Child Companion Card
+
+As a family-independent alternative, there is the _Child Companion Card_ for children aged 6 to 15. It also costs CHF 30 for one year.
 
 ### Day Pass for Children
 
