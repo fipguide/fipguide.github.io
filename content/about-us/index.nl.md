@@ -1,6 +1,6 @@
 ---
 title: Over ons
-description: Maak kennis met het team achter de FIP Guide-website en ontdek waarom we FIP Guide hebben opgezet: het communityplatform voor informatie over FIP.
+description: "Maak kennis met het team achter de FIP Guide-website en ontdek waarom we FIP Guide hebben opgezet: het communityplatform voor informatie over FIP."
 ---
 
 {{% float-image
