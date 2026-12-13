@@ -18,7 +18,7 @@ If the page already exists, only translate the added or changed parts. If the tr
 Follow these rules:
 
 - Do not modify the meaning of content. Translate as 1:1 where possible.
-- Use names of the translation language for cities (e.g., Köln in German, "Cologne" in English and "Cologne" in French).
+- Use names of the translation language for cities (e.g., Köln in German, "Cologne" in English and French, and "Keulen" in Dutch).
 - Read and follow any target-language styleguide under `styleguides/` and the language-specific rules in `AGENTS.md`. Use the exact terminology and headline translations in `styleguides/translation.yaml`.
 - For German, follow the German styleguide's preference for neutral participial forms; only use the gender colon when accessibility has been checked.
 - Do not translate the keys of the front matter section, the keys of shortcodes or partials.

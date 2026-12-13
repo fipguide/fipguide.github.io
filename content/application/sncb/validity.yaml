@@ -5,6 +5,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   coupon-1:
     status: valid
@@ -18,6 +20,9 @@ groups:
       fr: |
         **1 coupon**
         <small>Par an.</small>
+      nl: |-
+        **1 coupon**
+        <small>Per jaar.</small>
     type: fip-coupon
   coupon-2:
     status: valid
@@ -31,6 +36,9 @@ groups:
       fr: |
         **2 coupons**
         <small>Par an.</small>
+      nl: |-
+        **2 coupons**
+        <small>Per jaar.</small>
     type: fip-coupon
   coupon-sncf-nord:
     status: valid
@@ -47,6 +55,9 @@ groups:
         **4 / 8 coupons**
 
         <small>Réseau entier : 4 coupons par an. Région Nord : 8 coupons par an.</small>
+      nl: |-
+        **4 / 8 coupons**
+        <small>Volledige netwerk: 4 coupons per jaar. Région Nord: 8 coupons per jaar.</small>
     type: fip-coupon
   relatives-sncf-nord:
     status: valid
@@ -63,6 +74,9 @@ groups:
         **2 / 4 coupons**
 
         <small>Réseau entier : 2 coupons par an. Région Nord : 4 coupons par an.</small>
+      nl: |-
+        **2 / 4 coupons**
+        <small>Volledige netwerk: 2 coupons per jaar. Région Nord: 4 coupons per jaar.</small>
     type: fip-coupon
   relatives-sncf-retired:
     status: valid
@@ -76,6 +90,9 @@ groups:
       fr: |
         **1 coupon**
         <small>Par an (enfant uniquement).</small>
+      nl: |-
+        **1 coupon**
+        <small>Per jaar (alleen voor kinderen).</small>
     type: fip-coupon
   reduced-50:
     status: valid
@@ -83,6 +100,8 @@ groups:
       de: 50 % Rabatt
       en: 50 % discount
       fr: 50 % de réduction
+      nl: |-
+        50% korting
     type: fip-reduced-ticket
   reduced-75:
     status: valid
@@ -90,6 +109,8 @@ groups:
       de: 75 % Rabatt
       en: 75 % discount
       fr: 75 % de réduction
+      nl: |-
+        75% korting
     type: fip-reduced-ticket
 operators:
   bdz:

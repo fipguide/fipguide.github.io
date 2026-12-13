@@ -1,0 +1,5 @@
+---
+title: Veelgestelde vragen
+---
+
+{{< faq >}}
