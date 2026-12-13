@@ -884,7 +884,7 @@ Points de correspondance train-bateau :
 /%}}
 
 {{% booking id="rhb-website"
-    subtitle="Uniquement pour la Berninabahn (Tirano – St. Moritz)"
+    subtitle="Pour l’ensemble du réseau principal de la RhB, y compris la Berninabahn (Tirano – St. Moritz)"
 /%}}
 
 {{% booking id="db-website"

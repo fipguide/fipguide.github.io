@@ -884,7 +884,7 @@ Transfer points where you can change between rail and ship are:
 /%}}
 
 {{% booking id="rhb-website"
-    subtitle="Only for the Berninabahn (Tirano – St. Moritz)"
+    subtitle="For the entire RhB core network including the Berninabahn (Tirano – St. Moritz)"
 /%}}
 
 {{% booking id="db-website"
