@@ -18,7 +18,7 @@
   "homepage": "https://github.com/fipguide/fipguide.github.io#readme",
   "description": "",
   "dependencies": {
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
     "@fontsource/sansita": "^5.3.1",
     "@material-symbols/svg-700": "^0.50.0",
     "@panzoom/panzoom": "^4.6.2",
