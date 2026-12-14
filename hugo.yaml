@@ -62,6 +62,6 @@ cascade:
 
 params:
   gitHubUrl: "https://github.com/fipguide/fipguide.github.io"
-  taxationRemoteBaseURL: "https://fipguide.gitpages.tech.rz.db.de/taxation/"
+  taxationRemoteBaseURL: "https://fipguide.gitpages.tech.rz.db.de/taxation/v2.0.0/"
 
 taxonomies: {}
