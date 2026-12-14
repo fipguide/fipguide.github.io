@@ -36,8 +36,7 @@ Le FIP est accepté par les opérateurs suivants :
     title="Appenzeller Bahnen (AB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Appenzeller Bahnen exploite un réseau ferroviaire dans les cantons d’Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Saint-Gall et Thurgovie. Des services existent en voie normale, étroite et métrique, avec des sections à crémaillère. Quelques lignes d’autobus sont également exploitées.
@@ -60,8 +59,7 @@ Tous ces services sont accessibles avec le FIP.
     title="Aare Seeland mobil (ASM)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Aare Seeland mobil exploite plusieurs lignes à voie métrique en Suisse. En outre, un grand nombre de lignes d’autobus sont exploitées.
@@ -83,8 +81,7 @@ Tous ces services sont accessibles avec le FIP.
     title="Aargau Verkehr AG (AVA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Aargau Verkehr AG est issue de la fusion de BDWM Transport (BDWM) et de la Wynental- und Suhrentalbahn (WSB). Le réseau comprend trois lignes de tram/train à voie métrique dans les cantons d’Argovie et de Zurich, ainsi que plusieurs lignes d’autobus.
@@ -104,8 +101,7 @@ Si les réductions FIP sont valables sur les lignes ferroviaires listées ci-des
     title="Baselland Transport (BLT)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Baselland Transport AG exploite plusieurs lignes de tram et des bus dans la région de Bâle. Si le FIP est valable sur toutes les lignes d’autobus, nous n’avons pas connaissance de sa validité sur les lignes de tram. Seules les lignes ci-dessous sont assurément accessibles avec le FIP.
@@ -122,8 +118,7 @@ Baselland Transport AG exploite plusieurs lignes de tram et des bus dans la rég
     title="Chemins de fer du Jura (CJ)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les Chemins de fer du Jura sont une entreprise ferroviaire de la région jurassienne en Suisse. Outre une ligne à voie normale, elle exploite plusieurs lignes à voie métrique. Des lignes d’autobus sont également proposées.
@@ -143,8 +138,7 @@ Tous ces services sont accessibles avec le FIP.
     title="Ferrovie Autolinee Regionali Ticinesi (FART)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Ferrovie Autolinee Regionali Ticinesi (FART) exploite, outre quelques lignes d’autobus, la section suisse de la Centovallibahn de Locarno à Domodossola en Italie, sur laquelle circule également le Treno Panoramico Vigezzo Vision.
@@ -178,8 +172,7 @@ Les réservations de sièges peuvent être achetées [en ligne sur le site de Ce
     title="Forchbahn (FB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La Forchbahn est une ligne à voie métrique circulant entre Zurich et Esslingen. À l’intérieur de Zurich, elle emprunte le réseau de tram, mais en tant que ligne express, elle ne s’arrête qu’aux arrêts principaux. Elle est intégrée au réseau RER de Zurich en tant que ligne S18. Le FIP est valable sur toute la ligne.
@@ -195,8 +188,7 @@ La Forchbahn est une ligne à voie métrique circulant entre Zurich et Esslingen
     title="Frauenfeld–Wil (FW)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La Frauenfeld–Wil est une ligne à voie métrique entre Wil, dans le canton de Saint-Gall, et Frauenfeld, en Thurgovie. Le FIP est valable sur toute la ligne.
@@ -212,8 +204,7 @@ La Frauenfeld–Wil est une ligne à voie métrique entre Wil, dans le canton de
     title="Jungfraubahn (JB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La Jungfraubahn est un consortium d’anciennes compagnies privées opérant autour du Jungfraujoch. Il se compose des opérateurs suivants :
@@ -261,12 +252,33 @@ On nous a signalé qu'il n'est pas possible d'utiliser le FIP pour les voyages e
 {{% /train-category %}}
 
 {{% train-category
+    id="leb"
+    title="Lausanne–Echallens–Bercher (LEB)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+%}}
+
+Le chemin de fer Lausanne–Echallens–Bercher (LEB) est une ligne privée à voie métrique dans le canton suisse de Vaud. Il relie le centre de Lausanne au Gros-de-Vaud. [^6]
+
+À Lausanne, le LEB part de la gare de Lausanne-Flon. Celle-ci se trouve à environ 12 minutes à pied, en montée, de la gare principale de Lausanne, mais peut aussi être rejointe avec le métro de Lausanne. Les réductions FIP ne sont toutefois pas valables dans le métro.
+
+{{< highlight inofficial >}}
+Le FIP peut ne pas être valable sur les trains spéciaux à vapeur circulant occasionnellement.
+{{< /highlight >}}
+
+#### Lignes régulières
+
+- Lausanne-Flon – Echallens – Bercher
+
+{{% /train-category %}}
+
+{{% train-category
     id="mbc"
     title="Transports de la région Morges–Bière–Cossonay (MBC)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 MBC est une entreprise de transport régionale du canton de Vaud. Elle exploite deux lignes à voie métrique, plusieurs lignes d’autobus et un funiculaire.
@@ -285,8 +297,7 @@ Les bus et trains à voie étroite sont accessibles avec le FIP ; pour le funicu
     title="Matterhorn Gotthard Bahn (MGB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 La Matterhorn Gotthard Bahn dispose d’un réseau de 144 km dans les cantons du Valais, d’Uri et des Grisons. Si toutes les réductions FIP sont reconnues sur certaines lignes, ce n’est pas le cas entre Zermatt et Gornergrat, où seuls les Billets FIP 50 sont acceptés. Le transport auto par le tunnel de la Furka est totalement exclu du FIP. Le FIP est entièrement accepté sur les lignes d’autobus.
@@ -308,8 +319,7 @@ Une réservation est obligatoire pour le Glacier Express, exploité conjointemen
     title="Chemin de fer Montreux–Oberland Bernois (MOB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 La Montreux–Oberland bernois (MOB) exploite la ligne à voie métrique de Montreux à Lenk im Simmental. Aujourd’hui, la plupart des trains circulent seulement entre Montreux et Zweisimmen, voire jusqu’à Interlaken Ost. La section Zweisimmen – Lenk im Simmental est exploitée indépendamment, sans liaisons directes.
@@ -339,8 +349,7 @@ Pour le GoldenPass Express (trains directs de Montreux à Interlaken Ost) et le 
     title="Transports Montreux–Vevey–Riviera (MVR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 MVR possède plusieurs lignes à voie étroite et des funiculaires à Montreux et Vevey, au bord du Léman. Les services sur ces lignes sont aujourd’hui exploités par la MOB ; les détails relatifs à la validité FIP se trouvent donc sous « Chemin de fer Montreux–Oberland Bernois (MOB) ».
@@ -352,8 +361,7 @@ MVR possède plusieurs lignes à voie étroite et des funiculaires à Montreux e
     title="Nyon–St-Cergue–Morez (Nyon–La Cure) (NStCM)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La NStCM est une entreprise ferroviaire du canton de Vaud. Elle exploite uniquement la ligne à voie métrique de Nyon, au bord du Léman, à St-Cergue et jusqu’à la frontière française à La Cure.
@@ -371,8 +379,7 @@ Le FIP est valable sur toute la ligne.
     title="Oensingen-Balsthal-Bahn AG (OeBB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 OeBB (à ne pas confondre avec ÖBB) est une entreprise ferroviaire du canton de Soleure. Elle exploite uniquement une ligne de 4 km entre Oensingen et Balsthal.
@@ -390,8 +397,7 @@ Le FIP est valable sur toute la ligne.
     title="RegionAlps (RA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 RA est une entreprise ferroviaire du canton du Valais et exploite diverses lignes régionales.
@@ -411,8 +417,7 @@ Le FIP est valable sur toutes les lignes.
     title="Rigi Bahnen AG (RB)"
     type="funicular"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les Rigi Bahnen exploitent deux lignes ferroviaires ainsi que plusieurs téléphériques.
@@ -443,8 +448,7 @@ Le FIP n’est valable que partiellement sur les lignes listées ci-dessous ; su
     title="Regionalverkehr Bern–Solothurn (RBS)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La RBS est une entreprise de transport régional qui exploite quatre lignes ferroviaires à voie métrique dans les cantons de Berne et de Soleure. Celles-ci sont en partie intégrées au RER de Berne. Le FIP est reconnu sur toutes les lignes, à l’exception de la S9 et de la ligne de tram 6. De plus, la RBS exploite également des lignes de bus sur lesquelles le FIP est intégralement reconnu. [^2]
@@ -470,8 +474,7 @@ La RBS est une entreprise de transport régional qui exploite quatre lignes ferr
     title="Chemins de fer rhétiques (RhB)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=partially
+    reservation="partially-required"
 %}}
 
 Les Chemins de fer rhétiques exploitent principalement des lignes dans le canton des Grisons et circulent aussi jusqu’en Italie. Ils sont internationalement connus pour les trains panoramiques Bernina Express et Glacier Express. Des lignes d’autobus sont également exploitées par les RhB.
@@ -500,8 +503,7 @@ Pour le Glacier Express, des réservations payantes doivent être achetées à l
     title="Schweizerische Südostbahn (SOB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 La Schweizerische Südostbahn (SOB) exploite des services réguliers à la fois sur ses propres lignes et sur certaines lignes de la CFF. En coopération avec la CFF, les trains régionaux connus tels que le Voralpen-Express/Treno Gottardo, l’Alpenrhein-Express et l’Aare Linth sont également exploités par la SOB.
@@ -526,8 +528,7 @@ Sur tous les autres itinéraires, seul le Coupon FIP de la CFF est valable.
     title="Società Subalpina di Imprese Ferroviarie (SSIF)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=partially
+    reservation="partially-required"
 %}}
 
 La Società Subalpina di Imprese Ferroviarie exploite la section italienne de la ligne Centovalli de Camedo à Domodossola.
@@ -557,8 +558,7 @@ Les réservations de sièges peuvent être achetées [en ligne sur le site de Ce
     title="Sihltal Zürich Uetliberg Bahn (SZU)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La SZU exploite les deux lignes S-Bahn S4 et S10 du RER de Zurich. Elles relient Zürich HB à Sihlwald et à l’Uetliberg. Les deux lignes sont intégrées au FIP.
@@ -575,8 +575,7 @@ La SZU exploite les deux lignes S-Bahn S4 et S10 du RER de Zurich. Elles relient
     title="Regionalbahn THURBO (THURBO)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Thurbo AG est une entreprise ferroviaire en Suisse orientale ainsi qu’en trafic transfrontalier avec l’Allemagne et l’Autriche. Elle exploite diverses lignes du RER de Saint-Gall et du RER de Zurich, ainsi que quelques liaisons `RE`.
@@ -589,7 +588,8 @@ Les Coupons FIP sont valables sur toutes les lignes en Suisse. Les sections inte
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (certains trains : – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -599,7 +599,7 @@ Les Coupons FIP sont valables sur toutes les lignes en Suisse. Les sections inte
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-La S5 circule une fois par heure seulement jusqu’à St. Margrethen, sinon elle a son terminus à St. Gallen. La S7 circule une fois par heure entre Weinfelden et Rorschach et est ponctuellement prolongée via St. Margrethen jusqu’à Lindau-Insel. À partir de St. Margrethen (gare frontière), des Coupons FIP de l’ÖBB sont nécessaires.
+La S5 circule toutes les heures entre Weinfelden et St. Gallen. Pendant l’autre demi-heure, la S3 circule à la place, également toutes les heures, sur la ligne Weinfelden – St. Gallen – St. Margrethen – Bregenz. La S7 circule une fois par heure entre Weinfelden et Rorschach et est ponctuellement prolongée via St. Margrethen jusqu’à Lindau-Insel. À partir de St. Margrethen (gare frontière), des Coupons FIP de l’ÖBB sont nécessaires.
 
 ##### Lignes dans la région de Zurich
 
@@ -610,9 +610,7 @@ La S5 circule une fois par heure seulement jusqu’à St. Margrethen, sinon elle
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-Il existe également des lignes de nuit dans les deux régions, remplaçant les lignes RER habituelles pendant les heures nocturnes, également utilisables avec le FIP.
-
-À partir du changement d’horaire de décembre 2026, le S5 deviendra S3 et circulera toutes les heures sur la ligne Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+Il existe également des lignes de nuit (Nightliner) dans les deux régions, circulant les nuits de vendredi à samedi et de samedi à dimanche ainsi que avant certains jours fériés importants, également utilisables avec le FIP. Entre Winterthur et St. Gallen, les trains circulent déjà toutes les demi-heures.
 
 {{% /train-category %}}
 
@@ -621,8 +619,7 @@ Il existe également des lignes de nuit dans les deux régions, remplaçant les 
     title="Transports de Martigny et Régions (TMR)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=partially
+    reservation="partially-required"
 %}}
 
 TMR est une entreprise de transport du canton du Valais. Elle exploite une ligne ferroviaire, le Mont-Blanc Express. Elle exploite également quelques lignes d’autobus dans la région.
@@ -646,8 +643,7 @@ Les trains après 23 h sont soumis à réservation, à effectuer au moins 30 min
     title="Transports publics du Chablais (TPC)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les TPC exploitent quatre lignes ferroviaires à voie métrique dans les cantons de Vaud et du Valais, ainsi que des lignes d’autobus.
@@ -669,8 +665,7 @@ Tous les services sont utilisables avec les réductions FIP SP.
     title="Transports publics fribourgeois (TPF)"
     type="funicular"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les TPF exploitent trois lignes à voie normale, une ligne à voie étroite et un funiculaire dans le canton de Fribourg. Ils proposent également plusieurs lignes d’autobus.
@@ -692,8 +687,7 @@ Tous les services sont utilisables avec les réductions FIP SP.
     title="Transports Vallée-de-Joux – Yverdon-les-Bains – Sainte-Croix (TRAVYS)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 TRAVYS est une entreprise de transport exploitant une ligne à voie normale et une ligne à voie étroite ainsi que diverses lignes d’autobus au nord du canton de Vaud.
@@ -712,8 +706,7 @@ Tous ces services sont utilisables avec les réductions FIP SP. La section à vo
     title="Transports Publics Neuchâtelois (TRN)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les Transports Publics Neuchâtelois est une entreprise de transport du canton de Neuchâtel exploitant des chemins de fer, des funiculaires et des lignes d’autobus, sous la marque « transN ».
@@ -736,8 +729,7 @@ Nous savons que quatre lignes ferroviaires peuvent être utilisées avec les ré
     title="Waldenburgerbahn (WB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La Waldenburgerbahn désigne la ligne entre Liestal et Waldenburg, désormais exploitée par Baselland Transport (BLT). Voir la section dédiée.
@@ -749,8 +741,7 @@ La Waldenburgerbahn désigne la ligne entre Liestal et Waldenburg, désormais ex
     title="Wynental- und Suhrentalbahn (WSB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La WSB fait désormais partie d’Aargau Verkehr AG (AVA). Voir la section dédiée.
@@ -762,8 +753,7 @@ La WSB fait désormais partie d’Aargau Verkehr AG (AVA). Voir la section dédi
     title="Zentralbahn (ZB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
 %}}
 
 La Zentralbahn exploite un réseau à voie métrique constitué de la ligne du Brünig (Lucerne – Interlaken Ost), du chemin de fer Lucerne–Stans–Engelberg et de la ligne Meiringen–Innertkirchen (MIB).
@@ -789,8 +779,7 @@ Une réservation pour le `PE` entre Lucerne et Interlaken Ost peut être acheté
     title="Bielersee-Schifffahrts-Gesellschaft (BSG)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La BSG exploite des bateaux sur le lac de Bienne (Bielersee) sur les lignes :
@@ -811,8 +800,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur ces lignes. Points de co
     title="Compagnie générale de navigation (Lac Léman) (CGN)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La CGN exploite différentes lignes de navigation sur le lac Léman.
@@ -838,8 +826,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur toutes les lignes. Point
     title="Société de navigation sur les Lacs de Neuchâtel et Morat (LNM)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La LNM exploite des services sur le lac de Neuchâtel et le lac de Morat sur les lignes :
@@ -861,8 +848,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur ces lignes. Points de co
     title="Schifffahrtsgesellschaft des Vierwaldstättersees (SGV)"
     type="ship"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La SGV exploite différentes lignes de navigation sur le lac des Quatre-Cantons. La 1re classe se trouve sur le pont supérieur des bateaux.
@@ -888,8 +874,7 @@ Points de correspondance train-bateau :
     title="Zürichsee Schifffahrtsgesellschaft (ZSG)"
     type="ship"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 La ZSG exploite différentes lignes de navigation sur le lac de Zurich.
@@ -916,15 +901,15 @@ Points de correspondance train-bateau :
 ### En ligne
 
 {{% booking id="sbb-website"
-    subtitle="Le site des CFF permet aussi de réserver de nombreux trajets SP."
+    subtitle="Le site des CFF permet aussi de réserver de nombreux trajets SP"
 /%}}
 
 {{% booking id="rhb-website"
-    subtitle="Uniquement pour la Berninabahn (Tirano – St. Moritz)"
+    subtitle="Pour l’ensemble du réseau principal de la RhB, y compris la Berninabahn (Tirano – St. Moritz)"
 /%}}
 
 {{% booking id="db-website"
-    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP."
+    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP"
 /%}}
 
 ### En gare
@@ -933,7 +918,10 @@ Points de correspondance train-bateau :
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+    subtitle="Des réservations peuvent être achetées pour certaines liaisons SP"
+/%}}
 
 Il existe également des guichets des différentes compagnies SP, qui vendent généralement uniquement les billets de leur propre compagnie.
 
@@ -953,6 +941,10 @@ L’achat de billets FIP à bord n’est pas possible. Des frais de pénalité s
 ### Carte Junior
 
 En outre, il est possible d’acheter une _Carte Junior_ pour 30 CHF. Elle permet à ses propres enfants jusqu’à 15 ans inclus de voyager lorsqu’ils sont accompagnés par un parent. Le parent accompagnateur doit disposer de son propre titre de transport valable pour le trajet (par ex. Coupon FIP ou Billet FIP 50). La Carte Junior peut être achetée sur place auprès des points de vente des transports publics en Suisse. Voir le site web des CFF : [Carte Junior](https://www.sbb.ch/fr/offres/carte-junior).
+
+### Carte d’accompagnement pour enfants
+
+En alternative indépendante de la famille, il existe la _Carte d’accompagnement pour enfants_ pour les enfants de 6 à 15 ans. Elle coûte également 30 CHF pour un an.
 
 ### Carte journalière Enfant
 
@@ -1007,3 +999,5 @@ Lors d’un voyage avec un Coupon, il est conseillé, si possible, de disposer �
 [^4]: [SBB – Billets et abonnements pour les enfants et les jeunes](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
 
 [^5]: [Information from Jungfraubahnen Management AG](https://github.com/fipguide/fipguide.github.io/issues/1128)
+
+[^6]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)

@@ -40,8 +40,7 @@ Reservations (with surcharges) are mandatory on long-distance trains.
     title="Frecciarossa (FR AV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Highest Italian train category for long-distance high-speed trains. Frecciarossa 1000 is marked for higher speed and service.
@@ -63,8 +62,7 @@ When used with a FIP Coupon, these trains require a supplement. The supplement t
     title="Frecciargento (FA AV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed tilting trains.
@@ -86,8 +84,7 @@ When used with a FIP Coupon, these trains require a supplement. The supplement t
     title="Frecciabianca (FB)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Fast trains outside high-speed lines.
@@ -105,8 +102,7 @@ When used with a FIP Coupon, these trains require a supplement. The supplement t
     title="FrecciaLink (FL)"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Connecting buses for high-speed trains.
@@ -120,8 +116,7 @@ Connecting buses for high-speed trains.
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Fast trains mostly outside high-speed lines.
@@ -137,8 +132,7 @@ When used with a FIP Coupon, these trains require a supplement. The supplement t
     title="InterCity Notte (ICN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 National night train with sleeper, couchette, and seat cars.
@@ -156,8 +150,7 @@ When used with a FIP Coupon, these trains require a supplement. The supplement t
     title="Eurocity (EC) / Railjet (RJ) / Railjet Xpress (RJX)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 International fast trains to Germany, Austria, and Switzerland.
@@ -180,8 +173,7 @@ The reservation price always includes a surcharge when using a FIP Coupon.
     title="Nightjet (NJ) / Euronight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 International night trains to Germany, Austria, and Switzerland.
@@ -203,8 +195,7 @@ The variable reservation price always includes a surcharge when using a FIP Coup
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 International high-speed trains of the highest category on the route between Frankfurt, Karlsruhe, Zurich, and Milan.
@@ -232,8 +223,7 @@ Reservations are mandatory within Italy and for cross-border journeys to Switzer
     title="Regionale Veloce (RV)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Fast regional trains stopping at main stations.
@@ -249,8 +239,7 @@ Tickets for regional trains may be train-bound. See [Train binding in regional t
     title="Regionale (R / REG)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains stopping at most stations.
@@ -266,8 +255,7 @@ Tickets for regional trains may be train-bound. See [Train binding in regional t
     title="Metropolitano (M) / Servizio Ferroviario Metropolitano (sfm)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Suburban rail systems in Naples (`M`) and Turin (`sfm`).
@@ -283,8 +271,7 @@ Metro lines are sometimes also marked as `M` and cannot be used with FIP.
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Buses are excluded from FIP discounts. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
@@ -318,13 +305,13 @@ For FIP 50 Tickets, the price is likewise made up of the supplement and a 50% di
 ### Online
 
 {{% booking id="db-website-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. For national and cross-border journeys. Cross-border FIP 50 Tickets for the entire route (not valid in your own country)"
 %}}
 For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munich and Italy, through FIP 50 Tickets to Milan can be booked.
 {{% /booking %}}
@@ -332,7 +319,7 @@ For the `ECE` Frankfurt – Milan or the `EC` on the Brenner route between Munic
 ### Telephone
 
 {{% booking id="db-phone-fip-db"
-    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees."
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany. Cross-border FIP 50 Tickets, with ticket portion only for the Swiss/Austrian and Italian section, for Deutsche Bahn employees"
 %}}
 For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. For the `EC` on the Brenner route between Munich and Italy, this is also possible. Both have no validity in the German section.
 {{% /booking %}}
@@ -346,22 +333,9 @@ For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked
 /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Additional cheaper options for cross-border trains between Switzerland and Italy"
+    subtitle="Only ECE trains from Milan to Germany or EC trains on the Brenner route between Italy and Germany"
 %}}
-{{% highlight inofficial %}}
-We are currently receiving increasing feedback that booking FIP Tickets and reservations at DB ticket offices is not possible. Booking is only possible via the old sales system. Where possible, staff at the DB Reisezentrum can switch to this system (see [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1498379195708084395)). It is not known to us whether the restrictions are temporary or permanent. If you experience problems during booking, we recommend purchasing FIP 50 Tickets and reservations directly at Trenitalia ticket offices.
-{{% /highlight %}}
-The surcharge or reservation price for cross-border `EC`/`ECE` trains between Switzerland and Italy at the DB Reisezentrum (ticket office) is only € 10 (2nd class) or € 13 (1st class) and includes a seat reservation (e.g., to Frankfurt).
-
-{{% highlight inofficial %}}
-National long-distance tickets are issued with the _DIRITTO AMMISSIONE_ supplement. This supplement is cheaper than the _CAMBIO SERVIZIO_ supplement and is officially only valid for duty travel, but we are not aware of any issues during ticket inspections when using these tickets for private travel.
-
-**Prices for _DIRITTO AMMISSIONE_:**
-
-Le Frecce (FR, FA, FB): € 25 (1st/2nd class) \
-InterCity (IC): € 3 (1st/2nd class) \
-InterCity Notte (ICN): € 25 (1st/2nd class, seat car)
-{{% /highlight %}}
+For the `ECE` Frankfurt – Milan, through FIP 50 Tickets to Milan can be booked. This is also possible for the `EC` on the Brenner route between Munich and Italy.
 {{% /booking %}}
 
 {{% booking id="sbb-ticket-office"
