@@ -40,8 +40,7 @@ KD ne distingue pas de catégories de trains différentes. Les trains ont en gé
     title="Bus"
     type="bus"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Le FIP est accepté sur toutes les lignes de bus KD. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
@@ -89,6 +88,7 @@ Les Billets FIP 50 peuvent être vendus uniquement pour les trajets nationaux.
 {{% booking id="kd-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne"
     reservations=nil
 /%}}
 

@@ -40,8 +40,7 @@ Nur S-Bahnen sind mit FIP Freifahrtscheinen uneingeschränkt nutzbar. In anderen
     title="AVE"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Langstreckenverbindungen mit normalspurigen und umspurbaren Hochgeschwindigkeitszügen (bis 300 km/h). FIP Freifahrtscheine werden nicht anerkannt.
@@ -63,8 +62,7 @@ Die internationalen AVE von / nach Frankreich haben je nach Streckenabschnitt un
     title="Avlo"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Niedrigpreis-Hochgeschwindigkeitszüge (bis 300 km/h).
@@ -76,8 +74,7 @@ Niedrigpreis-Hochgeschwindigkeitszüge (bis 300 km/h).
     title="Euromed"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Umspurbare Hochgeschwindigkeitszüge (Figueres {{< icon "arrow_range" >}} Alicante). FIP Freifahrtscheine werden nicht anerkannt.
@@ -95,8 +92,7 @@ Umspurbare Hochgeschwindigkeitszüge (Figueres {{< icon "arrow_range" >}} Alican
     title="Alvia"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Umspurbare Hochgeschwindigkeitszüge (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
@@ -114,8 +110,7 @@ Umspurbare Hochgeschwindigkeitszüge (bis 250 km/h). FIP Freifahrtscheine werden
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Reisezüge zwischen Regional- und Hochgeschwindkeitsverkehr (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
@@ -133,8 +128,7 @@ Reisezüge zwischen Regional- und Hochgeschwindkeitsverkehr (bis 250 km/h). FIP 
     title="Celta: Porto – Vigo"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Der Celta ist ein internationaler Kooperationszug zwischen der Renfe und der portugiesischen CP von Porto nach Vigo. FIP Freifahrtscheine werden nicht anerkannt.
@@ -150,8 +144,7 @@ Der Celta ist ein internationaler Kooperationszug zwischen der Renfe und der por
     title="Avant"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Hochgeschwindkeitszüge, Reisedauer < 90 Minuten. FIP Freifahrtscheine werden nicht anerkannt.
@@ -165,8 +158,7 @@ Hochgeschwindkeitszüge, Reisedauer < 90 Minuten. FIP Freifahrtscheine werden ni
     title="MD"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Beschleunigter Regionalverkehr. FIP Freifahrtscheine werden nur auf nicht reservierungspflichtigen Zügen dieser Kategorie anerkannt. Aktuell ist das nur auf der Route Barcelona(-Girona-Figueres)-Port Bou der Fall.
@@ -186,8 +178,7 @@ Es besteht Reservierungspflicht, außer auf der Route Barcelona(-Girona-Figueres
     title="Cercanías / Rodalia / Aldiriak"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Pendlerzüge, vergleichbar mit einer S-Bahn. FIP Freifahrtscheine sind hier uneingeschränkt gültig.
@@ -218,7 +209,9 @@ Teilweise sind die Cercanías nur über Zugangsschranken erreichbar. Vor Ort mus
 ## Ticket- und Reservierungskauf
 
 {{% highlight important %}}
-Die Renfe führt derzeit ein neues Ticketsystem ein. Dies hat auch Auswirkungen auf die Buchung von FIP Tickets über externe Agenturen und die Buchung über das DB Reisezentrum. Derzeit wird von Einschränkungen bei der Buchung berichtet. Sobald uns konkrete Informationen vorliegen, werden wir diese Seite aktualisieren.
+Seit dem 13.12.2026 werden in DB Reisezentren keine FIP Tickets für Spanien mehr verkauft.
+
+Die Renfe führt derzeit ein neues Ticketsystem ein. Dies hat auch Auswirkungen auf die Buchung von FIP Tickets über externe Agenturen. Derzeit wird von Einschränkungen bei der Buchung berichtet. Sobald uns konkrete Informationen vorliegen, werden wir diese Seite aktualisieren.
 
 Weitere Updates kannst du in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424) verfolgen.
 {{% /highlight %}}
@@ -237,17 +230,6 @@ Die Buchung von Reservierungen, FIP Globalpreis oder FIP 50 ist online nicht mö
 Eine telefonische Buchung bei Renfe scheint nicht möglich zu sein. Bei der Hotline wird man lediglich an Ticketschalter verwiesen, wenn man nach FIP-Tickets fragt.
 
 ### Vor Ort
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### FIP Globalpreis
-
-In den DB Reisezentren können Tickets für reservierungspflichtige Züge verkauft werden. Hier ist darauf zu achten, dass als Klasse entweder "T" (für Turista) oder "P" (für Preferente) angegeben wird. Wenn als Klasse die 1. Klasse oder 2. Klasse ausgewählt wird, schlägt das Ausstellen der Tickets mit einer Fehlermeldung fehl. Es wurde zudem berichtet, dass die Buchung der Klasse "P" teilweise fehlschlägt, in diesem Fall funktioniert eine Buchung der Klasse "T" oftmals. Eine Buchungsgebühr wird nicht erhoben.
-![Beispielticket AVE von Malaga nach Madrid in Klasse T](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 

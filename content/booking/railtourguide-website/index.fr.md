@@ -2,7 +2,7 @@
 title: Site Web RailTourGuide
 description: Informations de réservation pour le site web RailTourGuide.
 params:
-  fee: 5 £ / 10 £ / 5 €
+  fee: 7,50 £/€ par personne
   fip_global_fare: true
   booking_link: https://www.railtourguide.com/rail-staff-travel-eurostar/
   type: website
@@ -17,7 +17,4 @@ Des billets au Tarif Global FIP peuvent être achetés via RailTourGuide. Les pr
 Pour obtenir un devis, veuillez remplir le formulaire en ligne et vous inscrire comme client auprès de RailTourGuide. Votre demande sera traitée sous 24 heures, pendant les heures d’ouverture de RailTourGuide. Le paiement sera effectué ultérieurement.
 {{% /booking-section %}}
 
-**Des frais de réservation sont facturés par réservation :**
-
-- Paiement par virement bancaire : 5 £ ou 5 €.
-- Paiement par carte de crédit : 10 £.
+**Des frais de réservation de 7,50 £/7,50 € par personne sont facturés.** Le paiement peut être effectué par virement bancaire en livres sterling ou en euros.

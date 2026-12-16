@@ -40,8 +40,7 @@ Seuls les trains de banlieue (Cercanías) sont accessibles sans restriction avec
     title="AVE"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains longue distance à grande vitesse à voie normale et à écartement variable (jusqu’à 300 km/h). Les Coupons FIP ne sont pas acceptés.
@@ -63,8 +62,7 @@ Les AVE internationaux vers/depuis la France ont des tarifs FIP Global différen
     title="Avlo"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à bas prix (jusqu’à 300 km/h).
@@ -76,8 +74,7 @@ Trains à grande vitesse à bas prix (jusqu’à 300 km/h).
     title="Euromed"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à écartement variable (Figueres {{< icon "arrow_range" >}} Alicante). Les Coupons FIP gratuits ne sont pas acceptés.
@@ -95,8 +92,7 @@ Trains à grande vitesse à écartement variable (Figueres {{< icon "arrow_range
     title="Alvia"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
@@ -114,8 +110,7 @@ Trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Co
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains de voyageurs entre le régional et la grande vitesse (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
@@ -133,8 +128,7 @@ Trains de voyageurs entre le régional et la grande vitesse (jusqu’à 250 km
     title="Celta: Porto – Vigo"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Le Celta est un train international entre Renfe et CP (Portugal) de Porto à Vigo. Les Coupons FIP gratuits ne sont pas acceptés.
@@ -150,8 +144,7 @@ Le Celta est un train international entre Renfe et CP (Portugal) de Porto à Vig
     title="Avant"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse, durée de trajet < 90 minutes. Les Coupons FIP gratuits ne sont pas acceptés.
@@ -165,8 +158,7 @@ Trains à grande vitesse, durée de trajet < 90 minutes. Les Coupons FIP gratuit
     title="MD"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains régionaux accélérés. Les Coupons FIP gratuits ne sont acceptés que sur les trains non soumis à réservation obligatoire de cette catégorie. Actuellement, cela ne concerne que la ligne Barcelone(-Girona-Figueres)-Port Bou.
@@ -186,8 +178,7 @@ Les réservations sont obligatoires, sauf sur la ligne Barcelone(-Gérone-Figuer
     title="Cercanías / Rodalia / Aldiriak"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains de banlieue, comparables à un RER/S-Bahn. Les Coupons FIP gratuits sont valables sans restriction.
@@ -218,7 +209,9 @@ Dans certains cas, les Cercanías ne sont accessibles que par des portiques. Sur
 ## Achat de billets et réservations
 
 {{% highlight important %}}
-Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes et dans les centres de services DB. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
+Depuis le 13 décembre 2026, les guichets DB ne vendent plus de Billets FIP pour l’Espagne.
+
+Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
 
 Vous pouvez suivre les prochaines mises à jour dans la [communauté FIP Guide](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
 {{% /highlight %}}
@@ -237,17 +230,6 @@ Les Billets FIP Global et FIP 50 ne peuvent pas être achetés en ligne.
 Non disponible – il faut se rendre au guichet Renfe.
 
 ### En gare
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### Tarif Global FIP
-
-Dans les centres de services DB, il est possible d’acheter des billets pour les trains à réservation obligatoire. Il est important de sélectionner la classe « T » (pour Turista) ou « P » (pour Preferente). Si l’on choisit « 1re classe » ou « 2de classe », l’émission du billet échoue avec un message d’erreur. Il a également été signalé que la réservation en classe « P » échoue parfois ; dans ce cas, la réservation en classe « T » fonctionne généralement. Aucun frais de réservation n’est appliqué.
-![Billet AVE exemple de Malaga à Madrid en classe T](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 

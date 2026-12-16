@@ -23,5 +23,5 @@ Mit dem Beitritt zur FIP setzt LTG ein Zeichen für die Integration in das inter
 Informationen zur Nutzung von Fahrvergünstigungen mit FIP in Litauen sind in Kürze hier auf der Seite zu finden.
 
 {{% update date="2026-01-08" %}}
-Informationen zur Nutzung von Fahrvergünstigungen mit FIP in [Litauen](/country/lithuania) und [LTG-Link](/operator/ltg) sind jetzt hier im FIP Guide verfügbar.
+Informationen zur Nutzung von Fahrvergünstigungen mit FIP in [Litauen](/country/lithuania) und [LTG Link](/operator/ltg) sind jetzt hier im FIP Guide verfügbar.
 {{% /update %}}
