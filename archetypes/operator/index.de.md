@@ -126,6 +126,17 @@ Hier können weitere wichtige Informationen ergänzt werden.
 
 ## Ticket- und Reservierungskauf
 
+<!--
+  Füge die Buchungsfilter hinzu, die für diesen Betreiber gelten. Entferne alle, die nicht zutreffen.
+-->
+
+{{% booking-filters
+  reservations=true
+  fip_global_fare=true
+  fip_50=true
+  fip_75=true
+%}}
+
 ### Online
 
 <!--
