@@ -71,7 +71,7 @@ Niedrigpreis-Hochgeschwindigkeitszüge (bis 300 km/h).
 
 {{% train-category
     id="euromed"
-    title="Euromed"
+    title="AVE Euromed"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
@@ -88,32 +88,14 @@ Umspurbare Hochgeschwindigkeitszüge (Figueres {{< icon "arrow_range" >}} Alican
 {{% /train-category %}}
 
 {{% train-category
-    id="alvia"
-    title="Alvia"
-    type="highspeed"
-    fip_accepted=partially
-    reservation="required"
-%}}
-
-Umspurbare Hochgeschwindigkeitszüge (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
-
-**FIP Globalpreis (Distanzunabhängig):**[^5]
-
-- Elige: 6,50 €
-- Elige Confort: 10 €
-- Prémium: 23,50 €
-
-{{% /train-category %}}
-
-{{% train-category
     id="ic"
-    title="Intercity (IC)"
+    title="Intercity"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
 %}}
 
-Reisezüge zwischen Regional- und Hochgeschwindkeitsverkehr (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
+Intercity-Züge verkehren als umspurbarer Hochgeschwindigkeitsverkehr bis 250 km/h. FIP Freifahrtscheine werden nicht anerkannt.
 
 **FIP Globalpreis (Distanzunabhängig):**[^5]
 
@@ -155,19 +137,30 @@ Hochgeschwindkeitszüge, Reisedauer < 90 Minuten. FIP Freifahrtscheine werden ni
 
 {{% train-category
     id="md"
-    title="MD"
-    type="highspeed"
+    title="Regional"
+    type="regional"
     fip_accepted=partially
     reservation="partially-required"
 %}}
 
-Beschleunigter Regionalverkehr. FIP Freifahrtscheine werden nur auf nicht reservierungspflichtigen Zügen dieser Kategorie anerkannt. Aktuell ist das nur auf der Route Barcelona(-Girona-Figueres)-Port Bou der Fall.
+FIP Freifahrtscheine werden im Regionalverkehr nur auf nicht reservierungspflichtigen Zügen anerkannt.
 
 **FIP Globalpreis (Distanzunabhängig):** 4 € [^5]
 
 #### Reservierungen
 
-Es besteht Reservierungspflicht, außer auf der Route Barcelona(-Girona-Figueres)-Port Bou[^1].
+Auf folgenden Verbindungen ist keine vorherige Sitzplatzreservierung erforderlich:[^7]
+
+- Barcelona – Girona – Figueres – Port Bou[^1]
+- A Coruña – Vigo Guixar, einschließlich Verbindungen von/nach Santiago und Vilagarcía
+- A Coruña – Ferrol
+- Valencia – Alicante – Murcia – Cartagena
+- Cáceres – Valencia de Alcántara
+- Badajoz – Villanueva de la Serena (in den Verbindungen Madrid – Puertollano – Badajoz)
+- Mérida – Zafra (in den Verbindungen Madrid – Plasencia – Sevilla)
+- Burgos – Vitoria – Pamplona – Zaragoza
+- Valencia – Teruel – Zaragoza
+- Salamanca – Valladolid – Palencia
 
 {{% /train-category %}}
 
@@ -175,7 +168,7 @@ Es besteht Reservierungspflicht, außer auf der Route Barcelona(-Girona-Figueres
 
 {{% train-category
     id="regional"
-    title="Cercanías / Rodalia / Aldiriak"
+    title="Cercanías"
     type="regional"
     fip_accepted=true
     reservation="not-possible"
@@ -281,3 +274,5 @@ Die Renfe ist in vielen Fällen mehr mit einer Fluggesellschaft als mit anderen 
 [^5]: [Renfe FIP-Preise (PKP, April 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
 
 [^6]: [Renfe – Kinder](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
+
+[^7]: [Renfe: Vereinfachung der Reise in Media Distancia und Regional durch ein flexibleres Modell ohne vorherige Sitzplatzreservierung](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
