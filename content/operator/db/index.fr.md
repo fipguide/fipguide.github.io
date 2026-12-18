@@ -466,6 +466,10 @@ Cet opérateur fait partie de HOTNAT (Hop on the Next Available Train). [Plus d�
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+### Annulation
+
+L’annulation est gratuite avant le premier jour de voyage. À partir du premier jour de voyage, des frais de 30,00 € s’appliquent.
+
 ## Accès aux salons
 
 Les salons DB de certaines grandes gares ne sont pas accessibles avec les Coupons FIP ni les Billets FIP 50. Consultez la [page d’information des salons DB](https://www.bahn.de/service/zug/db-lounge).
