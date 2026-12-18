@@ -194,6 +194,6 @@ La CP propose régulièrement des trajets avec le "Presidential Train" — un tr
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782288-portugal.html)
 
-[^2]: [CP](https://www.cp.pt/passageiros/en/discounts-benefits/Benefits-and-special-offers/national-railway-museum)
+[^2]: [CP](https://www.cp.pt/info/en/w/national-railway-museum)
 
 [^3]: [CP – Billets enfants à moitié prix](https://www.cp.pt/info/en/w/children)

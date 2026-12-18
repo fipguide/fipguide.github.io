@@ -208,8 +208,8 @@ Die DSB bietet einen zuverlässigen und komfortablen Service. Die 1. Klasse lohn
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782261-denmark.html)
 
-[^2]: [DSB 1'](https://www.dsb.dk/find-produkter-og-services/dsb-1-billetter/dsb-1-tillaeg/)
+[^2]: [DSB 1'](https://www.dsb.dk/en/all-tickets/dsb1-addon)
 
 [^3]: [DSB – Dänemark mit dem Zug erkunden](https://www.dsb.dk/en/explore-denmark-by-train/)
 
-[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/baredygtighed/virksomheden/vorestog/)
+[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)

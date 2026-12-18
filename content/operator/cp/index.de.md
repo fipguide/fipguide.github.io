@@ -194,6 +194,6 @@ Die CP bietet regelmäßige Fahrten mit dem "Presidential Train" an. Dies ist ei
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782288-portugal.html)
 
-[^2]: [CP](https://www.cp.pt/passageiros/en/discounts-benefits/Benefits-and-special-offers/national-railway-museum)
+[^2]: [CP](https://www.cp.pt/info/en/w/national-railway-museum)
 
 [^3]: [CP – Kinderfahrkarten zum halben Preis](https://www.cp.pt/info/en/w/children)
