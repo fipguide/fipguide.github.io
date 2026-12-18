@@ -71,7 +71,7 @@ Trains à grande vitesse à bas prix (jusqu’à 300 km/h).
 
 {{% train-category
     id="euromed"
-    title="Euromed"
+    title="AVE Euromed"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
@@ -88,32 +88,14 @@ Trains à grande vitesse à écartement variable (Figueres {{< icon "arrow_range
 {{% /train-category %}}
 
 {{% train-category
-    id="alvia"
-    title="Alvia"
-    type="highspeed"
-    fip_accepted=partially
-    reservation="required"
-%}}
-
-Trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
-
-**Tarif Global FIP (indépendant de la distance) :**[^5]
-
-- Elige : 6,50 €
-- Elige Confort : 10 €
-- Prémium : 23,50 €
-
-{{% /train-category %}}
-
-{{% train-category
     id="ic"
-    title="Intercity (IC)"
+    title="Intercity"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
 %}}
 
-Trains de voyageurs entre le régional et la grande vitesse (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
+Les services Intercity sont des trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
 
 **Tarif Global FIP (indépendant de la distance) :**[^5]
 
@@ -155,19 +137,30 @@ Trains à grande vitesse, durée de trajet < 90 minutes. Les Coupons FIP gratuit
 
 {{% train-category
     id="md"
-    title="MD"
-    type="highspeed"
+    title="Regional"
+    type="regional"
     fip_accepted=partially
     reservation="partially-required"
 %}}
 
-Trains régionaux accélérés. Les Coupons FIP gratuits ne sont acceptés que sur les trains non soumis à réservation obligatoire de cette catégorie. Actuellement, cela ne concerne que la ligne Barcelone(-Girona-Figueres)-Port Bou.
+Les Coupons FIP gratuits ne sont acceptés que dans les trains régionaux sans réservation obligatoire.
 
 **Tarif Global FIP (indépendant de la distance) :** 4 € [^5]
 
 #### Réservations
 
-Les réservations sont obligatoires, sauf sur la ligne Barcelone(-Gérone-Figueres)-Port Bou[^1].
+Aucune réservation préalable de siège n’est nécessaire sur les lignes suivantes :[^7]
+
+- Barcelona – Girona – Figueres – Port Bou[^1]
+- A Coruña – Vigo Guixar, y compris les trains au départ ou à destination de Santiago et Vilagarcía
+- A Coruña – Ferrol
+- Valencia – Alicante – Murcia – Cartagena
+- Cáceres – Valencia de Alcántara
+- Badajoz – Villanueva de la Serena (sur les trains Madrid – Puertollano – Badajoz)
+- Mérida – Zafra (sur les trains Madrid – Plasencia – Sevilla)
+- Burgos – Vitoria – Pamplona – Zaragoza
+- Valencia – Teruel – Zaragoza
+- Salamanca – Valladolid – Palencia
 
 {{% /train-category %}}
 
@@ -175,7 +168,7 @@ Les réservations sont obligatoires, sauf sur la ligne Barcelone(-Gérone-Figuer
 
 {{% train-category
     id="regional"
-    title="Cercanías / Rodalia / Aldiriak"
+    title="Cercanías"
     type="regional"
     fip_accepted=true
     reservation="not-possible"
@@ -262,6 +255,10 @@ Les bénéfices FIP s’appliquent également au réseau à voie métrique de Re
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+### Modifications & Annulations
+
+Les Billets au Tarif Global FIP ne sont pas échangeables. En cas d’annulation avant le départ, 85 % du prix du billet est remboursé.[^8]
+
 ## Recommandations
 
 Sur le site de Zugpost, il y a un [récit de voyage intéressant sur le réseau FEVE (uniquement en allemand)](https://zugpost.org/feve-schmalspurbahn/).
@@ -281,3 +278,7 @@ Renfe fonctionne souvent comme une compagnie aérienne : contrôle des bagages, 
 [^5]: [Tarifs FIP Renfe (PKP, avril 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
 
 [^6]: [Renfe – Enfants](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
+
+[^7]: [Renfe : un voyage simplifié en Media Distancia et Regional grâce à un modèle plus flexible sans réservation préalable de siège](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)
