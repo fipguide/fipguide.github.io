@@ -255,6 +255,10 @@ FIP discounts also apply to the narrow-gauge network of Renfe Feve (Ferrocarrile
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+### Rebookings & Cancellations
+
+FIP Global Fare tickets cannot be exchanged. If canceled before departure, 85% of the ticket price is refunded.[^8]
+
 ## Recommendations
 
 On the Zugpost website, there is a [worth reading travel report about the FEVE network (German only)](https://zugpost.org/feve-schmalspurbahn/).
@@ -276,3 +280,5 @@ Renfe can often be compared more to an airline than to other railway companies. 
 [^6]: [Renfe – Children](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
 
 [^7]: [Renfe: A more flexible Media Distancia and Regional travel model without advance seat reservations](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)

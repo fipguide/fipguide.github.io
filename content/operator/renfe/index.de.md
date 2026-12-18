@@ -255,6 +255,10 @@ FIP Fahrvergünstigungen gelten auch auf dem Meterspurnetz der Renfe Feve (Ferro
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
 
+### Umbuchungen & Stornierungen
+
+FIP Globalpreis-Tickets sind nicht umtauschbar. Bei einer Stornierung vor der Abfahrt werden 85 % des Ticketpreises erstattet.[^8]
+
 ## Empfehlungen
 
 Auf der Seite der Zugpost findet sich ein [lesenswerter Reisebericht zum FEVE-Netz](https://zugpost.org/feve-schmalspurbahn/).
@@ -276,3 +280,5 @@ Die Renfe ist in vielen Fällen mehr mit einer Fluggesellschaft als mit anderen 
 [^6]: [Renfe – Kinder](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
 
 [^7]: [Renfe: Vereinfachung der Reise in Media Distancia und Regional durch ein flexibleres Modell ohne vorherige Sitzplatzreservierung](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)

@@ -255,6 +255,10 @@ Les bénéfices FIP s’appliquent également au réseau à voie métrique de Re
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+### Modifications & Annulations
+
+Les Billets au Tarif Global FIP ne sont pas échangeables. En cas d’annulation avant le départ, 85 % du prix du billet est remboursé.[^8]
+
 ## Recommandations
 
 Sur le site de Zugpost, il y a un [récit de voyage intéressant sur le réseau FEVE (uniquement en allemand)](https://zugpost.org/feve-schmalspurbahn/).
@@ -276,3 +280,5 @@ Renfe fonctionne souvent comme une compagnie aérienne : contrôle des bagages, 
 [^6]: [Renfe – Enfants](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
 
 [^7]: [Renfe : un voyage simplifié en Media Distancia et Regional grâce à un modèle plus flexible sans réservation préalable de siège](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)
