@@ -2,7 +2,7 @@
 
 ## Content Guidelines
 
-- Content MUST support all three languages (en, de, fr)
+- Content MUST support all four languages (en, de, fr, nl)
 - NEVER change the meaning of content when translating. Always translate as 1:1.
 - ALWAYS align the content with the corresponding base (defined in `archetypes`)
 - ALWAYS use exact translations for terminology and headlines from `styleguides/translation.yaml`
@@ -32,11 +32,11 @@
 - **Markdown**:
   - Frontmatter in YAML format, use shortcodes for complex layouts
   - When using shortcodes, pass each parameter on a new line for better readability.
-- **i18n**: Files in `i18n/` sorted alphabetically by key, support en/de/fr languages
+- **i18n**: Files in `i18n/` sorted alphabetically by key, support en/de/fr/nl languages
 
 ### File Structure
 
-- Content in `content/` with multilingual structure (`index.en.md`, `index.de.md`, `index.fr.md`)
+- Content in `content/` with multilingual structure (`index.en.md`, `index.de.md`, `index.fr.md`, `index.nl.md`)
 - Layouts in `layouts/` following Hugo conventions:
   - Partials for reusable components in HTML files in `layouts/partials/`
   - Shortcodes for reusable components in Markdown files in `layouts/shortcodes/`
