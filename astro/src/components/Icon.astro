@@ -1,0 +1,18 @@
+---
+import childCareIcon from "@material-symbols/svg-700/rounded/child_care.svg?url";
+import personIcon from "@material-symbols/svg-700/rounded/person.svg?url";
+import strollerIcon from "@material-symbols/svg-700/rounded/stroller.svg?url";
+
+const icons = {
+  child_care: childCareIcon,
+  person: personIcon,
+  stroller: strollerIcon,
+};
+const { name } = Astro.props;
+---
+
+<span
+  class="a-icon"
+  aria-hidden="true"
+  style={`--icon-url: url("${icons[name]}")`}
+></span>

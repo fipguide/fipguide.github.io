@@ -1,0 +1,27 @@
+---
+import { getLocale } from "../utils/locale";
+
+const { type = "default" } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const labels = {
+  en: {
+    important: "Important",
+    tip: "Tip",
+  },
+  de: {
+    important: "Wichtig",
+    tip: "Tipp",
+  },
+  fr: {
+    important: "Important",
+    tip: "Conseil",
+  },
+};
+---
+
+<div class:list={["m-text-highlight", `m-text-highlight--${type}`]}>
+  {labels[lang][type] && (
+    <div class="m-text-highlight__roofline">{labels[lang][type]}</div>
+  )}
+  <div><slot /></div>
+</div>

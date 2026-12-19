@@ -1,4 +1,7 @@
 /assets/jsconfig.json
+astro/.astro/
+astro/dist/
+content/astro-showcase/operator/*/*.rendered.mdx
 node_modules/
 public/
 resources/

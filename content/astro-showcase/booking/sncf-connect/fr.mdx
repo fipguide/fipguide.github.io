@@ -1,0 +1,33 @@
+---
+title: Site Web SNCF Connect
+description: Informations de réservation pour le site web SNCF Connect.
+type: website
+fip50: false
+fip75: false
+fipGlobalFare: true
+reservations: true
+bookingLink: https://www.sncf-connect.com/fr-fr
+classes:
+  first: 2 € / 16 €
+  second: 2 € / 11 €
+---
+
+import BookingSection from "../../../../astro/src/components/BookingSection.astro";
+
+Les agents de la SNCF peuvent acheter en ligne, via SNCF Connect, des réservations et des Tarifs Globaux pour certaines liaisons.
+
+<BookingSection section="fip_global_fare">
+
+## Tarif Global FIP
+
+Des Tarifs Globaux peuvent être achetés pour les liaisons TGV transfrontalières et les trains Eurostar.
+
+</BookingSection>
+
+<BookingSection section="reservations">
+
+## Réservations
+
+Des réservations peuvent être achetées pour les liaisons TGV nationales en France.
+
+</BookingSection>

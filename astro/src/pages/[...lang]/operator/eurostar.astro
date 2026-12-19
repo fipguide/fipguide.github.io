@@ -1,0 +1,63 @@
+---
+import logo from "../../../../../assets/images/logos/eurostar.svg";
+import image from "../../../../../content/astro-showcase/operator/eurostar/image.webp";
+import deContent, {
+  frontmatter as deFrontmatter,
+  getHeadings as getDeHeadings,
+} from "../../../../../content/astro-showcase/operator/eurostar/de.rendered.mdx";
+import enContent, {
+  frontmatter as enFrontmatter,
+  getHeadings as getEnHeadings,
+} from "../../../../../content/astro-showcase/operator/eurostar/en.rendered.mdx";
+import frContent, {
+  frontmatter as frFrontmatter,
+  getHeadings as getFrHeadings,
+} from "../../../../../content/astro-showcase/operator/eurostar/fr.rendered.mdx";
+import OperatorLayout from "../../../layouts/OperatorLayout.astro";
+
+const translations = {
+  en: {
+    Content: enContent,
+    frontmatter: enFrontmatter,
+    getHeadings: getEnHeadings,
+    imageAlt: "Eurostar train at a station",
+  },
+  de: {
+    Content: deContent,
+    frontmatter: deFrontmatter,
+    getHeadings: getDeHeadings,
+    imageAlt: "Eurostar-Zug an einem Bahnhof",
+  },
+  fr: {
+    Content: frContent,
+    frontmatter: frFrontmatter,
+    getHeadings: getFrHeadings,
+    imageAlt: "Train Eurostar en gare",
+  },
+};
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "en" }, props: { translation: "en" } },
+    { params: { lang: "de" }, props: { translation: "de" } },
+    { params: { lang: "fr" }, props: { translation: "fr" } },
+  ];
+}
+
+const { translation } = Astro.props;
+const { Content, frontmatter, getHeadings, imageAlt } =
+  translations[translation];
+const sections = (await getHeadings()).filter(
+  ({ depth, slug }) => depth === 2 && slug !== "footnote-label",
+);
+---
+
+<OperatorLayout
+  frontmatter={frontmatter}
+  sections={sections}
+  logo={logo}
+  image={image}
+  imageAlt={imageAlt}
+>
+  <Content />
+</OperatorLayout>

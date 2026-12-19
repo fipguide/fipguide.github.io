@@ -1,0 +1,89 @@
+---
+import keyboardArrowDown from "@material-symbols/svg-700/rounded/keyboard_arrow_down.svg?url";
+import trainIcon from "@material-symbols/svg-700/rounded/train.svg?url";
+import { getLocale } from "../utils/locale";
+
+const { id, title, fipAccepted = "true", reservation } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const labels = {
+  en: {
+    accepted: "FIP accepted",
+    partiallyAccepted: "Partially accepted",
+    notAccepted: "FIP not accepted",
+    reservationRequired: "Reservation required",
+    reservationPossible: "Reservation possible",
+    reservationNotPossible: "No reservations",
+  },
+  de: {
+    accepted: "FIP anerkannt",
+    partiallyAccepted: "Teilweise anerkannt",
+    notAccepted: "FIP nicht anerkannt",
+    reservationRequired: "Reservierung erforderlich",
+    reservationPossible: "Reservierung möglich",
+    reservationNotPossible: "Keine Reservierung möglich",
+  },
+  fr: {
+    accepted: "FIP accepté",
+    partiallyAccepted: "Partiellement accepté",
+    notAccepted: "FIP non accepté",
+    reservationRequired: "Réservation obligatoire",
+    reservationPossible: "Réservation possible",
+    reservationNotPossible: "Réservation impossible",
+  },
+};
+const accepted = fipAccepted === "true" || fipAccepted === true;
+const partiallyAccepted = fipAccepted === "partially";
+const reservationLabel = {
+  required: labels[lang].reservationRequired,
+  possible: labels[lang].reservationPossible,
+  "not-possible": labels[lang].reservationNotPossible,
+}[reservation];
+---
+
+<details class="o-expander o-train-category" name="train-category">
+  <summary class="o-expander__summary">
+    <div class="o-train-category__header">
+      <div class="o-train-category__title">
+        <span
+          class="a-icon"
+          aria-hidden="true"
+          style={`--icon-url: url("${trainIcon}")`}
+        ></span>
+        <h4 id={id} class="o-expander__title-text">{title}</h4>
+      </div>
+      <div class="o-train-category__tags">
+        <span
+          class:list={[
+            "a-tag",
+            accepted ? "a-tag--success" : partiallyAccepted ? "a-tag--campaign" : "a-tag--error",
+          ]}
+        >
+          {accepted
+            ? labels[lang].accepted
+            : partiallyAccepted
+              ? labels[lang].partiallyAccepted
+              : labels[lang].notAccepted}
+        </span>
+        {reservationLabel && (
+          <span
+            class:list={[
+              "a-tag",
+              reservation === "required" ? "a-tag--error" : "a-tag--info",
+            ]}
+          >
+            {reservationLabel}
+          </span>
+        )}
+      </div>
+    </div>
+    <span
+      class="a-icon"
+      aria-hidden="true"
+      style={`--icon-url: url("${keyboardArrowDown}")`}
+    ></span>
+  </summary>
+  <hr aria-hidden="true" />
+  <div class="o-expander__content o-train-category__content">
+    <slot />
+  </div>
+</details>

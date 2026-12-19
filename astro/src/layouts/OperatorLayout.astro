@@ -1,0 +1,102 @@
+---
+import "../../../assets/sass/main.scss";
+import { getLocale } from "../utils/locale";
+
+const { frontmatter, sections, logo, image, imageAlt } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const showcaseLabel = {
+  en: {
+    navigation: "On this page",
+    description: "Astro showcase of the KMŁ operator page.",
+    title: "FIP Guide Astro showcase",
+    footer: "Astro + MDX showcase — based on the Hugo KMŁ operator page.",
+  },
+  de: {
+    navigation: "Auf dieser Seite",
+    description: "Astro-Demoseite des KMŁ-Betreiberprofils.",
+    title: "FIP Guide Astro-Demoseite",
+    footer: "Astro + MDX-Demoseite — basierend auf dem KMŁ-Betreiberprofil in Hugo.",
+  },
+  fr: {
+    navigation: "Sur cette page",
+    description: "Démonstration Astro de la page de l’opérateur KMŁ.",
+    title: "Démonstration Astro FIP Guide",
+    footer: "Démonstration Astro + MDX — basée sur la page KMŁ de Hugo.",
+  },
+}[lang];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={showcaseLabel.description} />
+    <title>{frontmatter.title} | {showcaseLabel.title}</title>
+  </head>
+  <body>
+    <main>
+      <div class="o-container">
+        <article class="o-single o-single--with-sidemenu">
+          <aside class="o-aside o-single__container">
+            <nav aria-label={showcaseLabel.navigation}>
+              <strong>{showcaseLabel.navigation}</strong>
+              <ul>
+                {sections.map(({ text, slug }) => (
+                  <li><a href={`#${slug}`}>{text}</a></li>
+                ))}
+              </ul>
+            </nav>
+          </aside>
+          <div class="o-single__content-wrapper">
+            <div class="o-single__container o-single__highlight">
+              <header class="o-single__content-header">
+                <div class="o-single__content-header-title">
+                  <img
+                    class="a-operator-logo"
+                    src={logo.src}
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <h1>{frontmatter.title}</h1>
+                </div>
+              </header>
+              <div class="o-single__content">
+                <slot />
+              </div>
+            </div>
+            <figure>
+              <img src={image.src} alt={imageAlt} />
+            </figure>
+          </div>
+        </article>
+        <footer class="showcase-footer">
+          {showcaseLabel.footer}
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  .showcase-footer {
+    padding: 2rem 0;
+    color: var(--color-body);
+    font-size: 1.4rem;
+  }
+
+  @media (max-width: 992px) {
+    .o-single--with-sidemenu {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .o-aside {
+      position: static;
+      height: auto;
+      max-height: none;
+      transform: none;
+      box-shadow: none;
+    }
+  }
+</style>

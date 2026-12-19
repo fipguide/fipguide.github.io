@@ -2,6 +2,7 @@ enableRobotsTXT: true
 enableGitInfo: true
 buildFuture: true
 ignoreLogs: ["warning-rendershortcodes-in-html"]
+ignoreFiles: ["/content/astro-showcase/"]
 
 security:
   funcs:

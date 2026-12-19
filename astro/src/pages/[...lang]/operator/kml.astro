@@ -1,0 +1,59 @@
+---
+import logo from "../../../../../assets/images/logos/kml.svg";
+import image from "../../../../../content/astro-showcase/operator/kml/image.webp";
+import deContent, {
+  frontmatter as deFrontmatter,
+  getHeadings as getDeHeadings,
+} from "../../../../../content/astro-showcase/operator/kml/de.rendered.mdx";
+import enContent, {
+  frontmatter as enFrontmatter,
+  getHeadings as getEnHeadings,
+} from "../../../../../content/astro-showcase/operator/kml/en.rendered.mdx";
+import frContent, {
+  frontmatter as frFrontmatter,
+  getHeadings as getFrHeadings,
+} from "../../../../../content/astro-showcase/operator/kml/fr.rendered.mdx";
+import OperatorLayout from "../../../layouts/OperatorLayout.astro";
+
+const translations = {
+  en: {
+    Content: enContent,
+    frontmatter: enFrontmatter,
+    getHeadings: getEnHeadings,
+  },
+  de: {
+    Content: deContent,
+    frontmatter: deFrontmatter,
+    getHeadings: getDeHeadings,
+  },
+  fr: {
+    Content: frContent,
+    frontmatter: frFrontmatter,
+    getHeadings: getFrHeadings,
+  },
+};
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "en" }, props: { translation: "en" } },
+    { params: { lang: "de" }, props: { translation: "de" } },
+    { params: { lang: "fr" }, props: { translation: "fr" } },
+  ];
+}
+
+const { translation } = Astro.props;
+const { Content, frontmatter, getHeadings } = translations[translation];
+const sections = (await getHeadings()).filter(
+  ({ depth, slug }) => depth === 2 && slug !== "footnote-label",
+);
+---
+
+<OperatorLayout
+  frontmatter={frontmatter}
+  sections={sections}
+  logo={logo}
+  image={image}
+  imageAlt="KMŁ regional train at a station"
+>
+  <Content />
+</OperatorLayout>

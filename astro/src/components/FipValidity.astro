@@ -1,0 +1,40 @@
+---
+import { getLocale } from "../utils/locale";
+
+const { type, status = "unknown", subtitle } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const labels = {
+  en: {
+    "fip-coupon": "FIP Coupon",
+    "fip-reduced-ticket": "FIP Reduced Ticket",
+    "fip-global-fare": "FIP Global Fare",
+  },
+  de: {
+    "fip-coupon": "FIP Freifahrtschein",
+    "fip-reduced-ticket": "FIP Ermäßigtes Ticket",
+    "fip-global-fare": "FIP Globalpreis",
+  },
+  fr: {
+    "fip-coupon": "Coupon FIP",
+    "fip-reduced-ticket": "Billet FIP à tarif réduit",
+    "fip-global-fare": "Tarif Global FIP",
+  },
+};
+const icons = {
+  valid: "✓",
+  invalid: "×",
+  unknown: "?",
+};
+---
+
+<div class:list={["o-fip-validity", `o-fip-validity--${status}`]}>
+  <span
+    class="a-button a-button__internal"
+    aria-label={`${labels[lang][type]}: ${status}`}
+  >
+    <span aria-hidden="true">{icons[status]}</span>
+    <span class="o-fip-validity__text">
+      {labels[lang][type]}{subtitle && ` (${subtitle})`}
+    </span>
+  </span>
+</div>

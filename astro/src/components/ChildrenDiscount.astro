@@ -1,0 +1,25 @@
+---
+import { getLocale } from "../utils/locale";
+
+const lang = getLocale(Astro.url.pathname);
+const content = {
+  en: {
+    before: "The FIP Discount generally applies to adult fares and not to children's fares. For this reason, it should be checked whether public fares are cheaper. The discounts in the following table therefore only apply to public fares and are not additionally applicable to FIP. More information in the ",
+    link: "FAQs",
+  },
+  de: {
+    before:
+      "Grundsätzlich wird der FIP Rabatt auf die Erwachsenentarife und nicht auf Kindertarife angewendet. Auf diesem Grund sollte geprüft werden, ob öffentliche Tarife günstiger sind. Die Rabatte in der folgenden Tabelle beziehen sich daher nur auf öffentliche Tarife und sind nicht zusätzlich auf FIP anzuwenden. Mehr Informationen in den ",
+    link: "FAQs",
+  },
+  fr: {
+    before:
+      "La Remise FIP s’applique en principe aux tarifs adultes et non aux tarifs enfants. Pour cette raison, il convient de vérifier si les tarifs publics sont plus avantageux. Les réductions du tableau suivant se réfèrent donc uniquement aux tarifs publics et ne s’appliquent pas en plus de la FIP. Plus d’informations dans la ",
+    link: "FAQ",
+  },
+}[lang];
+---
+
+<p>
+  {content.before}<a href="/general/faq/#children-travel">{content.link}</a>.
+</p>

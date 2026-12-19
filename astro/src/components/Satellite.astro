@@ -1,0 +1,31 @@
+---
+import Highlight from "./Highlight.astro";
+import { getLocale } from "../utils/locale";
+
+const lang = getLocale(Astro.url.pathname);
+const content = {
+  en: {
+    before: "To avoid additional costs when calling abroad, you can use the app ",
+    after:
+      ". It offers 100 free minutes per month for international calls. A German residence is required for registration and registration may take a few days.",
+  },
+  de: {
+    before:
+      "Um zusätzliche Kosten bei Anrufen ins Ausland zu vermeiden, kann die App ",
+    after:
+      " verwendet werden. Darüber sind 100 kostenlose Minuten pro Monat ins Ausland verfügbar. Für die Registrierung wird ein deutscher Wohnsitz benötigt und die Registrierung kann einige Tage in Anspruch nehmen.",
+  },
+  fr: {
+    before:
+      "Pour éviter des frais supplémentaires lors d’appels à l’étranger, vous pouvez utiliser l’application ",
+    after:
+      ". Elle offre 100 minutes gratuites par mois pour les appels internationaux. Une résidence allemande est requise pour l’inscription et l’inscription peut prendre quelques jours.",
+  },
+}[lang];
+---
+
+<Highlight type="tip">
+  <p>
+    {content.before}<a href="https://www.satellite.me/">Satellite</a>{content.after}
+  </p>
+</Highlight>

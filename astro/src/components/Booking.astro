@@ -1,0 +1,187 @@
+---
+import { getEntry } from "astro:content";
+import callIcon from "@material-symbols/svg-700/rounded/call.svg?url";
+import computerIcon from "@material-symbols/svg-700/rounded/computer.svg?url";
+import keyboardArrowDown from "@material-symbols/svg-700/rounded/keyboard_arrow_down.svg?url";
+import mailIcon from "@material-symbols/svg-700/rounded/mail.svg?url";
+import personIcon from "@material-symbols/svg-700/rounded/person.svg?url";
+import { getLocale } from "../utils/locale";
+
+const { id } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const booking = await getEntry("bookings", `${id}-${lang}`);
+
+if (!booking) {
+  throw new Error(`Missing booking collection entry: ${id}-${lang}`);
+}
+
+const labels = {
+  en: {
+    fip50: "FIP 50 Tickets",
+    fip75: "FIP 75 Tickets",
+    globalFare: "FIP Global Fare",
+    reservations: "Reservation",
+    fee: "Booking Fee",
+    additionalInfo: "Additional Information",
+    email: "Send email",
+    emailFip50: "FIP 50 Ticket",
+    emailFip75: "FIP 75 Ticket",
+    emailGlobalFare: "FIP Global Fare",
+  },
+  de: {
+    fip50: "FIP 50 Fahrkarten",
+    fip75: "FIP 75 Fahrkarten",
+    globalFare: "FIP Globalpreis",
+    reservations: "Reservierung",
+    fee: "Buchungsgebühr",
+    additionalInfo: "Weitere Informationen",
+    email: "E-Mail senden",
+    emailFip50: "FIP 50 Ticket",
+    emailFip75: "FIP 75 Ticket",
+    emailGlobalFare: "FIP Globalpreis",
+  },
+  fr: {
+    fip50: "Billets FIP 50",
+    fip75: "Billets FIP 75",
+    globalFare: "Tarif Global FIP",
+    reservations: "Réservation",
+    fee: "Frais de réservation",
+    additionalInfo: "Informations complémentaires",
+    email: "Envoyer un e-mail",
+    emailFip50: "Billet FIP 50",
+    emailFip75: "Billet FIP 75",
+    emailGlobalFare: "Tarif Global FIP",
+  },
+};
+const {
+  title,
+  info,
+  infoUrl,
+  fip50,
+  fip75,
+  fipGlobalFare,
+  reservations,
+  fee,
+  type,
+  bookingLink,
+  additionalInfoLink,
+  emailTemplates = {},
+} = booking.data;
+const resolveAvailability = (prop, parameter) => {
+  const override = Astro.props[prop];
+  if (override === "nil") {
+    return undefined;
+  }
+  if (override !== undefined) {
+    return override === true || override === "true";
+  }
+  return {
+    fip_50: fip50,
+    fip_75: fip75,
+    fip_global_fare: fipGlobalFare,
+    reservations,
+  }[parameter];
+};
+const availability = {
+  fip_50: resolveAvailability("fip50", "fip_50"),
+  fip_75: resolveAvailability("fip75", "fip_75"),
+  fip_global_fare: resolveAvailability("fipGlobalFare", "fip_global_fare"),
+  reservations: resolveAvailability("reservations", "reservations"),
+};
+const metadata = [
+  ["fip_50", labels[lang].fip50],
+  ["fip_75", labels[lang].fip75],
+  ["fip_global_fare", labels[lang].globalFare],
+  ["reservations", labels[lang].reservations],
+]
+  .map(([parameter, label]) => ({ label, value: availability[parameter] }))
+  .filter(({ value }) => value !== undefined);
+const bookingInfoUrl = infoUrl ?? bookingLink ?? additionalInfoLink;
+const emailActions = [
+  ["fip_50", labels[lang].emailFip50],
+  ["fip_75", labels[lang].emailFip75],
+  ["fip_global_fare", labels[lang].emailGlobalFare],
+]
+  .map(([parameter, label]) => {
+    const template = emailTemplates[parameter];
+    if (
+      type !== "email" ||
+      availability[parameter] !== true ||
+      !template?.to ||
+      !template?.subject ||
+      !template?.body
+    ) {
+      return undefined;
+    }
+
+    return {
+      label,
+      href: `mailto:${template.to}?subject=${encodeURIComponent(template.subject)}&body=${encodeURIComponent(template.body)}`,
+    };
+  })
+  .filter(Boolean);
+const icons = {
+  website: computerIcon,
+  email: mailIcon,
+  phone: callIcon,
+  onsite: personIcon,
+};
+const icon = icons[type] ?? personIcon;
+const hasInfo = Astro.slots.has("info");
+---
+
+<details class="o-expander o-booking">
+  <summary class="o-expander__summary">
+    <div class="o-booking__header-content">
+      <div class="o-booking__title-wrapper">
+        <div class="o-booking__title">
+          <span
+            class="a-icon"
+            aria-hidden="true"
+            style={`--icon-url: url("${icon}")`}
+          ></span>
+          <h4 id={id} class="o-expander__title-text">{title}</h4>
+        </div>
+        <div class="o-booking__meta">
+          {metadata.map(({ label, value }) => (
+            <span class:list={["a-tag", value ? "a-tag--success" : "a-tag--error"]}>
+              {label}
+            </span>
+          ))}
+          {fee && (
+            <span class="a-tag a-tag--info">
+              {labels[lang].fee}: {fee}
+            </span>
+          )}
+        </div>
+      </div>
+    </div>
+    <span
+      class="a-icon"
+      aria-hidden="true"
+      style={`--icon-url: url("${keyboardArrowDown}")`}
+    ></span>
+  </summary>
+  <hr aria-hidden="true" />
+  <div class="o-expander__content o-booking__content">
+    {(info || hasInfo) && (
+      <div class="o-booking__info">
+        {info && <p>{info}</p>}
+        {hasInfo && <slot name="info" />}
+      </div>
+    )}
+    <div class="o-single__content o-booking__sections">
+      <slot />
+    </div>
+    <div class="o-expander__actions">
+      {emailActions.map(({ label, href }) => (
+        <a class="a-button" href={href}>{labels[lang].email} ({label})</a>
+      ))}
+      {bookingInfoUrl && (
+        <a class="a-button" href={bookingInfoUrl} target="_blank" rel="noreferrer">
+          {labels[lang].additionalInfo}
+        </a>
+      )}
+    </div>
+  </div>
+</details>
