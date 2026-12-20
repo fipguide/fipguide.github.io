@@ -1,8 +1,8 @@
 {{ define "main" }}
-  <div class="o-startpage">
-    <section>
+  <div class="o-startpage__content">
+    <section class="o-startpage__hero">
       <div class="o-startpage__intro">
-        <div>
+        <div class="o-startpage__copy">
           {{ .Content }}
         </div>
         <div class="o-startpage__image">
@@ -10,18 +10,23 @@
           {{ partial "image" (dict "image" $image "eager" true "fetchpriority" "high") }}
         </div>
       </div>
-
       <div class="o-startpage__search">
         <pagefind-modal-trigger
           data-search-open-aria-label="{{ T "search.open-aria-label" }}"
         ></pagefind-modal-trigger>
       </div>
+    </section>
 
+    <nav
+      class="o-startpage__destinations"
+      aria-labelledby="startpage-explore-title"
+    >
+      <h2 id="startpage-explore-title">{{ T "startpage.explore" }}</h2>
       <div class="o-startpage__shortcut-wrapper">
-        {{ partial "shortcut-tile" (.Site.GetPage "general/generalinformation") }}
-        {{ partial "shortcut-tile" (.Site.GetPage "country") }}
-        {{ partial "shortcut-tile" (.Site.GetPage "operator") }}
-        {{ partial "shortcut-tile" (.Site.GetPage "general/fip-validity") }}
+        {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "general/generalinformation") "icon" "info") }}
+        {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "country") "icon" "public") }}
+        {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "operator") "icon" "train") }}
+        {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "general/fip-validity") "icon" "confirmation_number") }}
         <div class="m-teaser m-teaser--shortcut-tile">
           <a
             href="https://discord.gg/5nWS9Eu9zz"
@@ -29,16 +34,28 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            <h2 class="m-teaser__headline">{{ T "discord" }}</h2>
-            {{- partial "icon" "arrow_outward" -}}
+            <div class="m-teaser__shortcut-content">
+              <span class="m-teaser__icon">{{ partial "icon" "forum" }}</span>
+              <h3 class="m-teaser__headline">{{ T "discord" }}</h3>
+            </div>
+            <span class="m-teaser__shortcut-arrow">
+              {{ partial "icon" "arrow_outward" }}
+            </span>
           </a>
         </div>
       </div>
+    </nav>
+
+    <section
+      class="o-startpage__support"
+      aria-labelledby="startpage-support-title"
+    >
+      <h2 id="startpage-support-title">{{ T "support.title" }}</h2>
+      <div class="o-startpage__support-copy">
+        {{ T "support.text" | .Page.RenderString }}
+      </div>
     </section>
-    <section>
-      <h2>{{ T "support.title" }}</h2>
-      <p>{{ T "support.text" | .Page.RenderString }}</p>
-    </section>
+
     <section class="o-startpage__news">
       <div class="o-startpage__news-header">
         <h2>{{ T "news.headline" }}</h2>
