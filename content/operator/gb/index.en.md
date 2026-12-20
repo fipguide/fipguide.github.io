@@ -306,7 +306,7 @@ Lumo operates on two routes in Great Britain:
 
 - On the East Coast Main Line between London King's Cross, Newcastle and Edinburgh. FIP is accepted on these East Coast services.
 
-- On the West Coast Main Line, First Lumo Stirling launches Lumo West Coast services in Spring 2026 from London Euston via Milton Keynes, Crewe, Preston and Carlisle to Stirling. FIP is accepted on these West Coast services. [^7]
+- On the West Coast Main Line, First Lumo Stirling launches Lumo West Coast services in Spring 2026 from London Euston via Milton Keynes, Crewe, Preston and Carlisle to Stirling. FIP is accepted on these West Coast services. [^1]
 
 {{% /train-category %}}
 
@@ -759,8 +759,6 @@ Great Britain can also be explored by night trains:
 [^5]: [Feedback Seatfrog](https://discord.com/channels/1250522473188032512/1456208770404323463/1464016020489637989)
 
 [^6]: [Greater Anglia - First Class](https://www.greateranglia.co.uk/first-class)
-
-[^7]: [Rail Delivery Group: Lumo West Coast services](https://www.raildeliverygroup.com/rst/stop-press/469782907-lumo-west-coast-services-reciprocal-travel-agreement.html)
 
 [^8]: [National Rail – Train Travel with Children](https://www.nationalrail.co.uk/on-the-train/train-travel-with-children/)
 

@@ -12,6 +12,6 @@ Wir übernehmen keine Haftung oder Garantie für die Richtigkeit der
 berechneten Daten. Die Ergebnisse dienen zur Orientierung, sind unverbindlich, können Fehler enthalten und stellen keine steuerrechtliche Beratung dar.
 {{% /highlight %}}
 
-## Steuerrechner 2026
+## Steuerrechner 2027
 
 {{< taxation-embed >}}

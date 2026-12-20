@@ -82,6 +82,8 @@ Il y a parfois jusqu'à trois catégories de voitures :
 
 Une réservation est obligatoire.
 
+Certains trains IC sont des trains hybrides composés d’une partie IC soumise à réservation et d’une partie trafic régional (généralement de catégorie `Sz`) sans obligation de réservation. Le calculateur d’itinéraire affiche donc souvent deux liaisons avec des horaires identiques mais des prix différents : la variante IC (avec réservation de place incluse) et la variante sans réservation. Il faut veiller à monter dans la bonne partie du train. Le personnel du train réagit parfois négativement envers les voyageurs se trouvant dans la mauvaise voiture. Ces particularités figurent également dans les [horaires PDF de MÁV](https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/2025-2026-evi-belfoldi-vasuti-menetrend).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -174,6 +176,8 @@ Dans les systèmes d'information de connexion en dehors de MÁV, les trains peuv
 %}}
 
 Trains régionaux classiques qui s'arrêtent à toutes les gares intermédiaires.
+
+Certaines voitures `Sz` font partie de trains hybrides circulant avec une partie IC soumise à réservation. Aucune réservation n’est obligatoire dans la partie `Sz`. Le calculateur d’itinéraire affiche donc souvent deux liaisons avec des horaires identiques mais des prix différents : la variante IC (avec réservation de place incluse) et la variante sans réservation. Il faut veiller à monter dans la bonne partie du train. Le personnel du train réagit parfois négativement envers les voyageurs se trouvant dans la mauvaise voiture. De plus amples informations figurent dans la section [InterCity](#ic).
 
 {{< confusion hungary >}}
 Les trains `SZ` en Hongrie sont parfois aussi exploités par [GySEV](/operator/gysev#sz).

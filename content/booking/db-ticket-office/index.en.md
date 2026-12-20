@@ -21,15 +21,31 @@ Many countries have DB agencies that may be able to sell FIP tickets to a simila
 The list of international DB agencies can be found on the [Deutsche Bahn website](https://assets.static-bahn.de/dam/jcr:cfb35ea3-642e-4a17-9a2a-4a40af5d22b8/20241010_Internationale%20DB-Agenturen.pdf).
 {{% /highlight %}}
 
-{{% highlight tip %}}
-With the new sales system _VSPro_, only FIP 50 Tickets that are also available [online](/operator/db#db-website-fip-international) can be sold. All other FIP Tickets must continue to be sold through the previous sales system _VSP_. (As of October 2026)
+{{% highlight important %}}
+Since 13 December 2026, DB ticket offices only sell FIP Tickets that are also available [online](/operator/db#db-website-fip-international). These must include at least one section in Germany. For all other connections, FIP Tickets are no longer available.
 {{% /highlight %}}
 
 {{% booking-section "fip_50" %}}
 
 ## FIP 50 Tickets
 
-At DB ticket offices, FIP 50 Tickets can be purchased for journeys within Germany and to many European countries.
+At DB ticket offices, FIP 50 Tickets can be purchased for the following countries, as long as a section in Germany is included:
+
+<!-- prettier-ignore -->
+- Austria
+- Belgium
+- Czech Republic
+- Denmark
+- France \
+  <small>only regional trains between Germany and France</small>
+- Germany
+- Italy \
+  <small>only Brenner route with Austria and ECE Frankfurt – Milan</small>
+- Luxembourg
+- Netherlands
+- Poland
+- Switzerland
+{.o-section--columns-3}
 
 It is also possible to issue FIP 50 Tickets where only the section outside Germany is charged, and an additional ticket is required for the German section. This is especially important for DB employees, as FIP 50 Tickets are not valid in their home country.
 {{% /booking-section %}}

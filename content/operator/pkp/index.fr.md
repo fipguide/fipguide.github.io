@@ -274,7 +274,7 @@ Alternativement, vous pouvez aussi réserver directement via le [site web de Pol
 {{% booking id="pkp-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Sauf EIP"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne. Sauf EIP"
 /%}}
 
 {{% booking id="sbb-ticket-office"
@@ -414,10 +414,10 @@ Les Coupons FIP pour la 1ère classe ne valent la peine chez PKP que de manière
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782287-poland.html)
 
-[^2]: [PKP Intercity - EIP](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-premium-eip.html)
+[^2]: [PKP Intercity - EIP](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip)
 
-[^3]: [PKP Intercity - EIC](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-eic.html)
+[^3]: [PKP Intercity - EIC](https://www.intercity.pl/en/site/for-passengers/trains/about-eic.html)
 
-[^4]: [PKP Intercity - IC](https://www.intercity.pl/de/site/fur-fahrgast/informacije/unsere-zuge/intercity-ic.html)
+[^4]: [PKP Intercity - IC](https://www.intercity.pl/en/site/for-passengers/trains/intercity/)
 
-[^5]: [PKP Intercity - TLK](https://www.intercity.pl/de/site/fur-fahrgast/informacije/unsere-zuge/twoje-linie-kolejowe-tlk.html)
+[^5]: [PKP Intercity - TLK](https://www.intercity.pl/en/site/for-passengers/trains/about-tlk.html)
