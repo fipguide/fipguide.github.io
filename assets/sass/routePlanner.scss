@@ -401,7 +401,9 @@
     }
   }
 
-  &__fip-link {
+  &__fip-link,
+  &__fip-info {
+    padding: 0.2rem 0.5rem;
     font-size: 1.3rem;
   }
 
@@ -439,20 +441,11 @@
   &__fip-info {
     display: inline-flex;
     align-items: center;
-    background: none;
-    border: none;
-    padding: 0;
     cursor: pointer;
-    color: var(--text-muted, currentColor);
-    opacity: 0.6;
     vertical-align: middle;
 
-    &:hover {
-      opacity: 1;
-    }
-
     .a-icon {
-      font-size: 2rem;
+      font-size: inherit;
     }
   }
 

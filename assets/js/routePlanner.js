@@ -410,9 +410,9 @@ function renderFipBadge(fipStatus, dialogId) {
     reservationBadge = ` <span class="o-route-planner__fip-badge o-route-planner__fip-badge--reservation-partial">${cfg.labels.reservationPartiallyRequired}</span>`;
   }
   let badgeHtml = `<span class="o-route-planner__fip-badge o-route-planner__fip-badge--${fipStatus.status}">${fipStatus.label}</span>${reservationBadge}`;
-  badgeHtml += ` <button type="button" class="o-route-planner__fip-info" data-dialog-trigger="${dialogId}" aria-haspopup="dialog" aria-label="${cfg.labels.debugTitle}"><span class="a-icon" aria-hidden="true" style="--icon-url: url('/icons/material-symbols-rounded/bug_report.svg');"></span></button>${dialogHtml}`;
+  badgeHtml += ` <button type="button" class="a-button o-route-planner__fip-info" data-dialog-trigger="${dialogId}" aria-haspopup="dialog" aria-label="${cfg.labels.debugTitle}"><span class="a-icon" aria-hidden="true" style="--icon-url: url('/icons/material-symbols-rounded/bug_report.svg');"></span>${cfg.labels.reportError}</button>${dialogHtml}`;
   if (fipStatus.categoryUrl) {
-    badgeHtml += ` <a href="${fipStatus.categoryUrl}" class="o-route-planner__fip-link">${cfg.labels.viewInFipGuide}</a>`;
+    badgeHtml += ` <a href="${fipStatus.categoryUrl}" class="a-button o-route-planner__fip-link">${cfg.labels.viewInFipGuide}</a>`;
   }
   return badgeHtml;
 }
