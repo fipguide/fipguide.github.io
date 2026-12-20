@@ -205,6 +205,13 @@ function matchLeg(leg) {
   return null;
 }
 
+function getReservationRequirement(leg, mappedValue) {
+  if (mappedValue !== null && mappedValue !== undefined) return mappedValue;
+  if (leg.reservation === "COMPULSORY") return true;
+  if (leg.reservation === "NONE") return false;
+  return null;
+}
+
 function getFipStatus(leg) {
   const cfg = window.routePlannerConfig;
   const debug = {
@@ -237,6 +244,7 @@ function getFipStatus(leg) {
       label: cfg.labels.fipUnknown,
       categoryUrl: null,
       operatorSlug: null,
+      reservationRequired: getReservationRequirement(leg, null),
       debug,
     };
   }
@@ -252,6 +260,10 @@ function getFipStatus(leg) {
     borderPoint,
     disableBorderWarning,
   } = match;
+  const effectiveReservationRequired = getReservationRequirement(
+    leg,
+    reservationRequired,
+  );
   const isNoFip = operatorSlug === "no-fip";
   const operatorUrl = isNoFip ? null : `/${cfg.lang}/operator/${operatorSlug}/`;
   const categoryUrl = isNoFip
@@ -268,7 +280,7 @@ function getFipStatus(leg) {
       label: cfg.labels.fipNotAccepted,
       categoryUrl,
       operatorSlug,
-      reservationRequired,
+      reservationRequired: effectiveReservationRequired,
       message,
       borderPoint,
       disableBorderWarning,
@@ -281,7 +293,7 @@ function getFipStatus(leg) {
       label: cfg.labels.fipPartial,
       categoryUrl,
       operatorSlug,
-      reservationRequired,
+      reservationRequired: effectiveReservationRequired,
       message,
       borderPoint,
       disableBorderWarning,
@@ -294,7 +306,7 @@ function getFipStatus(leg) {
       label: cfg.labels.fipAccepted,
       categoryUrl,
       operatorSlug,
-      reservationRequired,
+      reservationRequired: effectiveReservationRequired,
       message,
       borderPoint,
       disableBorderWarning,
@@ -306,7 +318,7 @@ function getFipStatus(leg) {
     label: cfg.labels.fipUnknown,
     categoryUrl,
     operatorSlug,
-    reservationRequired,
+    reservationRequired: effectiveReservationRequired,
     message,
     borderPoint,
     disableBorderWarning,
@@ -594,6 +606,12 @@ async function search() {
           "AIRPLANE",
           "BUS",
           "RAIL",
+          "HIGHSPEED_RAIL",
+          "LONG_DISTANCE",
+          "NIGHT_RAIL",
+          "REGIONAL_FAST_RAIL",
+          "REGIONAL_RAIL",
+          "SUBURBAN",
           "FUNICULAR",
           "AERIAL_LIFT",
         ],
