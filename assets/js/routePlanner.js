@@ -766,7 +766,8 @@ function setDefaultTime() {
   const input = document.getElementById("route-planner-time");
   const now = new Date();
   now.setSeconds(0, 0);
-  input.value = now.toISOString().slice(0, 16);
+  const localTime = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+  input.value = localTime.toISOString().slice(0, 16);
 }
 
 function initRoutePlanner() {
