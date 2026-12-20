@@ -50,12 +50,14 @@
             )
           }}
         </div>
-        {{ range $index, $page := first 2 (partial "helper/sortedNews" .) }}
+        {{ range $index, $page := first 3 (partial "helper/sortedNews" .) }}
           <div
             class="o-startpage__news-card {{ if eq $index 0 }}
               o-startpage__news-card--first
-            {{ else }}
+            {{ else if eq $index 1 }}
               o-startpage__news-card--second
+            {{ else }}
+              o-startpage__news-card--third
             {{ end }}"
           >
             {{ partial "teaser.html" (dict "listview" false "type" "news" "page" $page) }}
@@ -72,7 +74,7 @@
             }}
           </div>
           <div class="o-startpage__updates-list">
-            {{ range first 4 (partial "helper/sortedUpdates" (dict "deduplicate" true)) }}
+            {{ range first 3 (partial "helper/sortedUpdates" (dict "deduplicate" true)) }}
               {{ partial "updateCard.html" (dict "entry" .) }}
             {{ end }}
           </div>

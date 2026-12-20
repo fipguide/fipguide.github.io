@@ -68,7 +68,7 @@
 .o-startpage__news {
   &-wrapper {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.3fr);
     grid-template-rows: auto minmax(0, 1fr);
     column-gap: 2rem;
     row-gap: 1.2rem;
@@ -76,13 +76,13 @@
     align-items: stretch;
 
     > h2 {
-      grid-column: 1;
+      grid-column: 1 / span 2;
       grid-row: 1;
       align-self: baseline;
     }
 
     > .o-startpage__news-all {
-      grid-column: 2;
+      grid-column: 3;
       grid-row: 1;
       justify-self: end;
       align-self: baseline;
@@ -98,16 +98,34 @@
       grid-row: 2;
     }
 
-    > .o-startpage__updates {
+    > .o-startpage__news-card--third {
       grid-column: 3;
+      grid-row: 2;
+    }
+
+    > .o-startpage__updates {
+      grid-column: 4;
       grid-row: 1 / span 2;
     }
 
     @media (max-width: #{variables.$breakpoint-lg}) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-template-rows: auto auto auto;
+      grid-template-rows: auto auto auto auto;
+
+      > h2 {
+        grid-column: 1;
+      }
+
+      > .o-startpage__news-all {
+        grid-column: 2;
+      }
 
       > .o-startpage__updates {
+        grid-column: 1 / -1;
+        grid-row: 4;
+      }
+
+      > .o-startpage__news-card--third {
         grid-column: 1 / -1;
         grid-row: 3;
       }
@@ -119,6 +137,7 @@
 
       > .o-startpage__news-card--first,
       > .o-startpage__news-card--second,
+      > .o-startpage__news-card--third,
       > .o-startpage__updates {
         grid-column: 1 / -1;
         grid-row: auto;
@@ -130,6 +149,11 @@
 .o-startpage__news-card {
   min-width: 0;
   display: flex;
+
+  .m-teaser__text {
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+  }
 
   > .m-teaser {
     flex: 1;
@@ -167,7 +191,7 @@
 
   &-list {
     display: grid;
-    grid-template-rows: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
     gap: 0.8rem;
     min-height: 0;
   }
@@ -178,7 +202,7 @@
 
     &-list {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-template-rows: repeat(2, minmax(11rem, 1fr));
+      grid-template-rows: repeat(2, minmax(9rem, 1fr));
       height: auto;
     }
   }
@@ -235,7 +259,7 @@
   }
 
   @media (max-width: #{variables.$breakpoint-lg}) {
-    min-height: 11rem;
+    min-height: 9rem;
   }
 
   @media (max-width: #{variables.$breakpoint-md}) {
