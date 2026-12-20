@@ -32,6 +32,10 @@
 
   &__autocomplete-wrapper {
     position: relative;
+
+    input[type="text"] {
+      margin-bottom: 0;
+    }
   }
 
   &__suggestions {
@@ -45,7 +49,7 @@
     border-radius: var(--border-radius-s);
     box-shadow: var(--box-shadow);
     list-style: none;
-    margin: 0.25rem 0 0;
+    margin: 0;
     padding: 0.25rem 0;
     max-height: 320px;
     overflow-y: auto;

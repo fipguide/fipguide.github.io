@@ -259,7 +259,7 @@ routePlanner:
     Routenergebnis. Die Routenauskunft basiert auf der [Transitous
     API](https://transitous.org/). Bitte prüfe die Informationen vor einer Fahrt
     unbedingt auf den entsprechenden Betreiberseiten im FIP Guide.
-  fipAccepted: FIP akzeptiert
+  fipAccepted: FIP wahrscheinlich akzeptiert (vorher prüfen!)
   fipNotAccepted: FIP nicht akzeptiert
   fipPartial: FIP teilweise akzeptiert
   fipUnknown: FIP-Status unbekannt
