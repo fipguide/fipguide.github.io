@@ -1,11 +1,19 @@
 ---
-draft: false
-title: "Serbia"
-country: "serbia"
+title: Serbia
 params:
   iso_code: RS
   operators_without_fip:
     - Optima Express
+  border_points:
+    - hu-rs
+    - ro-rs
+    - bg-rs
+    - rs-mk
+    - me-rs
+    - ba-rs
+    - rs-hr
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -14,8 +22,7 @@ In Serbia, trains of the state railway [Srbija Voz](/operator/sv "SV") can be us
 
 Kosovo is claimed by Serbia as part of the country, but only trains operated by Trainkos run there, for which FIP has no validity. Kosovo therefore cannot be travelled with FIP discounts.
 
-{{< identify-operator sources="sv-website,db-website,vagonweb" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="sv-website,db-website,vagonweb" />}}
 
 ## Interesting
 
@@ -27,19 +34,7 @@ The trains in Serbia are mostly older and less modern, away from the main routes
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                    | Border Points                                          |
-| ---------------------------------------------------------- | ------------------------------------------------------ |
-| Hungary (MÁV)                                              | Röszke (Gr), Subotica (Gr)                             |
-| [Romania](/country/romania) ([CFR](/operator/cfr))         | Jimbolia (fr), Vršac (fr)                              |
-| [Bulgaria](/country/bulgaria) ([BDZ](/operator/bdz))       | Dimitrovgrad (fr)                                      |
-| North Macedonia (ŽRSM)                                     | Tabanovci (fr) (Serbian: Табановце; Albanian: Tabanoc) |
-| [Montenegro](/country/montenegro) ([ŽPCG](/operator/zpcg)) | Bijelo Polje (Gr)                                      |
-| Bosnia and Herzegovina (ZRS/ZFBH)                          | Savski Brežovljani, Zvornik                            |
-| Croatia (HŽ)                                               | Erdut (Gr) (Serbian: Ердут), Šid (Gr) (Serbian: Шид)   |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Hungary
 

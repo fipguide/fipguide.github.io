@@ -1,7 +1,10 @@
 ---
-draft: false
-title: "Monténégro"
-country: "montenegro"
+title: Monténégro
+params:
+  border_points:
+    - me-rs
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -20,13 +23,7 @@ La liaison de Podgorica vers Shkoder (Albanie) existe, mais elle est actuellemen
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                           | Points frontières |
-| ---------------------------------------------- | ----------------- |
-| [Serbie](/country/serbia) ([SV](/operator/sv)) | Bijelo Polje (Gr) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Serbie
 
@@ -35,24 +32,6 @@ Depuis la Serbie, le Monténégro est accessible avec le [seul train de nuit tra
 ### Kosovo
 
 Il n’existe pas de liaison ferroviaire entre le Kosovo et le Monténégro.
-
-{{% highlight tip %}}
-**Balkan Flexipass**
-
-Pour les voyageurs traversant plusieurs pays des Balkans, le Balkan Flexipass peut être intéressant sur le plan tarifaire. Il permet des trajets illimités sur les réseaux ferroviaires de :
-
-- Bosnie-Herzégovine (ZFBH),
-- Bulgarie (BDZ),
-- Macédoine du Nord (MŽ-Transport),
-- Grèce (HT & Attica),
-- Monténégro (ŽPCG),
-- Roumanie (CFR Calatori & Regiotrans),
-- Serbie (SV),
-- Slovaquie (ZSSK / ŽSR),
-- Turquie (TCDD).
-
-[Plus d’informations sur le site web de ŽPCG](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
-{{% /highlight %}}
 
 ### Albanie
 

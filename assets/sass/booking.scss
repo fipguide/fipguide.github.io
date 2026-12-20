@@ -1,3 +1,6 @@
+@use "variables";
+@use "headings";
+
 .o-booking__header-content {
   display: flex;
   flex-direction: column;
@@ -14,7 +17,7 @@
     margin-bottom: 0rem;
   }
 
-  @media (max-width: #{$breakpoint-md}) {
+  @media (max-width: #{variables.$breakpoint-md}) {
     &:empty {
       display: none;
     }
@@ -61,27 +64,9 @@
     margin-top: 0;
   }
 
-  @media (max-width: #{$breakpoint-md}) {
+  @media (max-width: #{variables.$breakpoint-md}) {
     &:empty {
       display: none;
-    }
-  }
-}
-
-.o-booking__links {
-  margin-top: 1.5rem;
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-
-  @media print {
-    > a {
-      flex-wrap: wrap;
-      font-weight: bold;
-
-      &::after {
-        font-weight: normal;
-      }
     }
   }
 }

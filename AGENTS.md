@@ -13,6 +13,7 @@
 - Use "Freifahrtschein" instead of "Freifahrtsschein"
 - Use "FIP Coupon" instead of "FIP free travel"
 - Use "Motorail train" instead of "car train"
+- Use "Regular price" instead "adult fare"
 - Use ’ (U+2019) instead of ' (U+0027) for apostrophes in French content
 
 ### Translations
@@ -56,6 +57,11 @@ Use these exact translations for headlines on the pages:
 | Tarifliche Besonderheiten        | Special Tariff Conditions         | Conditions tarifaires spéciales      |
 | Empfehlungen                     | Recommendations                   | Recommandations                      |
 | Quellen                          | Sources                           | Sources                              |
+
+## CMS
+
+- The CMS is [Sveltia CMS](https://github.com/sveltia/sveltia-cms), configured in `assets/admin/static/config.yml`.
+- `public/admin/` (including `public/admin/config.yml`) is a gitignored build output generated from `assets/admin/` via `npm run build:admin`. ALWAYS edit the source files under `assets/admin/`, never the generated `public/admin/` files.
 
 ## Development Guidelines
 

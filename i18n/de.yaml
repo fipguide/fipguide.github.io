@@ -13,8 +13,20 @@ booking:
   not-bookable: nicht buchbar
   reservation: Reservierung
   reservation-costs: Reservierungskosten
+  send-mail: E-Mail senden
   visit-additional-information-website: Weitere Informationen
   visit-booking-website: Zur Buchungsseite
+borderPoints:
+  country: Land
+  points: Grenzpunkte
+  title: Grenzpunkte
+childrenDiscount: >-
+  Grundsätzlich wird der FIP Rabatt auf die Erwachsenentarife und nicht auf
+  Kindertarife angewendet. Auf diesem Grund sollte geprüft werden, ob
+  öffentliche Tarife günstiger sind. Die Rabatte in der folgenden Tabelle
+  beziehen sich daher nur auf öffentliche Tarife und sind nicht zusätzlich auf
+  FIP anzuwenden. Mehr Informationen in den
+  [FAQs](/general/faq/#children-travel).
 contact:
   accessibility:
     label: 'Feedback zur Website: Barrierefreiheit'
@@ -152,10 +164,16 @@ fipValidity:
 footer-love:
   aria-label: Made with love in Europe
   text: Made with ♥️ in Europe
+gallery:
+  aria-label: Bildgalerie
+  next: Nächstes Bild
+  previous: Vorheriges Bild
 highlight:
   confusion: Verwechslungsgefahr
+  country-link: Hier kannst du den Zugbetreiber identifizieren.
   important: Wichtige Information
   inofficial: Inoffizielle Information
+  success: Erfolg
   tip: Persönlicher Tipp
 home-page-text: FIP Guide Startseite
 identify-operator:
@@ -208,6 +226,7 @@ news:
   all: Alle News
   further: Weitere News
   headline: Was gibt's Neues?
+  updated: Aktualisiert am
 operators:
   descriptionTemplate: >-
     Informationen über die FIP-Bedingungen bei %s: Gültigkeit, Ticket- und
@@ -220,9 +239,6 @@ related:
   news: Verwandte News
   operators: Verwandte Betreiber
   operators-nearby: Angrenzende Betreiber
-related-countries: Verwandte Länder
-related-news: Verwandte News
-related-operators: Verwandte Betreiber
 reportError: Melde ein Fehler
 routePlanner:
   arrival: Ankunft
@@ -276,12 +292,96 @@ search:
   open-aria-label: Suchbereich öffnen
 skipToContent: Zum Inhalt springen
 support:
-  text: >-
-    Du möchtest dein Wissen rund um FIP-Regelungen teilen? Schau auf unserem
-    [GitHub Repository](https://github.com/fipguide/fipguide.github.io) vorbei,
-    um Inhalte beizutragen. Alternativ kannst du uns auch über das
-    [Kontaktformular](/contact) schreiben.
+  text: >
+    Du möchtest dein Wissen rund um FIP-Regelungen teilen? Schau im Bereich
+    [Beitragen](/contribution) vorbei, um Inhalte zu aktualisieren und zu
+    ergänzen. Alternativ kannst du uns [kontaktieren](/contact).
+
+
+    Der FIP Guide ist ein Open-Source-Projekt. Informationen können direkt über
+    unser [GitHub Repository](https://github.com/fipguide/fipguide.github.io)
+    bearbeitet werden.
   title: Unterstütze uns
+taxation:
+  add:
+    admission: Sachbezug hinzufügen
+    month: Monat hinzufügen
+    national: Nationale Vergünstigung hinzufügen
+    operator: Betreiber hinzufügen
+  card-persons:
+    plural: '{{ .Count }} Personen'
+    single: 1 Person
+  category:
+    admission: Sonstiges
+    international: Internationale FIP Freifahrtscheine
+    national: Nationale Vergünstigungen
+  children: Kinder
+  decrease: Verringern
+  distribution: Aufteilung
+  field-count-heading: Felder pro Person
+  first-class: 1. Klasse
+  highlight-important: Warnung
+  increase: Erhöhen
+  intranet-only-warning: >-
+    Der Steuerrechner ist nur aus dem Intranet der Deutschen Bahn erreichbar.
+
+
+    Dein Browser fragt dich daher, ob auf andere Geräte im lokalen
+
+    Netzwerk zugegriffen werden darf – bitte wähle „Zulassen“, damit der
+    Steuerrechner geladen
+
+    werden kann.
+  loading: Wird geladen …
+  lock: Zuordnung festlegen
+  no-first-class: Nur 2. Klasse
+  optimization-month: Monat
+  optimize: Optimieren
+  other-placeholder: Wert in € eingeben
+  person: Person
+  person-limit: Anzahl Personen
+  person-limit-not-supported-warning: >-
+    Für ein oder mehrere Betreiber die ausgewählt wurden, werden
+    Freifahrtscheine für Angehörige nicht ausgestellt. Die Berechnung erfolgt
+    bei diesen Betreibern mit nur einer Person.
+  person-one: Person
+  person-other: Personen
+  planning: Planung & Optimierung
+  planning-description: |
+    Hier kannst du über „Optimieren“ deine Freifahrtscheine optimal auf Monate
+    verteilen.
+
+    Wenn du einen Freifahrtschein in einem bestimmten Monat brauchst, kannst du
+    ihn per Drag-and-Drop verschieben. Er ist dann in diesem Monat fest
+    zugeordnet, bis du ihn über das Schloss wieder löst. Die
+    „Optimieren“-Funktion berücksichtigt deine Zuordnung und passt die
+    Verteilung der übrigen Freifahrtscheine entsprechend an.
+  planning-focus: Steuer optimieren
+  price-per:
+    field: pro Feld
+    ticket: pro Ticket
+  remove: Entfernen
+  reset: Zurücksetzen
+  second-class: 2. Klasse
+  sum: Summe
+  summary:
+    all-assigned-ok: >-
+      Alle Freifahrtscheine sind auf Monate verteilt. Kein Monat überschreitet
+      {{ .Threshold }} €.
+    all-assigned-over-month: >-
+      Alle Freifahrtscheine sind zugewiesen, aber mindestens ein Monat liegt
+      über dem {{ .Threshold }}-€-Grenzwert. In diesem Fall wird der gesamte
+      Monatsbetrag versteuert, nicht nur der Anteil über dem Grenzwert.
+    over-limit-unassigned: >-
+      Die Summe liegt oberhalb des {{ .Threshold }} € Grenzwerts. Der gesamte
+      Monatsbetrag ist steuerpflichtig, nicht nur der Anteil über dem Grenzwert.
+      Verteile den Betrag auf mehrere Monate, um die Steuerlast zu optimieren.
+    under-limit: >-
+      Die Summe liegt innerhalb des {{ .Threshold }} € Grenzwerts. Es entsteht
+      keine zusätzliche Versteuerung.
+  ticket-count-heading: Anzahl Tickets
+  unassigned: Nicht zugewiesen
+  unlock: Zuordnung aufheben
 teamMembers:
   lennart:
     name: Lennart Rommeiß

@@ -1,9 +1,10 @@
 ---
-draft: false
-title: "SV"
+title: SV
+shortName: SV
 country:
-  - "serbia"
-operator: "sv"
+  - serbia
+content_images:
+  - image.webp
 ---
 
 Srbija Voz (Србија Воз) is the state railway company in Serbia and operates the majority of passenger traffic in the country.
@@ -16,6 +17,7 @@ Srbija Voz (Србија Воз) is the state railway company in Serbia and oper
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Coupons and FIP 50 Tickets are valid on SV services. For cross-border travel, either a through FIP discounted ticket or FIP Coupons of both countries must be available.
@@ -27,8 +29,7 @@ FIP Coupons and FIP 50 Tickets are valid on SV services. For cross-border travel
     title="Inter City (COKO)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
 %}}
 
@@ -46,8 +47,7 @@ Reservations are mandatory on this route.
     title="Brzi Voz"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 The train category “Brzi Voz” corresponds to classic express trains; at SV they operate exclusively towards Montenegro.
@@ -65,6 +65,7 @@ The [costs for couchette and sleeper reservations](https://zpcg.me/en/red-voznje
 For couchette or sleeper reservations, an additional 10% service fee applies.[^3]
 
 Reservations can be made [by telephone](#telephone).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -72,8 +73,7 @@ Reservations can be made [by telephone](#telephone).
     title="Inter Regio Voz (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Express trains stopping at the most important stations. Some trains are operated with second-class coaches only.
@@ -89,8 +89,7 @@ On some services, reservations are mandatory; on others, they can be purchased o
     title="Regio Expres (REx)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains of the Regio Expres (REx) category, like those of the `IR` category, only serve the most important towns.
@@ -106,8 +105,7 @@ On some services, reservations are mandatory; on others, they can be purchased o
     title="Regio Voz (Re)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains of the Regio Voz (Re) category connect smaller places with the metropolitan areas. These trains stop at many stations and generally use older rolling stock. Some trains are operated with second-class coaches only.
@@ -123,7 +121,7 @@ On some services, reservations are mandatory; on others, they can be purchased o
     title="BG:VOZ"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 As BG:VOZ, SV operates two lines in the Belgrade metropolitan area similar to an S-Bahn.
@@ -135,7 +133,6 @@ As BG:VOZ, SV operates two lines in the Belgrade metropolitan area similar to an
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_possible=nil
 %}}
 
 FIP Tickets are not valid on bus lines operated by SV, unless they are rail replacement services.[^4]
@@ -148,8 +145,7 @@ Currently, however, a shuttle bus between Novi Sad and Petrovaradin can be used 
 
 ### Telephone
 
-{{% booking
-    id="sv-phone"
+{{% booking id="sv-phone"
     subtitle="Reservation of international trips between Serbia and Montenegro"
 /%}}
 
@@ -159,7 +155,31 @@ Currently, however, a shuttle bus between Novi Sad and Petrovaradin can be used 
 
 ## Discounts
 
-In domestic traffic as well as long-distance traffic to Montenegro, children up to and including six years travel free of charge, provided they do not require their own seat and are accompanied by an adult with a valid ticket. Children between six and 14 years as well as younger children for whom their own seat is required receive a 50% discount on the regular adult fare.[^7]
+{{< children-discount >}}
+
+| Age                                  | Discount                                                                 |
+| ------------------------------------ | ------------------------------------------------------------------------ |
+| {{< icon "child_care" >}} 0–5 years  | Free (without own seat, accompanied by an adult with a valid ticket)[^7] |
+| {{< icon "child_care" >}} 6–14 years | 50% discount[^7]                                                         |
+| {{< icon "person" >}} from 15 years  | Regular price[^7]                                                        |
+
+{{% highlight tip %}}
+**Balkan Flexipass**
+
+For travellers through several Balkan countries, the Balkan Flexipass could be worthwhile in terms of price. It enables unlimited travel on the rail networks of:
+
+- Bosnia and Herzegovina (ZFBH),
+- Bulgaria (BDZ),
+- North Macedonia (ŽRSM),
+- Greece (HT & Attica),
+- Montenegro (ŽPCG),
+- Romania (CFR Calatori & Regiotrans),
+- Serbia (SV),
+- Slovakia (ZSSK / ŽSR),
+- Turkey (TCDD).
+
+[More information on the ŽPCG website](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Special Tariff Conditions
 

@@ -1,11 +1,13 @@
 ---
-draft: false
 title: "{{ .File.ContentBaseName | title }}" # Change le nom par le nom du pays français
-country: "{{ .File.ContentBaseName }}"
 params:
   iso_code: # Code ISO 3166-1 alpha-2, p.ex. DE
   operators_without_fip:
     -  # Nom de l'opérateur
+  border_points: []
+  border_points_footnotes: []
+content_images:
+  - "image.webp"
 ---
 
 <!-- Supprimez ce message si la page est complète -->
@@ -40,15 +42,10 @@ params:
 ## Arrivée et points frontières
 
 <!--
-Uniquement les points frontaliers situés à la frontière nationale avec d’autres pays. Ils doivent être listés sous la forme : pays (opérateur ferroviaire) et leurs points de frontière. La liste est présentée dans le sens horaire, en commençant par le nord du pays.
+Uniquement les points frontaliers situés à la frontière nationale avec d’autres pays. Ils sont gérés dans `content/country/borderpoints.fr.yaml` (détails par frontière) et via `params.border_points` dans le frontmatter de cette page (ordre des lignes, dans le sens horaire en commençant par le nord du pays), et affichés ici automatiquement sous forme de tableau.
 -->
 
-{{% expander "Points frontières" border %}}
-
-| Pays | Points frontières |
-| ---- | ----------------- |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### <Nom du pays>
 

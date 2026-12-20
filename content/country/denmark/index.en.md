@@ -1,17 +1,19 @@
 ---
-draft: false
-title: "Denmark"
-country: "denmark"
+title: Denmark
 params:
   iso_code: DK
   operators_without_fip:
-    - GoCollective (ehemals Arriva Danmark)
     - Lokaltog
     - Øresundståg
     - Midtjyske Jernbaner
     - Nordjyske Jernbaner
     - SJ
     - Snälltåget
+  border_points:
+    - dk-se
+    - dk-de
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -39,14 +41,7 @@ Trains in Denmark typically run on a regular schedule and are generally punctual
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                          | Border Points                                                                  |
-| ------------------------------------------------ | ------------------------------------------------------------------------------ |
-| Sweden (SJ)                                      | Helsingborg (via Helsingør)                                                    |
-| [Germany](/country/germany) ([DB](/operator/db)) | Flensburg (Gr), Puttgarden (via Rødby Faerge), Tønder, Warnemünde (via Gedser) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Sweden
 
@@ -63,4 +58,4 @@ From Germany, the direct `ECE` Hamburg - Copenhagen can be used, operating multi
 
 Alternatively, there are multiple daily `IC` trains from Flensburg to Fredericia, with good connections to Aarhus/Aalborg and Copenhagen.
 
-Entry via Tønder is also possible using local trains. However, since neither DB on the German side nor DSB on the Danish side operates here, FIP discounts are not available on this route. Alternatively, ferries from Puttgarden or Warnemünde can be used to enter Denmark.
+Entry via Tønder is also possible using local trains. DSB operates the Danish section of the route under the name "DSB Vores Tog", meaning FIP can be used. For the German section, a standard ticket or the Deutschlandticket is required, as the trains there are operated by NEG. Alternatively, you can enter by ferry to Rødby or Gedser; however, FIP facilities are not valid in this case and the full fare must be paid.

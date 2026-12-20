@@ -1,11 +1,15 @@
 ---
-draft: false
-title: "Portugal"
-country: "portugal"
+title: Portugal
 params:
   iso_code: PT
   operators_without_fip:
     - Fertagus
+  border_points:
+    - pt-es
+  border_points_footnotes:
+    - "[>] = Direction (for example: V. Real de Sto António Guardiana [> Ayamonte] = the border point at V. Real de Sto António Guardiana is oriented towards Ayamonte)"
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -33,21 +37,14 @@ Particularly recommended stations to visit:
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                            | Border Points                                                                                                                                    |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Spain](/country/spain) ([Renfe](/operator/renfe)) | Badajoz (fr), Barca de Alva (fr), Fuentes de Oñoro (fr), Valença (fr), Valencia de Alcántara (fr), V. Real de Sto António Guardiana [> Ayamonte] |
-
-\
-[>] = Direction (for example: V. Real de Sto António Guardiana [> Ayamonte] = the border point at V. Real de Sto António Guardiana is oriented towards Ayamonte)
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Spain
 
-There are currently only very few connections between Spain and Portugal. For example, travelling from Madrid to Lisbon requires multiple changes, including at the Spanish border in Badajoz, and long journey times on regional trains. FIP Tickets / FIP Coupons from the CP and a Renfe ticket for the Spanish section are required for the journey.
+There are currently only very few connections between Spain and Portugal. For example, travelling from Madrid to Lisbon requires multiple changes, including at the Spanish border in Badajoz, and long journey times on regional trains. FIP Tickets / FIP Coupons from the CP and a Renfe ticket for the Spanish section are required for the journey. The FIP tickets (50%) as well as other tickets are available to buy onboard (at least on the Badajoz to Portugal connection).
 
-There is also the Celta service from Vigo to Porto. A special FIP Global fare applies on the entire route ([see CP – Celta](/operator/cp#train-categories-and-reservations "CP")).
+A second option is the Celta connection from Vigo to Porto. Here a FIP flat fare applies for the entire route ([see CP – Celta](/operator/cp#train-categories-and-reservations "CP")). Currently (and only until 07.04.2027) a replacement bus must be used to cross the border, as the Celta train only runs between Valença do Minho and Porto. This is due to construction works by the Spanish infrastructure company ADIF. [^1]
 
-Work is underway on a continuous high-speed connection between Lisbon and Madrid.
+Work is underway on a continuous high-speed line between Lisbon and Madrid.
+
+[^1]: [Construction work Celta](https://www.cp.pt/en/detalhe-aviso/transbordo-celta-2026-2027)

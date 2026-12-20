@@ -1,20 +1,26 @@
 ---
-draft: false
-title: "Koleje Dolnośląskie Website"
-description: "Booking information for the Koleje Dolnośląskie Website."
-
+title: Koleje Dolnośląskie Website
+description: Booking information for the Koleje Dolnośląskie Website.
 params:
   fip_50: true
-  booking_link: "https://kolejedolnoslaskie.pl/"
-  type: "website"
+  booking_link: https://kolejedolnoslaskie.pl/
+  type: website
 ---
 
 {{% booking-section "fip_50" %}}
 
 ## FIP 50 Tickets
 
-On the Koleje Dolnośląskie website, which is only available in Polish, you can purchase tickets with the FIP 50 discount for journeys on KD. During ticket purchase, select the discount option "MIĘDZYNARODOWA KARTA ZNIŻEK FIP (50%)".
+On the Koleje Dolnośląskie website, which is available in Polish and English, you can purchase tickets with the FIP 50 discount for journeys on KD. During ticket purchase, select the discount option "INTERNATIONAL RAILWAY STAFF DISCOUNT CARD FIP (50%)" / "MIĘDZYNARODOWA KARTA ZNIŻEK FIP (50%)".
 
-![KD discount option](kd_discount.webp)
+{{% columns %}}
+{{% column width="50%" %}}
+![KD discount option (English website)](kd_discount_en.webp)
+{{% /column %}}
+
+{{% column width="50%" %}}
+![KD discount option (Polish website)](kd_discount_pl.webp)
+{{% /column %}}
+{{% /columns %}}
 
 {{% /booking-section %}}

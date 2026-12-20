@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "KD"
+title: KD
+shortName: KD
 country:
-  - "poland"
-operator: "kd"
-
+  - poland
+content_images:
+  - image.webp
 aliases:
   - /booking/kd-ticket-machine
   - /booking/kd-ticket-office
@@ -24,6 +24,7 @@ Auf ihrer Website bietet die KD eine [Übersichtskarte der Strecken](https://kol
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind bei der KD gültig.
@@ -39,8 +40,11 @@ Die KD unterscheidet nicht in unterschiedliche Zugkategorien. Die Züge haben me
     title="Bus"
     type="bus"
     fip_accepted=true
+    reservation="not-possible"
 %}}
+
 Auf allen Buslinien der KD ist FIP gültig. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf
@@ -54,36 +58,39 @@ FIP 50 Tickets sind für nationale Verbindungen und internationale Verbindungen 
 {{% /booking %}}
 
 {{% booking id="koleo-website"
-    reservations=nil
     subtitle="Für nationale Verbindungen"
+    reservations=nil
 %}}
 FIP 50 Tickets können nur für nationale Verbindungen verkauft werden.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-db"
-    reservations=nil
     subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen, mit Ticketanteil nur für den polnischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
+    reservations=nil
 /%}}
 
 {{% booking id="db-website-fip-international"
-    reservations=nil
     subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen für die gesamte Strecke (keine Gültigkeit im Ausstellungsland des FIP Ausweises)"
+    reservations=nil
 /%}}
 
 ### Telefon
 
 {{% booking id="db-phone-fip-db"
-    reservations=nil
     subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen, mit Ticketanteil nur für den polnischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
+    reservations=nil
 /%}}
 
 ### Vor Ort
 
-{{% booking id="kd-ticket-office"/%}}
+{{% booking id="kd-ticket-office" /%}}
 
-{{% booking id="kd-ticket-machine"/%}}
+{{% booking id="kd-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" reservations=nil /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Polen"
+    reservations=nil
+/%}}
 
 ### Im Zug
 
@@ -91,7 +98,13 @@ FIP 50 Fahrkarten können auch direkt im Zug erworben werden. Dafür muss direkt
 
 ## Ermäßigungen
 
-Für reguläre Fahrkarten reisen Kinder unter 4 Jahren kostenlos. Kinder bis einschließlich 11 Jahren erhalten 50% Ermäßigung auf den Erwachsenentarif. Personen ab 12 Jahren zahlen den vollen Erwachsenentarif.[^1]
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung          |
+| ------------------------------------ | ------------------- |
+| {{< icon "stroller" >}} 0–3 Jahre    | Kostenlos[^1]       |
+| {{< icon "child_care" >}} 4–11 Jahre | 50% Ermäßigung[^1]  |
+| {{< icon "person" >}} ab 12 Jahre    | Regulärer Preis[^1] |
 
 {{% highlight tip %}}
 Unabhängig von FIP gibt es für die Region Niederschlesien ein preisgünstiges Wochenendticket, mit dem von Freitag 18 Uhr bis Montag 6 Uhr alle Regionalzüge in der Region genutzt werden können. Weitere Informationen auf der [KD Website](https://kolejedolnoslaskie.pl/oferty-taryfowe/dolnoslaski-bilet-weekendowy/).

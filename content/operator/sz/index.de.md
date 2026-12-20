@@ -1,9 +1,11 @@
 ---
-draft: false
-title: "SŽ"
+title: SŽ
+shortName: SŽ
 country:
-  - "slovenia"
-operator: "sz"
+  - slovenia
+content_images:
+  - image.webp
+  - image2.webp
 ---
 
 Die Slovenske železnice (SŽ) ist die staatliche Eisenbahngesellschaft von [Slowenien](/country/slovenia "Slowenien") und betreibt einen Großteil der Verbindungen im Personenverkehr auf dem slowenischen Schienennetz.
@@ -17,6 +19,7 @@ Die Slovenske železnice (SŽ) ist die staatliche Eisenbahngesellschaft von [Slo
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der SŽ gültig. Bei grenzüberschreitenden Fahrten muss entweder ein durchgängiges FIP 50 Ticket oder FIP Freifahrtscheine beider Länder vorhanden sein.
@@ -34,7 +37,7 @@ Außerdem werden in der Onlineauskunft der SŽ grenzüberschreitende Verbindunge
     title="InterCity Slovenia (ICS)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Nationale Fernzüge, die mit dem Zugtyp [SŽ 310 “Pendolino”](https://potniski.sz.si/en/train/emg-310-316-pendolino/) gefahren werden. Dieser zeichnet sich durch verwendete Neigetechnik, kürzere Reisezeiten und wenige Zwischenhalte aus. Unter der Woche werden in einem kleinen Bistro auch Snacks und Getränke angeboten. Meist wird die Route zwischen den beiden größten Städten Ljubljana nach Maribor bedient.
@@ -42,6 +45,7 @@ Nationale Fernzüge, die mit dem Zugtyp [SŽ 310 “Pendolino”](https://potnis
 #### Reservierung
 
 Beim `ICS` ist eine Reservierung sowie ein Aufschlag für die Zugkategorie verpflichtend zu erwerben. Der Aufschlag kostet aktuell 3 € und muss sowohl bei FIP rabattierten Tickets als auch bei der Nutzung von Freifahrtscheinen gezahlt werden.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -49,14 +53,15 @@ Beim `ICS` ist eine Reservierung sowie ein Aufschlag für die Zugkategorie verpf
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Fernverkehrszüge, die mit wenigen Zwischenhalten größere Städte miteinander verbinden. Meistens verkehren sie nur innerhalb Sloweniens; die internationalen Züge nach Budapest über Österreich werden jedoch ebenfalls, zumindest auf Teilabschnitten, als `IC` bezeichnet.
 
 #### Reservierung
 
 Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets ein Aufschlag von aktuell 1,50 € fällig. Bei Nutzung von Freifahrtscheinen muss dieser nicht gezahlt werden.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -64,14 +69,15 @@ Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets 
     title="EuroCity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Vergleichsweise schnelle internationale Fernzüge, die Slowenien mit Österreich oder Kroatien verbinden.
 
 #### Reservierung
 
 Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets ein Aufschlag von aktuell 1,50 € fällig. Bei Nutzung von Freifahrtscheinen muss dieser nicht gezahlt werden.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -79,14 +85,15 @@ Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets 
     title="Mednarodni vlaki (MV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Internationale Züge, die zwischen Slowenien und Österreich, Ungarn oder Kroatien verkehren. Sie verkehren mit wenigen Zwischenhalten.
 
 #### Reservierung
 
 Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets ein Aufschlag von aktuell 1,50 € fällig, wenn nur innerhalb Sloweniens gefahren wird.[^2] Bei Nutzung von Freifahrtscheinen muss dieser nicht gezahlt werden.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -94,7 +101,7 @@ Es besteht keine Reservierungspflicht, jedoch wird bei FIP rabattierten Tickets 
     title="EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Internationale Nachtzüge nach Kroatien, Österreich und Deutschland. Die Züge bieten Schlaf- und Liegewagen sowie Sitzwagen an und werden im Ausland in Kooperation mit anderen Bahngesellschaften betrieben.
@@ -106,6 +113,7 @@ Für EuroNight-Züge können Reservierungen/Aufpreise für Schlaf- und Liegewage
 **Kosten:** abhängig von Strecke und Auslastung sowie Wagenkategorie.
 
 Bei Fahrten ausschließlich im Inlandsverkehr von Slowenien wird ein Aufschlag von 1,50 € für FIP rabattierte Tickets fällig.[^2] Bei Nutzung von Freifahrtscheinen muss dieser nicht gezahlt werden.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -113,9 +121,11 @@ Bei Fahrten ausschließlich im Inlandsverkehr von Slowenien wird ein Aufschlag v
     title="Lokalni potniški vlaki (LP oder LPV)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
+
 Nationale Regionalzüge, die meist auch an kleineren Bahnhöfen halten.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -123,9 +133,11 @@ Nationale Regionalzüge, die meist auch an kleineren Bahnhöfen halten.
     title="Regionalni (RG)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
+
 Nationale Regionalzüge, genauso wie [LP/LPV](#lpv).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -133,9 +145,11 @@ Nationale Regionalzüge, genauso wie [LP/LPV](#lpv).
     title="Maloobmejnia (MO)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
+
 Regionalzüge, die grenzüberschreitend verkehren.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -143,8 +157,11 @@ Regionalzüge, die grenzüberschreitend verkehren.
     title="Avtovlak (AVT)"
     type="highspeed"
     fip_accepted=false
+    reservation="not-possible"
 %}}
+
 Autozüge, die durch den längsten Eisenbahntunnel Sloweniens (Bohinj Tunnel) verkehren. FIP ist hier nicht gültig.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -152,8 +169,11 @@ Autozüge, die durch den längsten Eisenbahntunnel Sloweniens (Bohinj Tunnel) ve
     title="Busse"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
+
 Busse der SŽ. FIP ist hier nicht gültig, außer es handelt sich um einen Schienenersatzverkehr.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf
@@ -179,7 +199,15 @@ Im Zug kann ausschließlich mit Bargeld in Euro gezahlt werden.
 
 ## Ermäßigungen
 
-Kinder bis einschließlich 5 Jahren reisen kostenlos. Ab 6 Jahren gilt der reguläre FIP-Erwachsenentarif.[^1]
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung                                         |
+| ------------------------------------ | -------------------------------------------------- |
+| {{< icon "stroller" >}} 0–5 Jahre    | Kostenlos, sofern sie keinen Sitzplatz belegen[^3] |
+| {{< icon "child_care" >}} 6–15 Jahre | 50% Ermäßigung[^3]                                 |
+| {{< icon "person" >}} ab 16 Jahre    | Regulärer Preis[^3]                                |
+
+Kinder unter 6 Jahren fahren kostenlos, sofern sie keinen Sitzplatz belegen, der für einen zahlenden Fahrgast benötigt wird. Auch wenn ein Kind kostenlos fährt, ist trotzdem eine Fahrkarte erforderlich, die am Schalter im Bahnhof erhältlich ist. Bis zu zwei Kinder können mit einem Erwachsenen kostenlos mitreisen.
 
 ## Tarifliche Besonderheiten
 
@@ -204,3 +232,5 @@ Es gibt keinen wirklichen Taktverkehr. Daher ist gute Planung wichtig. Während 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782292-slovenia.html)
 
 [^2]: [SŽ Aufschlagsauskunft](https://potniski.sz.si/en/tickets/supplements-to-the-ticket-price/)
+
+[^3]: [SŽ – Kinder](https://potniski.sz.si/en/tickets/discounts/children/)

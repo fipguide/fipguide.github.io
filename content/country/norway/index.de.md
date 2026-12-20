@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Norwegen"
-country: "norway"
+title: Norwegen
 params:
   iso_code: NO
   operators_without_fip:
@@ -9,6 +7,10 @@ params:
     - Flåmbahn
     - Flytoget Airport Express
     - SJ Sverige
+  border_points:
+    - no-se
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
@@ -19,8 +21,7 @@ Im Rahmen von Ausschreibungsverfahren des norwegischen Ministerium für Verkehr 
 Auf dem FIP-Ausweis und den FIP Freifahrtscheinen ist **Vy Group AS** abgedruckt, gefahren werden kann aber mit den Zügen der Betreiber Vy Tog, SJ Nord und Go-Ahead Nordic.
 Details sind auf der [Betreiberseite](/operator/vy) nachzulesen.
 
-{{< identify-operator sources="entur-website,db-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="entur-website,db-website" />}}
 
 ## Wissenswertes
 
@@ -34,13 +35,7 @@ Das staatliche Unternehmen _Entur_ spielt eine zentrale Rolle im öffentlichen V
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-
-| Land          | Grenzpunkte                                                                          |
-| ------------- | ------------------------------------------------------------------------------------ |
-| Schweden (SJ) | Bjørnfjell (Gr), Halden (Kornsjø (Gr)), Konigsvinger (Charlottenberg (Gr)), Storlien |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Schweden
 

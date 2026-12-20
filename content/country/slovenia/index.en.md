@@ -1,11 +1,16 @@
 ---
-draft: false
-title: "Slovenia"
-country: "slovenia"
+title: Slovenia
 params:
   iso_code: SI
   operators_without_fip:
     - Optima Express
+  border_points:
+    - it-si
+    - si-hr
+    - at-si
+    - hu-si
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -26,14 +31,7 @@ The most scenic railway line in the country is the Bohinj Railway from Jesenice 
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-| Country | Border Points |
-| --- | --- |
-| [Italy](/country/italy) ([FS](/operator/fs)) | Nova Gorica (fr), Villa Opicina (fr) (Slovenian: Opčine, Triestine: Opcina) |
-| Croatia (HŽ) | Buzet (Gr), Čakovec (Gr), Dobova (Gr), Kumrovec (Gr), Metlika (Gr), Mursko Središće (Gr), Rogatec (Gr), Šapjane (Gr) |
-| [Austria](/country/austria) ([ÖBB](/operator/oebb)) | Bleiburg (Gr) (Slovenian: Pliberk), Jesenice (Gr) (German: Assling), Spielfeld (Gr) (Slovenian: Špilje) |
-| Hungary (MÁV, [GySEV](/operator/gysev)) | Hodoš (Gr) (also called Őrihodos) |
-{{% /expander %}}
+{{< border-points >}}
 
 ### Italy
 

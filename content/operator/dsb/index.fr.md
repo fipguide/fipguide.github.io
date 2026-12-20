@@ -1,17 +1,17 @@
 ---
-draft: false
-title: "DSB"
+title: DSB
+shortName: DSB
 country:
-  - "denmark"
-operator: "dsb"
-
+  - denmark
+content_images:
+  - image.webp
 aliases:
   - /booking/dsb-international-website
   - /booking/dsb-ticket-office
   - /booking/dsb-website
 ---
 
-La DSB (Danske Statsbaner) est la compagnie ferroviaire publique du [Danemark](/country/denmark "Danemark"). Elle exploite la majorité du trafic voyageurs sur le réseau ferroviaire danois.
+La DSB (Danske Statsbaner) est la compagnie ferroviaire publique du [Danemark](/country/denmark "Danemark"). Elle exploite la majorité du trafic voyageurs sur le réseau ferroviaire danois. Sous le nom d'exploitation « DSB Vores Tog », elle exploite également des services ferroviaires dans le Jutland central et occidental et sur l'île de Fionie depuis le 1er septembre 2026. [^4]
 
 ## Résumé
 
@@ -21,21 +21,21 @@ La DSB (Danske Statsbaner) est la compagnie ferroviaire publique du [Danemark](/
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 Les Coupons FIP et Billets FIP 50 sont valables sur les trains DSB. Pour les trajets transfrontaliers, un Billet FIP 50 couvrant l’ensemble du trajet ou des Coupons FIP valables dans les deux pays sont requis.
 
 ## Catégories de trains et réservations
 
-Au Danemark, les réservations sont possibles mais non obligatoires. Sur les trajets transfrontaliers avec l’Allemagne, notamment les `ECE` Hambourg — Copenhague, la réservation est souvent obligatoire en été.
+Au Danemark, les réservations sont possibles mais non obligatoires. Sur les trajets transfrontaliers avec l’Allemagne, notamment les `ECE` et `RAIL JET` Hambourg — Copenhague, la réservation est souvent obligatoire en été. Si la réservation est effectuée à bord du train, un supplément de 50 DKK par réservation sera perçu.
 
 {{% train-category
     id="intercity-lyn"
     title="IntercityLyn (ICL)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Les trains IntercityLyn sont les plus rapides de la DSB. Ils circulent jusqu’à 180 km/h, avec peu d’arrêts, et relient les grandes villes comme Aalborg, Aarhus et Copenhague.
@@ -47,8 +47,7 @@ Les trains IntercityLyn sont les plus rapides de la DSB. Ils circulent jusqu’�
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Similaires aux ICL mais avec plus d’arrêts et une vitesse inférieure. Ils desservent aussi Flensburg (Allemagne).
@@ -60,8 +59,7 @@ Similaires aux ICL mais avec plus d’arrêts et une vitesse inférieure. Ils de
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains transfrontaliers entre Hambourg et Copenhague, via Padborg, Kolding et Odense.
@@ -77,8 +75,7 @@ Réservation conseillée et généralement obligatoire en été.
     title="Railjet (RAIL JET)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Les trains Railjet circulent en trafic transfrontalier sur la liaison entre Copenhague et Prague via Hambourg et Berlin.
@@ -96,16 +93,18 @@ Une réservation est recommandée pour les trajets transfrontaliers et général
     title="Train régional (R / RE)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux desservant toutes les gares hors du réseau S-tog de Copenhague.
 
-{{% highlight confusion %}}
+À compter du 1er septembre 2026, les itinéraires de DSB Vores Tog (anciennement GoCollective) dans le Jutland central et occidental et sur l'île de Fionie peuvent également être utilisés. [^4]
+
+{{< confusion denmark >}}
 D’autres opérateurs utilisent aussi la catégorie `R` — vérifiez toujours que le train est bien exploité par DSB. \
 Les trains marqués `RA` ne sont pas exploités par DSB et ne sont donc pas inclus dans FIP. \
 Les trains marqués `RE` sont généralement exploités par DSB.
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -114,7 +113,7 @@ Les trains marqués `RE` sont généralement exploités par DSB.
     title="S-tog (S)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquents, desservant toutes les stations, comparables aux `RER` ou S-Bahn.
@@ -159,12 +158,23 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 
 {{% booking id="dsb-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et le Danemark"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    reservations=nil
+/%}}
 
 ## Réductions
 
-Les enfants de moins de 5 ans voyagent gratuitement. \
-Les enfants de moins de 16 ans bénéficient d’une réduction de 50 % sur le tarif adulte.[^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                                                     |
+| ---------------------------------------- | ----------------------------------------------------------------------------- |
+| {{< icon "child_care" >}} 0–11 ans       | Gratuit pour deux enfants accompagnés par un adulte avec un billet valide[^3] |
+| {{< icon "child_hat" >}} 12–15 ans       | Réduction de 50 %[^3]                                                         |
+| {{< icon "person" >}} à partir de 16 ans | Tarif normal[^3]                                                              |
 
 ## Conditions tarifaires spéciales
 
@@ -180,24 +190,26 @@ Les titres FIP ne sont pas valables sur les trains Øresundståg entre Copenhagu
 
 Les Billets FIP 50 ne peuvent pas être émis pour des trajets uniquement internes à la région de Copenhague ou au secteur Aarhus-Grenaa. Seuls les trajets au-delà de ces régions sont autorisés. Les Coupons FIP, eux, restent valables partout, y compris dans ces zones.
 
-### Utilisation des ferries
-
-{{% highlight inofficial %}}
-Selon certaines sources, les Billets FIP 50 seraient valables sur les ferries Scandlines en lien avec un trajet en train au Danemark. Cela n’a pas encore été officiellement confirmé. [^1]
-{{% /highlight %}}
-
 ### Correspondances - AJC
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+## Accès aux salons
+
+Les salons DSB 1′ se trouvent aux gares de Copenhague-Central, Aarhus-Central et Odense. Les Coupons FIP et les Billets FIP 50 de 1re classe donnent accès aux salons. Consultez la [page d’information des salons DSB 1′](https://www.dsb.dk/en/all-about-the-journey/at-the-station/dsb1-lounge) pour plus de détails.[^2]
+
 ## Recommandations
 
 {{% highlight tip %}}
-La DSB offre un service fiable et confortable. La 1ʳᵉ classe est particulièrement avantageuse pour les voyageurs FIP : boissons chaudes, eau, snacks à volonté, parfois petit-déjeuner le matin, et accès aux salons DSB à Copenhague, Odense et Aarhus. Une boisson gratuite (café, thé, eau) est aussi offerte dans les magasins 7/11 de gare. [^2]
+La DSB offre un service fiable et confortable. La 1ʳᵉ classe est particulièrement avantageuse pour les voyageurs FIP : boissons chaudes, eau, snacks à volonté et petit-déjeuner le matin entre 5 h et 9 h 30. Une boisson gratuite (café, thé, eau) est aussi offerte dans les magasins 7/11 de gare. [^2]
 {{% /highlight %}}
 
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782261-denmark.html)
 
-[^2]: [DSB 1’](https://www.dsb.dk/find-produkter-og-services/dsb-1-billetter/dsb-1-tillaeg/)
+[^2]: [DSB 1’](https://www.dsb.dk/en/all-tickets/dsb1-addon)
+
+[^3]: [DSB – Explore Denmark by Train](https://www.dsb.dk/en/explore-denmark-by-train/)
+
+[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)

@@ -1,12 +1,11 @@
 ---
-draft: false
-title: "Österreich"
-country: "austria"
+title: Österreich
 params:
   iso_code: AT
   operators_without_fip:
     - Achenseebahn
-    - '[CAT (City Airport Train) Wien](/operator/oebb#wien-flughafen-city-airport-train-cat "CAT")'
+    - '[CAT (City Airport Train) Wien](/operator/oebb#wien-flughafen-city-airport-train-cat
+      "CAT")'
     - Graz–Köflacher Bahn (GKB)
     - Montafonerbahn
     - NÖVOG
@@ -17,13 +16,24 @@ params:
     - WESTbahn
     - Wiener Lokalbahn (Badner Bahn)
     - Zillertalbahn
+  border_points:
+    - at-cz
+    - at-sk
+    - at-hu-gysev
+    - at-hu-mav
+    - at-si
+    - at-it
+    - at-ch
+    - at-de
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
 
-In Österreich können Züge der [Österreichischen Bundesbahnen (ÖBB)](/operator/oebb "ÖBB") mit FIP Tickets genutzt werden. Ebenfalls parallel zur ÖBB unterwegs im Fernverkehr sind die Unternehmen Westbahn und RegioJet, diese können nicht mit FIP-Fahrscheinen genutzt werden. Diese werden in der Verbindungsaufkunft mit `IC` bzw. `WB` (nicht zu verwechseln mit `IC` der ÖBB) abgekürzt.
+In Österreich können Züge der [Österreichischen Bundesbahnen (ÖBB)](/operator/oebb "ÖBB") mit FIP Tickets genutzt werden. Ebenfalls parallel zur ÖBB unterwegs im Fernverkehr sind die Unternehmen Westbahn und RegioJet, diese können nicht mit FIP-Fahrscheinen genutzt werden. Diese werden in der Verbindungsauskunft mit `IC` bzw. `WB` (nicht zu verwechseln mit `IC` der ÖBB) abgekürzt.
 
-Außerdem gibt es weitere regionale Betriber von Nahverkehrszügen, die keine FIP Tickets akzeptieren. Diese nutzen genau wie die ÖBB die Zugkategorien `RE`, `REX` und `S`. Im Zweifelsfall kann der Beförderer über die jeweilige Anbieterwebsite oder über [Bahn.de](https://www.bahn.de) geklärt werden.
+Außerdem gibt es weitere regionale Betreiber von Nahverkehrszügen, die keine FIP Tickets akzeptieren. Diese nutzen genau wie die ÖBB die Zugkategorien `RE`, `REX` und `S`. Im Zweifelsfall kann der Beförderer über die jeweilige Anbieterwebsite oder über [Bahn.de](https://www.bahn.de) geklärt werden.
 
 Die [GySEV / Raaberbahn](/operator/gysev "GySEV") ist ein zweites EVU welches FIP Tickets innerhalb von Österreich und Ungarn akzeptiert. GySEV Freifahrtscheine sind jedoch primär für Ungarn gedacht und gelten auf den Strecken der GySEV in Österreich daher nur eingeschränkt.
 
@@ -42,20 +52,7 @@ Beide Strecken sind und werden weiter gut ausgebaut, Züge verkehren zwischen de
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-
-| Land                                                         | Grenzpunkte                                                                                               |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
-| [Tschechien](/country/czechia) ([ČD](/operator/cd))          | Bernhardsthal (Gr), Unterretzbach (Gr), Gmünd NÖ (Gr), Summerau (Gr),                                     |
-| [Slowakei](/country/slovakia) ([ZSSK / ŽSR](/operator/zssk)) | Marchegg(Gr), Kittsee(Gr)                                                                                 |
-| Ungarn ([GySEV](/operator/gysev))                            | Pamhagen (Gr), Szentgotthárd, Sopron                                                                      |
-| Ungarn (MÁV)                                                 | Hegyshalom (Gr), Sopron                                                                                   |
-| [Slowenien](/country/slovenia) ([SŽ](/operator/sz))          | Bleiburg(Gr) , Spielfeld-Strass(Gr), Rosenbach(Gr)                                                        |
-| [Italien](/country/italy) ([FS](/operator/fs))               | Brennero/Brenner, San Candido/Innichen, Tarvisio Boscoverde                                               |
-| [Schweiz](/country/switzerland) ([SBB](/operator/sbb))       | Buchs SG, St. Margrethen                                                                                  |
-| [Deutschland](/country/germany) ([DB](/operator/db))         | Passau, Salzburg (im NV bis Salzburg Liefering), Simbach am Inn, Kufstein, Mittenwald (Gr), Lindau-Reutin |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Tschechien
 

@@ -1,11 +1,19 @@
 ---
-draft: false
-title: "Serbie"
-country: "serbia"
+title: Serbie
 params:
   iso_code: RS
   operators_without_fip:
     - Optima Express
+  border_points:
+    - hu-rs
+    - ro-rs
+    - bg-rs
+    - rs-mk
+    - me-rs
+    - ba-rs
+    - rs-hr
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -14,8 +22,7 @@ En Serbie, les trains de la compagnie nationale [Srbija Voz](/operator/sv "SV") 
 
 Le Kosovo est certes revendiqué par la Serbie comme faisant partie du pays, mais seuls les trains de l’opérateur Trainkos y circulent, pour lesquels le FIP n’a aucune validité. Le Kosovo n’est donc pas parcourable avec des réductions FIP.
 
-{{< identify-operator sources="sv-website,db-website,vagonweb" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="sv-website,db-website,vagonweb" />}}
 
 ## Informations générales
 
@@ -27,19 +34,7 @@ Les trains en Serbie sont majoritairement plus anciens et moins modernes, à l�
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                       | Points frontières                                       |
-| ---------------------------------------------------------- | ------------------------------------------------------- |
-| Hongrie (MÁV)                                              | Röszke (Gr), Subotica (Gr)                              |
-| [Roumanie](/country/romania) ([CFR](/operator/cfr))        | Jimbolia (fr), Vršac (fr)                               |
-| [Bulgarie](/country/bulgaria) ([BDZ](/operator/bdz))       | Dimitrovgrad (fr)                                       |
-| Macédoine du Nord (ŽRSM)                                   | Tabanovci (fr) (serbe : Табановце ; albanais : Tabanoc) |
-| [Monténégro](/country/montenegro) ([ŽPCG](/operator/zpcg)) | Bijelo Polje (Gr)                                       |
-| Bosnie-Herzégovine (ZRS/ZFBH)                              | Savski Brežovljani, Zvornik                             |
-| Croatie (HŽ)                                               | Erdut (Gr) (serbe : Ердут), Šid (Gr) (serbe : Шид)      |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Hongrie
 

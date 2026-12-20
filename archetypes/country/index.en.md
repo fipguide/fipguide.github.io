@@ -1,11 +1,13 @@
 ---
-draft: false
 title: "{{ .File.ContentBaseName | title }}" # Change the name to the English country name
-country: "{{ .File.ContentBaseName }}"
 params:
   iso_code: # ISO 3166-1 alpha-2 code, e.g. DE
   operators_without_fip:
     -  # Operator name
+  border_points: []
+  border_points_footnotes: []
+content_images:
+  - "image.webp"
 ---
 
 <!-- Remove the WIP snippet if the page is complete -->
@@ -40,15 +42,10 @@ params:
 ## Arrival and Border Points
 
 <!--
-Only border points at the national border with other countries. These should be listed as country (railway operator) and their border points. The list is arranged in a clockwise direction, starting in the north of the country.
+Only border points at the national border with other countries. They are maintained in `content/country/borderpoints.en.yaml` (per-border details) and `params.border_points` in this page's frontmatter (row order, clockwise starting in the north of the country), and rendered here automatically as a table.
 -->
 
-{{% expander "Border Points" border %}}
-
-| Country | Border Points |
-| ------- | ------------- |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### <Country Name>
 

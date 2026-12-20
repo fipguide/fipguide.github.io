@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Pays-Bas"
-country: "netherlands"
+title: Pays-Bas
 params:
   iso_code: NL
   operators_without_fip:
@@ -13,6 +11,12 @@ params:
     - Keolis Nederland
     - Qbuzz
     - VIAS Rail
+  border_points:
+    - de-nl
+    - be-nl
+    - nl-gb-stl
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -37,19 +41,11 @@ Particularité : la plupart des grandes gares sont équipées de portiques. L’
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                                    | Points frontières                                                        |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Allemagne](/country/germany) ([DB](/operator/db))                      | Bentheim (Gr), Emmerich (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr) |
-| [Belgique](/country/belgium) ([SNCB](/operator/sncb))                   | Roosendaal (fr), Visé                                                    |
-| [Royaume-Uni](/country/united-kingdom) ([Stena Line BV](/operator/stl)) | Hoek van Holland                                                         |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Allemagne
 
-Depuis l’Allemagne, l’ `ICE` Francfort / Cologne / Düsseldorf ou Berlin / Hanovre permet d’entrer sur le réseau NS. Un Billet FIP DB est requis pour la partie allemande du trajet.
+Depuis l’Allemagne, l’ `ICE` Francfort / Cologne / Düsseldorf ou Berlin / Hanovre permet d’entrer sur le réseau NS.
 
 Certaines lignes régionales sont aussi disponibles, mais seules deux lignes sont valides avec FIP :
 
@@ -68,10 +64,10 @@ L’Eurostar (anciennement Thalys) permet aussi de rejoindre la Belgique depuis 
 
 #### Train des Trois Pays (Liège – Maastricht – Heerlen – Aix-la-Chapelle)
 
-Depuis juin 2024, Arriva exploite le Train des Trois Pays entre Aix-la-Chapelle (Allemagne), Heerlen (Pays-Bas), Maastricht (Pays-Bas) et Liège-Guillemins (Belgique). Sur la section entre Maastricht et Liège-Guillemins, le train est exploité pour le compte de la NS (section néerlandaise) et de la SNCB (section belge). Les billets NS et SNCB, y compris les titres FIP, restent valables sur cette section.
+Depuis juin 2024, Arriva exploite le Train des Trois Pays RE18 entre Aix-la-Chapelle (Allemagne), Heerlen (Pays-Bas), Maastricht (Pays-Bas) et Liège-Guillemins (Belgique). Sur la section entre Maastricht et Liège-Guillemins, le train est exploité pour le compte de la NS (section néerlandaise) et de la SNCB (section belge). Les billets NS et SNCB, y compris les titres FIP, sont valables sur cette section.
 
 {{% highlight important %}}
-Le FIP est valable entre Maastricht et Liège-Guillemins. Entre Maastricht et Aix-la-Chapelle (via Heerlen), le train est exploité par Arriva et le FIP n'est pas valable.
+Le FIP est valable entre Maastricht et Liège-Guillemins. Entre Maastricht et Aix-la-Chapelle (via Heerlen), le train est exploité par Arriva et le FIP n’est pas valable.
 {{% /highlight %}}
 
 ### Royaume-Uni

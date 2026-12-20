@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Suisse"
-country: "switzerland"
+title: Suisse
 params:
   iso_code: CH
   operators_without_fip:
@@ -11,6 +9,16 @@ params:
     - Gondelbahn Grindelwald – Männlichen (GGM)
     - Seilbahn Mürren – Allmendhubel (SMA)
     - Luftseilbahn Stechelberg (Mürren – Schilthorn) (LSMS)
+  border_points:
+    - de-ch
+    - at-ch
+    - it-ch
+    - fr-ch
+  border_points_footnotes:
+    - "[>] = En direction de (par exemple, Locarno [> Domodossola] = Locarno est le
+      point frontière en direction de Domodossola)"
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -33,19 +41,7 @@ La Suisse possède l’un des réseaux ferroviaires les plus denses au monde. Ma
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                  | Points frontières                                                                                                                   |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| [Allemagne](/country/germany) ([DB AG](/operator/db)) | Basel Bad Bf, Konstanz, Schaffhausen, Waldshut                                                                                      |
-| [Autriche](/country/austria) ([ÖBB](/operator/oebb))  | Buchs (SG), St. Margrethen                                                                                                          |
-| [Italie](/country/italy) ([FS](/operator/fs))         | Chiasso, Domodossola, Iselle di Trasquera [> Domodossola], Locarno [> Domodossola], Lugano [> Porto Ceresio], Pino transito, Tirano |
-| [France](/country/france) ([SNCF](/operator/sncf))    | Basel SBB, Delle, Genève [> Bellegarde], Annemasse, Le Châtelard-Frontière (fr), Le Locle-Col-des-Roches, Pontarlier, Vallorbe      |
-
-\
-[>] = En direction de (par exemple, Locarno [> Domodossola] = Locarno est le point frontière en direction de Domodossola)
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Allemagne
 
@@ -97,7 +93,7 @@ Depuis la France, des trains TGV transfrontaliers circulent vers Zurich via Bâl
 
 Il existe également différentes liaisons régionales transfrontalières. À Bâle, la gare de Basel SBB est la gare frontière à partir de laquelle les Coupons FIP SNCF sont valables pour les trains, par exemple les `TER` en direction de Strasbourg.
 
-Dans la région de Genève, des trains régionaux transfrontaliers circulent sous le nom de Léman Express, exploités par la SBB et la SNCF.
+Dans la région de Genève, des trains régionaux transfrontaliers circulent sous le nom de [Léman Express](/operator/sbb#lex), exploités par la SBB et la SNCF. Dans ces trains, la FIP n’est valable que de manière limitée sur les trajets transfrontaliers, voir [Léman Express](/operator/sbb#lex).
 
 Les trains `TER` de Lyon à Genève peuvent être utilisés jusqu’à Genève avec un Coupon FIP de la SNCF.[^2]
 

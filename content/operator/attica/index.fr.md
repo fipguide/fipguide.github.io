@@ -1,11 +1,11 @@
 ---
-draft: false
-title: "Attica"
+title: Attica
+shortName: Attica
 country:
-  - "greece"
-  - "italy"
-operator: "attica"
-
+  - greece
+  - italy
+content_images:
+  - image.webp
 aliases:
   - /booking/attica-agents
   - /booking/attica-email
@@ -22,7 +22,8 @@ Le groupe Attica est un important opérateur grec de ferries exploitant plusieur
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="invalid" disable_dialog=true >}}
-{{< fip-validity type="fip-reduced-ticket" subtitle="FIP 50" status="valid" disable_dialog=true >}}
+
+{{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" disable_dialog=true >}}
 
 ## Catégories de navires et réservations
 
@@ -31,8 +32,7 @@ Le groupe Attica est un important opérateur grec de ferries exploitant plusieur
     title="Italie – Grèce (Superfast Ferries & Anek Line)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.superfast.com/de-de/hafen-und-destinationen"
 %}}
 
@@ -54,8 +54,7 @@ Les bénéficiaires FIP obtiennent une réduction de 50 % sur les classes de cab
     title="Routes intérieures grecques (Blue Star Ferries, Hellenic Seaways & Anek Line)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.bluestarferries.com/en-gb/destinations"
 %}}
 
@@ -111,9 +110,31 @@ Le jour du voyage, des réservations peuvent être effectuées sur place sous r�
 
 ## Réductions
 
-Les enfants de moins de 4 ans n’occupant pas de lit, de couchette ou de siège paient 5,50 € par traversée.
-Sur les liaisons vers et depuis Ancône et Venise, les enfants de 4 à 16 ans paient 50 % du tarif adulte. Les personnes de 16 ans et plus paient le plein tarif adulte.
-Sur les liaisons vers et depuis Bari, les enfants de 4 à 12 ans paient 50 % du tarif adulte. Les personnes de 12 ans et plus paient le plein tarif adulte.[^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                                                                                                                  |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| {{< icon "stroller" >}} 0–3 ans          | 6,00 € par traversée, à condition de n’occuper ni lit, ni couchette, ni siège inclinable ; sinon réduction de 50 % sur le tarif adulte[^3] |
+| {{< icon "child_care" >}} 4–12 ans       | Réduction de 50 % sur le tarif adulte, sur toutes les lignes[^3]                                                                           |
+| {{< icon "person" >}} à partir de 13 ans | Tarif normal[^3]                                                                                                                           |
+
+{{% highlight tip %}}
+**Balkan Flexipass**
+
+Pour les voyageurs traversant plusieurs pays des Balkans, le Balkan Flexipass peut être intéressant sur le plan tarifaire. Il permet des trajets illimités sur les réseaux ferroviaires de :
+
+- Bosnie-Herzégovine (ZFBH),
+- Bulgarie (BDZ),
+- Macédoine du Nord (ŽRSM),
+- Grèce (HT & Attica),
+- Monténégro (ŽPCG),
+- Roumanie (CFR Calatori & Regiotrans),
+- Serbie (SV),
+- Slovaquie (ZSSK / ŽSR),
+- Turquie (TCDD).
+
+[Plus d’informations sur le site web de ŽPCG](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Conditions tarifaires spéciales
 
@@ -126,3 +147,5 @@ Un surclassement de siège vers toute cabine (sauf LUX) est possible avec une r�
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782274-greece.html)
 
 [^2]: [Superfast Ferries](https://www.superfast.com/de-de/generic-information-pages/fip-mitglieder)
+
+[^3]: [Superfast Ferries – 50 % de réduction enfants](https://www.superfast.com/fr-fr/offres-speciales/50-de-reduction-enfants)

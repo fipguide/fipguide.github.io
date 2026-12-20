@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "ČD"
+title: ČD
+shortName: ČD
 country:
-  - "czechia"
-operator: "cd"
-
+  - czechia
+content_images:
+  - image.webp
 aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
@@ -22,6 +22,7 @@ aliases:
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Coupons and FIP 50 Tickets are valid on ČD services. For cross-border journeys, either a continuous FIP 50 Ticket or FIP Coupons for both countries are required.
@@ -41,23 +42,24 @@ Seat reservations are only mandatory on SuperCity `SC` and some `IC` trains.
     title="SuperCity (SC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/supercity/pendolino/-27274/"
 %}}
+
 SuperCity trains offer the fastest connections on the Prague – Pardubice – Olomouc – Ostrava route. Twice daily, trains continue from Ostrava to Slovakia. They stop only at major stations and offer very comfortable travel in both 1st and 2nd class. The modern tilting trains ("Pendolino") feature a bistro and a high service standard. Bicycles, prams, and other bulky luggage can be taken on board.
 
 In 1st class, passengers receive a small refreshment; in 2nd class, a bottle of water. Free newspapers are available in both classes. During the journey, an on-board entertainment and information portal is available, allowing passengers to order food and drinks to their seat, read books, listen to music, play games, or watch movies.
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservations
 
 A seat reservation is mandatory in both classes.
 
 Reservation prices are variable (see [trains with mandatory reservations](#trains-with-mandatory-reservations)).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -65,10 +67,10 @@ Reservation prices are variable (see [trains with mandatory reservations](#train
     title="Railjet (RJ)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/railjet/railjet/-27275/"
 %}}
+
 Railjet trains connect Brno and Prague quickly and comfortably and also offer a direct connection via Břeclav to Vienna and Graz. They stop only at major stations. International ComfortJet trains between Prague and Germany or Denmark also fall under this category.
 
 There are usually three classes:
@@ -79,13 +81,14 @@ There are usually three classes:
 
 The trains feature modern rolling stock in the ÖBB Railjet style, but with blue exterior. Bicycles, prams, and other bulky luggage can be taken on board. Food and drinks are available in the restaurant car or via at-seat service. In 1st class, passengers receive a free bottle of water and a newspaper; in Business Class, additionally a welcome drink and a 50 CZK voucher for the restaurant (within Czechia only). For children, there is a dedicated children's cinema.
 
-{{% highlight confusion %}}
+{{< confusion czechia >}}
 Not to be confused with RegioJet trains, which are sometimes also marked as `RJ`. This private operator does not accept FIP Tickets.
-{{% /highlight %}}
+{{< /confusion >}}
 
 #### Reservations
 
 Seat reservations are possible, and mandatory in Business Class.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -93,15 +96,16 @@ Seat reservations are possible, and mandatory in Business Class.
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
+
 International long-distance trains with high comfort and regular-interval service. The air-conditioned coaches come from various railway companies and often include a popular restaurant car.
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -109,19 +113,20 @@ The trains require a surcharge on some services (see [ČD commercial services](#
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
+
 Long-distance trains with high comfort, stopping only at major stations. Some are equipped with a restaurant car or minibar.
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservations
 
 A reservation is required for some trains (see [trains with mandatory reservations](#trains-with-mandatory-reservations)).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -129,11 +134,12 @@ A reservation is required for some trains (see [trains with mandatory reservatio
     title="Expres (Ex)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
+
 Fast trains in domestic traffic and between Prague and Žilina or Košice. They usually have modernized rolling stock and on-board catering.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -141,14 +147,16 @@ Fast trains in domestic traffic and between Prague and Žilina or Košice. They 
     title="Rychlík (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
+
 Fast trains in regional and long-distance traffic with more frequent stops than Express trains. They sometimes use older rolling stock and connect Prague with holiday regions in the Giant and Jizera Mountains as well as spa towns in Moravia and West Bohemia.
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -156,18 +164,20 @@ The trains require a surcharge on some services (see [ČD commercial services](#
     title="Spěšný vlak (Sp)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
+
 Semi-fast trains in local traffic, often only with 2nd class.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In some regions (e.g. around Pilsen and Brno), FIP benefits are not valid (see [ČD services without FIP](#čd-services-without-fip)).
-{{% /highlight %}}
+{{< /highlight >}}
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -175,18 +185,20 @@ The trains require a surcharge on some services (see [ČD commercial services](#
     title="Osobní vlak (Os)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
+
 Local trains stopping at all stations, often only with 2nd class.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In some regions (e.g. around Pilsen and Brno), FIP benefits are not valid (see [ČD services without FIP](#čd-services-without-fip)).
-{{% /highlight %}}
+{{< /highlight >}}
 
-{{% highlight important %}}
+{{< highlight important >}}
 The trains require a surcharge on some services (see [ČD commercial services](#čd-commercial-services-surcharge-required)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -194,21 +206,22 @@ The trains require a surcharge on some services (see [ČD commercial services](#
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://www.cd.cz/en/nase-vlaky/nocni-vlaky/-27543/"
 %}}
+
 Night trains connect Czechia with Germany, Austria, Poland, Switzerland, Slovakia, and Hungary. The trains offer sleeping, couchette, and seated coaches and are operated abroad in cooperation with other railway companies.
 
 For Nightjet trains, reservations/supplements for sleeping and couchette cars can be booked. For this, an FIP Coupon for the countries/railways being travelled through is required. If no FIP Coupon is used, a ticket at the FIP Global Fare for the entire route can be purchased.
 
-{{% highlight important %}}
+{{< highlight important >}}
 National free travel for Deutsche Bahn employees is not recognized in Germany. If any part of the Nightjet journey is in Germany (start, end, or transit), DB employees must purchase a ticket at the FIP Global Fare for the entire route. For journeys outside Germany with an FIP Coupon, a reservation/supplement for sleeping and couchette cars is required. The only exception is if the train also operates as an IC or EC on the German section, then this part can be used with DB free travel.
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservations
 
 Depends on route, occupancy, and coach category.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -216,9 +229,9 @@ Depends on route, occupancy, and coach category.
     title="Bus"
     type="bus"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
+
 FIP Coupons are not valid on buses operated by ČD. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
 
 Discounted FIP tickets are available for some bus services:
@@ -229,6 +242,7 @@ Discounted FIP tickets are available for some bus services:
 No FIP discounts apply on other bus services.
 
 A ticket (reservation mandatory) must be purchased at the latest 15 minutes before departure. Tickets with FIP discount are available at ČD ticket offices. Tickets without discount can also be purchased at ticket machines or in the ČD eShop.
+
 {{% /train-category %}}
 
 ## Ticket and Reservation Purchase
@@ -261,7 +275,17 @@ FIP-discounted tickets can only be purchased on the train if departure is from a
 
 ## Discounts
 
-For regular tickets, children up to 6 years travel free in 2nd class. Children up to 18 years receive a 50% discount on the adult fare. Persons aged 18 and over pay the full adult fare.
+{{< children-discount >}}
+
+| Age                                  | Discount                                           |
+| ------------------------------------ | -------------------------------------------------- |
+| {{< icon "child_care" >}} 0–5 years  | Free in 2nd class[^3]                              |
+| {{< icon "child_care" >}} 6–17 years | 50% discount on the regular price in 2nd class[^4] |
+| {{< icon "person" >}} from 18 years  | Regular price[^3]                                  |
+
+{{% highlight tip %}}
+The discount for children aged 6 to 17 can be cheaper than the FIP 50 fare on trains with a FIP surcharge.
+{{% /highlight %}}
 
 ## Special Tariff Conditions
 
@@ -295,8 +319,8 @@ Affected services in detail:
 [View complete list 2026 – long-distance trains](dialog:commercial-supplement-long-distance)
 
 {{% dialog
-  id="commercial-supplement-long-distance"
-  title="ČD commercial services 2026 – long-distance trains"
+    id="commercial-supplement-long-distance"
+    title="ČD commercial services 2026 – long-distance trains"
 %}}
 
 | Train number | Train name        | From                   | To                   |
@@ -466,8 +490,8 @@ The list is also provided by ČD: [ČD commercial trains 2026 (page 13)](https:/
 [View complete list 2026 – regional trains](dialog:commercial-supplement-short-distance)
 
 {{% dialog
-  id="commercial-supplement-short-distance"
-  title="ČD commercial services 2026 – regional trains"
+    id="commercial-supplement-short-distance"
+    title="ČD commercial services 2026 – regional trains"
 %}}
 
 | Line    | Region                              | Route    | Route section and trains                                                                                                                                                                                                                                                                                                  |
@@ -665,7 +689,6 @@ FIP benefits are not valid on regional trains of lines P1 West and P2 in the Pil
 FIP benefits are not valid only in the indicated section.
 
 The list is also provided by ČD: [ČD commercial trains 2026 (page 18)](https://www.fvc.cz/prilohy/prolongace-2026-vcetne-priloh.pdf#page=18)
-
 {{% /dialog %}}
 
 ### Cable Cars
@@ -688,13 +711,15 @@ A break of journey is not permitted on domestic journeys up to 100 km. For journ
 
 On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
 
-### Connections - AJC
+### Connections – AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
-## Recommendations
+## Lounge access
 
-The ČD Lounges in Praha hl. n., Olomouc hl. n., Břeclav, and Brno hl. n. can be used with a first-class FIP 50 Ticket or a FIP Coupon. They can also be accessed with a second-class ticket in combination with a seat reservation. [^2]
+ČD Lounges at selected stations accept 1st-class FIP Coupons and 1st-class FIP 50 Tickets. 2nd-class FIP tickets are accepted when combined with a seat reservation. See the [ČD Lounge information](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/) for locations.[^2]
+
+## Recommendations
 
 {{% highlight tip %}}
 České dráhy enjoys a good reputation among passengers for reliable and mostly comfortable travel with very good service. Railway staff are usually very friendly and helpful. Connections often wait in case of delays, except at major hubs like Praha hl. n. Using the ČD app ("Můj vlak") is highly recommended, as it provides live data, coach compositions, and other important information.
@@ -707,3 +732,5 @@ The ČD Lounges in Praha hl. n., Olomouc hl. n., Břeclav, and Brno hl. n. can b
 [^2]: [ČD Lounges](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/)
 
 [^3]: [Feedback: ČD reservations and commercial service](https://github.com/fipguide/fipguide.github.io/issues/467)
+
+[^4]: [ČD – Domestic Tickets](https://www.cd.cz/en/typy-jizdenek/vnitrostatni-jizdenky/-28162/)

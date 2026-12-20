@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Tschechien"
-country: "czechia"
+title: Tschechien
 params:
   iso_code: CZ
   operators_without_fip:
@@ -12,6 +10,13 @@ params:
     - Leo Express
     - RegioJet
     - Trilex / Die Länderbahn
+  border_points:
+    - cz-pl
+    - cz-sk
+    - at-cz
+    - cz-de
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
@@ -34,16 +39,7 @@ Die Pünktlichkeit ist solide, oft warten Anschlusszüge auch, jedoch nicht in g
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-
-| Land                                                         | Grenzpunkte                                                                                                                                                                                               |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Polen](/country/poland) ([PKP](/operator/pkp), KD, KŚ)      | Bohumín (Gr), Český Těšín (Gr), Głuchołazy (Gr) (Hlucholazy), Lichkov (Gr) (Plhy City), Zebrzydowice (Gr), Schlesische Woiwodschaft (Silesian Voivodeship)                                                |
-| [Slowakei](/country/slovakia) ([ZSSK / ŽSR](/operator/zssk)) | Čadca (Gr), Hodonín (Gr), Horní Lideč (Gr), Kúty (Gr), Myjava (Gr), Nemšová (Gr), Skalica na Slovensku (Gr)                                                                                               |
-| [Österreich](/country/austria) ([ÖBB](/operator/oebb))       | Břeclav (Gr), Gmünd (Gr), Summerau (Gr), Retz (Gr)                                                                                                                                                        |
-| [Deutschland](/country/germany) ([DB AG](/operator/db))      | Aš (Gr), Bayerisch Eisenstein (Bavorská Železná ruda), Cheb (Gr), Dolní Poustevna (Gr), Furth Im Wald (Gr), Hrádek nad Nisou (Gr), Potůčky (Gr), Schöna (Gr), Varnsdorf (Gr), Vejprty (Gr), Vojtanov (Gr) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Polen
 
@@ -71,8 +67,8 @@ Die anderen Grenzübergänge werden nur von Regionalzügen befahren. Am einfachs
 
 Bei Potůčky auf der Strecke Johanngeorgenstadt – Karlovy Vary kann mit FIP-Tickets der DB und ČD grenzüberschreitend gefahren werden. Die anderen Grenzübergänge sind etwas komplizierter.
 
-Bei Cheb können die grenzüberschreitenden Züge der DB Regio mit FIP-Freifahrtschein beider Länder oder durchgängigem FIP 50 Ticket genutzt werden, bei den ebenfalls verkehrenden Zügen von Agilis (auf tschechischer Seite durch ČD betrieben) muss dagegen für den deutschen Abschnitt ein normales Ticket gekauft werden (auch ein Deutschlandticket gilt hier ab Schirnding).
+Bei Cheb (Grenzübergang Schirnding) können die grenzüberschreitenden Züge der DB Regio mit FIP-Freifahrtschein beider Länder oder durchgängigem FIP 50 Ticket genutzt werden. Bei den ebenfalls verkehrenden Zügen von Agilis (via Selb) und Vogtlandbahn (via Vojtanov), die auf tschechischer Seite durch ČD betrieben werden, muss dagegen für den deutschen Abschnitt ein normales Ticket gekauft werden (ein Deutschlandticket in Kombination mit dem FIP-Ticket für den tschechischen Abschnitt reicht ebenfalls aus).
 
-Das gleiche gilt für den nördlichen Grenzübergang Aš. Ähnlich sieht es bei Furth im Wald aus, dort kann der grenzüberschreitende Regionalexpress, der in Tschechien ein EC ist, im tschechischen Abschnitt mit FIP-Ticket der ČD genutzt werden, im deutschen Abschnitt braucht es dagegen ein normales Ticket.
+Das gleiche gilt für den nördlichen Grenzübergang Aš. Ähnlich sieht es bei Furth im Wald aus, dort kann der grenzüberschreitende Regionalexpress, der in Tschechien ein `EC` ist, im tschechischen Abschnitt mit FIP-Ticket der ČD genutzt werden, im deutschen Abschnitt braucht es dagegen ein normales Ticket bzw. Deutschlandticket. Zum Fahrplanwechsel im Dezember 2026 ändert sich der Betreiber im tschechischen Abschnitt auf Leo Express, dann ist der Zug nicht mehr mit FIP-Vergünstigungen nutzbar.
 
-Bei den Grenzübergängen Hrádek nad Nisou (Strecke Zittau – Liberec), Varnsdorf (Strecke Seifhennersdorf – Zittau), Vejprty (Strecke Cranzahl – Chomutov, wird nur im Sommer an Wochenenden und Feiertagen bedient) und Vojtanov (Strecke Zwickau – Cheb) ist FIP derweil nutzlos, da auf beiden Seiten der Grenze die Züge von Privatbahnen, die kein FIP akzeptieren, betrieben werden.
+Bei den Grenzübergängen Hrádek nad Nisou (Strecke Zittau – Liberec), Varnsdorf (Strecke Seifhennersdorf – Zittau), Vejprty (Strecke Cranzahl – Chomutov, wird nur im Sommer an Wochenenden und Feiertagen bedient) ist FIP derweil nutzlos, da auf beiden Seiten der Grenze die Züge von Privatbahnen, die kein FIP akzeptieren, betrieben werden.

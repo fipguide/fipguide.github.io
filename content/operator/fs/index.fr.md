@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "Trenitalia"
+title: Trenitalia
+shortName: FS
 country:
-  - "italy"
-operator: "trenitalia"
-
+  - italy
+content_images:
+  - image.webp
 aliases:
   - /booking/fs-ticket-machine
   - /booking/fs-ticket-office
@@ -22,6 +22,7 @@ Ferrovie dello Stato Italiane (FS) est la compagnie ferroviaire nationale italie
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 {{% highlight important %}}
@@ -35,58 +36,55 @@ La réservation (avec supplément) est obligatoire dans les trains longue distan
 ### Le Frecce
 
 {{% train-category
-  id="fr-av"
-  title="Frecciarossa (FR AV)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="fr-av"
+    title="Frecciarossa (FR AV)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Catégorie la plus élevée pour les trains à grande vitesse longue distance. Le Frecciarossa 1000 est signalé pour sa vitesse et son service supérieurs.
 
-{{% highlight confusion %}}
+{{< confusion italy >}}
 Les trains du transporteur privé Italo sont aussi marqués AV mais ne sont pas accessibles avec FIP.
-{{% /highlight %}}
+{{< /confusion >}}
 
 Voir les prix sous [Achat de billets et réservations](#achat-de-billets-et-réservations)
 
 #### Réservations
 
-Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
+Lors de l’utilisation avec un Coupon FIP, ces trains sont soumis à un supplément. Le supplément à acheter s’appelle _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) et est disponible uniquement en gare aux guichets Trenitalia, [voir Achat de billets et réservations](#achat-de-billets-et-réservations).
 
 {{% /train-category %}}
 
 {{% train-category
-  id="fa-av"
-  title="Frecciargento (FA AV)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="fa-av"
+    title="Frecciargento (FA AV)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à pendulation.
 
-{{% highlight confusion %}}
+{{< confusion italy >}}
 Les trains du transporteur privé Italo sont aussi marqués AV mais ne sont pas accessibles avec FIP.
-{{% /highlight %}}
+{{< /confusion >}}
 
 Voir les prix sous [Achat de billets et réservations](#achat-de-billets-et-réservations)
 
 #### Réservations
 
-Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
+Lors de l’utilisation avec un Coupon FIP, ces trains sont soumis à un supplément. Le supplément à acheter s’appelle _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) et est disponible uniquement en gare aux guichets Trenitalia, [voir Achat de billets et réservations](#achat-de-billets-et-réservations).
 
 {{% /train-category %}}
 
 {{% train-category
-  id="fb"
-  title="Frecciabianca (FB)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="fb"
+    title="Frecciabianca (FB)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains rapides hors lignes à grande vitesse.
@@ -95,17 +93,16 @@ Voir les prix sous [Achat de billets et réservations](#achat-de-billets-et-rés
 
 #### Réservations
 
-Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
+Lors de l’utilisation avec un Coupon FIP, ces trains sont soumis à un supplément. Le supplément à acheter s’appelle _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) et est disponible uniquement en gare aux guichets Trenitalia, [voir Achat de billets et réservations](#achat-de-billets-et-réservations).
 
 {{% /train-category %}}
 
 {{% train-category
-  id="fl"
-  title="FrecciaLink (FL)"
-  type="bus"
-  fip_accepted=false
-  reservation_required=false
-  reservation_possible=false
+    id="fl"
+    title="FrecciaLink (FL)"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
 %}}
 
 Bus de correspondance pour les trains à grande vitesse.
@@ -115,61 +112,52 @@ Bus de correspondance pour les trains à grande vitesse.
 ### Autres trains longue distance
 
 {{% train-category
-  id="ic"
-  title="InterCity (IC)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="ic"
+    title="InterCity (IC)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains rapides principalement hors lignes à grande vitesse.
 
 #### Réservations
 
-**Coût :** 3 € (1ère/2ᵉ classe)
-
-Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
+Lors de l’utilisation avec un Coupon FIP, ces trains sont soumis à un supplément. Le supplément à acheter s’appelle _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) et est disponible uniquement en gare aux guichets Trenitalia, [voir Achat de billets et réservations](#achat-de-billets-et-réservations).
 
 {{% /train-category %}}
 
 {{% train-category
-  id="icn"
-  title="InterCity Notte (ICN)"
-  type="sleeper"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="icn"
+    title="InterCity Notte (ICN)"
+    type="sleeper"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Train de nuit national avec voitures couchettes, lits et places assises.
 
 #### Réservations
 
-**Coût :** 25 € (1ère/2ᵉ classe, voiture assise)
-
-Le prix de la réservation inclut toujours un supplément avec un Coupon FIP. Pour les couchettes ou lits, un supplément supplémentaire s’applique.
+Lors de l’utilisation avec un Coupon FIP, ces trains sont soumis à un supplément. Le supplément à acheter s’appelle _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) et est disponible uniquement en gare aux guichets Trenitalia, [voir Achat de billets et réservations](#achat-de-billets-et-réservations).
 
 {{% /train-category %}}
 
 ### Trains internationaux longue distance
 
 {{% train-category
-  id="ec"
-  title="Eurocity (EC) / Railjet (RJ) / Railjet Xpress (RJX)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="ec"
+    title="Eurocity (EC) / Railjet (RJ) / Railjet Xpress (RJX)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains rapides internationaux vers l’Allemagne, l’Autriche et la Suisse.
 
 #### Réservations
 
-**Coût de la réservation** : Voir les prix sous [Achat de billets et réservations](#achat-de-billets-et-réservations)
-
-Tarifs différents pour le trafic du Brenner (supplément Brenner) :
+Tarifs différents pour le trafic du Brenner (supplément Brenner) :
 
 - 1ʳᵉ classe : 15 €
 - 2ᵉ classe : 10 €
@@ -177,22 +165,22 @@ Tarifs différents pour le trafic du Brenner (supplément Brenner) :
 Les réservations pour le trafic du Brenner peuvent être achetées à bord du train ou au guichet FS.
 
 Le prix de la réservation inclut toujours un supplément lors de l’utilisation avec un Coupon FIP.
+
 {{% /train-category %}}
 
 {{% train-category
-  id="nj"
-  title="Nightjet (NJ) / Euronight (EN)"
-  type="sleeper"
-  fip_accepted=true
-  reservation_required=true
-  reservation_possible=true
+    id="nj"
+    title="Nightjet (NJ) / Euronight (EN)"
+    type="sleeper"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains de nuit internationaux vers l’Allemagne, l’Autriche et la Suisse.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Les voyages gratuits nationaux pour les employés de la Deutsche Bahn ne sont pas reconnus en Allemagne. Si une partie du trajet Nightjet est en Allemagne, les employés DB doivent acheter un billet au Tarif Global FIP pour tout le trajet. Pour les trajets hors Allemagne avec un Coupon FIP, une réservation/supplément est nécessaire.
-{{% /highlight %}}
+{{< /highlight >}}
 
 _Astuce :_ Pour les trajets Allemagne–Italie, utilisez le voyage gratuit national jusqu’à Salzbourg puis prenez le Nightjet pour éviter le Tarif Global FIP.
 
@@ -202,66 +190,92 @@ Le prix de la réservation inclut toujours un supplément avec un Coupon FIP.
 
 {{% /train-category %}}
 
+{{% train-category
+    id="ece"
+    title="Eurocity-Express (ECE)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
+%}}
+
+Trains internationaux à grande vitesse de la catégorie la plus élevée sur la ligne entre Francfort, Karlsruhe, Zurich et Milan.
+Les trains sont exploités par les CFF en coopération avec DB et Trenitalia.
+
+{{< highlight important >}}
+En Italie, ces trains sont soumis à réservation et à supplément. Il est moins cher de voyager en direction de la Suisse avec un changement à Chiasso ([voir Arrivée en Suisse](/country/switzerland#italie "Arrivée en Suisse")). Le supplément peut être acheté au guichet DB ou CFF ou à bord du train.
+
+**Supplément/Réservation :**
+
+- 1ʳᵉ classe : 13 €
+- 2ᵉ classe : 11 €
+  {{< /highlight >}}
+
+#### Réservations
+
+Réservation obligatoire en Italie et pour les trajets transfrontaliers vers la Suisse.
+
+{{% /train-category %}}
+
 ### Trains régionaux
 
 {{% train-category
-  id="rv"
-  title="Regionale Veloce (RV)"
-  type="regional"
-  fip_accepted=true
-  reservation_required=false
-  reservation_possible=false
+    id="rv"
+    title="Regionale Veloce (RV)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Trains régionaux rapides desservant les principales gares.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Les billets pour les trains régionaux peuvent être liés à un train spécifique. Voir [Billets liés à un train dans les trains régionaux](#billets-liés-à-un-train-dans-les-trains-régionaux)
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
 {{% train-category
-  id="r"
-  title="Regionale (R / REG)"
-  type="regional"
-  fip_accepted=true
-  reservation_required=false
-  reservation_possible=false
+    id="r"
+    title="Regionale (R / REG)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Trains régionaux desservant la plupart des gares.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Les billets pour les trains régionaux peuvent être liés à un train spécifique. Voir [Billets liés à un train dans les trains régionaux](#billets-liés-à-un-train-dans-les-trains-régionaux)
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
 {{% train-category
-  id="m"
-  title="Metropolitano (M) / Servizio Ferroviario Metropolitano (sfm)"
-  type="regional"
-  fip_accepted=true
-  reservation_required=false
-  reservation_possible=false
+    id="m"
+    title="Metropolitano (M) / Servizio Ferroviario Metropolitano (sfm)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Réseaux suburbains à Naples (`M`) et Turin (`sfm`).
 
-{{% highlight confusion %}}
+{{< confusion italy >}}
 Les lignes de métro sont parfois aussi marquées `M` et ne sont pas accessibles avec FIP.
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
 {{% train-category
-  id="bus"
-  title="Bus"
-  type="bus"
-  fip_accepted=false
+    id="bus"
+    title="Bus"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
 %}}
+
 Les bus sont exclus des réductions FIP. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
+
 {{% /train-category %}}
 
 ## Catégories de classes
@@ -275,22 +289,29 @@ Les trains Le Frecce longue distance ont des catégories de classes particulièr
 
 ## Achat de billets et réservations
 
+Lors de l’utilisation des trains longue distance avec un Coupon FIP, un supplément _Biglietti gratuiti FS_ (calculé selon le tarif _CAMBIO SERVIZIO_) doit être acheté.
+
+Pour les Billets FIP 50, le prix se compose également du supplément et d’une réduction de 50 % sur le tarif des trains régionaux. Chez Trenitalia, _CAMBIO SERVIZIO_ se calcule généralement sur la différence entre le tarif longue distance et le tarif régional. [^4]
+
+| Catégorie de train    | FIP 50                                   | Coupon FIP              | Voyage de service FIP     |
+| --------------------- | ---------------------------------------- | ----------------------- | ------------------------- |
+| `FR AV` Frecciarossa  | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio         | Diritto Ammissione (25 €) |
+| `FA AV` Frecciargento | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio         | Diritto Ammissione (25 €) |
+| `FB` Frecciabianca    | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio         | Diritto Ammissione (20 €) |
+| `IC` InterCity        | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio         | Diritto Ammissione (3 €)  |
+| `ICN` InterCity Notte | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio         | Combio Servizio Notte     |
+| Trains régionaux      | 50 % Tariffa Regionale                   | Aucun supplément requis | Aucun supplément requis   |
+
 ### En ligne
 
-{{% booking id="fs-website" %}}
-{{% highlight inofficial %}}
-Nous recevons actuellement de nombreux retours indiquant que la réservation de billets FIP et de places sur le site Web FS n’est pas possible. Nous ne savons pas si ces restrictions sont temporaires ou permanentes. En cas de problèmes lors de la réservation, nous recommandons d’acheter les Billets FIP 50 et les réservations directement aux guichets Trenitalia.
-{{% /highlight %}}
-{{% /booking %}}
-
 {{% booking id="db-website-fip-db"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn"
 %}}
 Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Pour le `EC` sur la ligne du Brenner entre Munich et l’Italie, c’est également possible. Les deux ne sont pas valables sur la section allemande.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Pour les trajets nationaux et transfrontaliers. Billets FIP 50 transfrontaliers pour tout le trajet (non valables dans votre propre pays)."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Pour les trajets nationaux et transfrontaliers. Billets FIP 50 transfrontaliers pour tout le trajet (non valables dans votre propre pays)"
 %}}
 Pour le `ECE` Francfort – Milan ou le `EC` sur la ligne du Brenner entre Munich et l’Italie, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés.
 {{% /booking %}}
@@ -298,28 +319,29 @@ Pour le `ECE` Francfort – Milan ou le `EC` sur la ligne du Brenner entre Munic
 ### Par téléphone
 
 {{% booking id="db-phone-fip-db"
-  subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn."
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne. Billets FIP 50 transfrontaliers, avec part de billet uniquement pour la section suisse/autrichienne et italienne, réservé aux employés de la Deutsche Bahn"
 %}}
 Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Pour le `EC` sur la ligne du Brenner entre Munich et l’Italie, c’est également possible. Les deux ne sont pas valables sur la section allemande.
 {{% /booking %}}
 
 ### En gare
 
-{{% booking id="fs-ticket-machine" /%}}
-
 {{% booking id="fs-ticket-office" /%}}
 
-{{% booking id="sz-ticket-office" subtitle="Pour les trains transfrontaliers entre la Slovénie et l’Italie" /%}}
+{{% booking id="sz-ticket-office"
+    subtitle="Pour les trains transfrontaliers entre la Slovénie et l’Italie"
+/%}}
 
 {{% booking id="db-ticket-office"
-  classes.first="3 € / 25 €"
-  classes.second="3 € / 25 €"
+    subtitle="Uniquement trains ECE de Milan vers l’Allemagne ou EC sur la ligne du Brenner entre l’Italie et l’Allemagne"
 %}}
-{{% highlight inofficial %}}
-Nous recevons actuellement de nombreux retours indiquant que la réservation de billets FIP et de places aux guichets DB n’est pas possible. La réservation n’est possible qu’avec l’ancien système de vente. Lorsque cela est possible, le personnel du DB Reisezentrum peut basculer vers ce système (voir [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1498379195708084395)). Nous ne savons pas si ces restrictions sont temporaires ou permanentes. En cas de problèmes lors de la réservation, nous recommandons d’acheter les Billets FIP 50 et les réservations directement aux guichets Trenitalia.
-{{% /highlight %}}
-Le supplément ou le prix de la réservation pour les trains internationaux `EC`/`ECE` entre la Suisse et l’Italie coûte seulement 10 € (2ᵉ classe) ou 13 € (1ʳᵉ classe) au guichet DB Reisezentrum et inclut une réservation de siège (par exemple jusqu’à Francfort).
+Pour le `ECE` Francfort – Milan, des Billets FIP 50 directs jusqu’à Milan peuvent être réservés. Cela est également possible pour les `EC` sur la ligne du Brenner entre Munich et l’Italie.
 {{% /booking %}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Uniquement pour les agents de la CFF et pas disponible pour toutes les liaisons"
+    classes=nil
+/%}}
 
 ### À bord du train
 
@@ -327,7 +349,23 @@ Si les suppléments ne sont pas achetés avant le voyage, un supplément à bord
 
 ## Réductions
 
-Les enfants jusqu’à 4 ans voyagent gratuitement au tarif public. Dans les trains régionaux, les enfants jusqu’à 12 ans bénéficient d’une réduction de 50 % sur le tarif adulte. À partir de 12 ans, le tarif adulte s’applique. Dans les trains longue distance, les enfants jusqu’à 15 ans bénéficient d’une réduction de 50 % sur le tarif adulte. À partir de 15 ans, le tarif adulte s’applique.
+{{< children-discount >}}
+
+**Trains régionaux :**
+
+| Âge                                      | Réduction                                      |
+| ---------------------------------------- | ---------------------------------------------- |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit[^3]                                    |
+| {{< icon "child_care" >}} 4–11 ans       | 50 % de remise sur le prix plein du billet[^3] |
+| {{< icon "person" >}} à partir de 12 ans | Tarif normal                                   |
+
+**Trains longue distance :**
+
+| Âge                                      | Réduction                                                                                          |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit[^3]                                                                                        |
+| {{< icon "child_care" >}} 4–14 ans       | 50 % ou 30 % de remise sur le prix de base (30 % pour les voitures-lits et couchettes confort)[^3] |
+| {{< icon "person" >}} à partir de 15 ans | Tarif normal                                                                                       |
 
 ## Conditions tarifaires spéciales
 
@@ -370,47 +408,44 @@ Dans les trains régionaux italiens (`R`/`RV`), les billets peuvent être liés 
 Les trains régionaux sont classés en liés à un train (_prenotabile_) et non liés à un train (_non prenotabile_). Les trains liés à un train ne peuvent être utilisés qu’avec des billets émis spécifiquement pour ce train.
 
 {{% expander "Reconnaître les billets liés à un train" info %}}
+
 **Lié à un train :** \
 Les billets pour les trains liés à un train ne sont valables que pour le train indiqué sur le billet. Ces trains sont identifiés par :
 
-{{% float-image
-  src="prenotabile_2.webp"
-  alt="FS Prenotabile Ticket"
-  width="60%"
-  position="right"
-%}}
+{{< float-image
+    src="prenotabile_2.webp"
+    alt="FS Prenotabile Ticket"
+    width="60%"
+    position="right" >}}
 La mention "prenotabile" dans les informations du train :
-{{% /float-image %}}
+{{< /float-image >}}
 
-{{% float-image
-  src="prenotabile_1.webp"
-  alt="FS Prenotabile Ticket"
-  width="60%"
-  position="right"
-%}}
+{{< float-image
+    src="prenotabile_1.webp"
+    alt="FS Prenotabile Ticket"
+    width="60%"
+    position="right" >}}
 L’intitulé du billet "Prenotazione – Ordinaria" :
-{{% /float-image %}}
+{{< /float-image >}}
 
 **Non lié à un train :** \
 Les billets pour les trains non liés à un train sont valables dans le train réservé et tous les autres trains non liés à un train sur le trajet, mais pas dans les trains liés à un train.
 
-{{% float-image
-  src="ordinaria_2.webp"
-  alt="FS Ordinaria Ticket"
-  width="60%"
-  position="right"
-%}}
+{{< float-image
+    src="ordinaria_2.webp"
+    alt="FS Ordinaria Ticket"
+    width="60%"
+    position="right" >}}
 La mention "non prenotabile" dans les informations du train :
-{{% /float-image %}}
+{{< /float-image >}}
 
-{{% float-image
-  src="ordinaria_1.webp"
-  alt="FS Ordinaria Ticket"
-  width="60%"
-  position="right"
-%}}
+{{< float-image
+    src="ordinaria_1.webp"
+    alt="FS Ordinaria Ticket"
+    width="60%"
+    position="right" >}}
 L’intitulé du billet "Ordinaria" :
-{{% /float-image %}}
+{{< /float-image >}}
 
 {{% /expander %}}
 
@@ -421,6 +456,10 @@ Les billets pour les trains régionaux non liés à un train (_non prenotabile_)
 ### Possibilité d’interrompre le trajet
 
 L’interruption de voyage n’est pas autorisée dans les trains longue distance. Dans les trains régionaux, elle est possible sans formalités, sauf pour les Billets FIP 50 liés à un train spécifique avec numéro de train imprimé (voir [Billets liés à un train dans les trains régionaux](#billets-liés-à-un-train-dans-les-trains-régionaux)).
+
+### Correspondances – AJC
+
+Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
 ### Services de remplacement ferroviaire
 
@@ -437,3 +476,7 @@ Pour les trajets longue distance, le Coupon FIP n’est rentable que dans une ce
 [^1]: [Classes Frecciarossa](https://www.trenitalia.com/de/frecce/frecciarossa-1000.html)
 
 [^2]: [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1473286775702290556)
+
+[^3]: [Trenitalia – Réduction enfants](https://www.trenitalia.com/en/offers/children-s-discount.html)
+
+[^4]: [FIP Guide Community – Trenitalia Ticket Table](https://discord.com/channels/1250522473188032512/1503438273937412256/1514223273603235870)

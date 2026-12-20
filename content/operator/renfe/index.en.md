@@ -1,11 +1,11 @@
 ---
-draft: false
-title: "Renfe"
+title: Renfe
+shortName: Renfe
 country:
-  - "spain"
-  - "france"
-operator: "renfe"
-
+  - spain
+  - france
+content_images:
+  - image.webp
 aliases:
   - /booking/renfe-ticket-office
 ---
@@ -22,7 +22,9 @@ Renfe Operadora is the state-owned railroad company in [Spain](/country/spain "S
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" text="Exceptions: trains requiring reservations" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" text="Exceptions: trains requiring reservations" >}}
+
 {{< fip-validity type="fip-global-fare" status="valid" text="For trains subject to reservation except Avlo" disable_dialog=true >}}
 
 ## Train Categories and Reservations
@@ -38,13 +40,12 @@ Only commuter trains can be used without restrictions with FIP Coupons. For othe
     title="AVE"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
-Long-distance connections with high-speed trains (up to 300 km/h). FIP Coupons are not accepted.
+Long-distance connections with standard-gauge and variable-gauge high-speed trains (up to 300 km/h). FIP Coupons are not accepted.
 
-International connections from / to France have different FIP Global Fares depending on the route section. Booking is only possible directly via Renfe, which is why tickets must be purchased at a ticket counter in Spain when boarding in Spain. FIP tickets can be purchased on the train when boarding in France; card payment is accepted. [^3]
+International connections from / to France have different FIP Global Fares depending on the route section. Booking is only possible directly via Renfe, which is why tickets must be purchased at a ticket counter in Spain when boarding in Spain. FIP tickets can be purchased on the train when boarding in France; card payment is accepted. Even if the train is fully booked and no seats are available, travel is usually still possible. [^3]
 
 **FIP Global Fare (regardless of distance):**[^5]
 
@@ -61,8 +62,7 @@ International connections from / to France have different FIP Global Fares depen
     title="Avlo"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Low-cost high-speed trains (up to 300 km/h).
@@ -74,8 +74,7 @@ Low-cost high-speed trains (up to 300 km/h).
     title="Euromed"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed trains that can be re-gauged (Figueres {{< icon "arrow_range" >}} Alicante). FIP Coupons are not accepted.
@@ -93,8 +92,7 @@ High-speed trains that can be re-gauged (Figueres {{< icon "arrow_range" >}} Ali
     title="Alvia"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed trains that can be re-gauged (up to 250 km/h). FIP Coupons are not accepted.
@@ -112,8 +110,7 @@ High-speed trains that can be re-gauged (up to 250 km/h). FIP Coupons are not ac
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Passenger trains between regional and high-speed services (up to 250 km/h). FIP Coupons are not accepted.
@@ -131,8 +128,7 @@ Passenger trains between regional and high-speed services (up to 250 km/h). FIP 
     title="Celta: Porto – Vigo"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 The Celta is an international cooperation train between Renfe and the Portuguese CP from Porto to Vigo. FIP Coupons are not accepted.
@@ -148,8 +144,7 @@ The Celta is an international cooperation train between Renfe and the Portuguese
     title="Avant"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed trains, travel time < 90 minutes. FIP Coupons are not accepted.
@@ -163,8 +158,7 @@ High-speed trains, travel time < 90 minutes. FIP Coupons are not accepted.
     title="MD"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Accelerated regional transport. FIP Coupons are only accepted on trains that do not require reservations. Currently, this is only the case on the Barcelona (Girona-Figueres)-Port Bou route.
@@ -184,13 +178,12 @@ Reservations are required, except on the Barcelona(-Girona-Figueres)-Port Bou ro
     title="Cercanías / Rodalia / Aldiriak"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Commuter trains, comparable to suburban trains. FIP Coupons are valid without restrictions.
 
-In Barcelona, Cercanías services (including to the airport) are only accessible through ticket gates. On site, staff must be approached in order to pass through the ticket gates.
+In some cases, the Cercanías can only be accessed via access gates. On site, staff must be approached to pass through the access gates. If no staff is present at night, an access gate is left open or intercom columns are available.
 
 - Cercanías Asturias
 - Cercanías Bilbao – Bilboko Aldiriak
@@ -215,6 +208,14 @@ In Barcelona, Cercanías services (including to the airport) are only accessible
 
 ## Ticket and Reservation Purchase
 
+{{% highlight important %}}
+Since 13 December 2026, DB ticket offices no longer sell FIP Tickets for Spain.
+
+Renfe is currently introducing a new ticketing system. This also affects the booking of FIP Tickets through external agencies. Booking restrictions are currently being reported. We will update this page as soon as concrete information is available.
+
+You can follow further updates in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
+{{% /highlight %}}
+
 ### Online
 
 It is not possible to book reservations, FIP Global Fare or FIP 50 online.
@@ -224,17 +225,6 @@ It is not possible to book reservations, FIP Global Fare or FIP 50 online.
 It seems to be not possible to book FIP-Tickets by telephone with Renfe. The hotline asks you to use the on-site ticket counters.
 
 ### On-Site
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations="nil"
-%}}
-
-#### FIP Global Fare
-
-Tickets for trains requiring reservations can be sold at DB Reisezentrum (ticket office). Please ensure that either "T" (for Elige Estándar / Turista) or "P" (for Elige Confort) is specified as the class. If 1st class or 2nd class is selected as the class, tickets will not be issued with an error message. A booking of Premium class tickets is not possible through Deutsche Bahn's sales channels. It has also been reported that the booking of class "P" sometimes fails, in which case a booking of class "T" often works. There is no booking fee.
-![Example ticket AVE from Malaga to Madrid](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 
@@ -246,7 +236,17 @@ Tickets for international `AVE` trains can be purchased on board when boarding i
 
 ## Discounts
 
-Children under 4 years travel free of charge without their own seat. For children under 12 years, a 40% discount applies. From 12 years onwards, the full fare is charged.
+{{< children-discount >}}
+
+| Age                                  | Discount                    |
+| ------------------------------------ | --------------------------- |
+| {{< icon "stroller" >}} 0–3 years    | Free (without own seat)[^6] |
+| {{< icon "child_care" >}} 4–13 years | 40% discount[^6]            |
+| {{< icon "person" >}} from 14 years  | Regular price[^6]           |
+
+### Accompaniment of Minors
+
+On `AVE` (high-speed), international `AVE` between Spain and France, Larga Distancia (Long Distance) and `Avant` (mid-distance high-speed) trains, children under 14 must be accompanied by an adult or must use the unaccompanied minors service on trains that provide this option.[^6]
 
 ## Special Tariff Conditions
 
@@ -258,7 +258,7 @@ With FIP 50 and FIP Global Fare tickets, the journey may not be interrupted alon
 
 FIP discounts also apply to the narrow-gauge network of Renfe Feve (Ferrocarriles de Vía Estrecha) between Ferrol and Bilbao in northern Spain.
 
-### Connections - AJC
+### Connections – AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
@@ -279,3 +279,5 @@ Renfe can often be compared more to an airline than to other railway companies. 
 [^3]: [User feedback: ticket purchase on the train](https://github.com/fipguide/fipguide.github.io/issues/449)
 
 [^5]: [Renfe FIP prices (PKP, April 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
+
+[^6]: [Renfe – Children](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)

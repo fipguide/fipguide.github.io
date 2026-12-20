@@ -1,3 +1,6 @@
+@use "styles";
+@use "variables";
+
 .o-expander > hr {
   margin: 0;
 }
@@ -25,7 +28,7 @@
       text-decoration: underline;
     }
 
-    background: rgba($link-hovered, 0.15);
+    background: rgba(variables.$link-hovered, 0.15);
   }
 
   .o-expander__title-text {
@@ -34,7 +37,7 @@
     width: 100%;
   }
 
-  @include focus-indicator(0.2rem);
+  @include styles.focus-indicator(0.2rem);
 
   > .a-icon {
     transition: transform 0.2s;
@@ -82,6 +85,29 @@ details[open] > .o-expander__summary {
   }
 }
 
+.o-expander__actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+
+  > .a-anchorlink__link {
+    margin-left: auto;
+  }
+
+  @media print {
+    > a {
+      flex-wrap: wrap;
+      font-weight: bold;
+
+      &::after {
+        font-weight: normal;
+      }
+    }
+  }
+}
+
 details {
   position: relative;
   background-color: var(--bg-neutral);
@@ -111,7 +137,6 @@ details {
   }
 
   table {
-    width: 100%;
     margin-left: 0;
   }
 

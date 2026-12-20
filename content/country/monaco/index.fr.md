@@ -1,7 +1,7 @@
 ---
-draft: false
-title: "Monaco"
-country: "monaco"
+title: Monaco
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP

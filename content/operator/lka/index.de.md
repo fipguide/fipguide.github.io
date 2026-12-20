@@ -1,10 +1,9 @@
 ---
-draft: false
-title: "ŁKA"
+title: ŁKA
 country:
-  - "poland"
-operator: "lka"
-
+  - poland
+content_images:
+  - image.webp
 aliases:
   - /booking/lka-ticket-machine
   - /booking/lka-ticket-office
@@ -23,6 +22,7 @@ Auf ihrer Website bietet die ŁKA eine [Übersichtskarte der Strecken](https://l
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind bei der ŁKA gültig.
@@ -38,8 +38,7 @@ Die ŁKA unterscheidet in zwei Zugkategorien:
     title="ŁKA Sprinter (ŁS)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Regionalzüge, die zwischen Łódz und Warschau verkehren und dabei unterwegs nur an wenigen Bahnhöfen halten. Teilweise halten die Züge nur an den wichtigsten Bahnhöfen der beiden Städte und dazwischen gar nicht mehr. Die Züge haben in der Verbindungsauskunft am Anfang das Kürzel `ŁS` und im Anschluss eine konkrete Zugnummer.
@@ -55,8 +54,7 @@ Bei diesen Zügen ist eine kostenlose Reservierung möglich. Sie können jedoch 
     title="ŁKA Regionalzug (ŁKA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Alle Züge der ŁKA, die nicht auf der Sprinterstrecke zwischen Łódz und Warschau verkehren. Die Züge haben in der Verbindungsauskunft am Anfang das Kürzel `ŁKA` und im Anschluss eine konkrete Zugnummer. Hier ist keine Reservierung möglich. Es werden nur Tickets der 2. Klasse angeboten, da es in ŁKA-Zügen keine 1. Klasse gibt.
@@ -68,8 +66,11 @@ Alle Züge der ŁKA, die nicht auf der Sprinterstrecke zwischen Łódz und Warsc
     title="Bus"
     type="bus"
     fip_accepted=unknown
+    reservation="not-possible"
 %}}
+
 Über die Gültigkeit von FIP-Fahrkarten in den von der ŁKA betriebenen Bussen ist uns aktuell nichts bekannt. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf
@@ -87,9 +88,9 @@ Reservierungen für die `ŁS` Züge können beim Ticketkauf direkt kostenfrei mi
 
 ### Vor Ort
 
-{{% booking id="lka-ticket-machine"/%}}
+{{% booking id="lka-ticket-machine" /%}}
 
-{{% booking id="lka-ticket-office"/%}}
+{{% booking id="lka-ticket-office" /%}}
 
 ### Im Zug
 
@@ -97,7 +98,15 @@ FIP 50 Fahrkarten können auch direkt im Zug erworben werden. Dafür muss direkt
 
 ## Ermäßigungen
 
-Für reguläre Fahrkarten reisen Kinder unter 4 Jahren kostenlos. Kinder bis einschließlich 11 Jahren erhalten 50% Ermäßigung auf den Erwachsenentarif. Personen ab 12 Jahren zahlen den vollen Erwachsenentarif. [^1]
+{{< children-discount >}}
+
+Für reguläre Fahrkarten gelten folgende Ermäßigungen für Kinder:
+
+| Alter                                | Ermäßigung          |
+| ------------------------------------ | ------------------- |
+| {{< icon "stroller" >}} 0–3 Jahre    | Kostenlos[^1]       |
+| {{< icon "child_care" >}} 4–11 Jahre | 50 % Rabatt[^1]     |
+| {{< icon "person" >}} ab 12 Jahre    | Regulärer Preis[^1] |
 
 {{% highlight tip %}}
 Unabhängig von FIP gibt es von Polregio ein preisgünstiges Wochenendticket, das in der Form des "BILET TURYSTYCZNY" auch für die normalen ŁKA Züge gültig ist. Damit können von Freitag 18 Uhr bis Montag 6 Uhr alle "Regio"-Züge der Polregio sowie alle Züge der KW, KMŁ, Arriva RP und ŁKA (außer ŁKA Sprinter) genutzt werden. Weitere Informationen auf der [Polregio Website](https://bilety.polregio.pl/en/sieciowe/47).

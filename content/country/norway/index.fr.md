@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Norvège"
-country: "norway"
+title: Norvège
 params:
   iso_code: NO
   operators_without_fip:
@@ -9,6 +7,10 @@ params:
     - Chemin de fer de Flåm
     - Flytoget Airport Express
     - SJ Sverige
+  border_points:
+    - no-se
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -19,8 +21,7 @@ Les lots de transport sont attribués dans le cadre de procédures d’appel d�
 Sur la Carte FIP et sur les Coupons FIP, seule la mention **Vy Group AS** est imprimée, mais il est possible de voyager à bord des trains des opérateurs Vy Tog, SJ Nord et Go-Ahead Nordic.
 Les détails peuvent être consultés sur la [page de l’opérateur](/operator/vy).
 
-{{< identify-operator sources="entur-website,db-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="entur-website,db-website" />}}
 
 ## Informations générales
 
@@ -34,13 +35,7 @@ L’entreprise publique _Entur_ joue un rôle central dans les transports public
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays       | Points frontières                                                                   |
-| ---------- | ----------------------------------------------------------------------------------- |
-| Suède (SJ) | Bjørnfjell (Gr), Halden (Kornsjø (Gr)), Kongsvinger (Charlottenberg (Gr)), Storlien |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Suède
 

@@ -1,10 +1,9 @@
 ---
-draft: false
-title: "KW"
+title: KW
 country:
-  - "poland"
-operator: "kw"
-
+  - poland
+content_images:
+  - image.webp
 aliases:
   - /booking/kw-ticket-machine
   - /booking/kw-ticket-office
@@ -24,6 +23,7 @@ Sur le site Web de KW, toutes les [lignes actuellement desservies en service ré
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valides chez KW.
@@ -40,40 +40,41 @@ Les Billets FIP ne sont généralement pas valables dans les autobus KW. Dans le
 
 ### En ligne
 
-{{% booking id="kw-website"
-%}}
+{{% booking id="kw-website" %}}
 Les Billets FIP 50 sont disponibles pour les trajets nationaux et internationaux. Pour les trajets internationaux, la Réduction FIP 50 ne s’applique qu’en Pologne. En dehors de la Pologne, le tarif normal s’applique.
 {{% /booking %}}
 
 {{% booking id="koleo-website"
     reservations=nil
-%}}
-{{% /booking %}}
+/%}}
 
 {{% booking id="db-website-fip-db"
-    reservations=nil
     subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne, avec portion de billet uniquement pour la section polonaise. Réservé aux employés de la Deutsche Bahn."
+    reservations=nil
 /%}}
 
 {{% booking id="db-website-fip-international"
-    reservations=nil
     subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne pour l’ensemble du trajet (non valable dans le pays d’émission de la Carte FIP)"
+    reservations=nil
 /%}}
 
 ### Par téléphone
 
 {{% booking id="db-phone-fip-db"
-    reservations=nil
     subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne, avec portion de billet uniquement pour la section polonaise. Réservé aux employés de la Deutsche Bahn."
+    reservations=nil
 /%}}
 
 ### En gare
 
-{{% booking id="kw-ticket-machine"/%}}
+{{% booking id="kw-ticket-machine" /%}}
 
-{{% booking id="kw-ticket-office"/%}}
+{{% booking id="kw-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" reservations=nil /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne"
+    reservations=nil
+/%}}
 
 ### À bord du train
 
@@ -81,7 +82,13 @@ Les Billets FIP 50 peuvent également être achetés directement dans le train. 
 
 ## Réductions
 
-Pour les billets réguliers, les enfants de moins de 4 ans voyagent gratuitement. Les enfants jusqu’à 11 ans inclus bénéficient de 50 % de réduction sur le tarif adulte. À partir de 12 ans, plein tarif adulte.[^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction             |
+| ---------------------------------------- | --------------------- |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit[^1]           |
+| {{< icon "child_care" >}} 4–11 ans       | 50 % de réduction[^1] |
+| {{< icon "person" >}} à partir de 12 ans | Tarif normal[^1]      |
 
 {{% highlight tip %}}
 Indépendamment du FIP, Polregio propose un billet week-end avantageux qui, sous la forme du « BILET TURYSTYCZNY », est également valable dans les trains KW. Il permet de voyager du vendredi 18h au lundi 6h dans tous les trains « Regio » de Polregio ainsi que dans tous les trains de KW, KMŁ, Arriva RP et ŁKA (sauf ŁKA Sprinter). Plus d’informations sur le [site Web de Polregio](https://bilety.polregio.pl/en/sieciowe/47).

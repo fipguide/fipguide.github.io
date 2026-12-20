@@ -1,14 +1,14 @@
 ---
-draft: false
-title: "Eurostar"
+title: Eurostar
+shortName: Eurostar
 country:
-  - "belgium"
-  - "germany"
-  - "netherlands"
-  - "united-kingdom"
-  - "france"
-operator: "eurostar"
-
+  - belgium
+  - germany
+  - netherlands
+  - united-kingdom
+  - france
+content_images:
+  - image.webp
 aliases:
   - /booking/eurostar-phone
   - /booking/eurostar-ticket-office
@@ -28,7 +28,9 @@ Eurostar is an operator of high-speed trains in Western Europe. Originally, only
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="invalid" disable_dialog=true >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="invalid" subtitle="FIP 50 / FIP 75" disable_dialog=true >}}
+
 {{< fip-validity type="fip-global-fare" status="valid" disable_dialog=true >}}
 
 The purchase of discounted FIP Global Fare tickets at a fixed rate is possible. All tickets are train-specific due to the reservation requirement. However, rebooking to other trains or canceling FIP Tickets is possible via the [Eurostar website](https://www.eurostar.com/). Tickets can only be purchased separately and not as part of through tickets. [^1]
@@ -44,8 +46,7 @@ All trains require reservations, and a train-specific ticket must be purchased a
     title="Eurostar (Blue): London – Paris / Brussels / Amsterdam"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed train between Great Britain and Europe.
@@ -64,8 +65,7 @@ High-speed train between Great Britain and Europe.
     title="Eurostar (Red): Paris – Amsterdam / Brussels / Cologne / Dortmund"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed train between Belgium, Germany, France, and the Netherlands.
@@ -81,12 +81,11 @@ High-speed train between Belgium, Germany, France, and the Netherlands.
 {{% /train-category %}}
 
 {{% train-category
-id="eurostar-snow"
-title="Eurostar Snow: Amsterdam / Brussels – French Alps"
-type="highspeed"
-fip_accepted=false
-reservation_required=true
-reservation_possible=true
+    id="eurostar-snow"
+    title="Eurostar Snow: Amsterdam / Brussels – French Alps"
+    type="highspeed"
+    fip_accepted=false
+    reservation="required"
 %}}
 
 High-speed train from Amsterdam and Brussels to the French Alps.
@@ -107,6 +106,8 @@ When booking, payment can sometimes be made in pounds or euros. Generally, euro 
 
 Tickets are issued exclusively as online tickets, so an email address is required for booking.
 
+The FIP Card should be ready for inspection when boarding.
+
 ### Online
 
 Checking in, rebooking, canceling, and upgrading tickets is possible via the Eurostar website, more information under [Rebookings & Cancellations](#rebookings--cancellations). If an email address associated with an existing Eurostar account is provided during booking, the ticket will be linked to that account and can be displayed directly in the account.
@@ -123,7 +124,17 @@ Checking in, rebooking, canceling, and upgrading tickets is possible via the Eur
     fip_global_fare=true
 /%}}
 
-{{% booking id="internationalrail-email" fip_50=nil fip_75=nil /%}}
+{{% booking id="internationalrail-email"
+    fip_50=nil
+    fip_75=nil
+/%}}
+
+{{% booking id="sncf-connect"
+    subtitle="Only for SNCF employees"
+    reservations=nil
+    fip_50=nil
+    fip_75=nil
+/%}}
 
 ### Telephone
 
@@ -181,9 +192,15 @@ Tickets must be purchased before boarding the train. Ticket sales onboard are no
 
 ## Discounts
 
-Children under 4 travel free of charge without a ticket but must sit on an adult's lap. A separate ticket can be purchased if a separate seat is desired. Children aged 4 and over pay the full FIP adult fare.[^1]
+{{< children-discount >}}
 
-There are no further FIP discounts for children, however, public fares offer a 30 to 50% discount, making a comparison worthwhile.[^2]
+| Age                                  | Discount                                                |
+| ------------------------------------ | ------------------------------------------------------- |
+| {{< icon "stroller" >}} 0–4 years    | Free (without own seat, must sit on an adult's lap)[^1] |
+| {{< icon "child_care" >}} 4–11 years | 30–50% discount[^2]                                     |
+| {{< icon "person" >}} from 12 years  | Regular price[^2]                                       |
+
+### Accompaniment of Minors
 
 Children under 12 must be accompanied by an adult. Children aged 12–15 can travel with a responsible person aged 16 or over, or as an unaccompanied minor with the correct paperwork.[^2]
 
@@ -191,7 +208,7 @@ Children under 12 must be accompanied by an adult. Children aged 12–15 can tra
 
 ### Rebookings & Cancellations
 
-FIP Tickets can be rebooked or canceled free of charge up to one hour before departure. After that, rebooking or cancellation is no longer possible.
+FIP Tickets can be rebooked or canceled free of charge up to the scheduled departure time of the train. After that, rebooking or cancellation is no longer possible.
 
 In general, rebooking is only possible to other available trains with remaining quotas, see also [Ticket Quotas](#ticket-quotas). When rebooking, upgrading from Eurostar Standard to Eurostar Plus by paying the difference is also possible. However, a downgrade from Eurostar Plus to Eurostar Standard will not be refunded.
 
@@ -205,12 +222,7 @@ Rebooking, canceling, and upgrading tickets is possible using the booking refere
 All FIP fares are subject to quotas, so early booking is recommended.
 {{% /highlight %}}
 
-Checking available ticket quotas is possible via the following websites:
-
-- [Interrail Website](https://www.interrail.eu/en/book-reservations) \
-   Only for checking reservation quotas. Purchased reservations are only valid with an Interrail ticket!
-- [Traivelling](https://traivelling.com/home) \
-   Select the _FIP 50%_ discount. Tickets are also sold here, but we cannot comment on the legitimacy of this offer.
+The availability of ticket quotas can be checked via the [Interrail Website](https://www.interrail.eu/en/book-reservations). It can only be used to check reservation quotas. Purchased reservations are only valid with an Interrail ticket.
 
 ### Connections
 
@@ -246,6 +258,12 @@ If you arrive at a different London terminus and need to use the Underground to 
 FIP Tickets to London International CIV can likely only be purchased at ticket counters in stations in Great Britain.
 
 Without FIP discount, online booking is possible via [Trainsplit](https://trainsplit.com/). You must deselect the _Use Split Tickets_ option. Then, book a ticket from or to _London International (for Eurostar) (LNE)_. The fare must include _EURO_ in the name for connection protection. Otherwise, it is a regular ticket to London without connection protection. [^3]
+
+## Lounge access
+
+Eurostar Premier lounges are available in London, Paris, and Brussels. FIP tickets do not grant access to them.
+
+A 1st-class FIP ticket for Eurostar Plus does grant access to the [NS International – Regus Express Lounges in Amsterdam and Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge) on the day of travel.
 
 ## Sources
 

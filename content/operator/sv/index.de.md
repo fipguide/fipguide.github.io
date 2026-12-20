@@ -1,9 +1,10 @@
 ---
-draft: false
-title: "SV"
+title: SV
+shortName: SV
 country:
-  - "serbia"
-operator: "sv"
+  - serbia
+content_images:
+  - image.webp
 ---
 
 Srbija Voz (Србија Воз) ist die staatliche Eisenbahngesellschaft in Serbien und betreibt den Großteil des Personenverkehrs im Land.
@@ -16,6 +17,7 @@ Srbija Voz (Србија Воз) ist die staatliche Eisenbahngesellschaft in Ser
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der SV gültig. Bei grenzüberschreitenden Fahrten muss entweder ein durchgängiges FIP rabattiertes Ticket oder FIP Freifahrtscheine beider Länder vorhanden sein.
@@ -27,8 +29,7 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der SV gültig. Be
     title="Inter City (COKO)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
 %}}
 
@@ -46,8 +47,7 @@ Auf der Strecke sind Reservierungen verpflichtend.
     title="Brzi Voz"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Die Zugkategorie "Brzi Voz" entspricht klassischen Schnellzügen, sie verkehren bei der SV ausschließlich Richtung Montenegro.
@@ -65,6 +65,7 @@ Die [Kosten für Liege- und Schlafwagenreservierungen](https://zpcg.me/en/red-vo
 Für Liege- oder Schlafwagenreservierungen fällt eine zusätzliche Servicegebühr von 10 % an.[^3]
 
 Reservierungen können [via Telefon](#telefon) vorgenommen werden.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -72,8 +73,7 @@ Reservierungen können [via Telefon](#telefon) vorgenommen werden.
     title="Inter Regio Voz (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Schnellzüge mit Halten an den wichtigsten Bahnhöfen. Teilweise werden die Züge nur mit Wagen der 2. Klasse betrieben.
@@ -89,8 +89,7 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="Regio Expres (REx)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Züge der Kategorie Regio Expres (REx) bieten wie die Züge der Kategorie `IR` nur Verkehrshalte in den wichtigsten Städten.
@@ -106,8 +105,7 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="Regio Voz (Re)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Züge der Kategorie Regio Voz (Re) verbinden kleinere Ortschaften mit den Ballungszentren. Diese Züge halten an vielen Bahnhöfen und verkehren in der Regel mit älterem Fahrzeugmaterial. Teilweise werden die Züge nur mit Wagen der 2. Klasse betrieben.
@@ -123,7 +121,7 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="BG:VOZ"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Als BG:VOZ betreibt die SV im Ballungsraum Belgrad zwei Linien ähnlich zu einer S-Bahn.
@@ -135,7 +133,6 @@ Als BG:VOZ betreibt die SV im Ballungsraum Belgrad zwei Linien ähnlich zu einer
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_possible=nil
 %}}
 
 FIP Fahrkarten gelten nicht auf von der SV betriebenen Buslinien, es sei denn, diese stellen einen Schienenersatzverkehr dar.[^4]
@@ -148,8 +145,7 @@ Aktuell ist jedoch ein Shuttle Bus zwischen Novi Sad und Petrovaradin kostenlos 
 
 ### Telefon
 
-{{% booking
-    id="sv-phone"
+{{% booking id="sv-phone"
     subtitle="Reservierung von internationalen Fahrten zwischen Serbien und Montenegro"
 /%}}
 
@@ -159,7 +155,28 @@ Aktuell ist jedoch ein Shuttle Bus zwischen Novi Sad und Petrovaradin kostenlos 
 
 ## Ermäßigungen
 
-Im Inlandsverkehr sowie Fernverkehr nach Montenegro reisen Kinder bis einschließlich sechs Jahre kostenlos, sofern sie keinen eigenen Sitzplatz benötigen und von einem Erwachsenen mit gültiger Fahrkarte begleitet werden. Kinder zwischen sechs und 14 Jahren sowie jüngere Kinder, für die ein eigener Sitzplatz erforderlich ist, erhalten 50 % Ermäßigung auf den regulären Fahrpreis für Erwachsene.[^7]
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung                                                                                     |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| {{< icon "child_care" >}} 0–5 Jahre  | Kostenlos (ohne eigenen Sitzplatz, in Begleitung eines Erwachsenen mit gültiger Fahrkarte)[^7] |
+| {{< icon "child_care" >}} 6–14 Jahre | 50% Ermäßigung[^7]                                                                             |
+| {{< icon "person" >}} ab 15 Jahre    | Regulärer Preis[^7]                                                                            |
+
+{{% highlight tip %}}
+Für Reisende durch mehrere Balkanländer kann sich der _Balkan Flexipass_ preislich lohnen. Er ermöglicht unbegrenzte Fahrten auf den Eisenbahnnetzen von:
+
+- Bosnien und Herzegowina (ŽFBH, ŽRS),
+- Bulgarien (BDŽ),
+- Nordmazedonien (ŽRSM),
+- Griechenland (HT & Attica),
+- Montenegro (ŽPCG),
+- Rumänien (CFR Calatori & Regiotrans),
+- Serbien (SV),
+- Türkei (TCDD).
+
+[Weitere Informationen auf der ŽPCG-Website](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Tarifliche Besonderheiten
 

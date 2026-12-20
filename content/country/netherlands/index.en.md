@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Netherlands"
-country: "netherlands"
+title: Netherlands
 params:
   iso_code: NL
   operators_without_fip:
@@ -13,6 +11,12 @@ params:
     - Keolis Nederland
     - Qbuzz
     - VIAS Rail
+  border_points:
+    - de-nl
+    - be-nl
+    - nl-gb-stl
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -37,19 +41,11 @@ A special feature in the Netherlands is that almost all larger stations have tic
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                                    | Border Points                                                            |
-| -------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Germany](/country/germany) ([DB](/operator/db))                           | Bentheim (Gr), Emmerich (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr) |
-| [Belgium](/country/belgium) ([SNCB](/operator/sncb))                       | Roosendaal (fr), Visé                                                    |
-| [United Kingdom](/country/united-kingdom) ([Stena Line BV](/operator/stl)) | Hoek van Holland                                                         |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Germany
 
-From Germany, the cross-border `ICE` from Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to enter the NS network. For cross-border journeys, an additional DB ticket is required.
+From Germany, the cross-border `ICE` from Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to enter the NS network.
 
 There are also various regional trains, but only two are valid with FIP:
 
@@ -68,7 +64,7 @@ With the Eurostar (formerly Thalys), you can also reach the SNCB network from th
 
 #### Three-Country Train (Liège – Maastricht – Heerlen – Aachen)
 
-Since June 2024, Arriva operates the Three-Country Train between Aachen (Germany), Heerlen (Netherlands), Maastricht (Netherlands), and Liège-Guillemins (Belgium). On the section between Maastricht and Liège-Guillemins, the train is operated on behalf of NS (Dutch section) and SNCB (Belgian section). NS and SNCB tickets, including FIP, remain valid on this section.
+Since June 2024, Arriva operates the Three-Country Train RE18 between Aachen (Germany), Heerlen (Netherlands), Maastricht (Netherlands), and Liège-Guillemins (Belgium). On the section between Maastricht and Liège-Guillemins, the train is operated on behalf of NS (Dutch section) and SNCB (Belgian section). NS and SNCB tickets, including FIP, are valid on this section.
 
 {{% highlight important %}}
 FIP is valid between Maastricht and Liège-Guillemins. Between Maastricht and Aachen (via Heerlen), the train is operated by Arriva and FIP is not valid.

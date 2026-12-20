@@ -1,7 +1,7 @@
 ---
-draft: false
-title: "Liechtenstein"
-country: "liechtenstein"
+title: Liechtenstein
+content_images:
+  - image.webp
 ---
 
 ## FIP Information

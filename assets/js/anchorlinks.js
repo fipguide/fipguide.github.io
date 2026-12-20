@@ -1,6 +1,6 @@
 const snackbar = document.getElementById("snackbar");
-const snackbarHome = snackbar ? snackbar.parentNode : null;
-const snackbarNextSibling = snackbar ? snackbar.nextSibling : null;
+const snackbarHome = snackbar?.parentNode ?? null;
+const snackbarNextSibling = snackbar?.nextSibling ?? null;
 
 function initAnchorlinkEventListener() {
   const anchorLinks = document.querySelectorAll(".a-anchorlink__link");
@@ -13,9 +13,7 @@ function initAnchorlinkEventListener() {
             window.location.pathname +
             element.getAttribute("data-anchor"),
         )
-        .then(() => {
-          showSnackbar();
-        })
+        .then(() => showSnackbar())
         .catch((err) => {
           console.error("Fehler beim Kopieren des Textes:", err);
         });
@@ -25,40 +23,40 @@ function initAnchorlinkEventListener() {
 
 function initSnackbarCloseListener() {
   const snackbarButton = document.getElementById("snackbar-button");
-  if (!snackbarButton) return;
-
-  snackbarButton.addEventListener("click", () => {
-    closeSnackbar();
-  });
+  snackbarButton?.addEventListener("click", () => closeSnackbar());
 }
 
-export function showSnackbar() {
-  if (!snackbar) return;
+export function showSnackbar(element = snackbar) {
+  if (!element) return;
 
   const openDialog = document.querySelector("dialog[open]");
-  if (openDialog && snackbar.parentNode !== openDialog) {
-    openDialog.append(snackbar);
-  } else if (!openDialog && snackbar.parentNode !== snackbarHome) {
-    snackbarHome.insertBefore(snackbar, snackbarNextSibling);
+  if (openDialog && element.parentNode !== openDialog) {
+    openDialog.append(element);
+  } else if (
+    !openDialog &&
+    snackbarHome &&
+    element.parentNode !== snackbarHome
+  ) {
+    snackbarHome.insertBefore(element, snackbarNextSibling);
   }
 
-  snackbar.setAttribute("aria-hidden", "false");
-  snackbar.classList.add("a-snackbar--show");
-  if (snackbar.showPopover) snackbar.showPopover();
+  element.setAttribute("aria-hidden", "false");
+  element.classList.add("a-snackbar--show");
+  if (element.showPopover) element.showPopover();
 
-  setTimeout(closeSnackbar, 5000);
+  setTimeout(() => closeSnackbar(element), 5000);
 }
 
-export function closeSnackbar() {
-  if (!snackbar) return;
+export function closeSnackbar(element = snackbar) {
+  if (!element) return;
 
-  snackbar.setAttribute("aria-hidden", "true");
-  snackbar.classList.remove("a-snackbar--show");
-  if (snackbar.hidePopover && snackbar.matches(":popover-open")) {
-    snackbar.hidePopover();
+  element.setAttribute("aria-hidden", "true");
+  element.classList.remove("a-snackbar--show");
+  if (element.hidePopover && element.matches(":popover-open")) {
+    element.hidePopover();
   }
-  if (snackbar.parentNode !== snackbarHome) {
-    snackbarHome.insertBefore(snackbar, snackbarNextSibling);
+  if (snackbarHome && element.parentNode !== snackbarHome) {
+    snackbarHome.insertBefore(element, snackbarNextSibling);
   }
 }
 

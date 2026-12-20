@@ -1,9 +1,10 @@
 ---
-draft: false
-title: "ŽPCG"
+title: ŽPCG
+shortName: ŽPCG
 country:
-  - "montenegro"
-operator: "zpcg"
+  - montenegro
+content_images:
+  - image.webp
 ---
 
 ŽPCG (Željeznički prevoz Crne Gore, Жељезнички превоз Црне Горе) ist der nationale Personenverkehrsbetreiber in Montenegro.
@@ -16,6 +17,7 @@ operator: "zpcg"
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der ŽPCG gültig. Bei grenzüberschreitenden Fahrten muss entweder ein durchgängiges FIP 50 Ticket oder FIP Freifahrtscheine beider Länder vorhanden sein.
@@ -27,8 +29,9 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der ŽPCG gültig.
     title="Nationale Züge"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die ŽPCG betreibt Regionalzüge im Binnenverkehr, welche ausschließlich die zweite Klasse führen.
 Die Züge haben keine Linienbezeichnungen, sondern führen ausschließlich eine Zugnummer.
 
@@ -46,7 +49,7 @@ Bei Vorlage des FIP Ausweises wird ein Rabatt von 50 % auf die [regulären Ticke
     title="Internationale Züge"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Zwischen Montenegro und Serbien betreibt die ŽPCG in den Sommermonaten Tagzüge sowie ganzjährig Nachtzüge mit Sitz-, Liege- und Schlafwagen sowie (teilweise) Speisewagen.
@@ -68,7 +71,6 @@ Für Liege-/Schlafwagenreservierungen fällt eine zusätzliche Servicegebühr vo
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_possible=nil
 %}}
 
 FIP Fahrkarten gelten nicht auf von der ŽPCG betriebenen Buslinien, es sei denn, diese stellen einen Schienenersatzverkehr dar.[^2]
@@ -85,8 +87,7 @@ Offizielle Informationen zu diesem Vorgehen liegen uns jedoch nicht vor.
 
 ### Telefon
 
-{{% booking
-    id="sv-phone"
+{{% booking id="sv-phone"
     subtitle="Reservierung von internationalen Fahrten zwischen Serbien und Montenegro"
 /%}}
 
@@ -104,7 +105,29 @@ FIP-ermäßigte Fahrkarten können im Zug gekauft werden. Es fällt ein Aufpreis
 
 ## Ermäßigungen
 
-Bei öffentlichen Tarifen reisen Kinder bis 6 Jahre kostenlos. Kinder bis 14 Jahre erhalten 50 % Ermäßigung auf den Erwachsenentarif. Kinder ab 14 zahlen den Erwachsenenpreis.[^2]
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung          |
+| ------------------------------------ | ------------------- |
+| {{< icon "child_care" >}} 0–5 Jahre  | Kostenlos[^6]       |
+| {{< icon "child_care" >}} 6–13 Jahre | 50 % Rabatt[^6]     |
+| {{< icon "child_hat" >}} 14–25 Jahre | 30 % Rabatt[^6]     |
+| {{< icon "person" >}} ab 26 Jahre    | Regulärer Preis[^6] |
+
+{{% highlight tip %}}
+Für Reisende durch mehrere Balkanländer kann sich der _Balkan Flexipass_ preislich lohnen. Er ermöglicht unbegrenzte Fahrten auf den Eisenbahnnetzen von:
+
+- Bosnien und Herzegowina (ŽFBH, ŽRS),
+- Bulgarien (BDŽ),
+- Nordmazedonien (ŽRSM),
+- Griechenland (HT & Attica),
+- Montenegro (ŽPCG),
+- Rumänien (CFR Calatori & Regiotrans),
+- Serbien (SV),
+- Türkei (TCDD).
+
+[Weitere Informationen auf der ŽPCG-Website](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Tarifliche Besonderheiten
 
@@ -132,3 +155,5 @@ Bei Reisenden mit FIP Freifahrtschein wird für die Mitnahme von Reisegepäck b
 [^4]: [ŽPCG – Beförderungsbedingungen, Abschnitt 314](https://api.zpcg.me/storage/downloads/Putnicka%20tarifa%202025.pdf)
 
 [^5]: [Reddit: How to book the Bar to Belgrade railway?](https://www.reddit.com/r/Interrail/comments/1ke2y08/comment/nbzx6ut/)
+
+[^6]: [ŽPCG – Ermäßigungen im Nahverkehr](https://zpcg.me/en/lokalni-prevoz/povlastice)

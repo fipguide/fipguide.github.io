@@ -1,9 +1,10 @@
 ---
-draft: false
-title: "SV"
+title: SV
+shortName: SV
 country:
-  - "serbia"
-operator: "sv"
+  - serbia
+content_images:
+  - image.webp
 ---
 
 Srbija Voz (Србија Воз) est la compagnie ferroviaire nationale de Serbie et exploite la majeure partie du trafic voyageurs dans le pays.
@@ -16,6 +17,7 @@ Srbija Voz (Србија Воз) est la compagnie ferroviaire nationale de Serbi
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valables sur les relations de SV. Pour les trajets transfrontaliers, il faut disposer soit d’un billet FIP à tarif réduit direct, soit de Coupons FIP des deux pays.
@@ -27,8 +29,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur les relations de SV. Pou
     title="Inter City (COKO)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
 %}}
 
@@ -46,8 +47,7 @@ Les réservations sont obligatoires sur cette ligne.
     title="Brzi Voz"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 La catégorie de train « Brzi Voz » correspond aux trains rapides classiques ; chez SV, ils circulent exclusivement en direction du Monténégro.
@@ -65,6 +65,7 @@ Les [coûts des réservations en voiture-couchettes et en voiture-lits](https://
 Pour les réservations en voiture-couchettes ou en voiture-lits, des frais de service supplémentaires de 10 % s’appliquent.[^3]
 
 Les réservations peuvent être effectuées [par téléphone](#par-téléphone).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -72,8 +73,7 @@ Les réservations peuvent être effectuées [par téléphone](#par-téléphone).
     title="Inter Regio Voz (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains rapides avec arrêts dans les gares les plus importantes. Certains trains sont exploités uniquement avec des voitures de deuxième classe.
@@ -89,8 +89,7 @@ Sur certaines relations, les réservations sont obligatoires ; sur d’autres re
     title="Regio Expres (REx)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Les trains de la catégorie Regio Expres (REx), comme les trains de la catégorie `IR`, ne desservent que les villes les plus importantes.
@@ -106,8 +105,7 @@ Sur certaines relations, les réservations sont obligatoires ; sur d’autres re
     title="Regio Voz (Re)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Les trains de la catégorie Regio Voz (Re) relient les petites localités aux centres urbains. Ces trains s’arrêtent dans de nombreuses gares et circulent en règle générale avec du matériel roulant plus ancien. Certains trains sont exploités uniquement avec des voitures de deuxième classe.
@@ -123,7 +121,7 @@ Sur certaines relations, les réservations sont obligatoires ; sur d’autres re
     title="BG:VOZ"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Sous la marque BG:VOZ, SV exploite deux lignes dans l’agglomération de Belgrade, comparables à un S-Bahn.
@@ -135,7 +133,6 @@ Sous la marque BG:VOZ, SV exploite deux lignes dans l’agglomération de Belgra
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_possible=nil
 %}}
 
 Les billets FIP ne sont pas valables sur les lignes de bus exploitées par SV, sauf s’il s’agit d’un service de remplacement ferroviaire.[^4]
@@ -148,8 +145,7 @@ Actuellement, un bus navette entre Novi Sad et Petrovaradin peut toutefois être
 
 ### Par téléphone
 
-{{% booking
-    id="sv-phone"
+{{% booking id="sv-phone"
     subtitle="Réservation de voyages internationaux entre la Serbie et le Monténégro"
 /%}}
 
@@ -159,7 +155,31 @@ Actuellement, un bus navette entre Novi Sad et Petrovaradin peut toutefois être
 
 ## Réductions
 
-Dans le trafic intérieur ainsi que dans le trafic grandes lignes vers le Monténégro, les enfants jusqu’à six ans inclus voyagent gratuitement, à condition qu’ils n’aient pas besoin de leur propre place assise et qu’ils soient accompagnés d’un adulte muni d’un billet valable. Les enfants entre six et 14 ans ainsi que les enfants plus jeunes pour lesquels une place assise propre est nécessaire bénéficient d’une réduction de 50 % sur le tarif adulte régulier.[^7]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                                                               |
+| ---------------------------------------- | --------------------------------------------------------------------------------------- |
+| {{< icon "child_care" >}} 0–5 ans        | Gratuit (sans place assise propre, accompagné d’un adulte muni d’un billet valable)[^7] |
+| {{< icon "child_care" >}} 6–14 ans       | 50 % de réduction[^7]                                                                   |
+| {{< icon "person" >}} à partir de 15 ans | Tarif normal[^7]                                                                        |
+
+{{% highlight tip %}}
+**Balkan Flexipass**
+
+Pour les voyageurs traversant plusieurs pays des Balkans, le Balkan Flexipass peut être intéressant sur le plan tarifaire. Il permet des trajets illimités sur les réseaux ferroviaires de :
+
+- Bosnie-Herzégovine (ZFBH),
+- Bulgarie (BDZ),
+- Macédoine du Nord (ŽRSM),
+- Grèce (HT & Attica),
+- Monténégro (ŽPCG),
+- Roumanie (CFR Calatori & Regiotrans),
+- Serbie (SV),
+- Slovaquie (ZSSK / ŽSR),
+- Turquie (TCDD).
+
+[Plus d’informations sur le site web de ŽPCG](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Conditions tarifaires spéciales
 

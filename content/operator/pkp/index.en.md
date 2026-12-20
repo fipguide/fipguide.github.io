@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "PKP"
+title: PKP
+shortName: PKP
 country:
-  - "poland"
-operator: "pkp"
-
+  - poland
+content_images:
+  - image.webp
 aliases:
   - /booking/pkp-ticket-machine
   - /booking/pkp-ticket-office
@@ -23,6 +23,7 @@ The Polish State Railways PKP (Polskie Koleje Państwowe) operates, together wit
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Coupons and FIP 50 Tickets are valid with PKP. This includes:
@@ -49,8 +50,7 @@ Polish long-distance trains are partially reservation-required. The reservation 
     title="Express Intercity Premium (EIP)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed trains with tilting technology (Pendolino), operated by PKP Intercity and mainly running between Gdynia/Gdańsk and Kraków/Katowice via Warsaw, but also occasionally found on other routes.
@@ -71,8 +71,7 @@ For reservations not sold at the corresponding price by PKP, payment of a surcha
     title="Express InterCity (EIC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Comfortable trains with modernized passenger cars, operated by PKP Intercity and stopping only in the most important cities. Cross-border EICs are also designated as EC in other countries. [^3]
@@ -89,8 +88,7 @@ Some trains require reservations. The reservation requirement can be checked in 
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Express trains with passenger cars or modern multiple units, operated by PKP Intercity and stopping only at important stations. [^4]
@@ -108,8 +106,7 @@ Some trains require reservations. The reservation requirement can be checked in 
     title="IC Nieśpieszny (ICN)"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 The IC Nieśpieszny is a retro-style experience train operated by PKP Intercity, with a focus on consciously relaxed and slow travel in historic restored coaches.
@@ -127,8 +124,7 @@ Reservation is required.
     title="Twoje Linie Kolejowe (TLK)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Interregional trains operated by PKP Intercity, characterized by particularly affordable ticket prices with basic comfort features. [^5]
@@ -146,8 +142,7 @@ Some trains require reservations. The reservation requirement can be checked in 
     title="EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 International night train connections operated by PKP Intercity, running from or to Germany, Czech Republic, Austria, Hungary and Ukraine.
@@ -173,15 +168,14 @@ Different prices for international connections. [More information](https://www.i
     title="Regio (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional train connections stopping at most stations, operated by Polregio. These trains do not have 1st class.
 
-{{% highlight confusion %}}
+{{< confusion poland >}}
 Regional trains in Poland are sometimes also operated by railway companies other than Polregio. These sometimes have their own FIP discounts. [See Poland](/country/poland "Poland")
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -190,8 +184,7 @@ Regional trains in Poland are sometimes also operated by railway companies other
     title="InterRegio (IR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Direct trains between Łódź and Warsaw, operated by Polregio and in a higher fare class than regular Regio trains.
@@ -203,8 +196,7 @@ Direct trains between Łódź and Warsaw, operated by Polregio and in a higher f
     title="superREGIO (sR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Interregional trains operated by Polregio and equipped with higher comfort than normal regional trains.
@@ -216,8 +208,11 @@ Interregional trains operated by Polregio and equipped with higher comfort than 
     title="Warsaw Modlin Bus"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
+
 FIP Tickets are not valid on KM buses between Modlin and Warsaw Modlin Airport.
+
 {{% /train-category %}}
 
 ## Ticket and Reservation Purchase
@@ -263,7 +258,12 @@ Alternatively, you can also book directly through the [Polregio website](https:/
 {{% booking id="pkp-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Except EIP"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Poland. Except EIP"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    classes=nil
+    subtitle="Booking only possible to a limited extent on selected connections"
 /%}}
 
 ### On the Train
@@ -298,6 +298,14 @@ No fee is charged for issuing a ticket on the train for the following passengers
 - Minors – according to the transport conditions (RPO-PKP SKM) on the website [www.skm.pkp.pl](https://www.skm.pkp.pl/)
 
 ## Discounts
+
+{{< children-discount >}}
+
+| Age                                  | Discount           |
+| ------------------------------------ | ------------------ |
+| {{< icon "stroller" >}} 0–3 years    | Free of charge[^1] |
+| {{< icon "child_care" >}} 4–11 years | 50% discount[^1]   |
+| {{< icon "person" >}} from 12 years  | Regular price[^1]  |
 
 {{% highlight tip %}}
 Regardless of FIP, Polregio offers an affordable weekend ticket, available either as "MINI BILET TURYSTYCZNY" for "Regio" trains of Polregio only, or as "BILET TURYSTYCZNY" which is also valid on all trains of KW, KMŁ, Arriva RP and ŁKA (except ŁKA Sprinter). It allows travel from Friday 18:00 to Monday 06:00 on the corresponding trains. More information on the [Polregio website](https://bilety.polregio.pl/en/sieciowe/47).
@@ -372,7 +380,7 @@ FIP Tickets are not valid on the KM Słoneczny special train (Warsaw to Gdansk/G
 
 FIP Tickets are not valid on cable cars and rack railways operated by PKP.
 
-### Connections - AJC
+### Connections – AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
@@ -390,10 +398,10 @@ FIP Coupons for 1st class are only conditionally worthwhile with PKP. If journey
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782287-poland.html)
 
-[^2]: [PKP Intercity - EIP](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-premium-eip.html)
+[^2]: [PKP Intercity - EIP](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip)
 
-[^3]: [PKP Intercity - EIC](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-eic.html)
+[^3]: [PKP Intercity - EIC](https://www.intercity.pl/en/site/for-passengers/trains/about-eic.html)
 
-[^4]: [PKP Intercity - IC](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/intercity-ic.html)
+[^4]: [PKP Intercity - IC](https://www.intercity.pl/en/site/for-passengers/trains/intercity/)
 
-[^5]: [PKP Intercity - TLK](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/twoje-linie-kolejowe-tlk.html)
+[^5]: [PKP Intercity - TLK](https://www.intercity.pl/en/site/for-passengers/trains/about-tlk.html)

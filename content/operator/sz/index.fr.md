@@ -1,9 +1,11 @@
 ---
-draft: false
-title: "SŽ"
+title: SŽ
+shortName: SŽ
 country:
-  - "slovenia"
-operator: "sz"
+  - slovenia
+content_images:
+  - image.webp
+  - image2.webp
 ---
 
 Les Slovenske železnice (SŽ) sont la compagnie ferroviaire nationale de [Slovénie](/country/slovenia "Slovénie") et exploitent la majorité des services de voyageurs sur le réseau ferroviaire slovène.
@@ -17,6 +19,7 @@ Les Slovenske železnice (SŽ) sont la compagnie ferroviaire nationale de [Slov�
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valables sur les services SŽ. Pour les trajets transfrontaliers, soit un Billet FIP 50 continu, soit des Coupons FIP pour les deux pays sont requis.
@@ -34,7 +37,7 @@ Dans la recherche d’horaires en ligne de SŽ, les liaisons transfrontalières 
     title="InterCity Slovenia (ICS)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Trains nationaux grandes lignes exploités avec le type de train [SŽ 310 “Pendolino”](https://potniski.sz.si/en/train/emg-310-316-pendolino/). Ces trains utilisent la technologie pendulaire, offrent des temps de trajet plus courts et peu d’arrêts intermédiaires. En semaine, un petit bistrot propose également des snacks et des boissons. La ligne est principalement exploitée entre Ljubljana et Maribor.
@@ -42,6 +45,7 @@ Trains nationaux grandes lignes exploités avec le type de train [SŽ 310 “Pen
 #### Réservation
 
 Sur les trains `ICS`, une réservation et un supplément sont obligatoires. Le supplément coûte actuellement 3 € et doit être payé pour les Billets FIP réduits comme pour les Coupons FIP.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -49,8 +53,7 @@ Sur les trains `ICS`, une réservation et un supplément sont obligatoires. Le s
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains grandes lignes avec peu d’arrêts intermédiaires qui relient les grandes villes. Ils circulent généralement uniquement en Slovénie ; les trains internationaux vers Budapest via l’Autriche sont également parfois indiqués comme `IC` sur certains tronçons.
@@ -58,6 +61,7 @@ Trains grandes lignes avec peu d’arrêts intermédiaires qui relient les grand
 #### Réservation
 
 Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’applique aux Billets FIP réduits. Lors de l’utilisation de Coupons FIP, ce supplément n’est pas dû.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -65,8 +69,7 @@ Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’app
     title="EuroCity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains internationaux relativement rapides qui relient la Slovénie à l’Autriche ou à la Croatie.
@@ -74,6 +77,7 @@ Trains internationaux relativement rapides qui relient la Slovénie à l’Autri
 #### Réservation
 
 Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’applique aux Billets FIP réduits. Lors de l’utilisation de Coupons FIP, ce supplément n’est pas dû.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -81,8 +85,7 @@ Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’app
     title="Mednarodni vlaki (MV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains internationaux qui circulent entre la Slovénie et l’Autriche, la Hongrie ou la Croatie. Ils effectuent peu d’arrêts intermédiaires.
@@ -90,6 +93,7 @@ Trains internationaux qui circulent entre la Slovénie et l’Autriche, la Hongr
 #### Réservation
 
 Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’applique aux Billets FIP réduits lorsque le trajet se déroule uniquement en Slovénie.[^2] Lors de l’utilisation de Coupons FIP, ce supplément n’est pas dû.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -97,7 +101,7 @@ Aucune réservation n’est obligatoire, mais un supplément de 1,50 € s’app
     title="EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Trains de nuit internationaux vers la Croatie, l’Autriche et l’Allemagne. Les trains proposent des voitures-couchettes et des voitures-lits ainsi que des voitures assises, et sont exploités à l’étranger en coopération avec d’autres compagnies ferroviaires.
@@ -109,6 +113,7 @@ Des réservations / suppléments pour les voitures-couchettes et les voitures-li
 **Coût :** dépend du trajet, du taux de remplissage et de la catégorie de voiture.
 
 Pour les voyages entièrement en Slovénie, un supplément de 1,50 € s’applique aux Billets FIP réduits.[^2] Lors de l’utilisation de Coupons FIP, ce supplément n’est pas dû.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -116,10 +121,11 @@ Pour les voyages entièrement en Slovénie, un supplément de 1,50 € s’appli
     title="Lokalni potniški vlaki (LP ou LPV)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux nationaux qui desservent généralement aussi les petites gares.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -127,10 +133,11 @@ Trains régionaux nationaux qui desservent généralement aussi les petites gare
     title="Regionalni (RG)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux nationaux, similaires à [LP/LPV](#lpv).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -138,10 +145,11 @@ Trains régionaux nationaux, similaires à [LP/LPV](#lpv).
     title="Maloobmejnia (MO)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux qui circulent en correspondance transfrontalière.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -149,9 +157,11 @@ Trains régionaux qui circulent en correspondance transfrontalière.
     title="Avtovlak (AVT)"
     type="highspeed"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 
 Trains automobiles qui traversent le plus long tunnel ferroviaire de Slovénie (tunnel de Bohinj). FIP n’est pas valable ici.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -159,9 +169,11 @@ Trains automobiles qui traversent le plus long tunnel ferroviaire de Slovénie (
     title="Bus"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 
 Bus SŽ. FIP n’est pas valable, sauf s’il s’agit d’un service de remplacement ferroviaire.
+
 {{% /train-category %}}
 
 ## Achat de billets et de réservations
@@ -187,7 +199,15 @@ Le paiement à bord ne peut se faire qu’en espèces et en euros.
 
 ## Réductions
 
-Les enfants jusqu’à 5 ans inclus voyagent gratuitement. À partir de 6 ans, le tarif adulte FIP régulier s’applique.[^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                         |
+| ---------------------------------------- | ------------------------------------------------- |
+| {{< icon "stroller" >}} 0–5 ans          | Gratuit, à condition de n’occuper aucun siège[^3] |
+| {{< icon "child_care" >}} 6–15 ans       | Réduction de 50 %[^3]                             |
+| {{< icon "person" >}} à partir de 16 ans | Tarif normal[^3]                                  |
+
+Les enfants de moins de 6 ans voyagent gratuitement, à condition de ne pas occuper de siège nécessaire à un passager payant. Un billet reste néanmoins requis, même si l’enfant voyage gratuitement, et peut être obtenu au guichet de la gare. Jusqu’à deux enfants peuvent voyager gratuitement avec un adulte.
 
 ## Conditions tarifaires spéciales
 
@@ -212,3 +232,5 @@ Il n’y a pas de véritable horaire cadencé. Une bonne planification est donc 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782292-slovenia.html)
 
 [^2]: [Informations sur les suppléments SŽ](https://potniski.sz.si/en/tickets/supplements-to-the-ticket-price/)
+
+[^3]: [SŽ – Enfants](https://potniski.sz.si/en/tickets/discounts/children/)

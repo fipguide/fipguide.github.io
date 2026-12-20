@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Norway"
-country: "norway"
+title: Norway
 params:
   iso_code: NO
   operators_without_fip:
@@ -9,6 +7,10 @@ params:
     - Flåm Railway
     - Flytoget Airport Express
     - SJ Sverige
+  border_points:
+    - no-se
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -19,8 +21,7 @@ The traffic packages are awarded in tendering procedures by the Norwegian Minist
 Vy Group AS is printed on the FIP Card and the FIP Coupons, but travel is possible on the trains of the operators Vy Tog, SJ Nord and Go-Ahead Nordic.
 Details can be found on the [operator page](/operator/vy).
 
-{{< identify-operator sources="entur-website,db-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="entur-website,db-website" />}}
 
 ## Interesting
 
@@ -34,13 +35,7 @@ The state-owned company _Entur_ plays a central role in public transport in Norw
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country     | Border Points                                                                       |
-| ----------- | ----------------------------------------------------------------------------------- |
-| Sweden (SJ) | Bjørnfjell (Gr), Halden (Kornsjø (Gr)), Kongsvinger (Charlottenberg (Gr)), Storlien |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Sweden
 

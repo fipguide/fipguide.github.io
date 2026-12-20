@@ -15,6 +15,13 @@
       "Text" $contactPage.Title
       )
     -}}
+    {{ $contributionPage := site.GetPage "contribution" }}
+    {{- partial "link"
+      (dict
+      "Destination" $contributionPage.RelPermalink
+      "Text" $contributionPage.Title
+      )
+    -}}
     {{ $aboutUsPage := site.GetPage "about-us" }}
     {{- partial "link"
       (dict
@@ -38,7 +45,7 @@
     -}}
     {{- partial "link"
       (dict
-      "Destination" "https://www.paypal.com/pool/9oP6ZCuKrq"
+      "Destination" "https://www.paypal.com/pool/9u7U7JrSZC"
       "Text" (T "donation")
       )
     -}}

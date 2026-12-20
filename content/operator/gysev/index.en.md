@@ -1,10 +1,11 @@
 ---
-draft: false
-title: "GySEV / Raaberbahn"
+title: GySEV / Raaberbahn
+shortName: GySEV
 country:
-  - "austria"
-operator: "gysev"
-
+  - austria
+  - hungary
+content_images:
+  - image.webp
 aliases:
   - /booking/mav-ticket-machine
   - /booking/mav-ticket-office
@@ -22,6 +23,7 @@ The Raab-Oedenburg-Ebenfurter Eisenbahn AG (Hungarian: Győr-Sopron-Ebenfurti Va
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 {{% highlight important %}}
@@ -43,15 +45,14 @@ The following lines can be used with the GySEV FIP Coupon in Austria in the spec
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 GySEV operates Scarbantia IC trains between Sopron and Budapest.
 
-{{% highlight confusion %}}
+{{< confusion hungary >}}
 In Hungary, InterCity trains are also operated by MÁV, the Hungarian state railway.
-{{% /highlight %}}
+{{< /confusion >}}
 
 #### Reservations
 
@@ -64,14 +65,14 @@ Reservations are only mandatory between Győr and Budapest. For journeys between
     title="Regionalexpress (REX)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Fast local train with fewer stops and modern rolling stock.
 
-{{% highlight confusion %}}
+{{< confusion hungary >}}
 Regionalexpress trains are sometimes also operated by ÖBB where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -80,14 +81,14 @@ Regionalexpress trains are sometimes also operated by ÖBB where GySEV FIP Ticke
     title="Regionalzug (R)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local train stopping at most stations.
 
-{{% highlight confusion %}}
+{{< confusion hungary >}}
 Regional trains are sometimes also operated by ÖBB where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -96,14 +97,14 @@ Regional trains are sometimes also operated by ÖBB where GySEV FIP Tickets are 
     title="Személyvonat (Sz)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local train stopping at most stations.
 
-{{% highlight confusion %}}
-Személyvonat trains are sometimes also operated by MÁV where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{% /highlight %}}
+{{< confusion hungary >}}
+Személyvonat trains are sometimes also operated by [MÁV](/operator/mav#sz) where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -112,8 +113,11 @@ Személyvonat trains are sometimes also operated by MÁV where GySEV FIP Tickets
     title="Bus"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
+
 FIP discounts are not valid on GySEV bus connections. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
+
 {{% /train-category %}}
 
 ## Ticket and Reservation Purchase
@@ -124,7 +128,9 @@ FIP discounts are not valid on GySEV bus connections. On rail replacement buses,
 
 ### Telephone
 
-{{% booking id="oebb-phone" reservations=nil /%}}
+{{% booking id="oebb-phone"
+    reservations=nil
+/%}}
 
 ### On-Site
 
@@ -132,7 +138,9 @@ FIP discounts are not valid on GySEV bus connections. On rail replacement buses,
 
 {{% booking id="mav-ticket-machine" /%}}
 
-{{% booking id="oebb-ticket-office" reservations=nil /%}}
+{{% booking id="oebb-ticket-office"
+    reservations=nil
+/%}}
 
 ### On the Train
 
@@ -140,15 +148,25 @@ Tickets with FIP discount cannot be purchased on board. [^1]
 
 ## Discounts
 
+{{< children-discount >}}
+
 Discounts differ depending on the country in which you travel with GySEV.
 
 ### Hungary
 
-With public fares, children under 6 travel free of charge. Children up to 14 years can receive a 50% discount on the adult fare. Persons from 14 years pay the adult fare.
+| Age                                  | Discount                              |
+| ------------------------------------ | ------------------------------------- |
+| {{< icon "stroller" >}} 0–5 years    | Free of charge[^3]                    |
+| {{< icon "child_care" >}} 6–13 years | 50% discount on the regular price[^3] |
+| {{< icon "person" >}} from 14 years  | Regular price[^3]                     |
 
 ### Austria
 
-With public fares, children under 6 travel free of charge. Children up to 15 years can receive a 50% discount on the adult fare. Persons from 15 years pay the adult fare.
+| Age                                  | Discount                              |
+| ------------------------------------ | ------------------------------------- |
+| {{< icon "stroller" >}} 0–5 years    | Free of charge[^3]                    |
+| {{< icon "child_care" >}} 6–14 years | 50% discount on the regular price[^3] |
+| {{< icon "person" >}} from 15 years  | Regular price[^3]                     |
 
 ## Special Tariff Conditions
 
@@ -156,7 +174,7 @@ With public fares, children under 6 travel free of charge. Children up to 15 yea
 
 For a break of journey, the ticket must be stamped at the station where the break should be.
 
-### Connections - AJC
+### Connections – AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
@@ -169,3 +187,5 @@ On rail replacement buses, FIP discounts apply when they replace a train on whic
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782238-austria-and-lichtenstein.html)
 
 [^2]: [GySEV Support Neusiedel am See - Pamhagen](https://github.com/fipguide/fipguide.github.io/issues/278)
+
+[^3]: [GySEV – International Travel](https://www2.gysev.hu/en/travel-offers/international-travel)

@@ -1,12 +1,16 @@
 ---
-draft: false
-title: "Slovaquie"
-country: "slovakia"
+title: Slovaquie
 params:
   iso_code: SK
   operators_without_fip:
     - RegioJet
     - Leo Express
+  border_points:
+    - hu-sk-gysev
+    - hu-sk-mav
+    - cz-sk
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -32,15 +36,7 @@ Un point fort est le voyage dans les Hautes Tatras à bord de la Tatranská žel
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                              | Points frontières                                                                                           |
-| ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Hongrie ([GySEV](/operator/gysev))                | Rajka (Gr)                                                                                                  |
-| Hongrie (MÁV)                                     | Bánréve (Gr), Čaňa (Gr), Fiľakovo (Gr), Komárom (Gr), Sátoraljaújhely (Gr), Szob (Gr)                       |
-| [Tchéquie](/country/czechia) ([ČD](/operator/cd)) | Čadca (Gr), Hodonin (Gr), Horní Lideč (Gr), Kúty (Gr), Myjava (Gr), Nemšová (Gr), Skalica na Slovensku (Gr) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Pologne
 

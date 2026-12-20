@@ -1,7 +1,10 @@
 ---
-draft: false
-title: "Montenegro"
-country: "montenegro"
+title: Montenegro
+params:
+  border_points:
+    - me-rs
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
@@ -20,13 +23,7 @@ Die Verbindung von Podgorica nach Shkodër (Albanien) existiert, wird aktuell je
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-
-| Land                                            | Grenzpunkte       |
-| ----------------------------------------------- | ----------------- |
-| [Serbien](/country/serbia) ([SV](/operator/sv)) | Bijelo Polje (Gr) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Serbien
 
@@ -35,24 +32,6 @@ Von Serbien aus ist Montenegro mit dem [einzigen grenzüberschreitenden Nachtzug
 ### Kosovo
 
 Es gibt keine Schienenverbindung zwischen dem Kosovo und Montenegro.
-
-{{% highlight tip %}}
-**Balkan Flexipass**
-
-Für Reisende durch mehrere Balkanländer könnte sich der Balkan Flexipass preislich lohnen. Er ermöglicht unbegrenzte Fahrten auf den Eisenbahnnetzen von:
-
-- Bosnien und Herzegowina (ZFBH),
-- Bulgarien (BDZ),
-- Nordmazedonien (MŽ-Transport),
-- Griechenland (HT & Attica),
-- Montenegro (ŽPCG),
-- Rumänien (CFR Calatori & Regiotrans),
-- Serbien (SV),
-- Slowakei (ZSSK / ŽSR),
-- Türkei (TCDD).
-
-[Weitere Informationen auf der ŽPCG-Website](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
-{{% /highlight %}}
 
 ### Albanien
 

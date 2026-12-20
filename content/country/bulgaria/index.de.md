@@ -1,16 +1,24 @@
 ---
-draft: false
-title: "Bulgarien"
-country: "bulgaria"
+title: Bulgarien
 params:
   iso_code: BG
   operators_without_fip:
     - Optima Express
+    - Ivkoni Express
+  border_points:
+    - bg-ro
+    - bg-tr
+    - bg-gr
+    - bg-rs
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
 
-In Bulgarien lässt sich FIP vergleichsweise einfach nutzen, nur die Online-Buchungsmöglichkeiten sind sehr eingeschränkt. Die bulgarische Staatsbahn Balgarski Darschawni Schelesnizi ([BDŽ](/operator/bdz "BDZ")) ist derzeit fast das einzige Eisenbahnverkehrsunternehmen mit Personenverkehr in dem Land. FIP wird hier anerkannt. Mit einem vorhandenen FIP Freifahrtschein müssen lediglich bei reservierungspflichtigen Zügen Reservierungen vor Ort am Fahrkartenschalter erworben werden. FIP 50 Tickets können ebenfalls am Fahrkartenschalter erworben werden. Bei internationalen Verbindungen gibt es die entsprechend benötigten Fahrkarten lediglich an speziell dafür ausgelegte Fahrkartenschaltern an großen Bahnhöfen.
+In Bulgarien lässt sich FIP vergleichsweise einfach nutzen, nur die Online-Buchungsmöglichkeiten sind sehr eingeschränkt. Die bulgarische Staatsbahn Balgarski Darschawni Schelesnizi ([BDŽ](/operator/bdz "BDZ")) betreibt einen Großteil der Verbindungen im Land. FIP wird hier anerkannt. Mit einem vorhandenen FIP Freifahrtschein müssen lediglich bei reservierungspflichtigen Zügen Reservierungen vor Ort am Fahrkartenschalter erworben werden. FIP 50 Tickets können ebenfalls am Fahrkartenschalter erworben werden. Bei internationalen Verbindungen gibt es die entsprechend benötigten Fahrkarten lediglich an speziell dafür ausgelegte Fahrkartenschaltern an großen Bahnhöfen.
+
+Einige Verbindungen im Land werden von Ivkoni Express betrieben. FIP Vergünstigungen sind in diesen Zügen nicht gültig.
 
 {{< identify-operator sources="bdz-website,db-website,vagonweb" />}}
 
@@ -24,15 +32,7 @@ Als Streckenhighlight gelten zum einen die Nord-Süd-Strecken durch das Balkange
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-| Land | Grenzpunkte |
-| --------------------------------------------------- | -------------------------------------------------------------------------- |
-| [Rumänien](/country/romania) ([CFR](/operator/cfr)) | Ruse (fr) (bulgarisch: Русе), Vidin (fr) |
-| Türkei (TCDD) | Kapikule (fr) |
-| [Griechenland](/country/greece) ([Hellenic Train](/operator/ht)) | Kulata (fr) (bulgarisch: Кулата), Svilengrad (fr) (bulgarisch: Свиленград) |
-| [Serbien](/country/serbia) ([SV](/operator/sv)) | Dimitrovgrad (fr) (bulgarisch: Цариброд, Tsaribrod) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Rumänien
 

@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Czechia"
-country: "czechia"
+title: Czechia
 params:
   iso_code: CZ
   operators_without_fip:
@@ -12,6 +10,13 @@ params:
     - Leo Express
     - RegioJet
     - Trilex / Die Länderbahn
+  border_points:
+    - cz-pl
+    - cz-sk
+    - at-cz
+    - cz-de
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -34,16 +39,7 @@ Punctuality is solid, and connecting trains often wait, but not in major hubs li
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                      | Border Points                                                                                                                                                                                             |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Poland](/country/poland) ([PKP](/operator/pkp), KD, KŚ)     | Bohumín (Gr), Český Těšín (Gr), Głuchołazy (Gr) (Hlucholazy), Lichkov (Gr) (Plhy City), Zebrzydowice (Gr), Schlesische Woiwodschaft (Silesian Voivodeship)                                                |
-| [Slovakia](/country/slovakia) ([ZSSK / ŽSR](/operator/zssk)) | Čadca (Gr), Hodonín (Gr), Horní Lideč (Gr), Kúty (Gr), Myjava (Gr), Nemšová (Gr), Skalica na Slovensku (Gr)                                                                                               |
-| [Austria](/country/austria) ([ÖBB](/operator/oebb))          | Břeclav (Gr), Gmünd (Gr), Summerau (Gr), Retz (Gr)                                                                                                                                                        |
-| [Germany](/country/germany) ([DB AG](/operator/db))          | Aš (Gr), Bayerisch Eisenstein (Bavorská Železná ruda), Cheb (Gr), Dolní Poustevna (Gr), Furth Im Wald (Gr), Hrádek nad Nisou (Gr), Potůčky (Gr), Schöna (Gr), Varnsdorf (Gr), Vejprty (Gr), Vojtanov (Gr) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Poland
 
@@ -71,8 +67,8 @@ The other border crossings are only served by regional trains. The easiest is Ba
 
 At Potůčky on the Johanngeorgenstadt – Karlovy Vary route, FIP Tickets from DB and ČD can be used for cross-border travel. The other crossings are a bit more complicated.
 
-At Cheb, cross-border trains operated by DB Regio can be used with FIP Coupons from both countries or a continuous FIP 50 Ticket. For trains operated by Agilis (operated by ČD on the Czech side), a regular ticket must be purchased for the German section (a Deutschlandticket is also valid from Schirnding).
+At Cheb (Schirnding border crossing), cross-border trains operated by DB Regio can be used with FIP Coupons from both countries or a continuous FIP 50 Ticket. For trains also operated by Agilis (via Selb) and Vogtlandbahn (via Vojtanov), which are operated by ČD on the Czech side, a regular ticket must be purchased for the German section (a Deutschlandticket combined with the FIP Ticket for the Czech section is also sufficient).
 
-The same applies to the northern border crossing at Aš. Similarly, at Furth im Wald, the cross-border regional express, which is an EC in the Czech section, can be used with a ČD FIP Ticket in Czechia, but a regular ticket is needed for the German section.
+The same applies to the northern border crossing at Aš. Similarly, at Furth im Wald, the cross-border regional express, which is an `EC` in the Czech section, can be used with a ČD FIP Ticket in Czechia, but a regular ticket or Deutschlandticket is needed for the German section. With the timetable change in December 2026, the operator in the Czech section changes to Leo Express, after which the train can no longer be used with FIP benefits.
 
-At the border crossings Hrádek nad Nisou (route Zittau – Liberec), Varnsdorf (route Seifhennersdorf – Zittau), Vejprty (route Cranzahl – Chomutov, only served in summer on weekends and holidays), and Vojtanov (route Zwickau – Cheb), FIP is useless, as on both sides of the border the trains are operated by private railways that do not accept FIP.
+At the border crossings Hrádek nad Nisou (route Zittau – Liberec), Varnsdorf (route Seifhennersdorf – Zittau), and Vejprty (route Cranzahl – Chomutov, only served in summer on weekends and holidays), FIP is useless, as on both sides of the border the trains are operated by private railways that do not accept FIP.

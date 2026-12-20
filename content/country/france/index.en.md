@@ -1,17 +1,26 @@
 ---
-draft: false
-title: "France"
-country: "france"
+title: France
 params:
   iso_code: FR
   operators_without_fip:
     - CFC (Chemins de fer de la Corse / Railways in Corsica)
-    - '[Frecciarossa (Trenitalia)](/operator/fs/#international-frecciarossa-trains-to-paris "Frecciarossa (Trenitalia)")'
+    - '[Frecciarossa (Trenitalia)](/operator/fs/#international-frecciarossa-trains-to-paris
+      "Frecciarossa (Trenitalia)")'
     - Getlink (Eurotunnel LeShuttle)
     - GoVolta
     - '[OUIGO](/operator/sncf#Fernverkehr "OUIGO")'
     - RATP
     - Transdev
+  border_points:
+    - fr-eurostar
+    - be-fr
+    - lu-fr
+    - de-fr
+    - fr-ch
+    - fr-it
+    - es-fr
+content_images:
+  - image.webp
 ---
 
 ## FIP Information
@@ -34,19 +43,7 @@ A special highlight is the regional train connections along the Côte d'Azur in 
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                                                | Border Points                                                                                                                                 |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Eurostar](/operator/eurostar)                                                         | Paris, Lille                                                                                                                                  |
-| [Belgium](/country/belgium) ([SNCB](/operator/sncb))                                   | Blandain (fr), Givet (fr), Jeumont (fr), Quévy (fr), Tourcoing (fr)                                                                           |
-| [Luxembourg](/country/luxembourg) ([CFL](/operator/cfl))                               | Bettembourg (fr), Rodange (fr)                                                                                                                |
-| [Germany](/country/germany) ([DB](/operator/db))                                       | Apach (fr), Forbach (fr), Hanweiler (Gr), Kehl (Gr), Lauterbourg (fr), Neuenburg(Bd)(Gr), Wissembourg (fr)                                    |
-| [Switzerland](/country/switzerland) ([SBB](/operator/sbb), BLS and [SP](/operator/sp)) | Annemasse, Basel SBB, Delle (fr), Genève [via Bellegarde], Le Châtelard-Frontière (fr), Le Locle-Col des Roches, Les Verrières (fr), Vallorbe |
-| [Italy](/country/italy) ([FS](/operator/fs))                                           | Limone-Confine, Modane (fr), Piene (fr), Ventimiglia (fr)                                                                                     |
-| [Spain](/country/spain) ([Renfe](/operator/renfe))                                     | Canfranc (fr), Hendaye (fr), Port-Bou, La Tour-de-Carol-Enveitg                                                                               |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### United Kingdom
 
@@ -94,7 +91,7 @@ From Switzerland, cross-border TGV trains run from Zurich via Basel to France. I
 
 There are also various cross-border regional train connections. In Basel, the station Basel SBB is the border station from which SNCF FIP Coupons are valid for trains such as `TER` towards Strasbourg.
 
-In the Geneva area, cross-border regional trains operate under the name Léman Express, operated by SBB and SNCF.
+In the Geneva area, cross-border regional trains operate under the name [Léman Express](/operator/sncf#lex), operated by SBB and SNCF. On these trains, FIP is only valid to a limited extent on cross-border journeys, see [Léman Express](/operator/sncf#lex).
 
 `TER` trains from Lyon to Geneva can be used up to Geneva with an SNCF FIP Coupon.[^2]
 
@@ -109,12 +106,6 @@ SNCF cross-border regional trains can be used from Grasse/Cannes/Nice via Monaco
 ### Monaco
 
 There are no border points between the two countries for fare purposes, as Monaco is part of the French rail network. The railway line through Monaco runs west of Cap-d’Ail and east of Roquebrune-Cap-Martin. FIP 50 Tickets and SNCF FIP Coupons are valid on this route.
-
-[^1]: [User feedback](https://github.com/fipguide/fipguide.github.io/issues/449)
-
-[^2]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1441391294189408269/1453338148678664284)
-
-[^3]: [DB Mobidig - Where my travel discount applies](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 ### Spain
 
@@ -131,3 +122,11 @@ Overall, there are very few cross-border connections, which were much better dev
 ### Andorra
 
 There is currently no rail connection between Andorra and France.
+
+## Sources
+
+[^1]: [User feedback](https://github.com/fipguide/fipguide.github.io/issues/449)
+
+[^2]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1441391294189408269/1453338148678664284)
+
+[^3]: [DB Mobidig - Where my travel discount applies](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)

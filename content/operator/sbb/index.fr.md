@@ -1,9 +1,10 @@
 ---
-draft: false
-title: "SBB CFF FFS"
+title: SBB CFF FFS
+shortName: CFF
 country:
-  - "switzerland"
-
+  - switzerland
+content_images:
+  - image.webp
 aliases:
   - /booking/sbb-ticket-machine
   - /booking/sbb-ticket-office
@@ -22,6 +23,7 @@ Les CFF mettent à disposition une [carte de synthèse de leurs lignes](https://
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valables sans restriction sur les trains des CFF. Pour les trajets transfrontaliers, un Billet FIP 50 continu ou des Coupons FIP valables dans chaque pays sont nécessaires.
@@ -33,10 +35,11 @@ Les Coupons FIP et les Billets FIP 50 sont valables sans restriction sur les tra
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Trains à grande vitesse en provenance d’Allemagne vers Bâle et parfois jusqu’à Zurich, Berne ou Interlaken. En raison de retards en Allemagne, ces trains terminent parfois leur trajet de façon imprévue à Bâle et sont remplacés par des trains de substitution en Suisse.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -44,14 +47,15 @@ Trains à grande vitesse en provenance d’Allemagne vers Bâle et parfois jusqu
     title="Train à Grande Vitesse (TGV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Trains à grande vitesse en provenance de France vers Zurich via Bâle.
 
 #### Réservations
 
 La réservation est obligatoire hors de Suisse et pour les trajets transfrontaliers.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -59,9 +63,9 @@ La réservation est obligatoire hors de Suisse et pour les trajets transfrontali
     title="Eurocity (EC) / Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Trains internationaux vers l’Allemagne et l’Italie.
 
 #### Réservations
@@ -70,6 +74,7 @@ Trains internationaux vers l’Allemagne et l’Italie.
 2ᵉ classe : 11 €
 
 Une réservation et un supplément sont requis pour la section italienne. Il est moins cher de voyager vers l’Italie en changeant de train à Chiasso ([Voir Voyage vers l’Italie](/country/switzerland#italie "Voyage vers l’Italie")). Le supplément peut être acheté au guichet CFF ou à bord du train.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -77,12 +82,13 @@ Une réservation et un supplément sont requis pour la section italienne. Il est
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Trains rapides nationaux ne s’arrêtant que dans les grandes villes et les gares de correspondance.
 
 Certains services [Nightjet](#nj) sont exploités avec des voitures à sièges `IC`. Ces voitures peuvent être utilisées sans réservation. Le service IC est affiché dans les systèmes d’information en plus du service Nightjet.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -90,9 +96,9 @@ Certains services [Nightjet](#nj) sont exploités avec des voitures à sièges `
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Trains de nuit Nightjet de l’ÖBB et trains de nuit EuroNight de la ČD, MÁV et HŽ, exploités par les CFF en Suisse. Ils desservent notamment Berlin, Dresde, Leipzig, Prague, Budapest, Ljubljana et Zagreb.
 
 Certains services Nightjet sont assurés par des voitures [Intercity](#ic). Ces voitures peuvent être utilisées sans réservation. Le service IC est affiché dans les systèmes d’information, en plus du service Nightjet.
@@ -100,6 +106,7 @@ Certains services Nightjet sont assurés par des voitures [Intercity](#ic). Ces 
 #### Réservations
 
 Une réservation est requise sauf dans les voitures à places assises lorsqu’ils circulent comme Intercity, Eurocity ou trains régionaux.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -107,19 +114,20 @@ Une réservation est requise sauf dans les voitures à places assises lorsqu’i
     title="Panorama Express (PE)"
     type="regional"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.sbb.ch/fr/loisirs-vacances/trains-bateaux/voyages-panoramiques/gotthard-panorama-express.html"
 %}}
+
 Train panoramique des CFF prenant la ligne du Gothard classique de mi-avril à mi-octobre. Promu comme voyage en combinaision avec le bateau da la Société de navigation du lac des Quatre-Cantons (SGV), y étant valable les réductions SP, voir [Schweizer Privatbahnen - SGV](/operator/sp#sgv). Pour les voyageurs faisant le parcours complet avec train et bateau entre Lugano et Lucerne (et vice versa) un transfer de bagages gratuit est offert.
 
 #### Réservations
 
 Une réservation spéciale pour 24 CHF est requise.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Les trains ne sont composés que des voitures 1ère classe. Avec un permis FIP en 2ᵉ un surclassement est nécessaire. Avec une carte FIP en 2ᵉ aucune réduction est disponible.
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -127,10 +135,11 @@ Les trains ne sont composés que des voitures 1ère classe. Avec un permis FIP e
     title="InterRegio (IR) / RegionalExpress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Trains nationaux s’arrêtant dans les grandes villes.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -138,9 +147,28 @@ Trains nationaux s’arrêtant dans les grandes villes.
     title="Regio (R) / S-Bahn (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Trains s’arrêtant à toutes les gares. Dans les agglomérations, ils sont aussi appelés S-Bahn.
+
+{{% /train-category %}}
+
+{{% train-category
+    id="lex"
+    title="Léman-Express (RL)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+    route_overview_url="https://www.lemanexpress.com/les-7-lignes-lex/"
+%}}
+
+Dans la région genevoise, les trains régionaux transfrontaliers circulent sous le nom de Léman Express et sont exploités par les CFF et la SNCF.
+
+Sur le site de la SNCF, les correspondances Léman Express sont indiquées par « LEX » suivi du numéro de ligne (L1, L2, etc.). Sur le site des CFF, les trains sont parfois indiqués par « RL » et occasionnellement par « TER ».
+
+En France comme en Suisse, les réductions FIP s’appliquent comme d’habitude. Sur les trajets transfrontaliers, la FIP n’est valable que pour les trajets passant par le point frontière d’Annemasse. Pour les trajets transfrontaliers entre La Plaine et Bellegarde (Gr), il est nécessaire d’acheter des billets au tarif normal. [^4]<sup>, </sup>[^5]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -148,33 +176,39 @@ Trains s’arrêtant à toutes les gares. Dans les agglomérations, ils sont aus
     title="Bus"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
+
 FIP Tickets are not valid on SBB-operated bus lines. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
+
 {{% /train-category %}}
 
 ## Achat de billets et réservations
 
 ### En ligne
 
-{{% booking id="sbb-website"/%}}
+{{% booking id="sbb-website" /%}}
 
-{{% booking id="db-website"/%}}
+{{% booking id="db-website" /%}}
 
 {{% booking id="db-website-fip-db"
-  subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse, avec part de billet uniquement pour la section suisse. Réservé aux employés de la Deutsche Bahn."
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse, avec part de billet uniquement pour la section suisse. Réservé aux employés de la Deutsche Bahn."
 %}}
 Avec les Billets FIP 50, il est possible de réserver des trajets continus sur la ligne `ECE` Francfort – Milan jusqu’à Milan.
 {{% /booking %}}
 
 {{% booking id="db-website-fip-international"
-  subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse pour l’ensemble du trajet (pas de validité dans le pays d’émission de la Carte FIP)"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse pour l’ensemble du trajet (pas de validité dans le pays d’émission de la Carte FIP)"
 %}}
 Avec les Billets FIP 50, il est possible de réserver des trajets continus sur la ligne `ECE` Francfort – Milan jusqu’à Milan.
 {{% /booking %}}
 
 ### Par téléphone
 
-{{% booking id="oebb-phone" subtitle="Réservation Nightjet" fip_50=nil /%}}
+{{% booking id="oebb-phone"
+    subtitle="Réservation Nightjet"
+    fip_50=nil
+/%}}
 
 {{% booking id="db-phone-fip-db"
     subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse, avec part de billet uniquement pour la section suisse. Réservé aux employés de la Deutsche Bahn."
@@ -188,7 +222,11 @@ Avec les Billets FIP 50, il est possible de réserver des trajets continus sur l
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office"/%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse"
+%}}
+Avec les Billets FIP 50, il est possible de réserver des trajets continus sur la ligne `ECE` Francfort – Milan jusqu’à Milan.
+{{% /booking %}}
 
 ### À bord du train
 
@@ -196,9 +234,20 @@ Les Billets FIP ne peuvent pas être achetés à bord du train. Un supplément e
 
 ## Réductions
 
-Les enfants voyagent gratuitement sur les trajets réguliers (hors trajets spéciaux) jusqu’à l’âge de 5 ans inclus. Les enfants jusqu’à 15 ans inclus bénéficient d’une réduction de 50 % sur le tarif adulte. À partir de 16 ans, le tarif adulte s’applique.
+{{< children-discount >}}
+
+| Âge                                     | Réduction        |
+| --------------------------------------- | ---------------- |
+| {{< icon "child_care" >}} 0–5 ans       | Gratuit[^3]      |
+| {{< icon "person" >}} à partir de 6 ans | Tarif normal[^3] |
+
+### Carte Junior CFF
 
 En outre, il est possible d’acheter une _Carte Junior CFF_ pour 30 CHF. Elle permet à ses propres enfants jusqu’à 15 ans inclus de voyager lorsqu’ils sont accompagnés par un parent. Le parent accompagnateur doit disposer de son propre titre de transport valable pour le trajet (par ex. Coupon FIP ou Billet FIP 50). La Carte Junior peut être achetée sur place auprès des [points de vente des transports publics](https://www.sbb.ch/fr/informations-voyages/gares/trouver-une-gare.html) en Suisse. Voir le site web des CFF : [Carte Junior](https://www.sbb.ch/fr/offres/carte-junior).
+
+### Carte journalière Enfant
+
+Alternativement, la _Carte journalière Enfant_ offre aux enfants de 6 à moins de 16 ans un voyage illimité sur les transports publics pendant une journée pour 19 CHF (2ᵉ classe) ou 33 CHF (1ᵉ classe). Voir le site web des CFF : [Carte journalière Enfant](https://www.sbb.ch/fr/offres/carte-journaliere-enfant).
 
 ## Conditions tarifaires spéciales
 
@@ -252,3 +301,9 @@ Le Coupon FIP est particulièrement avantageux en Suisse : large réseau, peu de
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782294-switzerland.html)
 
 [^2]: [Communauté FIP Guide — Commentaires](https://discord.com/channels/1250522473188032512/1448243039398264893)
+
+[^3]: [SBB – Billets et abonnements pour les enfants et les jeunes](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
+
+[^4]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
+
+[^5]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)

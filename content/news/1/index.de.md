@@ -1,13 +1,15 @@
 ---
-date: "2025-01-01"
-draft: false
-author: "Lennart"
+date: 2025-01-01
+author: Lennart
 title: "Neues FIP Mitglied: LTG Link (Litauen)"
-description: "Seit 1. Januar 2024 ist LTG Link (Litauen) Teil des FIP-Programms. Bahnmitarbeitende profitieren von neuen Vergünstigungen im Baltikum."
+description: Seit 1. Januar 2024 ist LTG Link (Litauen) Teil des FIP-Programms.
+  Bahnmitarbeitende profitieren von neuen Vergünstigungen im Baltikum.
 country:
   - lithuania
 operator:
   - ltg
+content_images:
+  - image.webp
 ---
 
 Ab dem 1. Januar 2024 ist die Litauische Staatsbahn (LTG Link) offizielles Mitglied in FIP. Bahnmitarbeitende profitieren dadurch von Freifahrten und vergünstigten Tickets auf internationalen Bahnstrecken. Diese Kooperation stärkt die grenzüberschreitende Mobilität und macht es für Bahnmitarbeiter noch attraktiver, die Schiene für private Reisen zu nutzen.
@@ -20,5 +22,6 @@ Mit dem Beitritt zur FIP setzt LTG ein Zeichen für die Integration in das inter
 
 Informationen zur Nutzung von Fahrvergünstigungen mit FIP in Litauen sind in Kürze hier auf der Seite zu finden.
 
-**Update 08.01.2026:** \
-Informationen zur Nutzung von Fahrvergünstigungen mit FIP in [Litauen](/country/lithuania) und [LTG-Link](/operator/ltg) sind jetzt hier im FIP Guide verfügbar.
+{{% update date="2026-01-08" %}}
+Informationen zur Nutzung von Fahrvergünstigungen mit FIP in [Litauen](/country/lithuania) und [LTG Link](/operator/ltg) sind jetzt hier im FIP Guide verfügbar.
+{{% /update %}}

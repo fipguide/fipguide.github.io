@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "SNCB / NMBS"
+title: SNCB / NMBS
+shortName: SNCB
 country:
-  - "belgium"
-operator: "sncb"
-
+  - belgium
+content_images:
+  - image.webp
 aliases:
   - /booking/sncb-phone
   - /booking/sncb-ticket-office
@@ -23,6 +23,7 @@ The SNCB (Société nationale des chemins de fer belges) or NMBS (Nationale Maat
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50 / FIP 75" >}}
 
 FIP Coupons and FIP 50 / FIP 75 Tickets are valid on SNCB connections. For cross-border trips, either a continuous FIP 50 / FIP 75 ticket or FIP Coupons from both countries must be available.
@@ -38,15 +39,14 @@ Within Belgium, no reservation is required for SNCB and in many trains, it is no
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 High-speed trains of Deutsche Bahn, operated by SNCB in Belgium. They run between Brussels (Midi) and Germany (Cologne / Frankfurt am Main). Some trains also run between Germany and Antwerp via Brussels Airport Zaventem or in summer between Germany and the Belgian coast. All ICE trains can also be used within Belgium with FIP Tickets without surcharge.
 
 #### Reservations
 
-A reservation is mandatory for cross-border journeys from 26.06 to 16.08.2026.
+A reservation is required for cross-border journeys during high season.
 
 {{% /train-category %}}
 
@@ -55,8 +55,7 @@ A reservation is mandatory for cross-border journeys from 26.06 to 16.08.2026.
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Unlike in other countries, these are not real long-distance trains, but rather fast regional trains with few stops.
@@ -68,16 +67,15 @@ Unlike in other countries, these are not real long-distance trains, but rather f
     title="Eurocity Direct (ECD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
 International train between Lelystad, Amsterdam and Brussels with stops in Almere, Schiphol, Rotterdam and Antwerp.
 
-{{% highlight important %}}
+{{< highlight important >}}
 For journeys within the Netherlands, special regulations apply, see [NS ECD](/operator/ns#ecd)
-{{% /highlight %}}
+{{< /highlight >}}
 
 ![Eurocity (Direct) Network](eurocity-map.en.svg)
 
@@ -88,8 +86,7 @@ For journeys within the Netherlands, special regulations apply, see [NS ECD](/op
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
@@ -102,8 +99,7 @@ International train between Rotterdam and Brussels with several intermediate sto
     title="Train local oder Lokale trein (L)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains stopping at most stations, often simply referred to as `R` for regional train in connection information.
@@ -115,8 +111,7 @@ Regional trains stopping at most stations, often simply referred to as `R` for r
     title="Train S oder S-Trein (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 A suburban train in the metropolitan areas of Antwerp, Brussels, Charleroi, Ghent, or Liège. They connect the major cities with the suburbs and usually stop everywhere. Unlike in other countries, the S-trains here do not have denser schedules than other train categories. In the connection information, these are sometimes also summarized as `R` for regional train.
@@ -128,8 +123,7 @@ A suburban train in the metropolitan areas of Antwerp, Brussels, Charleroi, Ghen
     title="Train d’heure de pointe oder Piekuurtrein (P)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Additional trains during peak hours from Monday to Friday mornings and late afternoons, often simply referred to as `R` for regional train in connection information.
@@ -141,8 +135,7 @@ Additional trains during peak hours from Monday to Friday mornings and late afte
     title="Express (E/EXP/EXTRA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Additional trains during high traffic periods, especially in the summer months to the Belgian coast.
@@ -154,8 +147,7 @@ Additional trains during high traffic periods, especially in the summer months t
     title="Tourist (T)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Additional trains to certain tourist destinations, often simply referred to as `R` for regional train.
@@ -197,7 +189,15 @@ Domestic journeys unfortunately cannot be purchased online.
     subtitle="For domestic journeys only"
 /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Belgium"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    classes.first="CHF 6"
+    classes.second="CHF 6"
+    subtitle="Booking of FIP 50 Tickets only possible for SBB and SNCF employees"
+/%}}
 
 ### On the Train
 
@@ -207,7 +207,17 @@ Starting 1 July 2026, SNCB will no longer sell any tickets on board their trains
 
 ## Discounts
 
-Up to four children under the age of 12 travel for free when accompanied by an adult (a person aged 12 or over in possession of a valid ticket) and do not need a ticket. If all children belong to the same household, more than four children may travel for free. A valid official document (identity card or passport) proving the child's age is required for the journey. If a child is travelling alone or the limit of four free children per adult is exceeded, a ticket must be purchased at the Youth rate, which is 40% less than the Standard rate. If the children are FIP eligible, they receive a 50% discount on the Standard rate with the FIP 50 / FIP 75 Ticket. [^3]
+{{< children-discount >}}
+
+| Age                                  | Discount         |
+| ------------------------------------ | ---------------- |
+| {{< icon "child_care" >}} 0–11 years | 40% discount[^3] |
+| {{< icon "child_hat" >}} 12–25 years | 40% discount[^9] |
+| {{< icon "person" >}} from 26 years  | Regular price    |
+
+### Children Travelling for Free
+
+Up to four children under the age of 12 travel for free when accompanied by an adult (a person aged 12 or over in possession of a valid ticket) and do not need a ticket. If all children belong to the same household, more than four children may travel for free. A valid official document (identity card or passport) proving the child's age is required for the journey. [^3]
 
 ## Special Tariff Conditions
 
@@ -250,3 +260,5 @@ This operator is part of AJC (Agreement on Journey Continuation). [More informat
 [^7]: [FIP Guide Community: SNCB Unlimited Pass](https://discord.com/channels/1250522473188032512/1433782574806728804/1470491831987998771)
 
 [^8]: [Arriva Three-Country Train](https://www.arriva.nl/over-je-reis/met-de-trein/de-drielandentrein/)
+
+[^9]: [SNCB Youth Policy](https://www.belgiantrain.be/en/products/youth)

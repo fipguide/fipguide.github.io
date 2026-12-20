@@ -1,9 +1,11 @@
 ---
-draft: false
-title: "SŽ"
+title: SŽ
+shortName: SŽ
 country:
-  - "slovenia"
-operator: "sz"
+  - slovenia
+content_images:
+  - image.webp
+  - image2.webp
 ---
 
 The Slovenske železnice (SŽ) is the state railway company of [Slovenia](/country/slovenia "Slovenia") and operates the majority of passenger services on the Slovenian rail network.
@@ -17,6 +19,7 @@ The Slovenske železnice (SŽ) is the state railway company of [Slovenia](/count
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 FIP Coupons and FIP 50 Tickets are valid on SŽ services. For cross-border journeys, either a through FIP 50 Ticket or FIP Coupons for both countries are required.
@@ -34,7 +37,7 @@ Cross-border connections are sometimes only shown up to the border in the SŽ on
     title="InterCity Slovenia (ICS)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 National long-distance trains are operated with the [SŽ 310 “Pendolino”](https://potniski.sz.si/en/train/emg-310-316-pendolino/) train type. These trains feature tilting technology, shorter travel times and few intermediate stops. On weekdays, a small bistro also serves snacks and drinks. The route is mainly operated between the country’s two largest cities, Ljubljana and Maribor.
@@ -42,6 +45,7 @@ National long-distance trains are operated with the [SŽ 310 “Pendolino”](ht
 #### Reservation
 
 A reservation and a category supplement are mandatory on `ICS` trains. The supplement currently costs €3 and must be paid for both FIP reduced tickets and FIP Coupons.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -49,8 +53,7 @@ A reservation and a category supplement are mandatory on `ICS` trains. The suppl
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Long-distance trains with few intermediate stops connect larger cities. They usually run only within Slovenia; the international trains to Budapest via Austria are also labelled `IC` on some sections.
@@ -58,6 +61,7 @@ Long-distance trains with few intermediate stops connect larger cities. They usu
 #### Reservation
 
 No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced tickets. When using FIP Coupons, this surcharge does not have to be paid.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -65,8 +69,7 @@ No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced t
     title="EuroCity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Relatively fast international trains that connect Slovenia with Austria or Croatia.
@@ -74,6 +77,7 @@ Relatively fast international trains that connect Slovenia with Austria or Croat
 #### Reservation
 
 No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced tickets. When using FIP Coupons, this surcharge does not have to be paid.[^1]
+
 {{% /train-category %}}
 
 {{% train-category
@@ -81,8 +85,7 @@ No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced t
     title="Mednarodni vlaki (MV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 International trains that operate between Slovenia and Austria, Hungary or Croatia. They run with few intermediate stops.
@@ -90,6 +93,7 @@ International trains that operate between Slovenia and Austria, Hungary or Croat
 #### Reservation
 
 No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced tickets when travel is only within Slovenia.[^2] When using FIP Coupons, this surcharge does not have to be paid.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -97,7 +101,7 @@ No reservation is mandatory, but a surcharge of €1.50 applies to FIP reduced t
     title="EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 International night trains to Croatia, Austria and Germany. The trains offer sleeper and couchette cars as well as seating cars, and are operated abroad in cooperation with other railways.
@@ -109,6 +113,7 @@ Reservations / supplements for sleepers and couchettes can be booked on EuroNigh
 **Cost:** depends on route, occupancy and carriage category.
 
 For journeys entirely within Slovenia, a surcharge of €1.50 applies to FIP reduced tickets.[^2] When using FIP Coupons, this surcharge does not have to be paid.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -116,10 +121,11 @@ For journeys entirely within Slovenia, a surcharge of €1.50 applies to FIP red
     title="Lokalni potniški vlaki (LP or LPV)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 National regional trains that usually also call at smaller stations.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -127,10 +133,11 @@ National regional trains that usually also call at smaller stations.
     title="Regionalni (RG)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 National regional trains, similar to [LP/LPV](#lpv).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -138,10 +145,11 @@ National regional trains, similar to [LP/LPV](#lpv).
     title="Maloobmejnia (MO)"
     type="regional"
     fip_accepted=true
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains that operate cross-border.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -149,9 +157,11 @@ Regional trains that operate cross-border.
     title="Avtovlak (AVT)"
     type="highspeed"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 
 Auto trains that run through Slovenia’s longest rail tunnel (Bohinj Tunnel). FIP is not valid here.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -159,9 +169,11 @@ Auto trains that run through Slovenia’s longest rail tunnel (Bohinj Tunnel). F
     title="Buses"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 
 SŽ buses. FIP is not valid, except when they are used as rail replacement services.
+
 {{% /train-category %}}
 
 ## Ticket and Reservation Purchase
@@ -187,7 +199,15 @@ Only cash in euros can be used on board.
 
 ## Discounts
 
-Children up to and including 5 years of age travel free of charge. From age 6, the regular FIP adult fare applies.[^1]
+{{< children-discount >}}
+
+| Age                                  | Discount                                               |
+| ------------------------------------ | ------------------------------------------------------ |
+| {{< icon "stroller" >}} 0–5 years    | Free of charge, provided they do not occupy a seat[^3] |
+| {{< icon "child_care" >}} 6–15 years | 50% discount[^3]                                       |
+| {{< icon "person" >}} from 16 years  | Regular price[^3]                                      |
+
+Children under 6 years of age can travel free of charge provided they do not occupy a seat required by a fare-paying passenger. A train ticket is still needed regardless, even if a child travels free, and can be obtained over the counter at a station ticket office. Up to two children may travel free of charge with one adult.
 
 ## Special Tariff Conditions
 
@@ -212,3 +232,5 @@ There is no true clock-face timetable. Good planning is therefore important. Whi
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782292-slovenia.html)
 
 [^2]: [SŽ supplement information](https://potniski.sz.si/en/tickets/supplements-to-the-ticket-price/)
+
+[^3]: [SŽ – Children](https://potniski.sz.si/en/tickets/discounts/children/)

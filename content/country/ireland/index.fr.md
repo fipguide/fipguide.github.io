@@ -1,11 +1,14 @@
 ---
-draft: false
-title: "Irlande"
-country: "ireland"
+title: Irlande
 params:
   iso_code: IE
   operators_without_fip:
     - Transdev (Luas - Tramway de Dublin)
+  border_points:
+    - ie-gb-rail
+    - ie-gb-sll
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -24,14 +27,7 @@ Les réservations ne sont pas obligatoires, mais sont recommandées en raison du
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                                         | Points frontières    |
-| ---------------------------------------------------------------------------- | -------------------- |
-| [Royaume-Uni](/country/united-kingdom) ([NIR](/operator/nir))                | Dundalk              |
-| [Royaume-Uni](/country/united-kingdom) ([Stena Line Limited](/operator/sll)) | Dublin Bay, Rosslare |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Royaume-Uni
 
@@ -39,7 +35,7 @@ Il existe une liaison ferroviaire directe entre l’Irlande du Nord et la Répub
 
 Outre le service Enterprise, il n’existe aucune autre liaison ferroviaire transfrontalière.
 
-Depuis Dublin et Rosslare, des ferries Irish Ferries et Stena Line Limited relient Holyhead et Fishguard au Pays de Galles. Les liaisons par ferry de [Stena Line Limited](/operator/sll) sont accessibles à tarif réduit avec les Coupons FIP Stena Line Limited ou les Billets FIP 50.
+Depuis Dublin, Irish Ferries et [Stena Line Limited](/operator/sll) relient Holyhead au Pays de Galles. Depuis Rosslare, Irish Ferries relie Pembroke au Pays de Galles et [Stena Line Limited](/operator/sll) relie Fishguard au Pays de Galles. Les liaisons par ferry de [Stena Line Limited](/operator/sll) sont accessibles à tarif réduit avec les Coupons FIP Stena Line Limited ou les Billets FIP 50.
 
 {{% highlight tip %}}
 Stena Line Limited et Irish Ferries proposent des billets permettant un voyage combiné train et ferry à prix réduit. Aucun rabais FIP supplémentaire n’est accordé sur ces billets.

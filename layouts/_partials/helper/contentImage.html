@@ -1,6 +1,21 @@
-{{ $contentImage := .Page.Resources.GetMatch "image.webp" }}
-{{ if not $contentImage }}
-  {{ $contentImage = resources.Get "images/default.webp" }}
+{{ $contentImages := slice }}
+{{ $contentImageType := "image" }}
+{{ with .Params.content_images }}
+  {{ range . }}
+    {{ $imagePath := strings.TrimPrefix "./" . }}
+    {{ with $.Page.Resources.GetMatch $imagePath }}
+      {{ $contentImages = $contentImages | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and (not $contentImages) (eq .Kind "single") }}
+  {{ $contentImages = slice (resources.Get "images/default.webp") }}
+  {{ $contentImageType = "single-default" }}
+{{ else if not $contentImages }}
+  {{ $contentImages = slice (resources.Get "images/og-image.jpg") }}
+  {{ $contentImageType = "content-default" }}
 {{ end }}
 
-{{ return dict "image" $contentImage }}
+{{ $firstImage := index $contentImages 0 }}
+
+{{ return dict "image" $firstImage "firstImage" $firstImage "images" $contentImages "contentImageType" $contentImageType }}

@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "CP"
+title: CP
+shortName: CP
 country:
-  - "portugal"
-operator: "cp"
-
+  - portugal
+content_images:
+  - image.webp
 aliases:
   - /booking/cp-ticket-office
 ---
@@ -19,7 +19,9 @@ La CP (Comboios de Portugal) est la compagnie ferroviaire nationale portugaise e
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
+
 {{< fip-validity type="fip-global-fare" status="valid" text="uniquement pour le train Celta" disable_dialog=true >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valables sur les services de la CP. Pour les trajets transfrontaliers, un Billet FIP 50 continu ou des Coupons FIP valables pour les deux pays sont requis lorsque cela s’applique.
@@ -31,12 +33,11 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur les services de la CP. P
 Les réservations ne sont obligatoires que sur les services longue distance (`AP` et `IC`).
 
 {{% train-category
-  id="alfa-pendular"
-  title="Alfa Pendular (AP)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_possible=true
-  reservation_required=true
+    id="alfa-pendular"
+    title="Alfa Pendular (AP)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains rapides pendulaires (Pendolino) circulant sur l’axe principal Braga, Porto, Lisbonne et Faro avec peu d’arrêts. Les trains offrent un bon confort, Wi‑Fi, prises électriques à chaque siège et un service cafétéria/bar.
@@ -48,12 +49,11 @@ Les Coupons FIP (quelle que soit la classe du titre) ne sont valables qu’en se
 {{% /train-category %}}
 
 {{% train-category
-  id="intercidades"
-  title="Intercidades (IC)"
-  type="highspeed"
-  fip_accepted=true
-  reservation_possible=true
-  reservation_required=true
+    id="intercidades"
+    title="Intercidades (IC)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Trains rapides nationaux composés de voitures tractées circulant sur les principales relations. Ils offrent Wi‑Fi, prises électriques à certains sièges de 1re classe et un service bistrot.
@@ -63,11 +63,11 @@ Trains rapides nationaux composés de voitures tractées circulant sur les princ
 {{% /train-category %}}
 
 {{% train-category
-  id="interregional"
-  title="Serviço InterRegional (IR)"
-  type="regional"
-  fip_accepted=true
-  reservation_possible=false
+    id="interregional"
+    title="Serviço InterRegional (IR)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Trains régionaux sur de plus longues distances avec peu d’arrêts.
@@ -75,11 +75,11 @@ Trains régionaux sur de plus longues distances avec peu d’arrêts.
 {{% /train-category %}}
 
 {{% train-category
-  id="regional"
-  title="Serviço Regional (R)"
-  type="regional"
-  fip_accepted=true
-  reservation_possible=false
+    id="regional"
+    title="Serviço Regional (R)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Trains régionaux avec de nombreux arrêts.
@@ -87,11 +87,11 @@ Trains régionaux avec de nombreux arrêts.
 {{% /train-category %}}
 
 {{% train-category
-  id="urbanos"
-  title="Comboios Urbanos (U)"
-  type="regional"
-  fip_accepted=true
-  reservation_possible=false
+    id="urbanos"
+    title="Comboios Urbanos (U)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Trains de banlieue desservant les réseaux urbains de Lisbonne, Porto et Coimbra (similaires aux S‑trains). Les Coupons FIP sont valables sans restriction.
@@ -104,12 +104,12 @@ Le [réseau](https://www.cp.pt/info/documents/d/cp/ligacao-cp-metro-lisboa-baixa
 - Ligne de Cascais
 - Ligne du Sado
 
-{{% highlight important %}}
+{{< highlight important >}}
 L’accès à la ligne de Sintra et à la ligne de Cascais se fait par des portiques.
 
 - Les voyageurs titulaires d’un billet réduit doivent acheter un ticket Viva Viagem pour 0,50€ afin de franchir le portique.
 - Les titulaires d’un Coupon FIP doivent appuyer sur le bouton d’assistance au point d’accès (entre 06:00 et 22:00). Le personnel accordera l’accès.
-  {{% /highlight %}}
+  {{< /highlight >}}
 
 **Porto :** \
 Le [réseau](https://www.cp.pt/info/documents/d/cp/mapa-comboios-urbanos-porto) comprend cinq lignes :
@@ -126,12 +126,11 @@ Ligne entre Coimbra et Figueira da Foz.
 {{% /train-category %}}
 
 {{% train-category
-  id="celta"
-  title="Celta: Porto – Vigo"
-  type="regional"
-  fip_accepted=partially
-  reservation_possible=true
-  reservation_required=true
+    id="celta"
+    title="Celta: Porto – Vigo"
+    type="regional"
+    fip_accepted=partially
+    reservation="required"
 %}}
 
 Le Celta est un train international en coopération entre la CP et Renfe entre Porto et Vigo. Les Coupons FIP ne sont pas reconnus.
@@ -155,9 +154,19 @@ Le Celta est un train international en coopération entre la CP et Renfe entre P
 
 Si aucune billetterie CP n’est disponible à la gare de départ ou si elle n’est pas ouverte plus de 24 heures avant le départ, les billets peuvent être achetés à bord du train. [^1]
 
+Cela est particulièrement pertinent pour les trains transfrontaliers, tels que la liaison Badajoz – Entroncamento, où il n’y a pas de guichets CP disponibles.
+
 ## Réductions
 
-Les enfants de moins de 4 ans voyagent gratuitement sans siège propre. Les enfants de moins de 12 ans bénéficient d’une réduction de 50 %. À partir de 12 ans, le tarif plein s’applique. [^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                                   |
+| ---------------------------------------- | ----------------------------------------------------------- |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit, en partageant un siège, accompagné d’un adulte[^3] |
+| {{< icon "child_care" >}} 4–12 ans       | Réduction de 50 %, avec siège propre[^3]                    |
+| {{< icon "person" >}} à partir de 13 ans | Tarif normal[^3]                                            |
+
+Sur le service international Celta, les enfants bénéficient en revanche d’une réduction de 40 %.[^3]
 
 ## Conditions tarifaires spéciales
 
@@ -170,23 +179,21 @@ Les passagers titulaires d’un billet de réduction FIP acheté au Portugal ne 
 Sur le site de Zugpost, il y a un [récit de voyage intéressant sur les chemins de fer portugais (uniquement en allemand)](https://zugpost.org/stippvisite-portugal).
 
 {{% highlight tip %}}
-
 Lors d’un voyage au Portugal, nous recommandons la visite du Musée national du chemin de fer à Entroncamento. Les visiteurs arrivant en train bénéficient d’une réduction de 50 % sur le prix d’entrée. [^2]
 
 [Plus d’informations sur le musée](https://www.fmnf.pt/fr)
-
 {{% /highlight %}}
 
 {{% highlight tip %}}
-
 La CP propose régulièrement des trajets avec le "Presidential Train" — un train historique et luxueux qui a transporté des chefs d’État pendant plus d’un siècle et constitue un élément important du patrimoine ferroviaire portugais.
 
 [Plus d’informations sur le Presidential Train](https://comboiopresidencial.pt/en/)
-
 {{% /highlight %}}
 
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782288-portugal.html)
 
-[^2]: [CP](https://www.cp.pt/passageiros/en/discounts-benefits/Benefits-and-special-offers/national-railway-museum)
+[^2]: [CP](https://www.cp.pt/info/en/w/national-railway-museum)
+
+[^3]: [CP – Billets enfants à moitié prix](https://www.cp.pt/info/en/w/children)

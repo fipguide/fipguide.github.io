@@ -1,12 +1,12 @@
 ---
-draft: false
-title: "BSB"
+title: BSB
+shortName: BSB
 country:
-  - "austria"
-  - "germany"
-  - "switzerland"
-operator: "bsb"
-
+  - austria
+  - germany
+  - switzerland
+content_images:
+  - image.webp
 aliases:
   - /booking/bsb-ticket-office
 ---
@@ -28,17 +28,18 @@ Les remises FIP sont valables auprès des opérateurs suivants :
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 ## Catégories de trains et réservations
 
 {{% train-category
-  id="ferry"
-  title="Fähre"
-  type="ship"
-  fip_accepted=partially
-  reservation_possible=false
-  route_overview_url="https://www.bsb.de/sites/default/files/2025-11/VSU%20Fahrplan_2026_WEB.pdf"
+    id="ferry"
+    title="Fähre"
+    type="ship"
+    fip_accepted=partially
+    reservation="not-possible"
+    route_overview_url="https://www.bsb.de/sites/default/files/2025-11/VSU%20Fahrplan_2026_WEB.pdf"
 %}}
 
 Ferries sur le lac de Constance.
@@ -64,8 +65,7 @@ Il existe une classe unique, accessible avec les Cartes FIP de 1ère et 2ème cl
 
 ### En gare
 
-{{% booking id="bsb-ticket-office" %}}
-{{% /booking %}}
+{{% booking id="bsb-ticket-office" /%}}
 
 ### À bord du ferry
 
@@ -73,7 +73,18 @@ Les Billets FIP 50 peuvent être achetés à bord du ferry.
 
 ## Réductions
 
-Pour les tarifs publics, les enfants jusqu’à 6 ans voyagent gratuitement, les enfants de 6 à 16 ans bénéficient d’une réduction de 50 % sur le tarif adulte. À partir de 16 ans, le tarif adulte s’applique.[^1]
+{{< children-discount >}}
+
+| Âge                                     | Réduction        |
+| --------------------------------------- | ---------------- |
+| {{< icon "child_care" >}} 0–5 ans       | Gratuit[^1]      |
+| {{< icon "person" >}} à partir de 6 ans | Tarif normal[^1] |
+
+### Carte enfance Lac de Constance
+
+La _Carte enfance Lac de Constance_ (Bodensee-Kinderkarte) coûte 10 € par jour et permet à tous les enfants d’une famille de 6 à 15 ans de voyager, à condition qu’au moins un parent soit titulaire d’un billet régulier et accompagne le trajet. Voir le site BSB : [Carte enfance Lac de Constance](https://www.bsb.de/en/timetable/prices/interesting-offers).
+
+### Gratuité pour les enfants le jour de leur anniversaire
 
 Toute personne fêtant son anniversaire voyage gratuitement sur les lignes régulières le jour de son anniversaire, sur présentation de la carte d’identité (original).
 Le billet anniversaire doit être retiré avant le départ aux points de vente.[^2]
@@ -97,6 +108,6 @@ Titulaires de la carte FIP bénéficient d’une réduction de 50 % sur le zelle
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782279-lake-constance-ferries.html)
 
-[^2]: [Bodensee-Schiffsbetriebe](https://www.bsb.de/de/fahrplan/preise)
+[^2]: [Bodensee-Schiffsbetriebe – Offres](https://www.bsb.de/de/fahrplan/preise/interessante-preisangebote)
 
 [^3]: [Bodensee-Personentarif (BP)](https://schiffe-am-bodensee.ch/images/befoerderungsbedingungen/Bodensee_Personentarif_2022_website.pdf)

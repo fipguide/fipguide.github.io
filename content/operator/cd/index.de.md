@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "ČD"
+title: ČD
+shortName: ČD
 country:
-  - "czechia"
-operator: "cd"
-
+  - czechia
+content_images:
+  - image.webp
 aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
@@ -22,6 +22,7 @@ Die České dráhy (ČD) ist die staatliche Eisenbahngesellschaft der [Tschechis
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der ČD gültig. Bei grenzüberschreitenden Fahrten muss entweder ein durchgängiges FIP 50 Ticket oder FIP Freifahrtscheine beider Länder vorhanden sein.
@@ -41,23 +42,24 @@ Sitzplatzreservierungen sind nur in SuperCity `SC` und einigen `IC` Zügen verpf
     title="SuperCity (SC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/supercity/pendolino/-27274/"
 %}}
+
 Die SuperCity Züge bieten die schnellsten Verbindungen auf der Strecke Prag – Pardubice – Olomouc – Ostrava. Zweimal täglich verkehren Züge ab Ostrava weiter in die Slowakei. Sie halten nur an den wichtigsten Bahnhöfen und bieten sehr komfortables Reisen in der 1. und 2. Klasse. Die modernen Neigetechnikzüge vom Typ „Pendolino“ verfügen über ein Bistro und bieten einen hohen Servicestandard. Fahrräder, Kinderwagen und anderes Sperrgepäck können mitgenommen werden.
 
 In der 1. Klasse erhalten Fahrgäste eine kleine Erfrischung, in der 2. Klasse gibt es eine Flasche Wasser. In beiden Klassen stehen außerdem Tageszeitungen gratis zur Verfügung. Während der Fahrt steht ein Bord-Entertainment- und Informationsportal zur Verfügung, über das man Speisen und Getränke direkt an den Platz bestellen, Bücher lesen, Musik hören, Spiele spielen oder Filme schauen kann.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservierungen
 
 Eine Sitzplatzreservierung ist in beiden Klassen verpflichtend.
 
 Die Preise für die Reservierung sind variabel (siehe [reservierungspflichtige Züge](#züge-mit-reservierungspflicht)).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -65,10 +67,10 @@ Die Preise für die Reservierung sind variabel (siehe [reservierungspflichtige Z
     title="Railjet (RJ)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/railjet/railjet/-27275/"
 %}}
+
 Die Railjet-Züge verbinden Brno und Prag schnell und komfortabel und bieten zudem eine Direktverbindung über Břeclav nach Wien und Graz. Sie halten nur an den wichtigsten Bahnhöfen. Auch die internationalen ComfortJet-Züge zwischen Prag und Deutschland bzw. Dänemark fallen unter diese Kategorie.
 
 Es gibt meist drei Wagenklassen:
@@ -79,13 +81,14 @@ Es gibt meist drei Wagenklassen:
 
 Die Züge verfügen über modernes Wagenmaterial im Stil der ÖBB-Railjets, allerdings mit blauer Außengestaltung. Fahrräder, Kinderwagen und anderes Sperrgepäck können mitgenommen werden. Speisen und Getränke sind im Bordrestaurant oder per Am-Platz-Service erhältlich. In der 1. Klasse erhalten Fahrgäste kostenlos eine Flasche Wasser und eine Tageszeitung, in der Business Class zusätzlich ein Begrüßungsgetränk sowie einen Gutschein im Wert von 50 CZK für das Restaurantangebot (nur innerhalb Tschechiens). Für Kinder gibt es ein eigenes Kinderkino mit speziellen Programmen.
 
-{{% highlight confusion %}}
+{{< confusion czechia >}}
 Nicht zu verwechseln mit Zügen von RegioJet, die teilweise ebenfalls mit `RJ` gekennzeichnet sind. Dieser private Betreiber akzeptiert keine FIP Fahrscheine.
-{{% /highlight %}}
+{{< /confusion >}}
 
 #### Reservierungen
 
 Sitzplatzreservierungen sind möglich, in der Business Class sogar verpflichtend.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -93,15 +96,16 @@ Sitzplatzreservierungen sind möglich, in der Business Class sogar verpflichtend
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
+
 Internationale Fernverkehrszüge im Taktverkehr mit hohem Komfort. Die klimatisierten Wagen stammen von verschiedenen Bahnverwaltungen und verfügen oft über einen Speisewagen, der sich internationaler Beliebtheit erfreut.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -109,19 +113,20 @@ Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzie
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
+
 Fernverkehrszüge mit hohem Komfort und Halten nur an wichtigeren Bahnhöfen. Teilweise sind sie mit einem Bordrestaurant oder einer Minibar ausgestattet.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservierungen
 
 Eine Reservierung ist für einige Züge erforderlich (siehe [reservierungspflichtige Züge](#züge-mit-reservierungspflicht)).
+
 {{% /train-category %}}
 
 {{% train-category
@@ -129,11 +134,12 @@ Eine Reservierung ist für einige Züge erforderlich (siehe [reservierungspflich
     title="Expres (Ex)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
+
 Schnellzüge im innertschechischen Verkehr sowie zwischen Praha und Žilina oder Košice. Sie verfügen meist über modernisiertes Wagenmaterial und Zuggastronomie.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -141,14 +147,16 @@ Schnellzüge im innertschechischen Verkehr sowie zwischen Praha und Žilina oder
     title="Rychlík (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
+
 Schnellzüge im Regional- und Fernverkehr mit häufigeren Halten als Express-Züge. Sie verwenden teilweise älteres Wagenmaterial und verbinden u. a. Prag mit Urlaubsgebieten im Riesen- und Isergebirge sowie Kurorten in Mähren und Westböhmen.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -156,18 +164,20 @@ Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzie
     title="Spěšný vlak (Sp)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
+
 Eilzüge im Nahverkehr, die häufig nur über die 2. Klasse verfügen.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In einigen Regionen (z.B. um Pilsen und Brno) gelten keine FIP Vergünstigungen (siehe [Verbindungen der ČD ohne FIP](#verbindungen-der-čd-ohne-fip)).
-{{% /highlight %}}
+{{< /highlight >}}
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -175,18 +185,20 @@ Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzie
     title="Osobní vlak (Os)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
+
 Nahverkehrszüge mit Halt an allen Bahnhöfen, die häufig nur über die 2. Klasse verfügen.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In einigen Regionen (z.B. um Pilsen und Brno) gelten keine FIP Vergünstigungen (siehe [Verbindungen der ČD ohne FIP](#verbindungen-der-čd-ohne-fip)).
-{{% /highlight %}}
+{{< /highlight >}}
 
-{{% highlight important %}}
+{{< highlight important >}}
 Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzielle Verbindungen](#čd-kommerzielle-verbindungen-zuschlagspflichtig)).
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -194,21 +206,22 @@ Die Züge sind auf einigen Verbindungen zuschlagspflichtig (siehe [ČD kommerzie
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://www.cd.cz/en/nase-vlaky/nocni-vlaky/-27543/"
 %}}
+
 Nachtzüge verbinden Tschechien mit Deutschland, Östereich, Polen, der Schweiz, der Slowakei und Ungarn. Die Züge bieten Schlaf-, Liege- und Sitzwagen an und werden im Ausland in Kooperation mit anderen Bahngesellschaften betrieben.
 
 Für Nightjet Züge können Reservierungen/Aufpreise für Schlaf- und Liegewagen gebucht werden. Dafür ist ein FIP Freifahrtschein für die Länder/Bahngesellschaften erforderlich, die auf der Reise durchfahren werden. Wenn kein FIP Freifahrtschein genutzt wird, kann ein Ticket zum FIP Globalpreis für die gesamte Strecke erworben werden.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Nationale Freifahrten für Mitarbeitende der Deutschen Bahn werden in Deutschland nicht anerkannt. Liegt ein Teil der Nightjet Fahrt also in Deutschland (Start, Ende oder Durchreise) müssen Mitarbeiter der Deutschen Bahn für die gesamte Strecke ein Ticket zum FIP Globalpreis erwerben. Für Fahrten außerhalb Deutschlands mit FIP Freifahrtschein ist eine Reservierung/Aufpreis für Schlaf- und Liegewagen erforderlich. Die einzige Ausnahme besteht, wenn auf dem deutschen Abschnitt der Zug zusätzlich als IC oder EC verkehrt, dann dieser Teil mit Freifahrten der DB nutzbar.
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservierungen
 
 Abhängig von Strecke und Auslastung sowie Wagenkategorie.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -216,9 +229,9 @@ Abhängig von Strecke und Auslastung sowie Wagenkategorie.
     title="Bus"
     type="bus"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
+
 FIP Freifahrtscheine gelten nicht in Bussen, die von der ČD betrieben werden. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
 
 Für einige Busverbindungen sind vergünstigte FIP Tickets verfügbar:
@@ -229,6 +242,7 @@ Für einige Busverbindungen sind vergünstigte FIP Tickets verfügbar:
 Auf anderen Busverbindungen gelten keine FIP Ermäßigungen.
 
 Ein Ticket (Reservierung verpflichtend) muss spätestens 15 Minuten vor Abfahrt erworben werden. Ticket mit FIP Rabatt sind an ČD Ticketschalter erhältlich. Tickets ohne Rabatt können auch an Fahrkartenautomaten oder im ČD-eShop gekauft werden.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf
@@ -248,7 +262,7 @@ Ein Ticket (Reservierung verpflichtend) muss spätestens 15 Minuten vor Abfahrt 
 ### Telefon
 
 {{% booking id="db-phone-fip-db"
-subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Tschechien, mit Ticketanteil nur für den tschechischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Tschechien, mit Ticketanteil nur für den tschechischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
 /%}}
 
 ### Vor Ort
@@ -261,7 +275,17 @@ FIP-ermäßigte Fahrkarten können nur im Zug gekauft werden, wenn die Abfahrt v
 
 ## Ermäßigungen
 
-Für reguläre Fahrkarten reisen Kinder bis 6 Jahre in der 2. Klasse kostenlos. Kinder bis 18 Jahre erhalten 50% Ermäßigung auf den Erwachsenentarif. Personen ab 18 Jahren zahlen den vollen Erwachsenentarif.
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung                                                  |
+| ------------------------------------ | ----------------------------------------------------------- |
+| {{< icon "child_care" >}} 0–5 Jahre  | Kostenlos in der 2. Klasse[^3]                              |
+| {{< icon "child_care" >}} 6–17 Jahre | 50% Ermäßigung auf den regulären Preis in der 2. Klasse[^4] |
+| {{< icon "person" >}} ab 18 Jahre    | Regulärer Preis[^3]                                         |
+
+{{% highlight tip %}}
+Die Ermäßigung für 6- bis 17-Jährige kann bei Zügen, die mit FIP aufpreispflichtig sind, günstiger als der FIP 50 Tarif sein.
+{{% /highlight %}}
 
 ## Tarifliche Besonderheiten
 
@@ -271,10 +295,10 @@ Für eine Übersicht der Gültigkeit kann die Übersichtskarte hier verwendet we
 
 {{% columns %}}
 {{% column width="50%" %}}
-![[Überblick FIP Gültigkeitskarte (Vollbild)](/de/operator/cd/cd-fip-map-overview-26.webp) für Tschechien (© Petr Duda)](cd-fip-map-overview-26.webp)
+![[Überblick FIP Gültigkeitskarte (Vollbild)](/en/operator/cd/cd-fip-map-overview-26.webp) für Tschechien (© Petr Duda)](cd-fip-map-overview-26.webp)
 {{% /column %}}
 {{% column width="50%" %}}
-![[Detail FIP Gültigkeitskarte (Vollbild)](/de/operator/cd/cd-fip-map-detail-26.webp) für Tschechien (© Petr Duda)](cd-fip-map-detail-26.webp)
+![[Detail FIP Gültigkeitskarte (Vollbild)](/en/operator/cd/cd-fip-map-detail-26.webp) für Tschechien (© Petr Duda)](cd-fip-map-detail-26.webp)
 {{% /column %}}
 {{% /columns %}}
 
@@ -295,8 +319,8 @@ Betroffene Verbindungen im Detail:
 [Vollständige Liste 2026 – Fernzüge ansehen](dialog:commercial-supplement-long-distance)
 
 {{% dialog
-  id="commercial-supplement-long-distance"
-  title="ČD kommerzielle Verbindungen 2026 – Fernzüge"
+    id="commercial-supplement-long-distance"
+    title="ČD kommerzielle Verbindungen 2026 – Fernzüge"
 %}}
 
 | Zugnummer   | Zugname           | Von                    | Nach                 |
@@ -466,8 +490,8 @@ Die Liste wird auch von der ČD bereitgestellt: [ČD kommerzielle Zuge 2026 (Sei
 [Vollständige Liste 2026 – Regionalzüge ansehen](dialog:commercial-supplement-short-distance)
 
 {{% dialog
-  id="commercial-supplement-short-distance"
-  title="ČD kommerzielle Verbindungen 2026 – Regionalzüge"
+    id="commercial-supplement-short-distance"
+    title="ČD kommerzielle Verbindungen 2026 – Regionalzüge"
 %}}
 
 | Linie   | Region                               | Strecke  | Streckenabschnitt und Züge                                                                                                                                                                                                                                                                         |
@@ -665,7 +689,6 @@ FIP Vergünstigungen sind in Regionalzügen der Linien P1 West und P2 im Raum Pi
 FIP Vergünstigungen gelten nur im angegebenen Abschnitt nicht.
 
 Die Liste wird auch von der ČD bereitgestellt: [ČD kommerzielle Zuge 2026 (Seite 18)](https://www.fvc.cz/prilohy/prolongace-2026-vcetne-priloh.pdf#page=18)
-
 {{% /dialog %}}
 
 ### Seilbahnen
@@ -692,9 +715,11 @@ In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
 
-## Empfehlungen
+## Loungezugang
 
-Die ČD Lounges in Praha hl. n., Olomouc hl. n., Břeclav und Brno hl. n. können mit einem FIP 50 Ticket oder FIP Freifahrtschein der 1. Klasse genutzt werden. Dies ist auch mit Fahrkarten der 2. Klasse in Kombination mit einer Sitzplatzreservierung möglich. [^2]
+Die ČD Lounges an ausgewählten Bahnhöfen sind mit FIP Freifahrtscheinen und FIP 50 Tickets der 1. Klasse zugänglich. FIP Tickets der 2. Klasse werden in Kombination mit einer Sitzplatzreservierung akzeptiert. Standorte finden sich in den [Informationen zu den ČD Lounges](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/).[^2]
+
+## Empfehlungen
 
 {{% highlight tip %}}
 Die České dráhy genießt einen guten Ruf bei Fahrgästen, da sie für zuverlässiges und meist komfortables Reisen mit einem sehr gutem Service steht. Die Beschäftigten der Bahn sind meistens sehr freundlich und helfen gerne weiter. Anschlüsse warten oft bei Verspätungen, außer in großen Knotenbahnhöfen wie Praha hl. n. Die Nutzung der App der ČD ("Můj vlak") kann sehr empfehlenswert sein, da hier neben Live-Daten auch die Wagenreihungen und weitere wichtige Informationen einfach eingesehen werden können.
@@ -707,3 +732,5 @@ Die České dráhy genießt einen guten Ruf bei Fahrgästen, da sie für zuverl�
 [^2]: [ČD Lounges](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/)
 
 [^3]: [Feedback: ČD reservations and commercial service](https://github.com/fipguide/fipguide.github.io/issues/467)
+
+[^4]: [ČD – Inlandsfahrkarten](https://www.cd.cz/en/typy-jizdenek/vnitrostatni-jizdenky/-28162/)

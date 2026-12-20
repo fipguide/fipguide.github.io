@@ -4,6 +4,7 @@ import {
   closeOverlay,
   addOverlayClickListener,
 } from "./overlay.js";
+import { trapFocus } from "./focusTrap.js";
 
 const isMobile = () => {
   return window.matchMedia(mq.maxMD).matches;
@@ -17,9 +18,21 @@ const initAside = () => {
   if (!aside || !asideContent || !handleBtn) return;
 
   let isClosed = true;
+  let releaseFocusTrap;
 
   const closeSheet = () => {
-    if (isClosed) return;
+    if (isClosed) {
+      if (isMobile()) {
+        asideContent.setAttribute("aria-hidden", "true");
+        asideContent.setAttribute("inert", "");
+      } else {
+        asideContent.removeAttribute("aria-hidden");
+        asideContent.removeAttribute("inert");
+      }
+      asideContent.removeAttribute("role");
+      handleBtn.setAttribute("aria-expanded", "false");
+      return;
+    }
 
     isClosed = true;
     aside.classList.remove("o-aside--open");
@@ -27,6 +40,8 @@ const initAside = () => {
     asideContent.setAttribute("aria-hidden", "true");
     asideContent.setAttribute("inert", "");
     handleBtn.setAttribute("aria-expanded", "false");
+    releaseFocusTrap?.();
+    releaseFocusTrap = undefined;
     closeOverlay();
   };
 
@@ -37,6 +52,9 @@ const initAside = () => {
     asideContent.setAttribute("aria-hidden", "false");
     asideContent.removeAttribute("inert");
     handleBtn.setAttribute("aria-expanded", "true");
+    if (isMobile()) {
+      releaseFocusTrap = trapFocus(asideContent);
+    }
     openOverlay("contentNavigation");
   };
 
@@ -54,6 +72,12 @@ const initAside = () => {
 
   handleBtn.addEventListener("click", toggleSheet);
   addOverlayClickListener(closeSheet);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !isClosed && isMobile()) {
+      closeSheet();
+    }
+  });
 
   // Drag support
   let startY = 0;

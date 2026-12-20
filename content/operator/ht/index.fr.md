@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "Hellenic Train"
+title: Hellenic Train
+shortName: HT
 country:
-  - "greece"
-operator: "ht"
-
+  - greece
+content_images:
+  - image.webp
 aliases:
   - /booking/ht-ticket-office
   - /booking/ht-website
@@ -20,6 +20,7 @@ Hellenic Train S.A. (Ελληνικοί Σιδηρόδρομοι Α.Ε.) exploit
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 ## Catégories de trains et réservations
@@ -29,8 +30,7 @@ Hellenic Train S.A. (Ελληνικοί Σιδηρόδρομοι Α.Ε.) exploit
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Ces trains relient Athènes (Αθήνα) et Thessalonique (Θεσσαλονίκη) ainsi que Larisa (Λάρισα) et d’autres grandes villes. La ligne est électrifiée et offre les temps de trajet les plus courts du pays. Le FIP est pleinement accepté, mais une réservation de siège gratuite est obligatoire.
@@ -39,12 +39,12 @@ Ces trains relient Athènes (Αθήνα) et Thessalonique (Θεσσαλονίκ�
 
 Les réservations doivent être obtenues à l’avance. Elles peuvent être achetées en ligne ou en gare.
 
-{{% highlight tip %}}
+{{< highlight tip >}}
 Les trains IC sont souvent complets quelques jours à l’avance. Il est conseillé de s’occuper de la réservation suffisamment tôt.
 
 Astuce pour les voyageurs avec un Coupon FIP :
 Comme les réservations individuelles ne sont pas disponibles en ligne, réservez d’abord un Billet FIP 50. Celui-ci peut être annulé gratuitement. Sur place, vous pouvez vérifier si des réservations sont encore disponibles. Si oui, annulez le Billet FIP 50 ; sinon, voyagez avec le Billet FIP 50.
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
@@ -53,16 +53,16 @@ Comme les réservations individuelles ne sont pas disponibles en ligne, réserve
     title="Train régional (REG)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
 
 Les trains régionaux relient les villes et régions en dehors de l’axe principal.
 
 Certains trains sont désignés sous le nom de Proastiakos ou Suburban Railway, ce qui est comparable à un S-Bahn. Dans le planificateur de voyage, ces services apparaissent également comme trains régionaux `REG`.
 
-{{% highlight confusion %}}
+{{< confusion greece >}}
 Les services touristiques comme le Pelion Train sont également indiqués comme `REG` dans le planificateur de voyage, mais le FIP n’y est pas valable.
-{{% /highlight %}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -71,7 +71,7 @@ Les services touristiques comme le Pelion Train sont également indiqués comme 
     title="Bus"
     type="bus"
     fip_accepted=true
-    reservation_required=true
+    reservation="required"
 %}}
 
 Les bus exploités par Hellenic Train acceptent les avantages FIP.[^1]
@@ -83,15 +83,16 @@ Les bus exploités par Hellenic Train acceptent les avantages FIP.[^1]
     title="Trains touristiques et historiques"
     type="regional"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 
 Hellenic Train exploite trois liaisons ferroviaires touristiques ou historiques sur lesquelles le FIP n’est pas accepté.[^1]
 
-- Pelion Train d’Ano Lechonia (Άνω Λεχώνια) à Milies (Μηλιές) (https://www.hellenictrain.gr/en/mythical-route)
-- Chemin de fer à crémaillère « Odontotos » de Diakopto (Διακοπτό) à Kalavryta (Καλάβρυτα) (https://www.hellenictrain.gr/en/attraction-rails)
+- Pelion Train d’Ano Lechonia (Άνω Λεχώνια) à Milies (Μηλιές) (https://www.hellenictrain.gr/en/the-pelion-train/)
+- Chemin de fer à crémaillère « Odontotos » de Diakopto (Διακοπτό) à Kalavryta (Καλάβρυτα) (https://www.hellenictrain.gr/en/diakopto-kalavryta-rack-railway/)
 - Katakolo (Κατάκολο) – Olympie (Αρχαία Ολυμπία) (https://www.hellenictrain.gr/en/katakolo-olympia)
 
-{{< highlight info >}}
+{{< highlight tip >}}
 Selon des retours d’expérience, le chemin de fer à crémaillère entre Diakopto et Kalavryta peut être utilisé avec un Coupon FIP et une réservation gratuite disponible sur place. Nous ne sommes actuellement pas en mesure de vérifier l’utilisation avec le FIP 50, car l’exploitation a été temporairement suspendue.[^3]
 {{< /highlight >}}
 
@@ -107,15 +108,15 @@ Selon des retours d’expérience, le chemin de fer à crémaillère entre Diako
 ### En ligne
 
 {{% booking id="ht-website"
-    fip_global_fare=nil
     fip_50=true
+    fip_global_fare=nil
 /%}}
 
 ### En gare
 
 {{% booking id="ht-ticket-office"
-    fip_global_fare=nil
     fip_50=true
+    fip_global_fare=nil
 /%}}
 
 ### À bord du train
@@ -125,7 +126,31 @@ Si le voyage commence dans une gare où le guichet n’est pas occupé, les bill
 
 ## Réductions
 
-Aux tarifs publics, les enfants jusqu’à 4 ans voyagent gratuitement, les enfants jusqu’à 12 ans bénéficient d’une réduction de 50 % sur le tarif adulte. À partir de 12 ans, le tarif adulte régulier s’applique.[^1]
+{{< children-discount >}}
+
+| Âge                                      | Réduction                                                                                                  |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit, à condition de n’occuper aucun siège propre ; sinon réduction de 50 % sur le tarif adulte[^1][^6] |
+| {{< icon "child_care" >}} 4–11 ans       | Réduction de 50 % sur le tarif adulte[^1][^6]                                                              |
+| {{< icon "person" >}} à partir de 12 ans | Tarif normal[^1]                                                                                           |
+
+{{% highlight tip %}}
+**Balkan Flexipass**
+
+Pour les voyageurs traversant plusieurs pays des Balkans, le Balkan Flexipass peut être intéressant sur le plan tarifaire. Il permet des trajets illimités sur les réseaux ferroviaires de :
+
+- Bosnie-Herzégovine (ZFBH),
+- Bulgarie (BDZ),
+- Macédoine du Nord (ŽRSM),
+- Grèce (HT & Attica),
+- Monténégro (ŽPCG),
+- Roumanie (CFR Calatori & Regiotrans),
+- Serbie (SV),
+- Slovaquie (ZSSK / ŽSR),
+- Turquie (TCDD).
+
+[Plus d’informations sur le site web de ŽPCG](https://zpcg.me/en/medjunarodni-prevoz/povlastice)
+{{% /highlight %}}
 
 ## Conditions tarifaires spéciales
 
@@ -148,10 +173,12 @@ Un billet acheté en ligne peut être annulé au guichet ou via la [ligne télé
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782274-greece.html)
 
-[^2]: [Hellenic Train](https://www.hellenictrain.gr/en/ticket-sales-board)
+[^2]: [Hellenic Train](https://www.hellenictrain.gr/en/tickets-cards/sale-points-opening-hours/)
 
 [^3]: [LOK Report](https://www.lok-report.de/news/europa/item/65837-griechenland-betrieb-der-zahnradbahn-diakopto-kalvrita-vorlaeufig-eingestellt.html)
 
-[^4]: [Hellenic Train ETR PDF](https://www.hellenictrain.gr/sites/default/files/2022-11/Hellenic_Train_ETR_EN_0.pdf)
+[^4]: [Hellenic Train – ETR](https://www.hellenictrain.gr/press/anakoinosi-30092022-parateinetai-i-ekptosi-gia-taxidia-me-ta-grigora-trena-etr/)
 
-[^5]: [Hellenic Train Terms and Conditions](https://www.hellenictrain.gr/sites/default/files/2024-10/2024.10.16-PASSENGER%20TERMS%20AND%20CONDITIONS-EN.pdf)
+[^5]: [Hellenic Train – Terms & Conditions of Passenger Transportation](https://www.hellenictrain.gr/en/plan-your-trip/terms-conditions/terms-of-transport/)
+
+[^6]: [Hellenic Train – Offres pour les enfants](https://www.hellenictrain.gr/en/tickets-cards/tickets/discounts)

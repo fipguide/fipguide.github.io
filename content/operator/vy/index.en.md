@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "Vy Group"
+title: Vy Group
+shortName: Vy
 country:
-  - "norway"
-operator: "vy"
-
+  - norway
+content_images:
+  - image.webp
 aliases:
   - /booking/entur-chat
   - /booking/entur-phone
@@ -30,6 +30,7 @@ The [Vy network map](https://www.vy.no/files/eyx1eny7/vyno-production/1e6de6b67a
 ## Validity of FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP Discounts are recognized by the three operators Vy, SJ Nord and Go-Ahead Nordic.
@@ -42,8 +43,7 @@ However, only **Vy Group AS** is printed on the FIP Card and the FIP Coupons.
     title="Fjerntog (F)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Long-distance trains on the country’s main lines with café. Some trains operate as night trains with seat, couchette and sleeping cars. In the journey planner on [Entur](https://entur.no/), the night trains are marked with a crescent moon {{% icon "bedtime" %}}.
@@ -74,12 +74,12 @@ Reservations are compulsory on lines F4, F5, F6 and F7:
 | PlusNight {{< icon "bedtime" >}}                                                           | 500 kr (F5, F6) <br> 680 kr (F4)                 | 0 kr               |
 | Sleeper {{< icon "bedtime" >}} <br><small>The reservation is valid for two people.</small> | 1000 kr (F5) <br> 1250 kr (F6) <br> 1350 kr (F4) | 0 kr               |
 
-{{% highlight tip %}}
+{{< highlight tip >}}
 **Night train: stay, shower and breakfast**
 
 The railway companies cooperate with local hotels.
 With a ticket for the night train, you can spend the time until departure in the hotel lobby. After the train arrives, breakfast and/or a shower can be booked at the hotel at a good price-performance ratio.
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
@@ -88,8 +88,7 @@ With a ticket for the night train, you can spend the time until departure in the
     title="Regionekspress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Regionekspress connects towns and cities with stops at the main stations. Some trains have vending machines for snacks and drinks.
@@ -101,9 +100,9 @@ Regionekspress connects towns and cities with stops at the main stations. Some t
 - RE20: Oslo S – Halden – (Gothenburg – Malmö)
 - RE30: Oslo S – Nittedal – Jaren/Gjøvik (Gjøvik Line)
 
-{{% highlight important %}}
+{{< highlight important >}}
 On RE20, FIP is recognized only between Oslo S and Halden, but not on the cross-border journey.
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
@@ -112,8 +111,7 @@ On RE20, FIP is recognized only between Oslo S and Halden, but not on the cross-
     title="Regiontog (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Regiontog connects towns and cities with stops at almost all stations. Some trains have vending machines for snacks and drinks.
@@ -151,8 +149,7 @@ On lines R60 and R65, a free reservation is required.
     title="Lokaltog (L)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local trains in the metropolitan areas of Oslo, Bergen and Stavanger.
@@ -176,15 +173,14 @@ Trains marked with X do not stop at all stations (for example L2x).
     title="Flytog (FLY)"
     type="highspeed"
     fip_accepted=false
-    reservation_required=nil
-    reservation_possible=nil
 %}}
 
 Flytoget is the airport express between Oslo Airport and Oslo S. FIP Discounts cannot be used here.
 
-{{% highlight tip %}}
+{{< highlight tip >}}
 Alternatively, regional train lines R10, R11 and R12 can be used with FIP for the journey to the airport. More information in the [Oslo Airport](#oslo-airport) section.
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -192,8 +188,6 @@ Alternatively, regional train lines R10, R11 and R12 can be used with FIP for th
     title="Vy express / Vy flybussen"
     type="bus"
     fip_accepted=false
-    reservation_required=nil
-    reservation_possible=nil
 %}}
 
 Vy operates a network of long-distance bus routes, which cannot be used with FIP.[^1]
@@ -255,7 +249,7 @@ For reservations in seat, couchette or sleeper cars, a reservation fee must be p
 
 {{% booking id="entur-ticket-office" /%}}
 {{% booking id="db-ticket-office"
-    classes=nil
+    fip_50=false
 /%}}
 
 FIP Discounts cannot be purchased from ticket machines.
@@ -266,7 +260,17 @@ FIP Discounts cannot be purchased on the train.
 
 ## Discounts
 
-On public fares, children up to 6 years travel free of charge, children up to 18 years receive a discount on the adult fare. From the age of 18, the regular adult fare applies.[^2]
+{{< children-discount >}}
+
+| Age                                  | Discount                                                  |
+| ------------------------------------ | --------------------------------------------------------- |
+| {{< icon "child_care" >}} 0–5 years  | Free of charge[^2]                                        |
+| {{< icon "child_care" >}} 6–17 years | 75% discount on Single ticket and Flex Refundable[^2][^4] |
+| {{< icon "person" >}} from 18 years  | Regular price[^2]                                         |
+
+{{% highlight tip %}}
+The 75% discount for children from 6 through 17 years old on Single ticket and Flex Refundable makes it cheaper than the FIP fare for children.
+{{% /highlight %}}
 
 ## Special Tariff Conditions
 
@@ -293,7 +297,7 @@ Only on the journey from Trondheim to Storlien is FIP recognized on the entire r
 
 **More information about the fare areas:**
 
-- Ruter (Oslo): https://ruter.no/en/about-our-tickets/zones-and-zone-maps
+- Ruter (Oslo): https://ruter.no/en/about-our-tickets/zones
 - Skyss (Bergen): https://www.skyss.no/en/tickets-and-prices/prize-zones
 - AtB (Trøndelag): https://www.atb.no/en/zones-and-zone-maps
 - Kolumbus (Rogaland): https://www.kolumbus.no/en/tickets/zones-and-zone-maps
@@ -317,6 +321,10 @@ The Flåm Railway between Myrdal and Flåm is operated by Vy, but is excluded fr
 
 The Ofoten Line between Narvik and Bjørnfjell is excluded from FIP Discounts.[^1]
 
+## Lounge access
+
+SJ plans to open a lounge at Oslo Central Station in January 2027. A reservation in one of the Premium, Premium Pluss, or Sleeper categories should grant access. Please share your experience in the [FIP Guide Community](https://discord.com/invite/5nWS9Eu9zz) so we can update this information. [SJ lounge announcement](https://www.sj.no/en/2026/09/07/sj-opens-norways-first-lounge-for-train-passengers-at-oslo-central-station/).
+
 ## Sources
 
 [^1]: [Entur – FIP travel in Norway](https://personalbillett.entur.no/fip-travel-in-norway)
@@ -324,3 +332,5 @@ The Ofoten Line between Narvik and Bjørnfjell is excluded from FIP Discounts.[^
 [^2]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782286-norway.html)
 
 [^3]: [Feedback: FIP in Norway: R71 Trondheim – Storlien](https://github.com/fipguide/fipguide.github.io/issues/858)
+
+[^4]: [Vy – Discounts](https://www.vy.no/en/buy-tickets/train-tickets/discount#item-ec7c80089f44)

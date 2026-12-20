@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "Rumänien"
-country: "romania"
+title: Rumänien
 params:
   iso_code: RO
   operators_without_fip:
@@ -11,6 +9,14 @@ params:
     - SFTRA (Softrans)
     - TFC (Transferoviar Călători)
     - TFI (Ferotrans)
+  border_points:
+    - ro-ua
+    - ro-md
+    - bg-ro
+    - ro-rs
+    - hu-ro
+content_images:
+  - image.webp
 ---
 
 ## FIP Nutzung
@@ -31,16 +37,7 @@ Besonders sehenswert sind die Strecken entlang der Karpaten, beispielsweise zwis
 
 ## Anreise und Grenzpunkte
 
-{{% expander "Grenzpunkte" border %}}
-| Land | Grenzpunkte |
-| --- | --- |
-| Ukraine (UZ) | Vicsani (fr) |
-| Moldau (CFM) | Iasi, Ungheni (fr) |
-| [Bulgarien](/country/bulgaria) ([BDŽ](/operator/bdz)) | Ruse (fr) (bulgarisch: Русе), Vidin (fr) |
-| [Serbien](/country/serbia) ([SV](/operator/sv)) | Jimbolia (fr) (serbisch: Жомбољ), Vršac (fr) (serbisch: Вршац) |
-| Ungarn (MÁV) | Biharkeresztes (fr), Curtici (fr) (ungarisch: Kürtös), Nyirábrány (fr), Salonta (fr) (ungarisch: Nagyszalonta, Szalonta) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Ukraine
 

@@ -1,12 +1,12 @@
 ---
-draft: false
 title: "{{ .File.ContentBaseName | upper }}"
 country:
   # Ajoutez les abréviations des pays dans lesquels la compagnie ferroviaire opère en anglais.
   - "country1"
   - "country2"
   - "country3"
-operator: "{{ .File.ContentBaseName }}"
+content_images:
+  - "image.webp"
 ---
 
 <!-- Supprimez ce message si la page est complète -->
@@ -43,7 +43,7 @@ operator: "{{ .File.ContentBaseName }}"
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50 / FIP 75" >}}
-{{< fip-validity type="fip-global-fare" status="valid" disable_dialog="true" >}}
+{{< fip-validity type="fip-global-fare" status="valid" disable_dialog=true >}}
 
 <!--
   Où les Billets FIP 50 / Coupons FIP sont-ils valables et quelles sont les restrictions ? Quel billet est nécessaire pour le voyage (par ex. Billet FIP 50 continu ou Coupons FIP des deux pays) ?
@@ -57,8 +57,7 @@ operator: "{{ .File.ContentBaseName }}"
   - `title` : Titre de la catégorie de train
   - `type` : `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` ou `ship`
   - `fip_accepted` : true, false, partially
-  - `reservation_required` : true, false, partially
-  - `reservation_possible` : true, false, partially (défaut false, peut être omis si reservation_required est true)
+  - `reservation` : required, partially-required, possible, partially-possible, not-possible (ou peut être omis si aucune réservation ne s’applique)
   - `route_overview_url` : Lien vers une page avec un aperçu des lignes de cette catégorie (peut être omis si non disponible)
   - `additional_information_url` : Lien vers une page avec des informations supplémentaires sur cette catégorie (peut être omis si non disponible)
 -->
@@ -68,8 +67,7 @@ operator: "{{ .File.ContentBaseName }}"
     title="titre"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://example.com"
     additional_information_url="https://example.com"
 %}}
@@ -78,9 +76,9 @@ operator: "{{ .File.ContentBaseName }}"
   Une description de la catégorie de train peut être ajoutée ici.
 -->
 
-{{% highlight confusion %}}
-Ce bloc peut être ajouté s’il y a un risque que la catégorie de train soit confondue avec une autre.
-{{% /highlight %}}
+{{% confusion country %}}
+Ce fragment peut être complété s'il existe un risque de confusion entre la catégorie de train et une autre. Le pays où cette confusion pourrait survenir est indiqué en tant que paramètre (sous forme d'abréviation anglaise) afin de générer un lien vers la section correspondante, où l'opérateur ferroviaire peut être identifié.
+{{% /confusion %}}
 
 {{% highlight important %}}
 D’autres informations importantes peuvent être ajoutées ici.
@@ -141,11 +139,11 @@ D’autres informations importantes peuvent être ajoutées ici.
 
 {{% booking id="booking_id"
     subtitle="Ce sous-titre s’affiche dans le résumé de l’expander et doit rester concis."
-    reservations=nil
-    fip_50=false
-    fip_global_fare=true
     classes.first="20€"
     classes.second="10€"
+    fip_50=false
+    fip_global_fare=true
+    reservations=nil
 %}}
 
 <!-- Ceci est un texte informatif qui peut contenir des informations spécifiques au pays et qui s’affiche dans la partie développée. -->
@@ -184,6 +182,8 @@ D’autres informations importantes peuvent être ajoutées ici.
 <!--
   Description de la condition spéciale, s’il existe des réglementations particulières sur certains trajets.
 -->
+
+## Accès aux salons
 
 ## Recommandations
 

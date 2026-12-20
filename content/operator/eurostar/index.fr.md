@@ -1,14 +1,14 @@
 ---
-draft: false
-title: "Eurostar"
+title: Eurostar
+shortName: Eurostar
 country:
-  - "belgium"
-  - "germany"
-  - "netherlands"
-  - "united-kingdom"
-  - "france"
-operator: "eurostar"
-
+  - belgium
+  - germany
+  - netherlands
+  - united-kingdom
+  - france
+content_images:
+  - image.webp
 aliases:
   - /booking/eurostar-phone
   - /booking/eurostar-ticket-office
@@ -28,7 +28,9 @@ Eurostar est un opérateur de trains à grande vitesse en Europe de l’Ouest. �
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="invalid" disable_dialog=true >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="invalid" subtitle="FIP 50 / FIP 75" disable_dialog=true >}}
+
 {{< fip-validity type="fip-global-fare" status="valid" disable_dialog=true >}}
 
 Les billets à Tarif Global FIP peuvent être achetés à prix fixe. Tous les billets sont spécifiques à un train, en raison de la réservation obligatoire. Il est toutefois possible de modifier ou annuler les Billets FIP via le [site Eurostar](https://www.eurostar.com/). Les Billets FIP ne peuvent pas être combinés dans un trajet continu avec correspondance. [^1]
@@ -44,8 +46,7 @@ Tous les trains nécessitent une réservation obligatoire et un Billet FIP globa
     title="Eurostar (Bleu) : Londres – Paris / Bruxelles / Amsterdam"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse entre le Royaume-Uni et l’Europe.
@@ -64,8 +65,7 @@ Train à grande vitesse entre le Royaume-Uni et l’Europe.
     title="Eurostar (Rouge) : Paris – Amsterdam / Bruxelles / Cologne / Dortmund"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse entre Belgique, France, Pays-Bas et Allemagne.
@@ -85,8 +85,7 @@ Train à grande vitesse entre Belgique, France, Pays-Bas et Allemagne.
     title="Eurostar Snow : Amsterdam / Bruxelles – Alpes françaises"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse saisonnier vers les Alpes françaises.
@@ -107,6 +106,8 @@ Lors de la réservation, les prix en euros sont généralement plus avantageux q
 
 Les billets sont émis exclusivement sous forme numérique (email requis).
 
+La carte FIP doit être présentée lors de l'embarquement.
+
 ### En ligne
 
 Mais la gestion du billet (annulation, échange, rebooking) est possible via le site Eurostar, plus d’informations sous [Modifications & Annulations](#modifications--annulations). Si vous indiquez un e-mail lié à un compte Eurostar existant, le billet s’affichera automatiquement dans votre espace personnel.
@@ -123,7 +124,17 @@ Mais la gestion du billet (annulation, échange, rebooking) est possible via le 
     fip_global_fare=true
 /%}}
 
-{{% booking id="internationalrail-email" fip_50=nil fip_75=nil /%}}
+{{% booking id="internationalrail-email"
+    fip_50=nil
+    fip_75=nil
+/%}}
+
+{{% booking id="sncf-connect"
+    subtitle="Réservé aux agents de la SNCF"
+    reservations=nil
+    fip_50=nil
+    fip_75=nil
+/%}}
 
 ### Par téléphone
 
@@ -181,9 +192,15 @@ Impossible d’acheter un billet à bord. Achat préalable obligatoire.
 
 ## Réductions
 
-Les enfants de moins de 4 ans voyagent gratuitement sans billet mais doivent être assis sur les genoux d’un adulte. Un billet séparé peut être acheté si une place séparée est souhaitée. Les enfants dès 4 ans paient le tarif adulte FIP complet.[^1]
+{{< children-discount >}}
 
-Il n’y a pas d’autre réduction FIP pour les enfants, cependant les tarifs publics offrent une réduction de 30 à 50 %, ce qui rend une comparaison judicieuse.[^2]
+| Âge                                      | Réduction                                                          |
+| ---------------------------------------- | ------------------------------------------------------------------ |
+| {{< icon "stroller" >}} 0–4 ans          | Gratuit (sans place assise propre, sur les genoux d’un adulte)[^1] |
+| {{< icon "child_care" >}} 4–11 ans       | Réduction de 30 à 50 %[^2]                                         |
+| {{< icon "person" >}} à partir de 12 ans | Tarif normal[^2]                                                   |
+
+### Accompagnement Des Mineurs
 
 Les enfants de moins de 12 ans doivent être accompagnés par un adulte. Les enfants de 12 à 15 ans peuvent voyager avec une personne responsable de 16 ans ou plus, ou comme mineur non accompagné muni des documents requis.[^2]
 
@@ -191,7 +208,7 @@ Les enfants de moins de 12 ans doivent être accompagnés par un adulte. Les enf
 
 ### Modifications & Annulations
 
-Les Billets FIP peuvent être modifiés ou annulés gratuitement jusqu’à une heure avant le départ. Passé ce délai, toute modification ou annulation est impossible.
+Les Billets FIP peuvent être modifiés ou annulés gratuitement jusqu’à l’heure de départ prévue du train. Passé ce délai, toute modification ou annulation est impossible.
 
 En principe, il n’est possible de rebooker que sur d’autres trains disponibles disposant encore de contingents suffisants, voir aussi [Quotas de billets](#quotas-de-billets). Lors d’une modification, il est également possible de passer d’Eurostar Standard à Eurostar Plus en payant la différence. En revanche, un déclassement d’Eurostar Plus à Eurostar Standard ne donnera pas lieu à un remboursement de la différence.
 
@@ -205,12 +222,7 @@ La modification, l’annulation et le passage à une classe supérieure sont pos
 Les Billets FIP sont soumis à quota. Il est conseillé de réserver tôt.
 {{% /highlight %}}
 
-La vérification des contingents de billets disponibles est possible via les sites suivants :
-
-- [Site Interrail](https://www.interrail.eu/fr/book-reservations) \
-   Uniquement pour vérifier les contingents de réservation. Les réservations achetées ne sont valables qu’avec un billet Interrail !
-- [Traivelling](https://traivelling.com/home) \
-   Indiquer la réduction _FIP 50%_. Des billets sont également vendus ici, mais nous ne pouvons pas nous prononcer sur la légitimité de cette offre.
+La disponibilité des quotas de billets peut être vérifiée via le [site Interrail](https://www.interrail.eu/fr/book-reservations). Il ne peut être utilisé que pour vérifier les quotas de réservation. Les réservations achetées ne sont valables qu’avec un billet Interrail.
 
 ### Correspondances
 
@@ -246,6 +258,12 @@ Si l’arrivée se fait dans une autre gare terminus de Londres et qu’il est n
 Les Billets FIP vers London International CIV ne peuvent probablement être achetés qu’au guichet dans les gares britanniques.
 
 Sans réduction FIP, la réservation en ligne est possible via [Trainsplit](https://trainsplit.com/). Il faut désactiver l’option _Use Split Tickets_, puis réserver un billet depuis ou vers _London International (for Eurostar) (LNE)_. Le tarif sélectionné doit impérativement contenir _EURO_ dans le nom pour garantir la correspondance. Sinon, il s’agit d’un billet classique sans garantie de correspondance. [^3]
+
+## Accès aux salons
+
+Les salons Eurostar Premier se trouvent à Londres, Paris et Bruxelles. Les billets FIP ne donnent pas accès à ces salons.
+
+Un billet FIP de 1re classe pour Eurostar Plus donne toutefois accès le jour du voyage aux [salons NS International – Regus Express d’Amsterdam et de Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
 
 ## Sources
 

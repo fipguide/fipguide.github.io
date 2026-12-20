@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "index.html",
   "scripts": {
+    "build:admin": "vite build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,15 +18,17 @@
   "homepage": "https://github.com/fipguide/fipguide.github.io#readme",
   "description": "",
   "dependencies": {
-    "@fontsource/roboto": "^5.2.9",
-    "@fontsource/sansita": "^5.2.8",
-    "@material-symbols/svg-700": "^0.43.0",
+    "@fontsource/roboto": "^5.3.1",
+    "@fontsource/sansita": "^5.3.1",
+    "@material-symbols/svg-700": "^0.51.0",
     "@motis-project/motis-client": "^2.10.2",
-    "@panzoom/panzoom": "^4.6.1",
-    "pagefind": "^1.5.2"
+    "@panzoom/panzoom": "^4.6.2",
+    "@sveltia/cms": "^5.6.8",
+    "pagefind": "^1.6.0",
+    "prettier": "^3.10.3"
   },
   "devDependencies": {
-    "prettier": "^3.8.1",
-    "prettier-plugin-go-template": "^0.0.15"
+    "prettier-plugin-go-template": "^0.0.15",
+    "vite": "8.4.2"
   }
 }

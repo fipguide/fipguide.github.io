@@ -1,7 +1,5 @@
 ---
-draft: false
-title: "United Kingdom"
-country: "united-kingdom"
+title: United Kingdom
 params:
   iso_code: GB
   operators_without_fip:
@@ -20,6 +18,16 @@ params:
     - Transport for Greater Manchester
     - Tyne and Wear Metro
     - Wightlink ferry (Portsmouth Harbour to Ryde Pier Head station on the Isle of Wight)
+  border_points:
+    - nl-gb-stl
+    - gb-eurostar
+    - ie-gb-rail
+    - ie-gb-sll
+    - gb-gb-sll
+    - Wightlink ferry (Portsmouth Harbour to Ryde Pier Head station on the Isle
+      of Wight)
+content_images:
+  - image.webp
 ---
 
 <!-- The UK is a bit different. There are no train categories, but many operators, so you have to check where FIP is valid. It makes sense to list other operators without FIP, even if they are often trams and subways. Otherwise, it's hard for users to understand why FIP is valid on the Elizabeth Line but not on other Underground lines. -->
@@ -48,17 +56,7 @@ Additionally, there are many leisure and tourist attractions that offer "2FOR1" 
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                                                                                      | Border Points                    |
-| ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
-| [Netherlands](/country/netherlands) ([Stena Line BV](/operator/stl))                                                         | Harwich P.Q.                     |
-| [France](/country/france), [Belgium](/country/belgium), [Netherlands](/country/netherlands) ([Eurostar](/operator/eurostar)) | London St. Pancras International |
-| [Ireland](/country/ireland) ([CIE](/operator/cie))                                                                           | Dundalk                          |
-| [Ireland](/country/ireland) ([Stena Line Limited](/operator/sll))                                                            | Holyhead, Fishguard              |
-| [United Kingdom](/country/united-kingdom) ([Stena Line Limited](/operator/sll))                                              | Cairnryan, Liverpool, Belfast    |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Netherlands
 
@@ -74,7 +72,7 @@ From Calais, there is also the LeShuttle Motorail train through the Eurotunnel, 
 
 ### Ireland
 
-From Dublin and Rosslare, Irish Ferries and Stena Line Limited ferries operate to Holyhead and Fishguard in Wales. Ferry connections from [Stena Line Limited](/operator/sll) can be used at a discount with Stena Line FIP Coupons or FIP 50 Tickets.
+From Dublin, Irish Ferries and [Stena Line Limited](/operator/sll) operate ferries to Holyhead in Wales. From Rosslare, Irish Ferries operates ferries to Pembroke in Wales and [Stena Line Limited](/operator/sll) operates ferries to Fishguard in Wales. Ferry connections from [Stena Line Limited](/operator/sll) can be used at a discount with Stena Line FIP Coupons or FIP 50 Tickets.
 
 {{% highlight tip %}}
 Stena Line Limited and Irish Ferries offer tickets that allow combined train and ferry travel at a reduced price. No additional FIP discount is available on these tickets.

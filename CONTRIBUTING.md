@@ -33,6 +33,12 @@ First of all, we have to the install the node packages by running:
 npm i
 ```
 
+The CMS admin interface (`/admin`) is bundled separately with Vite and is not rebuilt automatically by Hugo. Run the following command whenever you change files in `assets/admin/` (or after installing/updating packages) to (re)generate it:
+
+```zsh
+npm run build:admin
+```
+
 Then, we can start the integrated hugo server with:
 
 ```zsh
@@ -47,7 +53,7 @@ To initialize the search index, run the following command in a separate terminal
 npx -y pagefind --site public
 ```
 
-### Run prek hooks
+### Run pre-commit hooks
 
 We use the [prek framework](https://prek.dev/) to run some checks to ensure a consistent code quality.
 
@@ -66,6 +72,13 @@ prek install
 ```
 
 ## Content Contributions
+
+### Use the CMS for local changes
+
+If you have built the admin interface before using `npm run build:admin` and started the development server with `hugo server`, you can access the CMS at `http://localhost:1313/admin`. On the login screen select "Work with Local Repository" and then select the root of the repository on your disk. Changes are then written back to your local repository. Once you have finished editing, you can commit and push the changes manually using Git.
+
+> [!NOTE]
+> The CMS for local changes does not work with Firefox or Safari, so use a Chromium based browser instead.
 
 ### Add new pages
 
@@ -89,7 +102,7 @@ hugo new booking/${PLATFORM} # Replace ${PLATFORM} with the name of the booking 
 
 ### Use AI for translation and quality checks
 
-We provide commands to automatically translate and check pages. To define the commands, we use the [OpenCode AI framework](https://opencode.ai/). It's open source and can be used with different providers, models (OpenAI, Github Copilot, Anthropic), and [IDEs](https://opencode.ai/docs/ide/#installation).
+We provide commands to automatically translate and check pages. To define the commands, we use the [OpenCode AI framework](https://opencode.ai/). It's open source and can be used with different providers, models (OpenAI, GitHub Copilot, Anthropic), and [IDEs](https://opencode.ai/docs/ide/#installation).
 
 #### Installation
 
@@ -98,9 +111,16 @@ We provide commands to automatically translate and check pages. To define the co
 3. Open the OpenCode CLI with `opencode` in a terminal.
 4. Run `/models` to select the model you want to use.
 
-Inside the OpenCode Terminal, you can ask any question, similarly to Github Copilot or Claude Chat. In addition, we provide helpful commands:
+Inside the OpenCode Terminal, you can ask any question, similarly to GitHub Copilot or Claude Chat. In addition, we provide helpful commands:
 
 - `/translate {page}`: Update the translations and add missing translations of the page. `{page}` can be the name of an operator, a country, a booking plattform, or a path to a file.
 - `/check {page}`: Check the page for common mistakes and report them. `{page}` can be the name of an operator, a country, a booking plattform, or a path to a file.
 
 That's the recommended way. However, you can still use other frontend ends like GitHub Copilot Chat and Claude Code. We provide an [`AGENTS.md`](https://agents.md/) file for these providers in the repository, but the custom commands are not available without OpenCode.
+
+## Technical Contributions
+
+### Coding guidelines
+
+- Use the [BEM methodology](https://getbem.com/) for CSS class names.
+- Organize reusable UI components according to Atomic Design, and use BEM for their class names.

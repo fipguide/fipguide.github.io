@@ -1,10 +1,9 @@
 ---
-draft: false
-title: "ŁKA"
+title: ŁKA
 country:
-  - "poland"
-operator: "lka"
-
+  - poland
+content_images:
+  - image.webp
 aliases:
   - /booking/lka-ticket-machine
   - /booking/lka-ticket-office
@@ -23,6 +22,7 @@ Sur son site Web, ŁKA propose une [carte d’aperçu des lignes](https://lka.lo
 ## Validité des Billets FIP
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" >}}
 
 Les Coupons FIP et les Billets FIP 50 sont valides chez ŁKA.
@@ -38,8 +38,7 @@ Pour les trajets avec différents exploitants en Pologne, un Billet FIP 50 inint
     title="ŁKA Sprinter (ŁS)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains régionaux circulant entre Łódź et Varsovie, ne s’arrêtant qu’à quelques gares en chemin. Certains trains ne s’arrêtent qu’aux gares les plus importantes des deux villes et pas du tout entre les deux. Les trains portent l’abréviation `ŁS` au début dans les systèmes d’information, suivie d’un numéro de train spécifique.
@@ -55,8 +54,7 @@ Une réservation gratuite est possible dans ces trains. Cependant, ils peuvent �
     title="ŁKA Train régional (ŁKA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Tous les trains ŁKA qui ne circulent pas sur la ligne Sprinter entre Łódź et Varsovie. Les trains portent l’abréviation `ŁKA` au début dans les systèmes d’information, suivie d’un numéro de train spécifique. Aucune réservation n’est possible ici. Seuls les billets de 2ème classe sont proposés, car il n’y a pas de 1ère classe dans les trains ŁKA.
@@ -68,8 +66,11 @@ Tous les trains ŁKA qui ne circulent pas sur la ligne Sprinter entre Łódź et
     title="Bus"
     type="bus"
     fip_accepted=unknown
+    reservation="not-possible"
 %}}
+
 Nous ne disposons actuellement d’aucune information sur la validité des Billets FIP dans les autobus exploités par ŁKA. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
+
 {{% /train-category %}}
 
 ## Achat de billets et réservations
@@ -87,9 +88,9 @@ Les réservations pour les trains `ŁS` peuvent être réservées gratuitement d
 
 ### En gare
 
-{{% booking id="lka-ticket-machine"/%}}
+{{% booking id="lka-ticket-machine" /%}}
 
-{{% booking id="lka-ticket-office"/%}}
+{{% booking id="lka-ticket-office" /%}}
 
 ### À bord du train
 
@@ -97,7 +98,15 @@ Les Billets FIP 50 peuvent également être achetés directement dans le train. 
 
 ## Réductions
 
-Pour les billets réguliers, les enfants de moins de 4 ans voyagent gratuitement. Les enfants jusqu’à 11 ans inclus bénéficient de 50 % de réduction sur le tarif adulte. À partir de 12 ans, plein tarif adulte. [^1]
+{{< children-discount >}}
+
+Pour les billets réguliers, les réductions suivantes s’appliquent aux enfants :
+
+| Âge                                      | Réduction          |
+| ---------------------------------------- | ------------------ |
+| {{< icon "stroller" >}} 0–3 ans          | Gratuit[^1]        |
+| {{< icon "child_care" >}} 4–11 ans       | 50 % de remise[^1] |
+| {{< icon "person" >}} à partir de 12 ans | Tarif normal[^1]   |
 
 {{% highlight tip %}}
 Indépendamment du FIP, Polregio propose un billet week-end avantageux qui, sous la forme du « BILET TURYSTYCZNY », est également valable dans les trains ŁKA normaux. Il permet de voyager du vendredi 18h au lundi 6h dans tous les trains « Regio » de Polregio ainsi que dans tous les trains de KW, KMŁ, Arriva RP et ŁKA (sauf ŁKA Sprinter). Plus d’informations sur le [site Web de Polregio](https://bilety.polregio.pl/en/sieciowe/47).

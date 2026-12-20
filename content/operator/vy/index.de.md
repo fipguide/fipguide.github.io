@@ -1,10 +1,10 @@
 ---
-draft: false
-title: "Vy Group"
+title: Vy Group
+shortName: Vy
 country:
-  - "norway"
-operator: "vy"
-
+  - norway
+content_images:
+  - image.webp
 aliases:
   - /booking/entur-chat
   - /booking/entur-phone
@@ -30,6 +30,7 @@ Online ist das [Streckennetz der Vy](https://www.vy.no/files/eyx1eny7/vyno-produ
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP-Vergünstigungen werden von den drei Betreibern Vy, SJ Nord und Go-Ahead Nordic anerkannt.
@@ -42,8 +43,7 @@ Auf dem FIP Ausweis und den FIP Freifahrtscheinen ist allerdings nur **Vy Group 
     title="Fjerntog (F)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Fernzüge auf den Hauptstrecken des Landes mit Café. Teilweise werden die Züge als Nachtzüge mit Sitz-, Liege- und Schlagwagen geführt. In der Verbindungsauskunft auf [Entur](https://entur.no/) sind die Nachtzüge mit einem Halbmond {{% icon "bedtime" %}} gekennzeichnet.
@@ -74,12 +74,12 @@ Auf den Linien F4, F5, F6 und F7 ist eine Reservierung erforderlich:
 | PlusNight {{< icon "bedtime" >}}                                                             | 500 kr (F5, F6) <br> 680 kr (F4)                 | 0 kr                  |
 | Sleeper {{< icon "bedtime" >}} <br><small>Reservierung ist für zwei Personen gültig.</small> | 1000 kr (F5) <br> 1250 kr (F6) <br> 1350 kr (F4) | 0 kr                  |
 
-{{% highlight tip %}}
+{{< highlight tip >}}
 **Nachtzug: Aufenthalt, Dusche und Früstück**
 
 Die Bahngesellschaften betreiben Kooperationen mit lokalen Hotels.
 Mit einem Ticket für den Nachtzug kann man die Zeit bis zur Abfahrt in der Hotel-Lobby verbringen. Nach Ankunft des Zuges kann zu einem guten Preis-Leistungs-Verhältnis im Hotel gefrühstückt und/oder geduscht werden.
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
@@ -88,8 +88,7 @@ Mit einem Ticket für den Nachtzug kann man die Zeit bis zur Abfahrt in der Hote
     title="Regionekspress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Der Regionekspress verbindet Orte und Städte mit Halten an den wichtigsten Stationen. Teilweise führen die Züge Automaten für Snacks und Getränke mit.
@@ -101,9 +100,9 @@ Der Regionekspress verbindet Orte und Städte mit Halten an den wichtigsten Stat
 - RE20: Oslo S – Halden – (Göteborg – Malmö)
 - RE30: Oslo S – Nittedal – Jaren/Gjøvik (Gjøvikbanen)
 
-{{% highlight important %}}
+{{< highlight important >}}
 Auf dem RE20 wird FIP nur zwischen Oslo S und Halden anerkannt, aber nicht bei der grenzüberschreitenden Fahrt.
-{{% /highlight %}}
+{{< /highlight >}}
 
 {{% /train-category %}}
 
@@ -112,8 +111,7 @@ Auf dem RE20 wird FIP nur zwischen Oslo S und Halden anerkannt, aber nicht bei d
     title="Regiontog (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Der Regiontog verbindet Orte und Städte mit Halten an fast allen Stationen. Teilweise führen die Züge Automaten für Snacks und Getränke mit.
@@ -151,8 +149,7 @@ Auf den Linien R60 und R65 ist eine kostenfreie Reservierung erforderlich.
     title="Lokaltog (L)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Lokalzüge in den Ballungsräumen Oslo, Bergen und Stavanger.
@@ -176,15 +173,14 @@ Züge, welche mit X markiert sind, halten nicht an allen Stationen (z. B. L2x).
     title="Flytog (FLY)"
     type="highspeed"
     fip_accepted=false
-    reservation_required=nil
-    reservation_possible=nil
 %}}
 
 Flytoget ist der Flughafenexpress zwischen Oslo Airport und Oslo S. FIP-Vergünstigungen können hier nicht genutzt werden.
 
-{{% highlight tip %}}
+{{< highlight tip >}}
 Alternativ können jedoch die Regionalzuglinien R10, R11 und R12 für die Fahrt zum Flughafen mit FIP genutzt werden. Weitere Informationen im Abschnitt [Oslo Airport](#oslo-airport)
-{{% /highlight %}}
+{{< /highlight >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -192,8 +188,6 @@ Alternativ können jedoch die Regionalzuglinien R10, R11 und R12 für die Fahrt 
     title="Vy express / Vy flybussen"
     type="bus"
     fip_accepted=false
-    reservation_required=nil
-    reservation_possible=nil
 %}}
 
 Vy betreibt ein Netzwerk an Fernbuslinien, welche allerdings nicht mit FIP genutzt werden können.[^1]
@@ -255,7 +249,7 @@ Für die Reservierung im Sitz-, Liege- oder Schlafwagen ist unabhängig von der 
 
 {{% booking id="entur-ticket-office" /%}}
 {{% booking id="db-ticket-office"
-    classes=nil
+    fip_50=false
 /%}}
 
 An Ticketautomaten können FIP Vergünstigungen nicht erworben werden.
@@ -266,7 +260,17 @@ Im Zug können FIP Vergünstigungen nicht erworben werden.
 
 ## Ermäßigungen
 
-Bei öffentlichen Fahrpreisen reisen Kinder bis 6 Jahre kostenlos, Kinder bis 18 Jahren erhalten eine Ermäßigung auf den Erwachsenenpreis. Ab 18 Jahren gilt der reguläre Erwachsenenfahrpreis.[^2]
+{{< children-discount >}}
+
+| Alter                                | Ermäßigung                                                   |
+| ------------------------------------ | ------------------------------------------------------------ |
+| {{< icon "child_care" >}} 0–5 Jahre  | Kostenlos[^2]                                                |
+| {{< icon "child_care" >}} 6–17 Jahre | 75% Ermäßigung auf Single Ticket und Flex Refundable[^2][^4] |
+| {{< icon "person" >}} ab 18 Jahre    | Regulärer Preis[^2]                                          |
+
+{{% highlight tip %}}
+Die 75% Ermäßigung für Kinder von 6 bis einschließlich 17 Jahre auf Single Ticket und Flex Refundable ist günstiger als der FIP-Tarif für Kinder.
+{{% /highlight %}}
 
 ## Tarifliche Besonderheiten
 
@@ -293,7 +297,7 @@ Allein auf der Fahrt von Trondheim nach Storlien wird FIP auf dem kompletten Lau
 
 **Mehr Informationen zu den Tarifgebieten:**
 
-- Ruter (Oslo): https://ruter.no/en/about-our-tickets/zones-and-zone-maps
+- Ruter (Oslo): https://ruter.no/en/about-our-tickets/zones
 - Skyss (Bergen): https://www.skyss.no/en/tickets-and-prices/prize-zones
 - AtB (Trøndelag): https://www.atb.no/en/zones-and-zone-maps
 - Kolumbus (Rogaland): https://www.kolumbus.no/en/tickets/zones-and-zone-maps
@@ -317,6 +321,10 @@ Die Flåmbahn zwischen Myrdal und Flåm wird von Vy betrieben, ist aber von FIP 
 
 Die Ofotbanen zwischen Narvik und Bjørnfjell ist von FIP Vergünstigungen ausgeschlossen.[^1]
 
+## Loungezugang
+
+SJ plant, im Januar 2027 eine Lounge am Osloer Hauptbahnhof zu eröffnen. Eine Reservierung in einer der Kategorien Premium, Premium Pluss oder Sleeper sollte zum Zutritt berechtigen. Erfahrungsberichte können gerne in der [FIP Guide Community](https://discord.com/invite/5nWS9Eu9zz) geteilt werden, damit wir diese Information aktualisieren können. [Ankündigung zur SJ Lounge](https://www.sj.no/en/2026/09/07/sj-opens-norways-first-lounge-for-train-passengers-at-oslo-central-station/).
+
 ## Quellen
 
 [^1]: [Entur – FIP travel in Norway](https://personalbillett.entur.no/fip-travel-in-norway)
@@ -324,3 +332,5 @@ Die Ofotbanen zwischen Narvik und Bjørnfjell ist von FIP Vergünstigungen ausge
 [^2]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782286-norway.html)
 
 [^3]: [Feedback: FIP in Norway: R71 Trondheim – Storlien](https://github.com/fipguide/fipguide.github.io/issues/858)
+
+[^4]: [Vy – Discounts](https://www.vy.no/en/buy-tickets/train-tickets/discount#item-ec7c80089f44)

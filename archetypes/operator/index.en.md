@@ -1,12 +1,12 @@
 ---
-draft: false
 title: "{{ .File.ContentBaseName | upper }}"
 country:
   # Add the abbreviations of the countries the railway company operates in.
   - "country1"
   - "country2"
   - "country3"
-operator: "{{ .File.ContentBaseName }}"
+content_images:
+  - "image.webp"
 ---
 
 <!-- Remove the WIP snippet if the page is complete -->
@@ -43,7 +43,7 @@ operator: "{{ .File.ContentBaseName }}"
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50 / FIP 75" >}}
-{{< fip-validity type="fip-global-fare" status="valid" disable_dialog="true" >}}
+{{< fip-validity type="fip-global-fare" status="valid" disable_dialog=true >}}
 
 <!--
   Where are FIP 50 Tickets/FIP Coupons valid and are there any restrictions? Which ticket is required for entry (e.g., continuous FIP 50 ticket or FIP Coupons of both countries)?
@@ -57,8 +57,7 @@ operator: "{{ .File.ContentBaseName }}"
   - `title`: Title of the train category
   - `type`: `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` or `ship`
   - `fip_accepted`: true, false, partially
-  - `reservation_required`: true, false, partially
-  - `reservation_possible`: true, false, partially (default false, can be omitted if reservation_required is true)
+  - `reservation`: required, partially-required, possible, partially-possible, not-possible (or can be omitted if no reservation applies)
   - `route_overview_url`: Link to a page with an overview of the routes of this category (can be omitted if not available)
   - `additional_information_url`: Link to a page with additional information about this category (can be omitted if not available)
 -->
@@ -68,8 +67,7 @@ operator: "{{ .File.ContentBaseName }}"
     title="title"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://example.com"
     additional_information_url="https://example.com"
 %}}
@@ -78,9 +76,9 @@ operator: "{{ .File.ContentBaseName }}"
   A description of the train category can be added here.
 -->
 
-{{% highlight confusion %}}
-This highlight can be added if there is a risk that the train category could be confused with another one.
-{{% /highlight %}}
+{{% confusion country %}}
+This snippet can be added if there is a risk that the train category could be confused with another one. The country where the confusion might arise should be specified as a parameter using its English abbreviation, so that a link can be generated to the relevant section where the train operator can be identified.
+{{% /confusion %}}
 
 {{% highlight important %}}
 Further important information can be added here.
@@ -141,11 +139,11 @@ Further important information can be added here.
 
 {{% booking id="booking_id"
     subtitle="This subtitle is displayed in the summary of the expander and should not take too much space."
-    reservations=nil
-    fip_50=false
-    fip_global_fare=true
     classes.first="€20"
     classes.second="€10"
+    fip_50=false
+    fip_global_fare=true
+    reservations=nil
 %}}
 
 <!-- This is an information text that can contain country specific information and is displayed in the expanded part. -->
@@ -184,6 +182,8 @@ Further important information can be added here.
 <!--
   Description of the special condition, if there are special regulations on certain routes.
 -->
+
+## Lounge access
 
 ## Recommendations
 

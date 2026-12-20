@@ -1,11 +1,12 @@
 ---
-draft: false
-title: "Schweizer Privatbahnen"
-description: "Informationen über die FIP-Bedingungen bei den Schweizer Privatbahnen."
+title: Schweizer Privatbahnen
+shortName: SP
+description: Informationen über die FIP-Bedingungen bei den Schweizer Privatbahnen.
 country:
-  - "switzerland"
-  - "italy"
-operator: "sp"
+  - switzerland
+  - italy
+content_images:
+  - image.webp
 ---
 
 In der [Schweiz](/country/switzerland "Schweiz") gibt es neben der Staatsbahn [SBB CFF FFS](/operator/sbb "SBB CFF FFS") und der kleineren BLS auch noch einen Zusammenschluss vieler verschiedener Eisenbahnverkehrsunternehmen, die als _Schweizer Privatbahnen_ zusammengefasst werden. Darunter sind sowohl reguläre Züge im Schweizer Streckennetz, als auch eher touristische Verkehre. Neben Zügen sind hier auch einige Schiffe, Seilbahnen oder Busse zu finden.
@@ -19,6 +20,7 @@ In der [Schweiz](/country/switzerland "Schweiz") gibt es neben der Staatsbahn [S
 ## Gültigkeit FIP Tickets
 
 {{< fip-validity type="fip-coupon" status="valid" >}}
+
 {{< fip-validity type="fip-reduced-ticket" status="valid" subtitle="FIP 50" >}}
 
 FIP 50 Tickets gelten in allen aufgeführten Bahnunternehmen, siehe [Zug- und Busbetreiber](#zug--und-busbetreiber), sowie bei den [Schiffbetreibern](#betreiber-von-schiffen). FIP Freifahrtscheine gelten mit wenigen Ausnahmen auch überall.
@@ -34,8 +36,9 @@ Bei den folgenden Betreibern wird FIP akzeptiert:
     title="Appenzeller Bahnen (AB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Appenzeller Bahnen betreiben ein Netz von Eisenbahnen in den Kantonen Appenzell Innerrhoden, Appenzell Ausserrhoden, St. Gallen und Thurgau. Dabei gibt es Verkehre in Normal-, Schmal- und Meterspur. Auch Zahnradabschnitte gibt es im Streckennetz. Zudem werden einzelne Busse eingesetzt.
 
 Alle diese Verkehre können mit FIP genutzt werden.
@@ -56,8 +59,9 @@ Alle diese Verkehre können mit FIP genutzt werden.
     title="Aare Seeland mobil (ASM)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Das Verkehrsunternehmen Aare Seeland mobil betreibt mehrere Meterspur-Linien in der Schweiz. Außerdem werden im Busverkehr eine große Anzahl an Linienbussen betrieben.
 
 Alle diese Verkehre können mit FIP genutzt werden.
@@ -77,8 +81,9 @@ Alle diese Verkehre können mit FIP genutzt werden.
     title="Aargau Verkehr AG (AVA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Das Verkehrsunternehmen Aargau Verkehr AG entstand durch die Fusion der BDWM Transport (BDWM) und Wynental- und Suhrentalbahn (WSB). Das Streckennetz umfasst drei meterspurige Straßenbahn- / Eisenbahnstrecken in den Kantonen Aargau und Zürich sowie mehrere Linien im Busverkehr.
 
 Während auf den im Folgenden genannten Bahnstrecken und im Busverkehr FIP-Vergünstigungen gültig sind, ist uns unbekannt ob FIP auf der Limmattalbahn, die als Straßenbahn zwischen Zürich Altstetten und Killwangen-Spreitenbach verkehrt, gültig ist.
@@ -96,8 +101,9 @@ Während auf den im Folgenden genannten Bahnstrecken und im Busverkehr FIP-Verg�
     title="Baselland Transport (BLT)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Baselland Transport AG betreibt einzelne Straßenbahnen und Busse im Linienverkehr im Raum Basel. Während auf den Buslinien überall FIP gültig ist, ist uns dies bei den Straßenbahnen nicht bekannt. Nur die unten stehenden Strecken können gesichert mit FIP genutzt werden.
 
 #### Strecken im Linienverkehr
@@ -112,8 +118,9 @@ Die Baselland Transport AG betreibt einzelne Straßenbahnen und Busse im Linienv
     title="Chemins de fer du Jura (CJ)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Chemins de fer du Jura, auf deutsch Jurabahnen, sind eine Eisenbahngesellschaft im Jura in der Schweiz. Neben einer Normalspurstrecke betreiben sie mehrere Strecken in Meterspur. Auch Buslinien werden durch sie betrieben.
 
 Alle diese Verkehre können mit FIP genutzt werden.
@@ -131,16 +138,16 @@ Alle diese Verkehre können mit FIP genutzt werden.
     title="Ferrovie Autolinee Regionali Ticinesi (FART)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Die Ferrovie autolinee regionali ticinesi (FART) betreibt neben einigen Buslinien auch den Schweizer Abschnitt der Centovallibahn von Locarno nach Domodossola in Italien, auf der auch der Treno Panoramico Vigezzo Vision verkehrt.
 
 Auch wenn die Centovallibahn nach Italien führt, sind FIP-Tickets der SP auf der kompletten Strecke gültig, da der italienische Abschnitt von der SSIF, ebenfalls SP FIP-Mitglied, betrieben wird.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In einigen Zügen ist ein Panoramaaufschlag in Höhe von 1,50 € zu zahlen. Die betroffenen Zugverbindungen sind nur [Online auf der Centovalli Website](https://www.vigezzinacentovalli.com/de/informationen/zuege-mit-zuschlag/) und nicht über die Verbindungsauskunft einsehbar. Der Zuschlag kann [online](https://www.vigezzinacentovalli.com/de/informationen/zuege-mit-zuschlag/) oder vor Ort im Zug erworben werden.
-{{% /highlight %}}
+{{< /highlight >}}
 
 Außerdem werden von FART zwei Kleinseilbahnen betrieben. Bei diesen ist nicht bekannt, ob hier FIP anerkannt wird.
 
@@ -165,8 +172,9 @@ Sitzplatzreservierungen können [Online auf der Centovalli Website](https://pren
     title="Forchbahn (FB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Forchbahn ist eine meterspurige Schmalspurbahn, die zwischen Zürich und Esslingen verkehrt. Innerhalb von Zürich fährt sie auf dem regulären Straßenbahnnetz, hält dabei aber als Schnelllinie nur an den wichtigsten Haltestellen. Sie ist als Linie S18 in das Netz der S-Bahn Zürich integriert. FIP ist auf der kompletten Strecke gültig.
 
 #### Strecken im Linienverkehr
@@ -180,8 +188,9 @@ Die Forchbahn ist eine meterspurige Schmalspurbahn, die zwischen Zürich und Ess
     title="Frauenfeld–Wild-Bahn (FW)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Frauenfeld–Wild-Bahn ist eine meterspurige Schmalspurbahn, die zwischen Wil im Kanton St. Gallen und Frauenfeld im Thurgau verkehrt. FIP ist auf der kompletten Strecke gültig.
 
 #### Strecken im Linienverkehr
@@ -195,8 +204,9 @@ Die Frauenfeld–Wild-Bahn ist eine meterspurige Schmalspurbahn, die zwischen Wi
     title="Jungfraubahn (JB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Jungfraubahn ist ein Konsortium von ehemals eigenständigen Privatbahnen, die rund um das Jungfraujoch verkehren. Es besteht aus den einzelnen Betreibern:
 
 - Grindelwald-First-Bahn (BGF)
@@ -216,26 +226,50 @@ Auf folgenden Abschnitten gelten FIP Freifahrtscheine und FIP 50 Tickets uneinge
 - WAB: Grindelwald nach Lauterbrunnen über Kleine Schiedegg und Wengen
 - BLM: Lauterbrunnen nach Grütschalp (Seilbahn)
 - BLM: Grütschalp nach Murren (Zug)
-- JB: Eiger Express Seilbahn von Grindelwald nach Eigergletscher
 
 Auf folgenden Abschnitten gelten keine FIP Freifahrtscheine, jedoch FIP 50 Tickets:
 
 - BGF: Grindelwald – First (Gondel)
-- BOB: Wilderswil – Schynige Platte (Zug)
+- SPB: Wilderswil – Schynige Platte (Zug)
 - HB: Interlaken – Harder Kulm (Standseilbahn)
 - JB: Kleine Scheidegg – Jungfraujoch (Zug)
 
 Auf folgenden Routen werden keine FIP Vergünstigungen gewährt:
 
+- Eiger Express Seilbahn von Grindelwald nach Eigergletscher [^5]
 - Heimwehfluhbahn Standseilbahn von Interlaken nach Heimwehfluh
 - Luftseilbahn Wengen – Männlichen
 - Gondelbahn Grindelwald – Männlichen (GGM)
 - Seilbahn Mürren – Allmendhubel (SMA)
 - Luftseilbahn Stechelberg – Mürren – Schilthorn (LSMS)
 
-{{% highlight inofficial %}}
-Uns wurde berichtet, dass die Mitnahme von Wintersportausrüstung (Ski, Snowboard) bei den Jungfraubahnen bei der Nutzung von FIP nicht möglich ist.
-{{% /highlight %}}
+{{< highlight inofficial >}}
+Die Nutzung der Jungfraubahnen mit FIP ist nur als öffentlicher Nahverkehr vorgesehen.
+
+Uns wurde berichtet, dass eine Nutzung von FIP bei Reisen in Wintersportausrüstung nicht möglich ist. Hintergrund ist, dass FIP nicht als Skipass genutzt werden soll. Eine offizielle tarifliche Regelung ist uns hierzu nicht bekannt. Für An- und Abreisen ins Skigebiet kann FIP genutzt werden, sofern die Linie von FIP abgedeckt ist.
+{{< /highlight >}}
+
+{{% /train-category %}}
+
+{{% train-category
+    id="leb"
+    title="Lausanne-Echallens-Bercher-Bahn (LEB)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+%}}
+
+Die Lausanne-Echallens-Bercher-Bahn (LEB) ist eine meterspurige Privatbahn im Schweizer Kanton Waadt. Sie verbindet das Zentrum von Lausanne mit dem Gros-de-Vaud. [^6]
+
+In Lausanne verkehrt die LEB vom Bahnhof Lausanne-Flon. Dieser liegt etwa 12 Gehminuten bergauf vom Hauptbahnhof Lausanne entfernt, kann jedoch auch mit der Metro Lausanne erreicht werden. In dieser sind jedoch keine FIP-Vergünstigungen gültig.
+
+{{< highlight inofficial >}}
+Auf gelegentlich verkehrenden Dampfsonderfahrten ist FIP eventuell nicht gültig.
+{{< /highlight >}}
+
+#### Strecken im Linienverkehr
+
+- Lausanne-Flon – Echallens – Bercher
 
 {{% /train-category %}}
 
@@ -244,8 +278,9 @@ Uns wurde berichtet, dass die Mitnahme von Wintersportausrüstung (Ski, Snowboar
     title="Transports de la région Morges-Bière-Cossonay (MBC)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die MBC sind eine regionale Verkehrsgesellschaft im Schweizer Kanton Waadt. Sie betreiben zwei Strecken in Meterspur, diverse Buslinien und eine Standseilbahn.
 
 Die Busse und Schmalspurbahnen können mit FIP genutzt werden, bei der Standseilbahn ist uns nicht bekannt, ob hier FIP anerkannt wird.
@@ -262,9 +297,9 @@ Die Busse und Schmalspurbahnen können mit FIP genutzt werden, bei der Standseil
     title="Matterhorn Gotthard Bahn (MGB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Die Matterhorn Gotthard Bahn besitzt ein 144 Kilometer langes Streckennetz in den Kantonen Wallis, Uri und Graubünden. Während auf einigen Strecken alle FIP Vergünstigungen anerkannt werden, ist dies auf der Strecke zwischen Zermatt und Gornergrat nicht der Fall. Dort können lediglich FIP 50 Tickets genutzt werden. Der Autotransport durch den Furka Tunnel ist komplett von FIP ausgenommen. Auf den Buslinien wird FIP komplett anerkannt.
 
 #### Reservierungen
@@ -284,9 +319,9 @@ Eine Reservierung ist erforderlich beim Glacier Express, der von MGB und der Rh�
     title="Chemin du fer Montreux-Oberland Bernois (MOB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Die Montreux-Berner Oberland-Bahn (MOB) betreibt die meterspurige Bahnstrecke von Montreux nach Lenk im Simmental. Heute verkehren die meisten Züge nur zwischen Montreux und Zweisimmen bzw. weiter nach Interlaken Ost. Die Strecke Zweisimmen – Lenk im Simmental wird eigenständig ohne Durchbindungen bedient.
 
 Daneben ist sie auch das betreibende Eisenbahnverkehrsunternehmen auf den Strecken der Transports Montreux–Vevey–Riviera (MVR), wodurch weitere Schmalspurstrecken sowie Standseilbahnen in den Betrieb der MOB integriert sind.
@@ -314,9 +349,11 @@ Für den GoldenPass Express (Durchgehende Züge von Montreux bis Interlaken Ost)
     title="Transports Montreux–Vevey–Riviera (MVR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Das Verkehrsunternehmen MVR besitzt mehrere Schmalspurstrecken sowie Standseilbahnen in und um Montreux und Vevey am Genfersee. Die Verbindungen auf diesen Strecken werden heute von der MOB betrieben, daher sind Details zur FIP-Gültigkeit unter "Chemin du fer Montreux-Oberland Bernois (MOB)" zu finden.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -324,8 +361,9 @@ Das Verkehrsunternehmen MVR besitzt mehrere Schmalspurstrecken sowie Standseilba
     title="Nyon-St Cergue-Morez (Nyon-La Cure) (NStCM)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die NStCM ist eine Eisenbahngesellschaft im Kanton Waadt. Sie betreibt lediglich die Meterspurstrecke von Nyon am Genfersee nach St Cergue und weiter bis an die französiche Grenze nach La Cure.
 
 FIP ist auf der kompletten Strecke gültig.
@@ -341,8 +379,9 @@ FIP ist auf der kompletten Strecke gültig.
     title="Oensingen-Balsthal-Bahn AG (OeBB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die OeBB (nicht zu verwechseln mit der ÖBB) ist eine Eisenbahngesellschaft im Kanton Solothurn. Sie betreibt lediglich eine 4 Kilometer lange Strecke von Oensingen nach Balsthal.
 
 FIP ist auf der kompletten Strecke gültig.
@@ -358,8 +397,9 @@ FIP ist auf der kompletten Strecke gültig.
     title="RegionAlps (RA)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die RA ist eine Eisenbahngesellschaft im Kanton Wallis und betreibt verschiedene Regionalzuglinien.
 
 FIP ist auf allen Strecken gültig.
@@ -377,8 +417,9 @@ FIP ist auf allen Strecken gültig.
     title="Rigi Bahnen AG (RB)"
     type="funicular"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Rigi-Bahnen sind eine Eisenbahngesellschaft, die zwei Eisenbahnstrecken sowie diverse Seilbahnen betreibt.
 
 FIP ist hier nur teilweise auf den im Folgenden genannten Strecken gültig, auf den anderen Strecken gelten weder FIP Freifahrtscheine noch FIP 50 Tickets.
@@ -407,7 +448,7 @@ FIP ist hier nur teilweise auf den im Folgenden genannten Strecken gültig, auf 
     title="Regionalverkehr Bern-Solothurn (RBS)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
 
 Die RBS ist ein Regionalverkehrsunternehmen und betreibt vier meterspurige Bahnstrecken in den Kantonen Bern und Solothurn. Diese sind auch zum Teil in die S-Bahn Bern integriert. FIP wird auf allen Strecken anerkannt, außer der S9 und Tramlinie 6. Zusätzlich betreibt die RBS auch Buslinien, auf denen FIP vollständig anerkannt wird. [^2]
@@ -433,9 +474,9 @@ Die RBS ist ein Regionalverkehrsunternehmen und betreibt vier meterspurige Bahns
     title="Rhätische Bahn (RhB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Die Rhätische Bahn ist ein Eisenbahnverkehrsunternehmen, das hauptsächlich im Kanton Graubünden verkehrt, aber auch bis nach Italien fährt. Es ist international vor allem für die Panorama-Züge Bernina Express und Glacier Express bekannt. Auch Busse werden durch die RhB betrieben.
 
 FIP ist fast auf allen Verbindungen gültig. Keine Vergünstigungen bestehen auf den Autozügen durch die Albula und Vereina Tunnel.
@@ -462,14 +503,14 @@ Eine Reservierung ist erforderlich für den Glacier Express, siehe [eigener Absc
     title="Schweizerische Südostbahn (SOB)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
+
 Die Schweizerische Südostbahn betreibt Linienverkehr sowohl auf eigenen als auch einigen Strecken der SBB. In Kooperation mit der SBB werden auch die überregional bekannten Züge Voralpen-Express/Treno Gottardo, Alpenrhein-Express und der Aare Linth durch die SOB betrieben.
 
-{{% highlight important %}}
+{{< highlight important >}}
 Bei FIP-Vergünstigungen ist zu beachten, dass die Freifahrtscheine für SP nicht auf Strecken gelten, auf denen die SOB in Kooperation mit der SBB verkehrt, so zum Beispiel zwischen Basel SBB und Arth-Goldau. Auf diesen Routen gelten stattdessen nur FIP Freifahrtscheine der SBB. Durchgehende FIP 50 Tickets sind dagegen möglich.
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Strecken ohne SBB Kooperation (Freifahrtschein SP erforderlich)
 
@@ -487,16 +528,16 @@ Auf allen anderen Routen gilt nur der SBB Freifahrtschein.
     title="Società Subalpina di Imprese Ferroviarie (SSIF)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Die Società Subalpina di Imprese Ferroviarie betreibt den italienischen Abschnitt der aus dem schweizerischen Locarno kommenden Centovallibahn von Camedo bis Domodossola in Italien, inklusive des Treno Panoramico Vigezzo Vision.
 
 FIP-Tickets der SP sind auf der kompletten Strecke gültig, auch auf dem Schweizer Abschnitt, da dieser durch die FART betrieben wird, die ebenfalls Teil von SP ist.
 
-{{% highlight important %}}
+{{< highlight important >}}
 In einigen Zügen ist ein Panoramaaufschlag in Höhe von 1,50 € zu zahlen. Die betroffenen Zugverbindungen sind nur [Online auf der Centovalli Website](https://www.vigezzinacentovalli.com/de/informationen/zuege-mit-zuschlag/) und nicht über die Verbindungsauskunft einsehbar. Der Zuschlag kann [online](https://www.vigezzinacentovalli.com/de/informationen/zuege-mit-zuschlag/) oder vor Ort im Zug erworben werden.
-{{% /highlight %}}
+{{< /highlight >}}
 
 #### Reservierungen
 
@@ -513,22 +554,13 @@ Sitzplatzreservierungen können [Online auf der Centovalli Website](https://pren
 {{% /train-category %}}
 
 {{% train-category
-    id="stb"
-    title="Sensetalbahn (STB)"
-    type="regional"
-    fip_accepted=true
-    reservation_required=false
-%}}
-Die Sensetalbahn betrieb die Strecke Flamatt – Laupen – Gümmenen, die heute jedoch durch die BLS betrieben wird. Es ist daher fraglich, ob die STB hier noch aufzuführen ist.
-{{% /train-category %}}
-
-{{% train-category
     id="szu"
     title="Sihltal Zürich Uetliberg Bahn (SZU)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die SZU betreibt die beiden S-Bahn Linien S4 und S10 der S-Bahn Zürich. Diese führen von Zürich HB nach Sihlwald bzw. auf den Uetliberg. Beide sind in FIP integriert.
 
 #### Strecken im Linienverkehr
@@ -543,8 +575,9 @@ Die SZU betreibt die beiden S-Bahn Linien S4 und S10 der S-Bahn Zürich. Diese f
     title="Regionalbahn THURBO (THURBO)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Thurbo AG ist eine Eisenbahngesellschaft in der Ostschweiz sowie im grenzüberschreitenden Verkehr mit Deutschland und Österreich. Sie betreibt diverse S-Bahn Linien der S-Bahn St. Gallen sowie der S-Bahn Zürich. Dazu kommen noch einzelne `RE` Verbindungen.
 
 FIP-Freifahrtscheine sind auf allen Strecken innerhalb der Schweiz gültig. Die internationalen Abschnitte werden dagegen in Deutschland von der SBB GmbH und in Österreich von der ÖBB übernommen. Nach Österreich wird daher zusätzlich ein Freifahrtschein der ÖBB benötigt, die Strecken nach Deutschland sind mit FIP nicht nutzbar. Ausnahmen stellen die Fahrten von der Schweiz bis Konstanz und bis Waldshut dar, da diese als Grenzbahnhöfe gelten. FIP 50 Tickets können für alle Strecken innerhalb der Schweiz sowie den Strecken nach Österreich, nach Konstanz und nach Waldshut erworben werden.
@@ -555,7 +588,8 @@ FIP-Freifahrtscheine sind auf allen Strecken innerhalb der Schweiz gültig. Die 
 
 - Wil – St. Gallen – Schaffhausen (S1)
 - Nesslau-Neu St. Johann – St. Gallen – Altstätten (S2)
-- Weinfelden – St. Gallen (– St. Margrethen) (S5)
+- Weinfelden – St. Gallen (S5)
+- Weinfelden – St. Gallen – St. Margrethen – Bregenz (S3)
 - Weinfelden – Romanshorn (– Rorschach) (einzelne Züge: – St. Margrethen – Lindau-Insel) (S7)
 - Wil – Wattwil (S9)
 - Wil – Romanshorn (S10)
@@ -565,7 +599,7 @@ FIP-Freifahrtscheine sind auf allen Strecken innerhalb der Schweiz gültig. Die 
 - Herisau – St. Gallen – Konstanz (RE 1)
 - St. Gallen – Buchs SG – Sargans (RE 13)
 
-Die S5 fährt nur stündlich bis St. Margrethen, ansonsten endet sie in St. Gallen. Die S7 verkehrt stündlich zwischen Weinfelden und Rorschach und wird vereinzelt über St. Margrethen bis Lindau-Insel verlängert. Ab St. Margrethen (Grenzbahnhof) sind FIP Freifahrtscheine der ÖBB erforderlich.
+Die S5 verkehrt stündlich zwischen Weinfelden und St. Gallen. In der anderen halben Stunde verkehrt stattdessen die S3, ebenfalls stündlich, auf der Strecke Weinfelden – St. Gallen – St. Margrethen – Bregenz. Die S7 verkehrt stündlich zwischen Weinfelden und Rorschach und wird vereinzelt über St. Margrethen bis Lindau-Insel verlängert. Ab St. Margrethen (Grenzbahnhof) sind FIP Freifahrtscheine der ÖBB erforderlich.
 
 ##### Linien im Raum Zürich
 
@@ -576,9 +610,10 @@ Die S5 fährt nur stündlich bis St. Margrethen, ansonsten endet sie in St. Gall
 - Bülach – Koblenz(CH) – Waldshut(D) (S36)
 - Winterthur – Bülach (S41)
 
-Dazu kommen noch Nachtlinien in beiden Regionen, die die normalen S-Bahn Linien in den nächtlichen Stunden ersetzen, die auch mit FIP genutzt werden können.
+Dazu kommen noch Nachtlinien (Nightliner) in beiden Regionen, die in den Nächten auf Samstag und Sonntag (Freitag/Samstag und Samstag/Sonntag) sowie vor einigen wichtigen Feiertagen verkehren und auch mit FIP genutzt werden können.
 
-Ab dem Fahrplanwechsel im Dezember 2026 wird die S5 zur S3 und verkehrt stündlich auf der Strecke Weinfelden – St. Gallen – St. Margrethen – Bregenz.
+Zwischen Winterthur und St. Gallen verkehren die Züge im Halbstundentakt.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -586,9 +621,9 @@ Ab dem Fahrplanwechsel im Dezember 2026 wird die S5 zur S3 und verkehrt stündli
     title="Transports de Martigny et Régions (TMR)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
+
 Die TMR ist eine Verkehrsgesellschaft im Kanton Wallis. Sie betreibt eine Linie im Bahnverkehr, den Mont-Blanc Express. Darüber hinaus betreibt sie auch einige Busse in der Region.
 
 FIP-Vergünstigungen sind zwischen Martigny und Le Châtelard-Frontière auf dem Mont-Blanc-Express gültig. Zwischen Le Châtelard-Frontière und Vallorcine wird die Strecke von der SNCF betrieben, für die dann ebenfalls FIP genutzt werden kann, der Freifahrtschein der SP hat hier jedoch keine Gültigkeit (es muss ein SNCF Freifahrtschein vorliegen).
@@ -610,8 +645,9 @@ Die Züge nach 23 Uhr sind reservierungspflichtig und müssen mindestens 30 Minu
     title="Transports publics du Chablais (TPC)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die TPC betreibt vier meterspurige Eisenbahnstrecken in den Kantonen Waadt und Wallis. Dazu kommen noch einige Buslinien.
 
 Alle Verkehre sind mit FIP-Vergünstigungen der SP nutzbar.
@@ -631,8 +667,9 @@ Alle Verkehre sind mit FIP-Vergünstigungen der SP nutzbar.
     title="Transports publics fribourgeois (TPF)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Freiburgischen Verkehrsbetriebe (französisch Transports publics fribourgeois) betreiben drei Strecken in Normalspur, eine in Schmalspur sowie eine Standseilbahn. Außerdem bieten sie diverse Busse im Linienverkehr an.
 
 Alle Verkehre sind mit FIP-Vergünstigungen der SP nutzbar.
@@ -652,8 +689,9 @@ Alle Verkehre sind mit FIP-Vergünstigungen der SP nutzbar.
     title="Transports Vallée-de-Joux – Yverdon-les-Bains – Sainte-Croix (TRAVYS)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 TRAVYS ist ein Verkehrsunternehmen, das im Norden des Kantons Waadt eine Normalspur- und eine Schmalspurbahn sowie diverse Buslinien betreibt.
 
 Alle diese Verkehre sind mit FIP-Vergünstigungen der SP nutzbar. Die normalspurige Strecke zwischen Le Pont und Le Brassus ist zwar infrastrukturell TRAVYS zugeordnet, wird jedoch von der SBB betrieben.
@@ -670,8 +708,9 @@ Alle diese Verkehre sind mit FIP-Vergünstigungen der SP nutzbar. Die normalspur
     title="Transports Publics Neuchâtelois (TRN)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die Transports Publics Neuchâtelois ist ein Verkehrsunternehmen, das im Kanton Neuenburg Eisenbahn-, Standseilbahnen und Buslinien betreibt. Es tritt unter dem Markennanmen "transN" auf.
 
 Uns ist bekannt, dass vier Routen im Bahnverkehr mit FIP-Vergünstigungen der SP genutzt werden. Wie es auf den restlichen Strecken aussieht, wissen wir leider nicht. Auch über die Nutzung der Standseilbahnen ist uns aktuell nichts bekannt. Im Busverkehr können alle Linien genutzt werden.
@@ -692,9 +731,11 @@ Uns ist bekannt, dass vier Routen im Bahnverkehr mit FIP-Vergünstigungen der SP
     title="Waldenburgerbahn (WB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Als Waldenburgerbahn wird die Bahnstrecke zwischen Liestal und Waldenburg bezeichnet, die in der Zwischenzeit von der Baselland Transport (BLT) betrieben wird. Alle Infos dazu siehe daher eigenen Abschnitt.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -702,9 +743,11 @@ Als Waldenburgerbahn wird die Bahnstrecke zwischen Liestal und Waldenburg bezeic
     title="Wynental- und Suhrentalbahn (WSB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die WSB ist mittlerweile Teil der Aargau Verkehr AG (AVA). Alle Infos dazu siehe eigener Abschnitt.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -712,9 +755,9 @@ Die WSB ist mittlerweile Teil der Aargau Verkehr AG (AVA). Alle Infos dazu siehe
     title="Zentralbahn (ZB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
 %}}
+
 Die Zentralbahn betreibt ein Meterspurnetz, das aus der Brünigbahn (Luzern – Interlaken Ost), der Luzern-Stans-Engelberg-Bahn und aus der Meiringen-Innertkirchen-Bahn (MIB) besteht.
 
 FIP-Vergünstigungen der SP sind auf allen drei Strecken gültig. Auch die mit `PE` gekennzeichneten Züge zwischen Luzern und Interlaken Ost sind ohne Aufschlag nutzbar.
@@ -738,8 +781,9 @@ Eine Reservierung für den `PE` zwischen Luzern und Interlaken Ost kann über di
     title="Bielersee-Schifffahrts-Gesellschaft (BSG)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die BSG betreibt Schiffe auf dem Bielersee (Lac de Bienne) mit den Routen:
 
 - Biel/Bienne – Solothurn (L'Aar/Aarefahrt)
@@ -758,8 +802,9 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf diesen Routen gültig. Transitp
     title="Compagnie générale de navigation (Genfersee) (CGN)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die CGN betreibt verschiedene Schiffsfahrten auf dem Genfersee.
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf allen Routen gültig. Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
@@ -783,8 +828,9 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf allen Routen gültig. Transitpu
     title="Société navigation sur les Lacs du Neuchâtel et Morat (LNM)"
     type="ship"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die LNM betreibt Schiffsfahrten auf dem Neuenburgersee und Murtensee mit den Routen:
 
 - Neuchâtel – Murten
@@ -804,8 +850,9 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf diesen Routen gültig. Transitp
     title="Schifffahrtsgesellschaft des Vierwaldstättersee (SGV)"
     type="ship"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die SGV betreibt verschiedene Schiffsrouten auf dem Vierwaldstättersee. Die 1. Klasse befindet sich auf dem Oberdeck der Schiffe.
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf allen Routen im Linienverkehr gültig (keine Sonderfahrten), außer auf der Autofähre Beckenried – Gersau.
@@ -829,8 +876,9 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
     title="Zürichsee Schifffahrtsgesellschaft (ZSG)"
     type="ship"
     fip_accepted=partially
-    reservation_required=false
+    reservation="not-possible"
 %}}
+
 Die ZSG betreibt verschiedene Schiffsrouten auf dem Zürichsee.
 
 FIP Freifahrtscheine und FIP 50 Tickets sind auf fast allen Routen im Linienverkehr gültig (keine Sonderfahrten), auch auf dem Limmat. Nur die Autofähre Horgen – Meilen ist ausgenommen.
@@ -855,21 +903,27 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
 ### Online
 
 {{% booking id="sbb-website"
-    subtitle="Über die SBB Website können auch viele SP-Fahrten gebucht werden."/%}}
+    subtitle="Über die SBB Website können auch viele SP-Fahrten gebucht werden"
+/%}}
 
 {{% booking id="rhb-website"
-    subtitle="Nur für die Berninabahn (Tirano – St. Moritz)"/%}}
+    subtitle="Für das gesamte Stammnetz der RhB inklusive Berninabahn (Tirano – St. Moritz)"
+/%}}
 
 {{% booking id="db-website"
-    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden."/%}}
+    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden"
+/%}}
 
 ### Vor Ort
 
-{{% booking id="sbb-ticket-office"/%}}
+{{% booking id="sbb-ticket-office" /%}}
 
-{{% booking id="sbb-ticket-machine"/%}}
+{{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office"/%}}
+{{% booking id="db-ticket-office"
+    fip_50=false
+    subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden"
+/%}}
 
 Dazu kommen noch Ticketschalter der einzelnen SP-Bahnen, die meist nur die Tickets der jeweiligen Bahn verkaufen.
 
@@ -879,7 +933,24 @@ Im Zug ist kein Kauf von FIP-Tickets möglich. Es wird eine Strafgebühr erhoben
 
 ## Ermäßigungen
 
-Kinder reisen bei normalen Fahrten (keine Sonderfahrten) bis einschließlich 5 Jahren kostenlos. Kinder bis einschließlich 15 Jahren erhalten eine Ermäßigung von 50 % auf den Erwachsenenfahrpreis. Ab dem vollendeten 16. Lebensjahr gilt der reguläre Fahrpreis für Erwachsene.
+{{< children-discount >}}
+
+| Alter                               | Ermäßigung          |
+| ----------------------------------- | ------------------- |
+| {{< icon "child_care" >}} 0–5 Jahre | Kostenlos[^4]       |
+| {{< icon "person" >}} ab 6 Jahre    | Regulärer Preis[^4] |
+
+### Junior-Karte
+
+Zusätzlich gibt es die Möglichkeit eine _Junior-Karte_ für 30 CHF zu erwerben. Diese berechtigt eigene Kinder bis einschließlich 15 Jahre zur Fahrt in Begleitung eines Elternteils. Der mitreisende Elternteil benötigt für die Fahrt eine eigene gültige Fahrkarte (z. B. FIP Freifahrtschein oder FIP 50 Ticket). Die Junior-Karte kann vor Ort an Verkaufsstellen des öffentlichen Verkehrs in der Schweiz erworben werden. Siehe SBB Website: [Junior-Karte](https://www.sbb.ch/de/angebote/junior-karte).
+
+### Kinder-Mitfahrkarte
+
+Als familienunabhängige Alternative gibt es die _Kinder-Mitfahrkarte_ für Kinder von 6 bis 15 Jahren. Sie kostet ebenfalls 30 CHF für ein Jahr.
+
+### Kinder-Tageskarte
+
+Alternativ bietet die _Kinder-Tageskarte_ für 19 CHF (2. Klasse) bzw. 33 CHF (1. Klasse) Kindern von 6 bis unter 16 Jahren einen Tag lang unbeschränkte Fahrt im öffentlichen Verkehr. Siehe SBB Website: [Kinder-Tageskarte](https://www.sbb.ch/de/angebote/kinder-tageskarte).
 
 ## Tarifliche Besonderheiten
 
@@ -905,6 +976,12 @@ Die Pilatusbahn ist kein Mitglied von FIP, bietet jedoch aktuell trotzdem bei Vo
 
 Dieses Sonderangebot kann jederzeit von der Pilatusbahn widerrufen werden.
 
+### Brienz-Rothorn-Bahn
+
+Die Brienz-Rothorn-Bahn ist kein Mitglied von FIP, bietet jedoch aktuell trotzdem bei Vorlage des FIP-Ausweises 50% Rabatt auf Tickets beim Kauf an einem Schalter der Brienz-Rothorn-Bahn. [^3]
+
+Dieses Sonderangebot kann jederzeit von der Brienz-Rothorn-Bahn widerrufen werden.
+
 ## Empfehlungen
 
 {{% highlight tip %}}
@@ -918,3 +995,11 @@ Bei Fahrt mit einem Freifahrtschein ist es empfehlenswert, falls möglich auch d
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782294-switzerland.html)
 
 [^2]: [Feedback RBS](https://discord.com/channels/1250522473188032512/1477450999454236892)
+
+[^3]: [Brienz-Rothorn-Bahn](https://brienz-rothorn-bahn.ch/fragen-und-antworten)
+
+[^4]: [SBB – Fahrkarten und Abonnemente für Kinder und Jugendliche](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
+
+[^5]: [Information from Jungfraubahnen Management AG](https://github.com/fipguide/fipguide.github.io/issues/1128)
+
+[^6]: [Rail Delivery Group – Lausanne–Échallens–Bercher joins the SP group](https://www.raildeliverygroup.com/rst/stop-press/469787457-lausanne-echallens-bercher-joins-the-sp-group.html)

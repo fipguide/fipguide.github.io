@@ -1,17 +1,19 @@
 ---
-draft: false
-title: "Danemark"
-country: "denmark"
+title: Danemark
 params:
   iso_code: DK
   operators_without_fip:
-    - GoCollective (anciennement Arriva Danmark)
     - Lokaltog
     - Øresundståg
     - Midtjyske Jernbaner
     - Nordjyske Jernbaner
     - SJ
     - Snälltåget
+  border_points:
+    - dk-se
+    - dk-de
+content_images:
+  - image.webp
 ---
 
 ## Informations FIP
@@ -39,14 +41,7 @@ Les trains danois circulent généralement à horaires réguliers et sont ponctu
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                               | Points frontières                                                              |
-| -------------------------------------------------- | ------------------------------------------------------------------------------ |
-| Suède (SJ)                                         | Helsingborg (via Helsingør)                                                    |
-| [Allemagne](/country/germany) ([DB](/operator/db)) | Flensburg (Gr), Puttgarden (via Rødby Faerge), Tønder, Warnemünde (via Gedser) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Suède
 
@@ -63,4 +58,4 @@ Depuis l’Allemagne, l’`ECE` direct Hambourg – Copenhague est disponible pl
 
 Alternativement, plusieurs trains `IC` relient Flensburg à Fredericia, avec bonnes correspondances vers Aarhus, Aalborg et Copenhague.
 
-L’entrée via Tønder est aussi possible par des trains locaux, mais comme ni DB ni DSB n’opèrent ce trajet, les réductions FIP n’y sont pas valables. Une autre option est d’utiliser les ferries depuis Puttgarden ou Warnemünde pour entrer au Danemark.
+Il est également possible d'accéder à l'itinéraire via Tønder en empruntant des trains locaux. La DSB exploite le tronçon danois sous la marque « DSB Vores Tog », ce qui permet d'utiliser les FIP. Pour le tronçon allemand, un billet ordinaire ou le « Deutschlandticket » est nécessaire, car les trains y sont exploités par la NEG. Une autre possibilité pour se rendre au Danemark consiste à emprunter les ferries à destination de Rødby et Gedser ; toutefois, dans ce cas, les tarifs FIP ne s'appliquent pas et vous devrez payer le plein tarif.
