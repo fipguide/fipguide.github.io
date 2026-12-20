@@ -355,8 +355,11 @@ function renderInternationalWarning(fromCode, toCode, borderPoint, disabled) {
     .filter(Boolean);
 
   if (countries.length === 0) return "";
-  const borderPointHtml = borderPoint
-    ? ` <span class="o-route-planner__border-point"><strong>${cfg.labels.borderPoint}</strong> ${borderPoint}</span>`
+  const borderPoints =
+    borderPoint ||
+    cfg.borderPoints[[fromCode, toCode].sort().join("-")]?.join(", ");
+  const borderPointHtml = borderPoints
+    ? ` <span class="o-route-planner__border-point"><strong>${cfg.labels.borderPoint}</strong> ${borderPoints}</span>`
     : "";
   return `<div class="o-route-planner__international-warning">${cfg.labels.internationalJourney} ${countries.join(", ")}${borderPointHtml}</div>`;
 }

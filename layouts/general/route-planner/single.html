@@ -1,4 +1,36 @@
 {{ define "main" }}
+  {{- $borderData := partial "border-points/data" . -}}
+  {{- $borderPoints := dict -}}
+  {{- $borderCountryCodes := dict -}}
+  {{- range where (where site.Pages "Type" "country") "IsPage" true -}}
+    {{- $page := . -}}
+    {{- with .Params.iso_code -}}
+      {{- $borderCountryCodes = merge $borderCountryCodes (dict $page.File.ContentBaseName . $page.Title .) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $borderData -}}
+    {{- $border := . -}}
+    {{- $countryAKey := "" -}}
+    {{- with .a.country -}}
+      {{- $countryAKey = .id | default .label -}}
+    {{- end -}}
+    {{- $countryBKey := "" -}}
+    {{- with .b.country -}}
+      {{- $countryBKey = .id | default .label -}}
+    {{- end -}}
+    {{- $countryACode := index $borderCountryCodes $countryAKey -}}
+    {{- $countryBCode := index $borderCountryCodes $countryBKey -}}
+    {{- if and $countryACode $countryBCode -}}
+      {{- $key := delimit (sort (slice $countryACode $countryBCode)) "-" -}}
+      {{- $points := index $borderPoints $key | default slice -}}
+      {{- range $border.points -}}
+        {{- if not (in $points .) -}}
+          {{- $points = $points | append . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $borderPoints = merge $borderPoints (dict $key $points) -}}
+    {{- end -}}
+  {{- end -}}
   <article class="o-single o-route-planner" data-pagefind-ignore="all">
     <div class="o-single__content-wrapper">
       <div class="o-single__container">
@@ -118,6 +150,7 @@
       lang: "{{ .Language.Lang }}",
       baseUrl: "{{ T "routePlanner.operatorBaseUrl" }}",
       gitHubUrl: "{{ .Site.Params.gitHubUrl }}",
+      borderPoints: {{ $borderPoints | jsonify | safeJS }},
       countryCodeMap: JSON.parse('{{ $map := dict }}{{ range where (where site.Pages "Type" "country") "IsPage" true }}{{ $slug := .File.ContentBaseName }}{{ $name := .Title }}{{ with .Params.iso_code }}{{ $map = merge $map (dict . (dict "slug" $slug "name" $name)) }}{{ end }}{{ end }}{{ $map | jsonify }}'),
       labels: {
         walk: "{{ T "routePlanner.walk" }}",

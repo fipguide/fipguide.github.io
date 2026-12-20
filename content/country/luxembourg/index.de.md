@@ -1,6 +1,7 @@
 ---
 title: Luxemburg
 params:
+  iso_code: LU
   border_points:
     - be-lu
     - de-lu

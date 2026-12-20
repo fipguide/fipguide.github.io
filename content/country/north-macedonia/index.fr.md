@@ -1,6 +1,7 @@
 ---
 title: "Macédoine du Nord"
 params:
+  iso_code: MK
   border_points:
     - rs-mk
     - gr-mk
