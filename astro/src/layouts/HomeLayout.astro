@@ -1,0 +1,418 @@
+---
+import "../../../assets/sass/main.scss";
+import Icon from "../components/Icon.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import { getLocale } from "../utils/locale";
+import heroImage from "../../../content/astro-showcase/home/startpage.webp";
+
+const { frontmatter } = Astro.props;
+const lang = getLocale(Astro.url.pathname);
+const publishedSite = `https://fipguide.netlify.app/${lang}`;
+const text = {
+  en: {
+    description: frontmatter.description,
+    title: "FIP Guide",
+    searchLabel: "Search the FIP Guide",
+    searchPlaceholder: "Search for a country or operator",
+    searchEmpty: "No matching operator pages",
+    shortcuts: [
+      ["Interesting", "general/generalinformation", "lightbulb_2"],
+      ["Countries", "country", "public"],
+      ["Operators", "#operators", "train"],
+      ["FIP Information", "general/fip-validity", "confirmation_number"],
+    ],
+    operators: "Operator pages",
+    support: "Support us",
+    supportFirst:
+      "Would you like to share your knowledge about FIP regulations? Check out the ",
+    contribution: "Contribute",
+    supportMiddle: " section to update and add content. Alternatively, you can ",
+    contact: "contact",
+    supportEnd: " us.",
+    supportExtra:
+      "The FIP Guide is an open-source project. Information can be edited directly via our GitHub Repository.",
+    news: "What’s new?",
+    allNews: "All News",
+    date: "13 December 2026",
+    footer: "A community project for FIP information.",
+    discord: "FIP Guide Community",
+  },
+  de: {
+    description: frontmatter.description,
+    title: "FIP Guide",
+    searchLabel: "FIP Guide durchsuchen",
+    searchPlaceholder: "Land oder Betreiber suchen",
+    searchEmpty: "Keine passenden Betreiberseiten gefunden",
+    shortcuts: [
+      ["Wissenswertes", "general/generalinformation", "lightbulb_2"],
+      ["Länder", "country", "public"],
+      ["Betreiber", "#operators", "train"],
+      ["FIP Nutzung", "general/fip-validity", "confirmation_number"],
+    ],
+    operators: "Betreiberseiten",
+    support: "Unterstütze uns",
+    supportFirst:
+      "Du möchtest dein Wissen rund um FIP-Regelungen teilen? Schau im Bereich ",
+    contribution: "Beitragen",
+    supportMiddle: " vorbei, um Inhalte zu aktualisieren und zu ergänzen. Alternativ kannst du uns ",
+    contact: "kontaktieren",
+    supportEnd: ".",
+    supportExtra:
+      "Der FIP Guide ist ein Open-Source-Projekt. Informationen können direkt über unser GitHub Repository bearbeitet werden.",
+    news: "Was gibt’s Neues?",
+    allNews: "Alle News",
+    date: "13. Dezember 2026",
+    footer: "Ein Community-Projekt mit Informationen zu FIP.",
+    discord: "FIP Guide Community",
+  },
+  fr: {
+    description: frontmatter.description,
+    title: "FIP Guide",
+    searchLabel: "Rechercher dans le FIP Guide",
+    searchPlaceholder: "Rechercher un pays ou un opérateur",
+    searchEmpty: "Aucune page d’opérateur correspondante",
+    shortcuts: [
+      ["Informations générales", "general/generalinformation", "lightbulb_2"],
+      ["Pays", "country", "public"],
+      ["Opérateurs", "#operators", "train"],
+      ["Informations FIP", "general/fip-validity", "confirmation_number"],
+    ],
+    operators: "Pages des opérateurs",
+    support: "Soutenez-nous",
+    supportFirst:
+      "Vous souhaitez partager vos connaissances sur les réglementations FIP ? Consultez la section ",
+    contribution: "Contribuer",
+    supportMiddle:
+      " pour mettre à jour et compléter le contenu. Vous pouvez également nous ",
+    contact: "contacter",
+    supportEnd: ".",
+    supportExtra:
+      "Le Guide FIP est un projet Open Source. Les informations peuvent être modifiées directement via notre dépôt GitHub.",
+    news: "Quoi de neuf ?",
+    allNews: "Toutes les actualités",
+    date: "13 décembre 2026",
+    footer: "Un projet communautaire d’information sur la FIP.",
+    discord: "Communauté FIP Guide",
+  },
+}[lang];
+const operators = [
+  {
+    title: "Eurostar",
+    href: `/${lang}/operator/eurostar/`,
+    description: {
+      en: "FIP information for Eurostar services in Western Europe.",
+      de: "FIP-Informationen zu Eurostar-Verbindungen in Westeuropa.",
+      fr: "Informations FIP sur les trains Eurostar en Europe occidentale.",
+    }[lang],
+    search: "Eurostar",
+  },
+  {
+    title: "KMŁ",
+    href: `/${lang}/operator/kml/`,
+    description: {
+      en: "FIP information for Koleje Małopolskie in Poland.",
+      de: "FIP-Informationen zur Koleje Małopolskie in Polen.",
+      fr: "Informations FIP sur Koleje Małopolskie en Pologne.",
+    }[lang],
+    search: "KMŁ Koleje Małopolskie Poland Polen Pologne",
+  },
+];
+const newsItems = {
+  en: [
+    {
+      title: "DB ticket offices now only sell FIP Tickets with a section in Germany",
+      description:
+        "Since 13 December 2026, DB ticket offices only sell FIP Tickets that are also available online. These must include at least one section in Germany.",
+      id: 18,
+    },
+    {
+      title: "Switzerland: LEB becomes new FIP member",
+      description:
+        "From 01.01.2027, the Lausanne-Echallens-Bercher Railway (LEB) joins the Swiss private railways (SP) and can then be used with FIP.",
+      id: 17,
+    },
+    {
+      title:
+        "Bulgaria: Ivkoni Express takes over several BDZ routes from 13 December 2026",
+      description:
+        "With the timetable change on 13 December 2026, Ivkoni Express takes over ten routes in Bulgaria that were previously operated by BDZ.",
+      id: 16,
+    },
+  ],
+  de: [
+    {
+      title: "DB Reisezentren verkaufen nur noch FIP Tickets mit Teilabschnitt in Deutschland",
+      description:
+        "Seit dem 13.12.2026 werden in DB Reisezentren nur noch FIP Tickets verkauft, die auch online erhältlich sind. Diese müssen mindestens einen Teilabschnitt in Deutschland enthalten.",
+      id: 18,
+    },
+    {
+      title: "Schweiz: LEB wird neues FIP-Mitglied",
+      description:
+        "Die Lausanne-Echallens-Bercher-Bahn (LEB) gehört ab dem 01.01.2027 zu den Schweizer Privatbahnen (SP) und kann dann mit FIP genutzt werden.",
+      id: 17,
+    },
+    {
+      title: "Bulgarien: Ivkoni Express übernimmt ab 13. Dezember 2026 mehrere Strecken der BDŽ",
+      description:
+        "In Bulgarien auf einigen Strecken kein FIP mehr gültig, da diese von Ivkoni Express übernommen werden.",
+      id: 16,
+    },
+  ],
+  fr: [
+    {
+      title:
+        "Les guichets DB ne vendent plus que des Billets FIP avec une partie du trajet en Allemagne",
+      description:
+        "Depuis le 13 décembre 2026, les guichets DB ne vendent plus que des Billets FIP également disponibles en ligne. Ceux-ci doivent comporter au moins une partie du trajet en Allemagne.",
+      id: 18,
+    },
+    {
+      title: "Suisse : le LEB devient un nouveau membre de la FIP",
+      description:
+        "À partir du 01.01.2027, le chemin de fer Lausanne–Echallens–Bercher (LEB) fait partie des chemins de fer privés suisses (SP) et peut alors être utilisé avec la FIP.",
+      id: 17,
+    },
+    {
+      title:
+        "Bulgarie : Ivkoni Express reprend plusieurs lignes de la BDZ à partir du 13 décembre 2026",
+      description:
+        "Avec le changement d’horaires du 13 décembre 2026, Ivkoni Express reprend dix lignes auparavant exploitées par la BDZ.",
+      id: 16,
+    },
+  ],
+}[lang];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={frontmatter.description} />
+    <title>{frontmatter.title} | FIP Guide</title>
+  </head>
+  <body>
+<SiteHeader />
+<main id="content" class="o-startpage">
+  <div class="o-container">
+    <section>
+      <div class="o-startpage__intro">
+        <div><slot /></div>
+        <div class="o-startpage__image">
+          <figure>
+            <img
+              src={heroImage.src}
+              alt="Passenger train passing through a European city station"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </div>
+
+      <div class="o-startpage__search" id="search">
+        <form class="home-search" role="search" data-home-search>
+          <label class="sr-only" for="home-search-input">
+            {text.searchLabel}
+          </label>
+          <input
+            id="home-search-input"
+            type="search"
+            placeholder={text.searchPlaceholder}
+            autocomplete="off"
+          />
+          <button type="submit" aria-label={text.searchLabel}>
+            <Icon name="search" />
+          </button>
+        </form>
+        <ul class="home-search__results" data-search-results hidden>
+          {operators.map((operator) => (
+            <li data-search-entry={operator.search}>
+              <a href={operator.href}>{operator.title}</a>
+            </li>
+          ))}
+          <li data-search-empty hidden>{text.searchEmpty}</li>
+        </ul>
+      </div>
+
+      <div class="o-startpage__shortcut-wrapper">
+        {text.shortcuts.map(([label, destination, icon]) => (
+          <div class="m-teaser m-teaser--shortcut-tile">
+            <a
+              href={
+                destination.startsWith("#")
+                  ? `/${lang}/${destination}`
+                  : `${publishedSite}/${destination}/`
+              }
+              class="m-teaser__wrapper"
+            >
+              <h2 class="m-teaser__headline">{label}</h2>
+              <Icon name="arrow_forward" />
+            </a>
+          </div>
+        ))}
+        <div class="m-teaser m-teaser--shortcut-tile">
+          <a
+            href="https://discord.gg/5nWS9Eu9zz"
+            class="m-teaser__wrapper"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h2 class="m-teaser__headline">{text.discord}</h2>
+            <Icon name="arrow_outward" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="countries">
+      <h2>{text.shortcuts[1][0]}</h2>
+      <p>{text.description}</p>
+    </section>
+
+    <section id="operators">
+      <h2>{text.operators}</h2>
+      <div class="o-startpage__news-wrapper">
+        {operators.map((operator) => (
+          <div class="m-teaser">
+            <a class="m-teaser__wrapper" href={operator.href}>
+              <div class="m-teaser__content">
+                <h3 class="m-teaser__headline">{operator.title}</h3>
+                <p class="m-teaser__text">{operator.description}</p>
+                <Icon name="arrow_forward" />
+              </div>
+            </a>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section id="fip-information">
+      <h2>{text.shortcuts[3][0]}</h2>
+      <p>{text.description}</p>
+      <a href={`${lang === "en" ? "" : `/${lang}`}/operator/eurostar/#validity-of-fip-tickets`}>
+        Eurostar
+      </a>
+    </section>
+
+    <section id="support">
+      <h2>{text.support}</h2>
+      <p>
+        {text.supportFirst}<a href={`${publishedSite}/contribution/`}>
+          {text.contribution}
+        </a>{text.supportMiddle}<a href={`${publishedSite}/contact/`}>
+          {text.contact}
+        </a>{text.supportEnd}
+      </p>
+      <p>
+        {text.supportExtra} <a href="https://github.com/fipguide/fipguide.github.io">
+          GitHub
+        </a>
+      </p>
+    </section>
+
+    <section class="o-startpage__news" id="news">
+      <div class="o-startpage__news-header">
+        <h2>{text.news}</h2>
+        <a href={`${publishedSite}/news/`}>{text.allNews}</a>
+      </div>
+      <div class="o-startpage__news-wrapper">
+        {newsItems.map((item) => (
+          <div class="m-teaser">
+            <a
+              class="m-teaser__wrapper"
+              href={`${publishedSite}/news/${item.id}/`}
+            >
+              <div class="m-teaser__content">
+                <div class="m-teaser__dateline">
+                  <time datetime="2026-12-13">{text.date}</time>
+                </div>
+                <h3 class="m-teaser__headline">{item.title}</h3>
+                <p class="m-teaser__text">{item.description}</p>
+                <Icon name="arrow_forward" />
+              </div>
+            </a>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <footer class="showcase-footer">{text.footer}</footer>
+  </div>
+</main>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("[data-home-search]");
+  const input = document.querySelector<HTMLInputElement>("#home-search-input");
+  const results = document.querySelector<HTMLElement>("[data-search-results]");
+  const entries = [...document.querySelectorAll<HTMLElement>("[data-search-entry]")];
+  const empty = document.querySelector<HTMLElement>("[data-search-empty]");
+
+  form?.addEventListener("submit", (event) => event.preventDefault());
+  input?.addEventListener("input", () => {
+    const query = input.value.trim().toLocaleLowerCase();
+    if (results) results.hidden = !query;
+    let matches = 0;
+    for (const entry of entries) {
+      const visible = Boolean(query) && entry.dataset.searchEntry?.toLocaleLowerCase().includes(query);
+      entry.hidden = !visible;
+      if (visible) matches += 1;
+    }
+    if (empty) empty.hidden = !query || matches > 0;
+  });
+</script>
+
+<style is:global>
+  .home-search {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    height: 100%;
+    padding: 0 1rem;
+    border: var(--border-visible);
+    border-radius: var(--border-radius-m);
+    background: var(--bg-default);
+  }
+
+  .home-search input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+  }
+
+  .home-search button {
+    border: 0;
+    background: transparent;
+    color: var(--color-body);
+    cursor: pointer;
+  }
+
+  .home-search__results {
+    list-style: none;
+    margin: 0;
+    padding: 0.8rem 1rem;
+    background: var(--bg-default);
+    border: var(--border-visible);
+    border-radius: var(--border-radius-m);
+  }
+
+  .home-search__results[hidden],
+  .home-search__results li[hidden] {
+    display: none;
+  }
+
+  .home-search__results a {
+    display: block;
+    padding: 0.4rem;
+  }
+
+  .showcase-footer {
+    padding: 2rem 0;
+    color: var(--color-body);
+    font-size: 1.4rem;
+  }
+</style>
+  </body>
+</html>

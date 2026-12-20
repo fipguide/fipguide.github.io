@@ -1,0 +1,32 @@
+---
+import deContent, {
+  frontmatter as deFrontmatter,
+} from "../../../../content/astro-showcase/home/de.mdx";
+import enContent, {
+  frontmatter as enFrontmatter,
+} from "../../../../content/astro-showcase/home/en.mdx";
+import frContent, {
+  frontmatter as frFrontmatter,
+} from "../../../../content/astro-showcase/home/fr.mdx";
+import HomeLayout from "../../layouts/HomeLayout.astro";
+
+const translations = {
+  en: { Content: enContent, frontmatter: enFrontmatter },
+  de: { Content: deContent, frontmatter: deFrontmatter },
+  fr: { Content: frContent, frontmatter: frFrontmatter },
+};
+
+export function getStaticPaths() {
+  return ["en", "de", "fr"].map((locale) => ({
+    params: { lang: locale },
+    props: { locale },
+  }));
+}
+
+const { locale } = Astro.props;
+const { Content, frontmatter } = translations[locale];
+---
+
+<HomeLayout frontmatter={frontmatter}>
+  <Content />
+</HomeLayout>

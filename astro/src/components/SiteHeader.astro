@@ -1,0 +1,357 @@
+---
+import logo from "../../../content/astro-showcase/home/logo.svg";
+import Icon from "./Icon.astro";
+import { getLocale } from "../utils/locale";
+
+const lang = getLocale(Astro.url.pathname);
+const languageNames = { en: "English", de: "Deutsch", fr: "Français" };
+const currentPath = Astro.url.pathname.replace(/^\/(en|de|fr)(?=\/|$)/, "") || "/";
+const languageUrl = (locale) =>
+  `/${locale}${currentPath === "/" ? "/" : currentPath}`;
+const homeUrl = `/${lang}/`;
+const publishedSite = `https://fipguide.netlify.app/${lang}`;
+const text = {
+  en: {
+    navigation: "Main navigation",
+    skip: "Skip to content",
+    home: "FIP Guide Home Page",
+    menu: "Menu",
+    close: "Close",
+    countries: "Countries",
+    operators: "Operators",
+    news: "What’s new?",
+    general: "General",
+    search: "Search",
+    theme: "Toggle color theme",
+    language: "Switch language",
+    countriesMenu: "Available countries",
+    operatorsMenu: "Available operators",
+    generalMenu: "General information pages",
+  },
+  de: {
+    navigation: "Hauptnavigation",
+    skip: "Zum Inhalt springen",
+    home: "FIP Guide Startseite",
+    menu: "Menü",
+    close: "Schließen",
+    countries: "Länder",
+    operators: "Betreiber",
+    news: "Was gibt’s Neues?",
+    general: "Allgemeines",
+    search: "Suche",
+    theme: "Farbschema umschalten",
+    language: "Sprache wechseln",
+    countriesMenu: "Verfügbare Länder",
+    operatorsMenu: "Verfügbare Betreiber",
+    generalMenu: "Seiten mit allgemeinen Informationen",
+  },
+  fr: {
+    navigation: "Navigation principale",
+    skip: "Aller au contenu",
+    home: "Page d’accueil du FIP Guide",
+    menu: "Menu",
+    close: "Fermer",
+    countries: "Pays",
+    operators: "Opérateurs",
+    news: "Quoi de neuf ?",
+    general: "Général",
+    search: "Recherche",
+    theme: "Changer le thème de couleurs",
+    language: "Changer de langue",
+    countriesMenu: "Pays disponibles",
+    operatorsMenu: "Opérateurs disponibles",
+    generalMenu: "Pages d’informations générales",
+  },
+}[lang];
+const countries = {
+  en: [
+    ["Belgium", "belgium"],
+    ["France", "france"],
+    ["Germany", "germany"],
+    ["Netherlands", "netherlands"],
+    ["Poland", "poland"],
+    ["United Kingdom", "united-kingdom"],
+  ],
+  de: [
+    ["Belgien", "belgium"],
+    ["Frankreich", "france"],
+    ["Deutschland", "germany"],
+    ["Niederlande", "netherlands"],
+    ["Polen", "poland"],
+    ["Vereinigtes Königreich", "united-kingdom"],
+  ],
+  fr: [
+    ["Belgique", "belgium"],
+    ["France", "france"],
+    ["Allemagne", "germany"],
+    ["Pays-Bas", "netherlands"],
+    ["Pologne", "poland"],
+    ["Royaume-Uni", "united-kingdom"],
+  ],
+}[lang];
+const operators = [
+  ["Eurostar", "eurostar"],
+  ["KMŁ", "kml"],
+];
+const generalLinks = {
+  en: [
+    ["Interesting", "general/generalinformation"],
+    ["FIP Information", "general/fip-validity"],
+    ["FAQ", "general/faq"],
+  ],
+  de: [
+    ["Wissenswertes", "general/generalinformation"],
+    ["FIP Nutzung", "general/fip-validity"],
+    ["FAQ", "general/faq"],
+  ],
+  fr: [
+    ["Informations générales", "general/generalinformation"],
+    ["Informations FIP", "general/fip-validity"],
+    ["FAQ", "general/faq"],
+  ],
+}[lang];
+const dropdowns = [
+  {
+    id: "countries",
+    label: text.countries,
+    ariaLabel: text.countriesMenu,
+    items: countries.map(([label, slug]) => ({
+      label,
+      href: `${publishedSite}/country/${slug}/`,
+    })),
+  },
+  {
+    id: "operators",
+    label: text.operators,
+    ariaLabel: text.operatorsMenu,
+    items: operators.map(([label, slug]) => ({
+      label,
+      href: `/${lang}/operator/${slug}/`,
+    })),
+  },
+  {
+    id: "general",
+    label: text.general,
+    ariaLabel: text.generalMenu,
+    items: generalLinks.map(([label, slug]) => ({
+      label,
+      href: `${publishedSite}/${slug}/`,
+    })),
+  },
+];
+---
+
+<div id="header">
+  <div class="o-container o-header" data-site-header>
+    <div id="overlay" aria-hidden="true" data-header-overlay></div>
+    <header>
+      <a id="skip-link" class="o-header__skip-link" href="#content">
+        {text.skip}
+      </a>
+      <a
+        href={homeUrl}
+        aria-label={text.home}
+        class="o-header__logo"
+      >
+        <img src={logo.src} alt="" />
+      </a>
+    </header>
+    <nav class="o-header__nav" aria-label={text.navigation}>
+      <div class="o-header__item--mobile">
+        <a
+          class="o-header__button"
+          href={`${homeUrl}#search`}
+          aria-label={text.search}
+          title={text.search}
+        >
+          <Icon name="search" />
+        </a>
+      </div>
+      <div class="o-header__item--mobile">
+        <button
+          class="o-header__button"
+          type="button"
+          aria-label={text.theme}
+          title={text.theme}
+          data-theme-toggle
+        >
+          <Icon name="dark_mode" />
+        </button>
+      </div>
+      <button
+        class="o-nav__menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-haspopup="true"
+        data-menu-open
+      >
+        <span>{text.menu}</span>
+        <Icon name="menu" />
+      </button>
+      <nav data-menu-panel>
+        <button class="o-nav__close-button" type="button" data-menu-close>
+          <span>{text.close}</span>
+          <Icon name="close" />
+        </button>
+        <menu>
+          <li class="o-header__item">
+            <menu>
+              <hr aria-hidden="true" />
+              {dropdowns.map(({ id, label, ariaLabel, items }) => (
+                <>
+                  <li class="o-header__item o-dropdown">
+                    <button
+                      id={`header-${id}-button`}
+                      class="o-dropdown__button"
+                      type="button"
+                      aria-expanded="false"
+                      aria-haspopup="listbox"
+                      aria-controls={`header-${id}-dropdown`}
+                      aria-label={ariaLabel}
+                      style={`anchor-name: --header-${id}`}
+                      data-dropdown-toggle
+                    >
+                      <span>{label}</span>
+                      <div class="o-dropdown__icon">
+                        <Icon name="keyboard_arrow_down" />
+                      </div>
+                    </button>
+                    <menu
+                      id={`header-${id}-dropdown`}
+                      class="o-dropdown__menu o-dropdown__menu--below o-dropdown__menu--left"
+                      role="listbox"
+                      aria-hidden="true"
+                      aria-label={ariaLabel}
+                      style={`position-anchor: --header-${id}`}
+                    >
+                      {items.map((item) => (
+                        <li class="o-dropdown__item" role="option">
+                          <a href={item.href}>{item.label}</a>
+                        </li>
+                      ))}
+                    </menu>
+                  </li>
+                  <hr aria-hidden="true" />
+                </>
+              ))}
+              <li class="o-header__item" id="li-header-news">
+                <a href={`${publishedSite}/news/`}>{text.news}</a>
+              </li>
+              <hr aria-hidden="true" />
+              <li class="o-header__item o-header__item--mobile">
+                <a href={languageUrl("en")}>English</a>
+                <a href={languageUrl("de")}>Deutsch</a>
+                <a href={languageUrl("fr")}>Français</a>
+              </li>
+            </menu>
+          </li>
+          <li class="o-header__item o-header__item--desktop">
+            <menu class="o-header__utility-menu">
+              <li class="o-header__item o-header__item--button o-header__item--desktop-search-icon">
+                <a
+                  class="o-header__button"
+                  href={`${homeUrl}#search`}
+                  aria-label={text.search}
+                  title={text.search}
+                >
+                  <Icon name="search" />
+                </a>
+              </li>
+              <li class="o-header__item o-header__item--button o-header__item--desktop">
+                <button
+                  class="o-header__button"
+                  type="button"
+                  aria-label={text.theme}
+                  title={text.theme}
+                  data-theme-toggle
+                >
+                  <Icon name="dark_mode" />
+                </button>
+              </li>
+              <li class="o-header__item o-header__item--button o-dropdown">
+                <button
+                  id="header-language-button"
+                  class="o-dropdown__button"
+                  type="button"
+                  aria-expanded="false"
+                  aria-haspopup="listbox"
+                  aria-controls="header-language-dropdown"
+                  aria-label={text.language}
+                  style="anchor-name: --header-language"
+                  data-dropdown-toggle
+                >
+                  <Icon name="translate" />
+                </button>
+                <menu
+                  id="header-language-dropdown"
+                  class="o-dropdown__menu o-dropdown__menu--below o-dropdown__menu--right o-dropdown__menu--vertical"
+                  role="listbox"
+                  aria-hidden="true"
+                  aria-label={text.language}
+                  style="position-anchor: --header-language"
+                >
+                  {["en", "de", "fr"].map((locale) => (
+                    <li
+                      class="o-dropdown__item"
+                      role="option"
+                      aria-selected={locale === lang ? "true" : undefined}
+                    >
+                      <a href={languageUrl(locale)}>{languageNames[locale]}</a>
+                    </li>
+                  ))}
+                </menu>
+              </li>
+            </menu>
+          </li>
+        </menu>
+      </nav>
+    </nav>
+  </div>
+</div>
+
+<script>
+  const menu = document.querySelector<HTMLElement>("[data-menu-panel]");
+  const menuButton = document.querySelector<HTMLButtonElement>("[data-menu-open]");
+  const closeButton = document.querySelector<HTMLButtonElement>("[data-menu-close]");
+  const overlay = document.querySelector<HTMLElement>("[data-header-overlay]");
+  const nav = document.querySelector<HTMLElement>(".o-header__nav");
+
+  const closeMenu = () => {
+    nav?.classList.remove("o-header__nav--open");
+    overlay?.classList.remove("overlay--show");
+    menuButton?.setAttribute("aria-expanded", "false");
+  };
+
+  menuButton?.addEventListener("click", () => {
+    nav?.classList.add("o-header__nav--open");
+    overlay?.classList.add("overlay--show");
+    menuButton.setAttribute("aria-expanded", "true");
+  });
+
+  closeButton?.addEventListener("click", closeMenu);
+  overlay?.addEventListener("click", closeMenu);
+
+  menu?.querySelectorAll<HTMLAnchorElement>("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.querySelectorAll<HTMLButtonElement>("[data-dropdown-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const expanded = button.getAttribute("aria-expanded") === "true";
+      document.querySelectorAll<HTMLButtonElement>("[data-dropdown-toggle]").forEach((otherButton) => {
+        otherButton.setAttribute("aria-expanded", "false");
+        document.getElementById(otherButton.getAttribute("aria-controls") ?? "")?.setAttribute("aria-hidden", "true");
+      });
+      button.setAttribute("aria-expanded", String(!expanded));
+      document.getElementById(button.getAttribute("aria-controls") ?? "")?.setAttribute("aria-hidden", String(expanded));
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>("[data-theme-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = nextTheme;
+      localStorage.setItem("theme", nextTheme);
+    });
+  });
+</script>

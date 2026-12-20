@@ -1,5 +1,6 @@
 ---
 import "../../../assets/sass/main.scss";
+import SiteHeader from "../components/SiteHeader.astro";
 import { getLocale } from "../utils/locale";
 
 const { frontmatter, sections, logo, image, imageAlt } = Astro.props;
@@ -35,6 +36,7 @@ const showcaseLabel = {
     <title>{frontmatter.title} | {showcaseLabel.title}</title>
   </head>
   <body>
+    <SiteHeader />
     <main>
       <div class="o-container">
         <article class="o-single o-single--with-sidemenu">
