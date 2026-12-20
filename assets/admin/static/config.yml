@@ -10,6 +10,21 @@ backend:
   cms_label_prefix: cms/
 publish_mode: editorial_workflow
 app_title: "FIP Guide CMS"
+theme:
+  colors:
+    accent:
+      light: "#ba3d12"
+      dark: "#ba3d12"
+    neutral:
+      light: "#8b786d"
+      dark: "#718096"
+    background:
+      light: "#ebe9e1"
+      dark: "#0d1117"
+  fonts:
+    body: Roboto, Arial, sans-serif
+    heading: Roboto, Arial, sans-serif
+  border_radius: 8
 editor:
   preview: false
 output:
@@ -140,6 +155,7 @@ x_border_side: &border_side
 collections:
   - name: "news"
     label: "News"
+    icon: newspaper
     label_singular: "News Article"
     editor:
       second_pane: false
@@ -231,6 +247,7 @@ collections:
 
   - name: "country"
     label: "Countries"
+    icon: public
     label_singular: "Country"
     editor:
       second_pane: false
@@ -310,6 +327,7 @@ collections:
 
   - name: "operator"
     label: "Operators"
+    icon: train
     label_singular: "Operator"
     editor:
       second_pane: false
@@ -378,6 +396,7 @@ collections:
 
   - name: "application"
     label: "FIP Application"
+    icon: assignment
     label_singular: "FIP Application Page"
     editor:
       second_pane: false
@@ -454,6 +473,7 @@ collections:
 
   - name: "fip-validity"
     label: "FIP Validity Tables"
+    icon: rule
     label_singular: "FIP Validity Table"
     editor:
       second_pane: false
@@ -555,6 +575,7 @@ collections:
 
   - name: "booking"
     label: "Booking Platforms"
+    icon: confirmation_number
     label_singular: "Booking Platform"
     editor:
       second_pane: false
@@ -827,6 +848,7 @@ collections:
 
   - name: "general"
     label: "General Pages"
+    icon: article
     i18n: true
     editor:
       second_pane: false
@@ -944,6 +966,7 @@ collections:
 
   - name: "faq"
     label: "FAQ"
+    icon: quiz
     label_singular: "FAQ Entry"
     editor:
       second_pane: false
@@ -993,6 +1016,7 @@ collections:
 
   - name: "identify-operator"
     label: "Identify Operator"
+    icon: manage_search
     label_singular: "Identify Operator"
     editor:
       second_pane: false
@@ -1040,6 +1064,7 @@ collections:
 singletons:
   - name: "borderpoints"
     label: "Border Points"
+    icon: alt_route
     label_singular: "Border Point"
     editor:
       second_pane: false
