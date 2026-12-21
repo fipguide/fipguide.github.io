@@ -164,7 +164,7 @@ function makeToBlock(name, cfg) {
 
 function registerDualBracketComponent(name, cfg) {
   function register(id, bracket, fields) {
-    CMS.registerEditorComponent({
+    var component = {
       id: id,
       label: cfg.label,
       icon: cfg.icon,
@@ -178,7 +178,11 @@ function registerDualBracketComponent(name, cfg) {
       toPreview: function () {
         return "";
       },
-    });
+    };
+    if (cfg.collapsed !== undefined) component.collapsed = cfg.collapsed;
+    if (cfg.summary !== undefined) component.summary = cfg.summary;
+    if (cfg.thumbnail !== undefined) component.thumbnail = cfg.thumbnail;
+    CMS.registerEditorComponent(component);
   }
 
   var rawFields = cfg.fields.map(function (field) {
@@ -232,6 +236,9 @@ CMS.registerEditorComponent({
   id: "image2",
   label: "Image",
   icon: "image",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
   fields: imageFields,
   pattern: imagePattern,
   fromBlock: function (match) {
@@ -454,6 +461,8 @@ CMS.registerEditorComponent({
   id: "fip-validity",
   label: "FIP Validity Badge",
   icon: "verified",
+  collapsed: true,
+  summary: "{{type}} — {{status}}",
   fields: fipValidityFields,
   pattern: selfClosingPattern("fip-validity"),
   fromBlock: function (match) {
@@ -570,6 +579,8 @@ CMS.registerEditorComponent({
   id: "train-category",
   label: "Train Category",
   icon: "train",
+  collapsed: true,
+  summary: "{{title}}",
   fields: trainCategoryFields,
   pattern: shortcodePattern("train-category"),
   fromBlock: function (match) {
@@ -718,6 +729,8 @@ CMS.registerEditorComponent({
   id: "booking",
   label: "Booking",
   icon: "confirmation_number",
+  collapsed: true,
+  summary: "{{id}}",
   fields: bookingFields,
   pattern: dualFormPattern("booking"),
   fromBlock: function (match) {
@@ -978,6 +991,8 @@ CMS.registerEditorComponent({
   id: "dialog",
   label: "Dialog",
   icon: "open_in_browser",
+  collapsed: true,
+  summary: "{{title}}",
   fields: dialogFields,
   pattern: shortcodePattern("dialog"),
   fromBlock: function (match) {
@@ -1094,6 +1109,9 @@ var floatImageFields = [
 registerDualBracketComponent("float-image", {
   label: "Float Image",
   icon: "format_image_left",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
   fields: floatImageFields,
   fromBlock: function (match) {
     var p = parseHugoParams(match[1]);
@@ -1398,6 +1416,8 @@ CMS.registerEditorComponent({
   id: "footnote",
   label: "Footnote",
   icon: "inbox_text_asterisk",
+  collapsed: true,
+  summary: "[^{{id}}] {{name}}",
   fields: footnoteFields,
   pattern: /^\[\^([^\]]+)\]: \[([^\]]*)\]\(([^)]*)\)$/,
   fromBlock: function (match) {
