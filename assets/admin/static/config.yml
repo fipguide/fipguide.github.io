@@ -162,6 +162,7 @@ collections:
     folder: "content/news"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/news/{{slug}}/"
+    link_path: "/news/{{slug}}"
     slug:
       auto_increment: true
       hint: "A sequential number used as the article slug, e.g. 1."
@@ -254,6 +255,7 @@ collections:
     folder: "content/country"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/country/{{slug}}/"
+    link_path: "/country/{{slug}}"
     thumbnail: "/images/flags/{{slug}}.webp"
     create: false
     publish: false
@@ -334,6 +336,7 @@ collections:
     folder: "content/operator"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/operator/{{slug}}/"
+    link_path: "/operator/{{slug}}"
     publish: false
     create: false
     delete: false
@@ -403,6 +406,7 @@ collections:
     folder: "content/application"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/application/{{slug}}/"
+    link_path: "/application/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -582,6 +586,7 @@ collections:
     folder: "content/booking"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/booking/{{slug}}/"
+    link_path: "/booking/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -860,6 +865,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/contribution/"
+        link_path: "/contribution"
         fields:
           - label: "Title"
             name: "title"
@@ -891,6 +897,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/general/generalinformation/"
+        link_path: "/general/generalinformation"
         fields:
           - label: "Title"
             name: "title"
@@ -931,6 +938,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/general/fip-validity/"
+        link_path: "/general/fip-validity"
         fields:
           - label: "Title"
             name: "title"
@@ -973,6 +981,7 @@ collections:
     folder: "content/general/faq"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/general/faq/{{slug}}/"
+    link_path: "/general/faq/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -1023,6 +1032,7 @@ collections:
     folder: "content/identify-operator"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/identify-operator/{{slug}}/"
+    link_path: "/identify-operator/{{slug}}"
     publish: false
     create: true
     delete: false
