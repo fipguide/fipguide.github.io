@@ -35,33 +35,27 @@ groups:
   coupon-sncf-nord:
     status: valid
     text:
-      de: >
+      de: |
         **4 / 8 Freifahrtscheine**
-
         <small>Gesamtes Netz: 4 Freifahrtscheine pro Jahr. Région Nord: 8 Freifahrtscheine pro Jahr.</small>
-      en: >
+      en: |
         **4 / 8 coupons**
-
         <small>Whole network: 4 coupons per year. Région Nord: 8 coupons per year.</small>
-      fr: >
+      fr: |
         **4 / 8 coupons**
-
         <small>Réseau entier : 4 coupons par an. Région Nord : 8 coupons par an.</small>
     type: fip-coupon
   relatives-sncf-nord:
     status: valid
     text:
-      de: >
+      de: |
         **2 / 4 Freifahrtscheine**
-
         <small>Gesamtes Netz: 2 Freifahrtscheine pro Jahr. Région Nord: 4 Freifahrtscheine pro Jahr.</small>
-      en: >
+      en: |
         **2 / 4 coupons**
-
         <small>Whole network: 2 coupons per year. Région Nord: 4 coupons per year.</small>
-      fr: >
+      fr: |
         **2 / 4 coupons**
-
         <small>Réseau entier : 2 coupons par an. Région Nord : 4 coupons par an.</small>
     type: fip-coupon
   relatives-sncf-retired:

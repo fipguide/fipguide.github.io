@@ -609,15 +609,30 @@ collections:
         widget: "string"
         required: false
         i18n: true
-      - label: "Aliases"
-        name: "aliases"
-        widget: "hidden"
-        i18n: sync
       - name: params
         label: "Parameters"
         widget: object
         i18n: true
         fields:
+          - label: "Type"
+            name: type
+            widget: select
+            options:
+              - label: "Website"
+                value: "website"
+              - label: "Online"
+                value: "online"
+              - label: "On-Site"
+                value: "onsite"
+              - label: "Telephone"
+                value: "phone"
+              - label: "Email"
+                value: "email"
+              - label: "Social Media"
+                value: "socialmedia"
+              - label: "Ticket Machine"
+                value: "machine"
+            i18n: sync
           - name: classes
             label: "Classes"
             widget: object
@@ -685,6 +700,12 @@ collections:
                 value: false
             required: false
             i18n: sync
+          - label: "Fee"
+            name: fee
+            widget: string
+            required: false
+            i18n: sync
+            hint: 'Fee for booking, e.g. "€ 5" or "5 %".'
           - label: "Booking Link"
             name: booking_link
             widget: string
@@ -694,31 +715,6 @@ collections:
             name: additional_info_link
             widget: string
             required: false
-            i18n: sync
-          - label: "Fee"
-            name: fee
-            widget: string
-            required: false
-            i18n: sync
-            hint: 'Fee for booking, e.g. "€ 5" or "5 %".'
-          - label: "Type"
-            name: type
-            widget: select
-            options:
-              - label: "Website"
-                value: "website"
-              - label: "Online"
-                value: "online"
-              - label: "On-Site"
-                value: "onsite"
-              - label: "Telephone"
-                value: "phone"
-              - label: "Email"
-                value: "email"
-              - label: "Social Media"
-                value: "socialmedia"
-              - label: "Ticket Machine"
-                value: "machine"
             i18n: sync
           - label: "Email Templates"
             name: email_templates
@@ -826,6 +822,10 @@ collections:
                     widget: text
                     required: false
                     i18n: true
+      - label: "Aliases"
+        name: "aliases"
+        widget: "hidden"
+        i18n: sync
       - label: "Body"
         name: "body"
         widget: "markdown"
@@ -934,6 +934,10 @@ collections:
             widget: "string"
             required: false
             i18n: true
+          - label: "Table of Contents"
+            name: "toc"
+            widget: "hidden"
+            i18n: sync
           - label: "Aliases"
             name: "aliases"
             widget: "hidden"
@@ -975,6 +979,10 @@ collections:
             widget: "string"
             required: false
             i18n: true
+          - label: "Pagefind Ignore"
+            name: "pagefind_ignore"
+            widget: "hidden"
+            i18n: sync
           - label: "Aliases"
             name: "aliases"
             widget: "hidden"

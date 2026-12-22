@@ -2,9 +2,9 @@
 title: Téléphone Eurostar
 description: Informations de réservation via la hotline Eurostar.
 params:
+  type: phone
   fip_global_fare: true
   additional_info_link: https://www.eurostar.com/fr-fr/contactez-nous/coordonnees-de-contact
-  type: phone
 aliases:
   - eurostar_phone
 ---

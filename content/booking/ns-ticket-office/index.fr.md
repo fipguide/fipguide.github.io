@@ -2,10 +2,10 @@
 title: Guichet NS
 description: Informations de réservation aux guichets de la NS.
 params:
+  type: onsite
   fip_50: true
   reservations: true
   additional_info_link: https://www.ns.nl/en/travel-information/facilities/ov-service-and-tickets-shops.html
-  type: onsite
 aliases:
   - ns_ticket_office
 ---
@@ -47,6 +47,7 @@ Les Billets FIP 50 pour les Pays-Bas peuvent être achetés aux guichets NS. En 
 - Zaandam
 - Zwolle
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -54,4 +55,5 @@ Les Billets FIP 50 pour les Pays-Bas peuvent être achetés aux guichets NS. En 
 ## Réservations
 
 Comme il n’est pas possible d’acheter de réservations pour les trains intérieurs aux Pays-Bas, la NS ne vend que des réservations internationales dans les gares avec guichet NS International.
+
 {{% /booking-section %}}

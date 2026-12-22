@@ -326,8 +326,8 @@ FIP 50 Tickets gelten als _Flexpreis_ und sind daher bis vor den 1. Geltungstag 
 
 {{% booking id="sncf-connect"
     subtitle="Nur für SNCF Mitarbeitende und nur für grenzüberschreitende TGV Verbindungen"
-    reservations=false
     fip_75=nil
+    reservations=false
 /%}}
 
 ### Telefon

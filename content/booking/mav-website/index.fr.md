@@ -2,13 +2,13 @@
 title: Site Web MÁV
 description: Informations de réservation pour le site Web / application de réservation MÁV.
 params:
+  type: online
   classes:
     first: 990 HUF
     second: 990 HUF
   fip_50: true
   reservations: true
   booking_link: https://jegy.mav.hu/?lang=en
-  type: online
 ---
 
 Les billets FIP 50 et les réservations pour les connexions MÁV et GySEV sont vendus sur le site Web de réservation MÁV.
@@ -59,34 +59,33 @@ Pour les trajets internationaux avec des Coupons FIP, vous devez détenir des Co
 ### Sélectionner les options de réduction
 
 {{< float-image
-  src="mav-website-birthday.webp"
-  alt="Date de naissance MÁV"
-  width="50%"
-  position="right" >}}
+    src="mav-website-birthday.webp"
+    alt="Date de naissance MÁV"
+    width="50%"
+    position="right" >}}
 Pour ajouter une option de réduction, sur la page de recherche de connexion sous _Passengers and Discounts_, l’aperçu des passagers doit être ouvert. Ce n’est qu’après avoir saisi la date de naissance que la réduction peut être ajoutée avec _Add Discounts_.
 {{< /float-image >}}
 
 {{< float-image
-  src="mav-website-discounts.webp"
-  alt="Réductions MÁV"
-  width="50%"
-  position="right" >}}
+    src="mav-website-discounts.webp"
+    alt="Réductions MÁV"
+    width="50%"
+    position="right" >}}
 L’option de réduction peut maintenant être sélectionnée ici et confirmée avec OK.
 {{< /float-image >}}
 
 ### Réserver des réservations
 
 {{< float-image
-  src="only-seat-reservation.webp"
-  width="50%"
-  position="right" >}}
+    src="only-seat-reservation.webp"
+    alt=""
+    width="50%"
+    position="right" >}}
 L’option « I only need seat reservation » se trouve dans les informations de connexion. Pour les billets FIP 50, la réservation est automatiquement ajoutée et facturée pour les trains nécessitant une réservation.
 {{< /float-image >}}
 
 {{< highlight "important" >}}
-
 L’option « FIP egyországos szabadjegy » peut encore apparaître dans le système MÁV. Il s’agit d’une entrée obsolète qui **ne doit pas être utilisée**, bien qu’une info-box prétende qu’elle n’est pas valable pour les trajets internationaux. MÁV travaille à la supprimer.[^1]
-
 {{< /highlight >}}
 
 {{% /booking-section %}}

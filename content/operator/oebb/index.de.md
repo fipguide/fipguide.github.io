@@ -233,10 +233,10 @@ FIP Fahrkarten sind im ÖBB Postbus nicht gültig. In Bussen des Schienenersatzv
 ##### Brennerzuschlag
 
 {{% float-image
-src="oebb_brennerzuschlag.webp"
-alt="Angebotsdetails Brennerzuschlag"
-width="25%"
-position="right"
+    src="oebb_brennerzuschlag.webp"
+    alt="Angebotsdetails Brennerzuschlag"
+    width="25%"
+    position="right"
 %}}
 Während der Buchung musst du bei der Auswahl der Reisenden unter "Ermässigung hinzufügen" die Option "Interrail / Eurail – Globalpass" wählen. Bei der anschließenden Verbindungsauswahl ist die Ticketoption "Aufpreis Brennerverkehr Passzuschlag 1" zu wählen.
 
@@ -287,9 +287,9 @@ Die Reservierung von einzelnen Zügen ohne Umstieg ist über die ÖBB günstiger
 {{% /booking %}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und ÖBB möglich"
     classes.first="4 CHF"
     classes.second="4 CHF"
-    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und ÖBB möglich"
 /%}}
 
 {{% booking id="sz-ticket-office"

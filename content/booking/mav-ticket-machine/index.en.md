@@ -2,12 +2,12 @@
 title: MÁV Ticket Machine
 description: Booking information for MÁV ticket machines.
 params:
+  type: machine
   classes:
     first: HUF 990
     second: HUF 990
   fip_50: true
   reservations: true
-  type: machine
 ---
 
 Ticket machines from MÁV are available at many major train stations. FIP 50 Tickets and reservations for MÁV and GySEV are sold here.
@@ -22,6 +22,7 @@ To book FIP 50 Tickets, select the option _Further Discounts_ in the passenger d
 
 ![Discount Overview](mav-ticket-machine-add-discounts.webp)
 ![Further Discounts](mav-ticket-machine-further-discounts.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -34,4 +35,5 @@ To book reservations without a ticket, select _Further settings_ in the passenge
 
 ![Passenger Overview](mav-ticket-machine-passenger-overview.webp)
 ![Further Settings](mav-ticket-machine-further-settings.webp)
+
 {{% /booking-section %}}

@@ -1,5 +1,5 @@
 ---
-title: "SNCF Voyageurs"
+title: SNCF Voyageurs
 ---
 
 ## Durée de validité de la Carte FIP

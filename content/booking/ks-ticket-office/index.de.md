@@ -2,9 +2,9 @@
 title: Koleje Śląskie Ticketschalter
 description: Buchungsinformationen für die Koleje Śląskie Ticketschalter.
 params:
+  type: onsite
   fip_50: true
   additional_info_link: https://www.kolejeslaskie.pl/kup_bilet/na-dworcu/
-  type: onsite
 ---
 
 Die KŚ betreibt ein umfängliches Netz von Ticketschaltern, auch an kleineren Bahnhöfen. Sprachlich ist es von Vorteil, etwas polnisch zu sprechen oder die passende Übersetzer-App zu haben, da Englisch (oder auch Deutsch) oft nicht sehr verbreitet ist.
@@ -14,4 +14,5 @@ Die KŚ betreibt ein umfängliches Netz von Ticketschaltern, auch an kleineren B
 ## FIP 50 Fahrkarten
 
 FIP 50 Fahrkarten für nationale Fahrten können am KŚ Ticketschalter erworben werden. Ob auch internationale Fahrkarten verkauft werden können, ist uns aktuell nicht bekannt.
+
 {{% /booking-section %}}

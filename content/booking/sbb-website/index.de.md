@@ -2,6 +2,7 @@
 title: SBB Website / App
 description: Buchungsinformationen für FIP Fahrscheine bei der SBB.
 params:
+  type: online
   classes:
     first: 5 CHF
     second: 5 CHF
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.sbb.ch/
   additional_info_link: https://www.sbb.ch/de/billette-angebote/billette/streckenbillette-schweiz/sitzplatzreservierung.html
-  type: online
 aliases:
   - sbb_website
 ---
@@ -25,6 +25,7 @@ Bei der SBB dürfen für FIP 50 Tickets online mit "50% Halbtax" Rabatt gekauft 
 {{< highlight important >}}
 Unter anderem in städtischen Gebieten kann eine Fahrkarte mit Halbtax Rabatt auch Verkehrsmittel von Betreibern enthalten, die kein FIP akzeptieren (z. B. Straßenbahnen oder Busse). Diese Abschnitte können mit FIP nicht genutzt werden und das erworbene Ticket ist dort ohne Halbtax-Abo nicht gültig.
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -34,6 +35,7 @@ Unter anderem in städtischen Gebieten kann eine Fahrkarte mit Halbtax Rabatt au
 Einzelne nationale Reservierungen können bei der SBB online erworben werden. Dazu muss die Verbindung über die normale Verbindungsauskunft gesucht werden. Anschließend ist die gewünschte Verbindung auszusuchen ("Billet wählen") und dann kann die Zusatzoption "Nur Sitzplatzreservierung" gewählt werden.
 
 ![SBB Reservierung buchen](sbb_reservation.webp)
+
 {{% /booking-section %}}
 
 [^1]: [SBB Community](https://community.sbb.ch/d/2251-kann-man-als-fip-beg%C3%BCnstigter-tickets-weiterhin-online-mittels-halbtax-kaufen)

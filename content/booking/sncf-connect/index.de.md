@@ -2,15 +2,15 @@
 title: SNCF Connect Website
 description: Buchungsinformationen für die SNCF Connect Website.
 params:
+  type: website
   classes:
     first: 2 € / 16 €
     second: 2 € / 11 €
   fip_50: false
-  fip_75: false
   fip_global_fare: true
+  fip_75: false
   reservations: true
   booking_link: https://www.sncf-connect.com/de-de
-  type: website
 ---
 
 Mitarbeitende der SNCF können online über SNCF Connect Reservierungen und Globalpreise für ausgewählte Verbindungen kaufen.

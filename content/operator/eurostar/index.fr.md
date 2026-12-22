@@ -131,9 +131,9 @@ Mais la gestion du billet (annulation, échange, rebooking) est possible via le 
 
 {{% booking id="sncf-connect"
     subtitle="Réservé aux agents de la SNCF"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Par téléphone

@@ -2,9 +2,9 @@
 title: SNCB Telefon
 description: Buchungsinformationen für die SNCB Hotline.
 params:
+  type: phone
   fip_50: true
   fip_75: true
-  type: phone
   fee: 0,30 € / Minute + Servicegebühr
   additional_info_link: https://www.b-europe.com/DE/Kontakt/Contact-Center
 ---
@@ -26,4 +26,5 @@ Bei der Buchung müssen persönliche Informationen und eine E-Mail-Adresse angeg
 ## FIP 50 Fahrkarten
 
 Die SNCB verkauft Fahrkarten mit 50% FIP Ermäßigung.
+
 {{% /booking-section %}}

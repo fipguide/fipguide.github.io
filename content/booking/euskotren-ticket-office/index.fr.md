@@ -1,10 +1,10 @@
 ---
 title: Guichet Euskotren
 params:
+  type: onsite
   fip_50: nil
   fip_global_fare: nil
   reservations: nil
-  type: onsite
   additional_info_link: https://www.euskotren.eus/en/customer-service/offices-and-opening-hours
 ---
 

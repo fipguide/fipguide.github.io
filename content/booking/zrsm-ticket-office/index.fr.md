@@ -1,13 +1,13 @@
 ---
-title: "Guichet ŽRSM"
-description: "Informations de réservation pour les guichets ŽRSM."
+title: Guichet ŽRSM
+description: Informations de réservation pour les guichets ŽRSM.
 params:
+  type: onsite
   classes:
-    second: "27 MKD"
+    second: 27 MKD
   fip_50: true
   reservations: true
-  additional_info_link: "https://mzt.mk/%d0%bf%d1%80%d0%be%d0%b4%d0%b0%d0%b6%d0%b1%d0%b0-%d0%bd%d0%b0-%d0%b1%d0%b8%d0%bb%d0%b5%d1%82%d0%b8/"
-  type: "onsite"
+  additional_info_link: https://mzt.mk/%d0%bf%d1%80%d0%be%d0%b4%d0%b0%d0%b6%d0%b1%d0%b0-%d0%bd%d0%b0-%d0%b1%d0%b8%d0%bb%d0%b5%d1%82%d0%b8/
 ---
 
 Les guichets de vente des billets de la ŽRSM se trouvent dans les gares suivantes :

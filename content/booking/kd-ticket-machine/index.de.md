@@ -2,9 +2,9 @@
 title: Koleje Dolnośląskie Fahrkartenautomat
 description: Buchungsinformationen für die Koleje Dolnośląskie Fahrkartenautomaten.
 params:
+  type: machine
   fip_50: true
   additional_info_link: https://kolejedolnoslaskie.pl/informacje-o-kanalach-sprzedazy/stacjonarne-automaty-biletowe/
-  type: machine
 ---
 
 An einigen Bahnhöfen gibt es Koleje Dolnośląskie Fahrkartenautomaten. Auf der Website der KD sind alle Bahnhöfe mit Fahrkartenautomaten aufgelistet.
@@ -18,4 +18,5 @@ An den Fahrkartenautomaten können ermäßigte FIP 50 Fahrkarten erworben werden
 ![](kd-passengers.webp)
 
 ![](kd-discounts.webp)
+
 {{% /booking-section %}}

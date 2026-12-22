@@ -2,9 +2,9 @@
 title: Site Web Koleje Dolnośląskie
 description: Informations sur la réservation pour le site web Koleje Dolnośląskie.
 params:
+  type: website
   fip_50: true
   booking_link: https://kolejedolnoslaskie.pl/
-  type: website
 ---
 
 {{% booking-section "fip_50" %}}

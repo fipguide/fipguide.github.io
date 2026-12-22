@@ -2,13 +2,13 @@
 title: BLS Ticket Office
 description: Booking information for BLS travel centres.
 params:
+  type: onsite
   classes:
     first: CHF 5
     second: CHF 5
   fip_50: true
   reservations: true
   additional_info_link: https://www.bls.ch/en/dienstleistungen/an-den-haltestellen/reisezentren
-  type: onsite
 ---
 
 The ticket offices of BLS are called _BLS Travel Centres_.
@@ -18,6 +18,7 @@ The ticket offices of BLS are called _BLS Travel Centres_.
 ## FIP 50 Ticket
 
 FIP 50 tickets for travel within Switzerland can be purchased at BLS travel centres.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ FIP 50 tickets for travel within Switzerland can be purchased at BLS travel cent
 ## Reservations
 
 Reservations for trains in Switzerland can be purchased.
+
 {{% /booking-section %}}

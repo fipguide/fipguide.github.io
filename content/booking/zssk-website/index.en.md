@@ -2,13 +2,13 @@
 title: ZSSK Website
 description: Booking information for the ZSSK website.
 params:
+  type: website
   classes:
     first: € 2
     second: € 1
   fip_50: true
   reservations: true
   booking_link: https://www.zssk.sk/en/
-  type: website
 aliases:
   - zssk_website
 ---
@@ -18,6 +18,7 @@ aliases:
 ## FIP 50 Tickets
 
 In the purchase process, the discount "Držiteľ lístka FIP 50%" can be selected.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ In the purchase process, the discount "Držiteľ lístka FIP 50%" can be selecte
 ## Reservations
 
 In the connection search, you can select “I have the ticket already I want to purchase only reservation or additional service” on the English website. Then choose “Reservation” and select “International ticket/Rail Pass” as the discount in the passenger selection, ensuring “Entitled for 100% discount” is selected.
+
 {{% /booking-section %}}

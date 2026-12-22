@@ -131,9 +131,9 @@ Das Einchecken, Umbuchen, Stornieren und Upgraden von Tickets ist über die Euro
 
 {{% booking id="sncf-connect"
     subtitle="Nur für SNCF Mitarbeitende"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Telefon

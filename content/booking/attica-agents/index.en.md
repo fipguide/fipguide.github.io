@@ -2,9 +2,9 @@
 title: Attica Sales Agencies
 description: Booking information for Attica sales agencies.
 params:
+  type: onsite
   fip_50: true
   reservations: false
-  type: onsite
 ---
 
 Attica offers a worldwide network of own offices and Premium Sales Agents that sell FIP 50 Tickets:

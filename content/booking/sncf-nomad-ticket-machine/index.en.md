@@ -2,11 +2,11 @@
 title: SNCF Nomad Ticket Machine
 description: Booking information for SNCF Nomad ticket machines.
 params:
+  type: machine
   fip_50: true
   fip_75: true
   reservations: true
-  type: machine
-  additional_info_link: "https://www.ter.sncf.com/normandie/se-deplacer/automates-nomad"
+  additional_info_link: https://www.ter.sncf.com/normandie/se-deplacer/automates-nomad
 ---
 
 {{% float-image
@@ -15,11 +15,9 @@ params:
     width="40%"
     position="right"
 %}}
-
 The ticket machines in the Normandy region, known as SNCF Nomad machines, allow for the purchase of FIP 50 and FIP 75 tickets, as well as seat reservations. Upgrades from second class to first class are also available.
 
 We do not know whether the ticket machines can be used only for NOMAD `TER` trains, or also for `TGV` and other trains.
-
 {{% /float-image %}}
 
 {{% booking-section "fip_50" %}}

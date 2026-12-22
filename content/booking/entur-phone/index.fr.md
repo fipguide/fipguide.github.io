@@ -2,9 +2,9 @@
 title: Téléphone Entur
 description: Informations de réservation pour la hotline Entur.
 params:
+  type: phone
   fip_50: true
   reservations: true
-  type: phone
 ---
 
 Les Billets FIP 50 et les réservations peuvent être réservés via la hotline.

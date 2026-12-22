@@ -2,13 +2,13 @@
 title: Attica E-Mail
 description: Informations de réservation pour la réservation par e-mail auprès d’Attica.
 params:
+  type: email
   fip_50: true
   reservations: false
-  type: email
   email_templates:
     fip_50:
-      to: "helpdesk@attica-group.com"
-      subject: "FIP 50 Ticket booking request"
+      to: helpdesk@attica-group.com
+      subject: FIP 50 Ticket booking request
       body: |-
         Hello,
 

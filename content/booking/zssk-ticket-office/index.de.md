@@ -2,13 +2,13 @@
 title: ZSSK Ticketschalter
 description: Buchungsinformationen für die ZSSK Ticketschalter.
 params:
+  type: onsite
   classes:
     first: 2 €
     second: 1 €
   fip_50: true
   reservations: true
   additional_info_link: https://www.zssk.sk/en/sales-points-and-reservations/
-  type: onsite
 aliases:
   - zssk_ticket_office
 ---
@@ -20,6 +20,7 @@ In der Slowakei gibt es ein umfängliches Netz von Ticketschaltern auch an klein
 ## FIP 50 Fahrkarten
 
 FIP 50 Fahrkarten für nationale Fahrten können am ZSSK Ticketschalter erworben werden.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -27,4 +28,5 @@ FIP 50 Fahrkarten für nationale Fahrten können am ZSSK Ticketschalter erworben
 ## Reservierungen
 
 Reservierungen können für alle nationalen Verbindungen an ZSSK Ticketschaltern erworben werden.
+
 {{% /booking-section %}}

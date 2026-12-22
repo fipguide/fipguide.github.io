@@ -2,9 +2,9 @@
 title: Distributeurs de billets ÖBB
 description: Informations de réservation via les distributeurs de tickets ÖBB.
 params:
+  type: machine
   fip_50: true
   additional_info_link: https://www.oebb.at/en/reiseplanung-services/am-bahnhof/ticketautomat
-  type: machine
 aliases:
   - obb-ticket-machine
   - obb_ticket_machine
@@ -19,4 +19,5 @@ Les billets (y compris les Billets FIP 50) sont moins chers s’ils sont acheté
 Pour les trajets intérieurs en Autriche, les billets peuvent être achetés directement au distributeur automatique. Sélectionnez « Billet national avec sélection de la destination ».Ensuite, appuyez sur les boutons « Ermäßigung » puis « Ändern ». Comme type de réduction, vous pouvez choisir : « Mitarbeiterticket 50% / FIP-Inland » ou « at. Fbg / FIP Inland » (tout en bas de la liste).
 
 ![Billets FIP 50 aux distributeurs automatiques ÖBB](oebb-ticket-machine.webp)
+
 {{% /booking-section %}}

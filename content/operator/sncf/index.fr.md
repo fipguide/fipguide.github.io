@@ -247,15 +247,11 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
 
 {{% booking id="db-website-fip-db"
     subtitle="Billets FIP 50 transfrontaliers pour TGV/ICE et trains régionaux entre l’Allemagne et la France, avec une part de billet uniquement pour la section française. Réservé aux employés de la Deutsche Bahn."
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 /%}}
 
 {{% booking id="db-website-fip-international"
     subtitle="Billets FIP 50 transfrontaliers pour trains régionaux entre l’Allemagne et la France pour l’ensemble du trajet (non valables dans le pays d’émission du Carte FIP)."
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 /%}}
 
@@ -274,8 +270,6 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
 
 {{% booking id="db-phone-fip-db"
     subtitle="Billets FIP 50 transfrontaliers pour TGV/ICE et trains régionaux entre l’Allemagne et la France, avec une part de billet uniquement pour la section française. Réservé aux employés de la Deutsche Bahn."
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 /%}}
 
@@ -314,15 +308,13 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
 /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Réservation uniquement possible pour les agents de la CFF et de la SNCF"
     classes.first="2 € / 16 €"
     classes.second="2 € / 11 €"
-    subtitle="Réservation uniquement possible pour les agents de la CFF et de la SNCF"
 /%}}
 
 {{% booking id="db-ticket-office"
     subtitle="Pour TGV/ICE transfrontaliers entre Allemagne et France"
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 %}}
 Au DB Reisezentrum, il est possible d’acheter des Billets FIP 50 transfrontaliers pour TGV/ICE entre l’Allemagne et la France.
@@ -510,7 +502,6 @@ Les réductions FIP ne sont pas valables dans les tramways de la région parisie
 Les Billets FIP à tarif réduit pour `RER` et Transilien ne peuvent être achetés qu’aux guichets Transilien. Lors de l’utilisation de ces services avec un Coupon FIP SNCF, il faut retirer une _Contremarque de Passage_ (carte d’accès temporaire) gratuite au guichet Transilien pour chaque trajet. Généralement, seules quelques cartes sont délivrées à la fois.
 
 Elles sont délivrées exclusivement aux guichets Transilien, et non aux distributeurs ni aux guichets exploités par d’autres opérateurs.
-
 {{% /float-image %}}
 
 {{% highlight tip %}}

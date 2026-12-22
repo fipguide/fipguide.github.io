@@ -1,12 +1,11 @@
 ---
 title: Stena Line Limited Téléphone
-description: Informations de réservation pour la réservation par téléphone chez
-  Stena Line Limited
+description: Informations de réservation pour la réservation par téléphone chez Stena Line Limited
 params:
+  type: phone
   fip_50: true
   fip_global_fare: nil
   reservations: true
-  type: phone
 ---
 
 Une offre individuelle peut être obtenue et réservée par téléphone : [+44 3432 081801](tel:+443432081801)

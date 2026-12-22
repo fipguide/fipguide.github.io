@@ -233,10 +233,10 @@ Les Billets FIP ne sont pas valables sur ÖBB Postbus. Dans les bus de remplacem
 ##### Supplément Brenner
 
 {{% float-image
-src="oebb_brennerzuschlag.webp"
-alt="Détails de l'offre de supplément Brenner"
-width="25%"
-position="right"
+    src="oebb_brennerzuschlag.webp"
+    alt="Détails de l'offre de supplément Brenner"
+    width="25%"
+    position="right"
 %}}
 Lors de la réservation, vous devez sélectionner l'option « Interrail Globalpass » dans la rubrique « Add discount » au moment de choisir les passagers. Lors de l'étape suivante de sélection de la liaison, choisissez l'option de billet « Aufpreis Brennerverkehr Passzuschlag 1 ».
 
@@ -287,9 +287,9 @@ La réservation de trains directs (sans correspondance) est moins chère via ÖB
 {{% /booking %}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et des ÖBB"
     classes.first="4 CHF"
     classes.second="4 CHF"
-    subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et des ÖBB"
 /%}}
 
 {{% booking id="sz-ticket-office"
