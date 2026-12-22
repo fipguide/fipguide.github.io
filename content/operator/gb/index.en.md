@@ -73,7 +73,7 @@ c2c connects London Fenchurch Street with towns in South Essex, mainly serving c
     additional_information_url="https://www.sleeper.scot/"
 %}}
 
-The Caledonian Sleeper is a night train between London and Scotland with sleeping, couchette, and seating cars. FIP Coupons only need to be valid for the day of arrival.[^2] \
+The Caledonian Sleeper is a night train between London and Scotland with sleeping, couchette, and seating cars. FIP Coupons only need to be valid for the day of arrival.[^2]
 
 {{% /train-category %}}
 
