@@ -283,7 +283,7 @@ Darüber hinaus gibt es diverse Regionalzüge, jedoch nur drei, auf denen FIP g�
 
 Hier fährt die DB Regio auf dem deutschen Abschnitt. Mit einem zusätzlichen Ticket für den niederländischen Abschnitt der NS oder einem durchgehenden FIP 50 Ticket hat man hier ausgesorgt
 
-Auf der `RE` Verbindung Hengelo – Bielefeld und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
+Auf der `RE` Verbindungen Hengelo – Bielefeld und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
 
 ## Quellen
 
