@@ -2,10 +2,10 @@
 title: Guichet Trenitalia
 description: Informations de réservation pour les guichets Trenitalia.
 params:
+  type: onsite
   fip_50: true
   reservations: true
   additional_info_link: https://www.trenitalia.com/en/information/customer-service-offices.html
-  type: onsite
 ---
 
 {{% booking-section "fip_50" %}}
@@ -13,6 +13,7 @@ params:
 ## Billets FIP 50
 
 Les Billets FIP 50 peuvent être achetés aux guichets Trenitalia. Une réduction de 50 % sur le tarif _TARIFFA REGIONALE_ est généralement appliquée. Pour les trains longue distance, le supplément _Biglietti gratuiti FS_ (calculé selon le tarif _CAMBIO SERVIZIO_) est en outre requis.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -30,6 +31,7 @@ Le Frecce (FR, FA, FB) : 25 € (1ère/2ᵉ classe) \
 InterCity (IC) : 3 € (1ère/2ᵉ classe) \
 InterCity Notte (ICN) : 25 € (1ère/2ᵉ classe, voiture assise)
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% highlight tip %}}

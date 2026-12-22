@@ -1,8 +1,8 @@
 ---
 title: DB Website FIP (DB Employees)
-description: Booking information for FIP Tickets for DB employees for
-  neighboring countries of Germany
+description: Booking information for FIP Tickets for DB employees for neighboring countries of Germany
 params:
+  type: website
   classes:
     first: € 6,90
     second: € 5,50
@@ -10,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.db-reisemarkt.de/reisemarkt/bahnangebote/ausland/FIP-Angebot-13034692
   additional_info_link: https://int.bahn.de/en/offers/additional-services/seat-reservation
-  type: website
 aliases:
   - db_website_fip_db
 ---
@@ -38,6 +37,7 @@ FIP 50 Tickets can be purchased for the following countries:
 - Belgium
 - France
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -49,6 +49,7 @@ The reservation price is calculated per journey. This means that for connections
 Seat reservations can be purchased via the Deutsche Bahn website. To do so, select the "Book seat only" option in the search.
 
 ![Book DB reservation](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

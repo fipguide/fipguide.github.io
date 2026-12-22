@@ -1,7 +1,7 @@
 ---
 date: 2026-09-03
-title: "GoCollective devient DSB Vores Tog"
-description: "La DSB acquiert GoCollective, étendant ainsi le réseau de lignes utilisables avec FIP."
+title: GoCollective devient DSB Vores Tog
+description: La DSB acquiert GoCollective, étendant ainsi le réseau de lignes utilisables avec FIP.
 country:
   - denmark
 operator:

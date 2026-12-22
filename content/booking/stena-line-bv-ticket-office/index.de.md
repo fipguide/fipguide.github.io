@@ -2,10 +2,10 @@
 title: Stena Line BV Ticketschalter
 description: Buchungsinformationen für den Stena Line BV Ticketschalter.
 params:
+  type: onsite
   fip_50: true
   reservations: true
   additional_info_link: https://www.stenaline.de/routen/hoek-van-holland-harwich
-  type: onsite
 ---
 
 {{% booking-section "fip_50" %}}
@@ -14,6 +14,7 @@ params:
 
 FIP 50 Fahrkarten können an den Ticketschaltern von Stena Line BV in Hoek van Holland und Harwich erworben werden.
 Dies kann sowohl vorab als auch am Tag der Reise erfolgen, je nach Verfügbarkeit. [^1]<sup>, </sup>[^2]
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -21,6 +22,7 @@ Dies kann sowohl vorab als auch am Tag der Reise erfolgen, je nach Verfügbarkei
 ## Reservierungen
 
 Kabinenreservierungen sind erhältlich und bei Übernachtfahrten obligatorisch.
+
 {{% /booking-section %}}
 
 [^1]: [E-Mail-Anfrage des FIP Guide Teams bei Stena Line](https://github.com/fipguide/fipguide.github.io/issues/528)

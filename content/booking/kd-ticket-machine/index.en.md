@@ -2,9 +2,9 @@
 title: Koleje Dolnośląskie Ticket Machine
 description: Booking information for the Koleje Dolnośląskie ticket machines.
 params:
+  type: machine
   fip_50: true
   additional_info_link: https://kolejedolnoslaskie.pl/informacje-o-kanalach-sprzedazy/stacjonarne-automaty-biletowe/
-  type: machine
 ---
 
 At some stations, Koleje Dolnośląskie ticket machines are available. All stations with ticket machines are listed on the KD website.
@@ -18,4 +18,5 @@ Discounted FIP 50 Tickets can be purchased at the ticket machines. Under "Weiter
 ![](kd-passengers.webp)
 
 ![](kd-discounts.webp)
+
 {{% /booking-section %}}

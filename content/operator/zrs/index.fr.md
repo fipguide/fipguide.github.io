@@ -1,8 +1,8 @@
 ---
-title: "ŽRS"
+title: ŽRS
 shortName: ŽRS
 country:
-  - "bosnia-and-herzegovina"
+  - bosnia-and-herzegovina
 content_images:
   - image.webp
 ---
@@ -30,7 +30,9 @@ Les Coupons FIP et les Billets FIP 50 / FIP 75 sont valables sur les liaisons de
     fip_accepted=true
     reservation="not-possible"
 %}}
+
 Trains régionaux qui desservent toutes les arrêts intermédiaires et garantissent un service de base au sein de l’entité.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -40,7 +42,9 @@ Trains régionaux qui desservent toutes les arrêts intermédiaires et garantiss
     fip_accepted=false
     reservation="not-possible"
 %}}
+
 Bus exploités par la ŽRS. Le FIP n’est pas valable ici, sauf pour les services de remplacement ferroviaire.
+
 {{% /train-category %}}
 
 ## Achat de billets et réservations

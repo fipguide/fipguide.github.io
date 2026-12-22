@@ -2,6 +2,7 @@
 title: Irish Rail Website
 description: Buchungsinformationen für die Irish Rail Website.
 params:
+  type: website
   classes:
     first: "-"
     second: 0 € / 2,50 €
@@ -9,7 +10,6 @@ params:
   fip_75: false
   reservations: true
   booking_link: https://www.irishrail.ie/en-ie/
-  type: website
 ---
 
 {{% booking-section "reservations" %}}
@@ -37,4 +37,5 @@ Reservierungen für FIP Freifahrtscheine der 1. Klasse können nicht online übe
 {{< highlight tip >}}
 In Irland wird grundsätzlich der Name der Passagiere an den Reservierungsanzeigen in den Zügen angezeigt. Wenn das nicht gewünscht wird, kann bei der Buchung angegeben werden, dass stattdessen die Ticketnummer angezeigt wird.
 {{< /highlight >}}
+
 {{% /booking-section %}}

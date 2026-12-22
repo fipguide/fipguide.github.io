@@ -247,15 +247,11 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="db-website-fip-db"
     subtitle="Cross-border FIP 50 Tickets for TGV/ICE and regional trains between Germany and France, with ticket valid only for the French section. Only for Deutsche Bahn employees."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
 {{% booking id="db-website-fip-international"
     subtitle="Cross-border FIP 50 Tickets for regional trains between Germany and France for the entire route (not valid in the country of issue of the FIP Card)."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -274,8 +270,6 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="db-phone-fip-db"
     subtitle="Cross-border FIP 50 Tickets for TGV/ICE and regional trains between Germany and France, with ticket valid only for the French section. Only for Deutsche Bahn employees."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -314,15 +308,13 @@ Domestic journeys unfortunately cannot be purchased online.
 /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Booking only possible for SBB and SNCF employees"
     classes.first="€ 2 / € 16"
     classes.second="€ 2 / € 11"
-    subtitle="Booking only possible for SBB and SNCF employees"
 /%}}
 
 {{% booking id="db-ticket-office"
     subtitle="For cross-border TGV/ICE trains between Germany and France"
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 %}}
 At DB Reisezentrum, cross-border FIP 50 Tickets for TGV/ICE trains between Germany and France can be purchased.
@@ -511,7 +503,6 @@ FIP discounts do not apply on trams in Greater Paris.[^3]
 Discounted FIP tickets for `RER` and Transilien trains can only be purchased at Transilien ticket counters. When using these services with an SNCF FIP Coupon, a free _Contremarque de Passage_ (temporary access card) must be collected at the Transilien ticket counter for each journey. Usually, only a few are issued at a time.
 
 They are issued exclusively at Transilien ticket counters and not at machines or at ticket counters operated by other operators.
-
 {{% /float-image %}}
 
 {{% highlight tip %}}

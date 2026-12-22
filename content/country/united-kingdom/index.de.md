@@ -16,16 +16,14 @@ params:
     - London Trams (ehemals Croydon Tramlink)
     - Transport for Greater Manchester
     - Tyne and Wear Metro
-    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der Isle of
-      Wight)
+    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der Isle of Wight)
   border_points:
     - nl-gb-stl
     - gb-eurostar
     - ie-gb-rail
     - ie-gb-sll
     - gb-gb-sll
-    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der
-      Isle of Wight)
+    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der Isle of Wight)
 content_images:
   - image.webp
 ---

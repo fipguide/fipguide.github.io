@@ -9,17 +9,14 @@ groups:
   free-travel:
     status: valid
     text:
-      de: >
+      de: |
         **Unbegrenzt**
-
         <small>Unbegrenzte Anzahl an Ländercoupons möglich (jeweils ein Coupon pro Anfrage).</small>
-      en: >
+      en: |
         **Unlimited**
-
         <small>Unlimited country coupons can be requested (one coupon per request).</small>
-      fr: >
+      fr: |
         **Illimité**
-
         <small>Un nombre illimité de coupons pays peut être demandé (un coupon par demande).</small>
     type: fip-coupon
   coupon-1:
@@ -77,17 +74,14 @@ groups:
   relatives-sncf-active:
     status: valid
     text:
-      de: >
+      de: |
         **1 / 3 Freifahrtscheine**
-
         <small>Gesamtes Netz: 1 Freifahrtschein pro Jahr. Région Nord: 3 Freifahrtscheine pro Jahr.</small>
-      en: >
+      en: |
         **1 / 3 coupons**
-
         <small>Whole network: 1 coupon per year. Région Nord: 3 coupons per year.</small>
-      fr: >
+      fr: |
         **1 / 3 coupons**
-
         <small>Réseau entier : 1 coupon par an. Région Nord : 3 coupons par an.</small>
     type: fip-coupon
 operators:

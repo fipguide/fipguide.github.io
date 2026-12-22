@@ -320,8 +320,8 @@ FIP 50 Tickets are considered _Flexpreis_ tickets and can therefore be cancelled
 
 {{% booking id="sncf-connect"
     subtitle="Only for SNCF employees and only for cross-border TGV connections"
-    reservations=false
     fip_75=nil
+    reservations=false
 /%}}
 
 ### Telephone

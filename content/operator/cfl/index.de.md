@@ -127,9 +127,9 @@ Aufgrund der anfallenden Buchungsgebühr lohnt sich ggf. der Kauf einer regulär
 {{% booking id="cfl-ticket-office" /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und SNCF möglich"
     classes.first="6 CHF"
     classes.second="6 CHF"
-    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und SNCF möglich"
 /%}}
 
 ### Im Zug

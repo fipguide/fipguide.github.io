@@ -1,7 +1,6 @@
 ---
 title: Schweizer Privatbahnen
 shortName: SP
-description: Informationen über die FIP-Bedingungen bei den Schweizer Privatbahnen.
 country:
   - switzerland
   - italy
@@ -921,8 +920,8 @@ Transitpunkte, an denen zwischen Bahn und Schiff gewechselt werden kann, sind:
 {{% booking id="sbb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Für einzelne SP-Verbindungen können Reservierungen erworben werden"
+    fip_50=false
 /%}}
 
 Dazu kommen noch Ticketschalter der einzelnen SP-Bahnen, die meist nur die Tickets der jeweiligen Bahn verkaufen.

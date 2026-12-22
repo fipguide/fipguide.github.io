@@ -1,5 +1,5 @@
 ---
-title: "North Macedonia"
+title: North Macedonia
 params:
   border_points:
     - rs-mk
@@ -13,8 +13,7 @@ content_images:
 
 In North Macedonia, rail transport is operated by the state railway company [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm).
 
-{{< identify-operator sources="zrsm-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="zrsm-website" />}}
 
 ## Interesting
 

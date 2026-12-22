@@ -2,13 +2,13 @@
 title: BDŽ Ticketschalter
 description: Buchungsinformationen für die BDŽ Ticketschalter.
 params:
+  type: onsite
   classes:
     first: 0,51 €
     second: 0,51 €
   fip_50: true
   reservations: true
   additional_info_link: https://www.bdz.bg/en/a/stations
-  type: onsite
 ---
 
 {{% booking-section "fip_50" %}}
@@ -16,6 +16,7 @@ params:
 ## FIP 50 Fahrkarten
 
 Am BDŽ Ticketschalter können FIP 50 Fahrkarten für Reisen innerhalb Bulgariens sowie an internationalen Ticketschaltern auch für Fahrten nach Rumänien erworben werden.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -23,4 +24,5 @@ Am BDŽ Ticketschalter können FIP 50 Fahrkarten für Reisen innerhalb Bulgarien
 ## Reservierungen
 
 Reservierungen für Züge können vor Ort zu einem Preis von 0,51 € erworben werden. Bei Nutzung eines FIP Freifahrtscheins muss dieser dafür vorgelegt werden. Die Nummer des Freifahrtscheins wird dann mit auf das Ticket gedruckt.
+
 {{% /booking-section %}}

@@ -1,5 +1,5 @@
 ---
-title: "SNCB / NMBS"
+title: SNCB / NMBS
 ---
 
 ## Validity Period of the FIP Card

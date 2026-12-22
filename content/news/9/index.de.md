@@ -1,9 +1,7 @@
 ---
 date: 2026-04-01
 title: Polnischer Betreiber Koleje Małopolskie ist neuestes FIP-Mitglied
-description: Die Koleje Małopolskie (KMŁ) ist seit dem 1. April 2026 neuestes
-  FIP-Mitglied und weitet damit die Gültigkeit von FIP in Polen weiter aus. Noch
-  nicht alle Details sind bekannt.
+description: Die Koleje Małopolskie (KMŁ) ist seit dem 1. April 2026 neuestes FIP-Mitglied und weitet damit die Gültigkeit von FIP in Polen weiter aus. Noch nicht alle Details sind bekannt.
 country:
   - poland
 operator:

@@ -2,13 +2,13 @@
 title: BLS Ticketschalter
 description: Buchungsinformationen für die BLS Reisezentren.
 params:
+  type: onsite
   classes:
     first: 5 CHF
     second: 5 CHF
   fip_50: true
   reservations: true
   additional_info_link: https://www.bls.ch/de/dienstleistungen/an-den-haltestellen/reisezentren
-  type: onsite
 ---
 
 Die Ticketschalter der BLS werden _BLS Reisezentrum_ genannt.
@@ -18,6 +18,7 @@ Die Ticketschalter der BLS werden _BLS Reisezentrum_ genannt.
 ## FIP 50 Fahrkarten
 
 In BLS Reisezentren können FIP 50 Fahrkarten für Reisen innerhalb der Schweiz erworben werden.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ In BLS Reisezentren können FIP 50 Fahrkarten für Reisen innerhalb der Schweiz 
 ## Reservierungen
 
 Reservierungen können für Züge in der Schweiz erworben werden.
+
 {{% /booking-section %}}

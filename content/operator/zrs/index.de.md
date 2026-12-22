@@ -1,8 +1,8 @@
 ---
-title: "ŽRS"
+title: ŽRS
 shortName: ŽRS
 country:
-  - "bosnia-and-herzegovina"
+  - bosnia-and-herzegovina
 content_images:
   - image.webp
 ---
@@ -32,7 +32,9 @@ FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets sind auf Verbindungen der ŽRS 
     fip_accepted=true
     reservation="not-possible"
 %}}
+
 Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb der Entität sicherstellen.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -42,7 +44,9 @@ Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb d
     fip_accepted=false
     reservation="not-possible"
 %}}
+
 Busse der ŽRS. FIP ist hier nicht gültig, außer es handelt sich um einen Schienenersatzverkehr.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf

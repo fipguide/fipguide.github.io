@@ -2,10 +2,10 @@
 title: Trenitalia Ticket Office
 description: Booking information for Trenitalia ticket offices.
 params:
+  type: onsite
   fip_50: true
   reservations: true
   additional_info_link: https://www.trenitalia.com/en/information/customer-service-offices.html
-  type: onsite
 ---
 
 {{% booking-section "fip_50" %}}
@@ -13,6 +13,7 @@ params:
 ## FIP 50 Tickets
 
 FIP 50 Tickets can be purchased at Trenitalia ticket offices. A discount of 50% on the _TARIFFA REGIONALE_ fare is generally applied. For long-distance trains, the _Biglietti gratuiti FS_ supplement (calculated by the tariff _CAMBIO SERVIZIO_) is additionally required.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -30,6 +31,7 @@ Le Frecce (FR, FA, FB): € 25 (1st/2nd class) \
 InterCity (IC): € 3 (1st/2nd class) \
 InterCity Notte (ICN): € 25 (1st/2nd class, seat car)
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% highlight tip %}}

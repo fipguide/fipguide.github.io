@@ -2,6 +2,7 @@
 title: Site Web DB
 description: Informations de réservation via le site web de la Deutsche Bahn.
 params:
+  type: website
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://int.bahn.de/fr
   additional_info_link: https://int.bahn.de/fr/offres/reservation-de-places-assises
-  type: website
 aliases:
   - db_website
 ---
@@ -23,6 +23,7 @@ Le tarif de réservation est calculé par trajet. Cela signifie que pour une cor
 Les réservations de sièges peuvent être effectuées via le site web de la Deutsche Bahn. Pour cela, sélectionnez l’option « Réserver uniquement une place assise » dans la recherche.
 
 ![Réserver une place DB](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

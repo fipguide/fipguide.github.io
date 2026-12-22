@@ -1,7 +1,6 @@
 ---
 title: Schweizer Privatbahnen
 shortName: SP
-description: Informations sur les conditions FIP des chemins de fer privés suisses.
 country:
   - switzerland
   - italy
@@ -919,8 +918,8 @@ Points de correspondance train-bateau :
 {{% booking id="sbb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Des réservations peuvent être achetées pour certaines liaisons SP"
+    fip_50=false
 /%}}
 
 Il existe également des guichets des différentes compagnies SP, qui vendent généralement uniquement les billets de leur propre compagnie.

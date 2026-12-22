@@ -2,6 +2,7 @@
 title: Hellenic Train Website / App
 description: Booking information for the Hellenic Train website and app.
 params:
+  type: online
   classes:
     first: free
     second: free
@@ -9,7 +10,6 @@ params:
   fip_global_fare: false
   reservations: true
   booking_link: https://newtickets.hellenictrain.gr/
-  type: online
 ---
 
 Hellenic Train also offers an [app](https://www.hellenictrain.gr/en/tickets-cards/tickets/hellenic-train-ticket-issuance/) through which FIP 50 Tickets can be booked.
@@ -67,6 +67,7 @@ To resolve this issue, an unofficial tool is available that displays the ticket 
 
 https://github.com/MartinLangbecker/bookmarklets/tree/main/hellenic_train
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -75,4 +76,5 @@ https://github.com/MartinLangbecker/bookmarklets/tree/main/hellenic_train
 
 For IC trains, reservations can be purchased in combination with an FIP 50 Ticket.
 Reservations for FIP Coupons are not available online.
+
 {{% /booking-section %}}

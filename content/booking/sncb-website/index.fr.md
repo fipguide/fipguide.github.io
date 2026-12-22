@@ -2,11 +2,11 @@
 title: Site Web SNCB International
 description: Informations sur la réservation via le site web de la SNCB.
 params:
+  type: website
   fip_50: false
   fip_75: false
-  reservation: false
   booking_link: https://www.b-europe.com/FR/Acheter/Billets
-  type: website
+  reservation: false
 aliases:
   - sncb_website
 ---

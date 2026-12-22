@@ -1,5 +1,5 @@
 ---
-title: "SNCB / NMBS"
+title: SNCB / NMBS
 ---
 
 ## Gültigkeitsdauer des FIP Ausweises

@@ -23,8 +23,7 @@ params:
     - ie-gb-rail
     - ie-gb-sll
     - gb-gb-sll
-    - Wightlink ferry (Portsmouth Harbour to Ryde Pier Head station on the Isle
-      of Wight)
+    - Wightlink ferry (Portsmouth Harbour to Ryde Pier Head station on the Isle of Wight)
 content_images:
   - image.webp
 ---

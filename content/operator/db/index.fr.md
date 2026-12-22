@@ -320,8 +320,8 @@ Les Billets FIP 50 sont considérés comme _Flexpreis_ et peuvent donc être ann
 
 {{% booking id="sncf-connect"
     subtitle="Réservé aux agents de la SNCF et uniquement pour les liaisons TGV transfrontalières"
-    reservations=false
     fip_75=nil
+    reservations=false
 /%}}
 
 ### Par téléphone

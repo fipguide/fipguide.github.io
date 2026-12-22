@@ -10,8 +10,7 @@ params:
     - gr-tr
     - gr-it
   border_points_footnotes:
-    - "[>] = En direction de (par ex. Patras [> Ancona] = Patras est le point frontière
-      en direction d’Ancona)"
+    - "[>] = En direction de (par ex. Patras [> Ancona] = Patras est le point frontière en direction d’Ancona)"
 content_images:
   - image.webp
 ---

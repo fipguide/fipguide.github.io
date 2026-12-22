@@ -2,12 +2,12 @@
 title: MÁV Fahrkartenautomat
 description: Buchungsinformationen für die MÁV Fahrkartenautomaten.
 params:
+  type: machine
   classes:
     first: 990 HUF
     second: 990 HUF
   fip_50: true
   reservations: true
-  type: machine
 ---
 
 Fahrkartenautomaten der MÁV gibt es an vielen größeren Bahnhöfen. Hier werden FIP 50 Tickets und Reservierungen für die MÁV und GySEV verkauft.
@@ -22,6 +22,7 @@ Zum Buchen von FIP 50 Tickets muss bei den Passergiervergünstigungen die Option
 
 ![Übersicht der Vergünstigungen](mav-ticket-machine-add-discounts.webp)
 ![Weitere Vergünstigungen](mav-ticket-machine-further-discounts.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -34,4 +35,5 @@ Zum Buchen von Reservierungen ohne Ticket muss in der Übersicht der Reisenden _
 
 ![Übersicht der Fahrgäste](mav-ticket-machine-passenger-overview.webp)
 ![Weitere Einstellungen](mav-ticket-machine-further-settings.webp)
+
 {{% /booking-section %}}

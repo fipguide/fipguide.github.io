@@ -2,11 +2,11 @@
 title: SNCF Nomad Fahrkartenautomat
 description: Buchungsinformationen für die SNCF Nomad Fahrkartenautomaten.
 params:
+  type: machine
   fip_50: true
   fip_75: true
   reservations: true
-  type: machine
-  additional_info_link: "https://www.ter.sncf.com/normandie/se-deplacer/automates-nomad"
+  additional_info_link: https://www.ter.sncf.com/normandie/se-deplacer/automates-nomad
 ---
 
 {{% float-image
@@ -15,11 +15,9 @@ params:
     width="40%"
     position="right"
 %}}
-
 Die Ticketautomaten in der Region Normandie, die als SNCF Nomad Automaten bekannt sind, bieten die Möglichkeit, FIP 50 und FIP 75 Tickets sowie Reservierungen zu erwerben. Ein Upgrade von der zweiten Klasse in die erste Klasse ist ebenfalls möglich.
 
 Uns ist nicht bekannt, ob an den Automaten nur Tickets für NOMAD `TER` Züge gekauft werden können oder auch für `TGV` und andere Züge.
-
 {{% /float-image %}}
 
 {{% booking-section "fip_50" %}}

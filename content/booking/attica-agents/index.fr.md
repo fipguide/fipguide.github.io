@@ -2,9 +2,9 @@
 title: Agences de vente Attica
 description: Informations de réservation pour les agences de vente Attica.
 params:
+  type: onsite
   fip_50: true
   reservations: false
-  type: onsite
 ---
 
 Attica dispose d’un réseau mondial de bureaux propres et de Premium Sales Agents qui vendent des Billets FIP 50 :

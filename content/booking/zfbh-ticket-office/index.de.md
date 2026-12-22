@@ -1,11 +1,11 @@
 ---
-draft: false
-title: "ŽFBH Ticketschalter"
-description: "Buchungsinformationen für die ŽFBH Ticketschalter."
+title: ŽFBH Ticketschalter
+description: Buchungsinformationen für die ŽFBH Ticketschalter.
 params:
+  type: onsite
   fip_50: true
-  additional_info_link: "https://www.zfbh.ba/en/kontakt/"
-  type: "onsite"
+  additional_info_link: https://www.zfbh.ba/en/kontakt/
+draft: false
 ---
 
 Fahrkartenschalter der ŽFBH sind nur an den wichtigsten Bahnhöfen zu finden. Eine Liste der Fahrkartenschalter ist auf der [Website der ŽFBH](https://www.zfbh.ba/en/kontakt/) ganz unten verfügbar.
@@ -23,6 +23,7 @@ Am ŽFBH Ticketschalter können FIP 50 Fahrkarten für Reisen für von der ŽFBH
 {{< highlight inofficial >}}
 FIP ist vor Ort nicht immer bekannt und teilweise werden Tickets mit anderen Ermäßigungen ausgestellt. [^1]
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -30,6 +31,7 @@ FIP ist vor Ort nicht immer bekannt und teilweise werden Tickets mit anderen Erm
 ## Reservierungen
 
 Uns ist aktuell nicht bekannt, ob Reservierungen angeboten werden.
+
 {{% /booking-section %}}
 
 [^1]: [FIP Guide Community – Bosnian FIP Coupons](https://discord.com/channels/1250522473188032512/1489819920299593859)

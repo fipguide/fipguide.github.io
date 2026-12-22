@@ -2,6 +2,7 @@
 title: Site Web GWR
 description: Informations de réservation pour le site web de Great Western Railway (GWR).
 params:
+  type: website
   classes:
     first: gratuit
     second: gratuit
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.gwr.com/myaccount/my-trips
   additional_info_link: https://www.gwr.com/your-tickets/seat-reservations
-  type: website
 ---
 
 {{% booking-section "reservations" %}}
@@ -21,4 +21,5 @@ Sur le site web de GWR, il est possible d’effectuer des réservations de place
 Pour réserver une place, il faut créer un compte utilisateur. Après une connexion réussie, une liaison peut être sélectionnée et réservée dans le menu, dans la section _My journeys_, via le bouton _Make a reservation_.
 
 ![Réservation GWR](gwr_reservation.webp)
+
 {{% /booking-section %}}

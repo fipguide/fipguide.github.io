@@ -2,9 +2,9 @@
 title: Téléphone Attica
 description: Informations de réservation pour la ligne téléphonique Attica.
 params:
+  type: phone
   fip_50: true
   reservations: false
-  type: phone
 ---
 
 Attica propose une ligne de réservation téléphonique permettant d’acheter des Billets FIP 50. Le FIP doit être explicitement mentionné.

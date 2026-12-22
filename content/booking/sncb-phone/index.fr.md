@@ -2,9 +2,9 @@
 title: Téléphone SNCB
 description: Informations de réservation pour la hotline SNCB.
 params:
+  type: phone
   fip_50: true
   fip_75: true
-  type: phone
   fee: 0,30 € / minute + frais de service
   additional_info_link: https://www.b-europe.com/FR/Contact/Contact-Center
 ---
@@ -26,4 +26,5 @@ Lors de la réservation, il faut fournir des informations personnelles et une ad
 ## Billets FIP 50
 
 La SNCB vend des billets avec une réduction FIP de 50%.
+
 {{% /booking-section %}}

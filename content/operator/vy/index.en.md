@@ -46,7 +46,7 @@ However, only **Vy Group AS** is printed on the FIP Card and the FIP Coupons.
     reservation="required"
 %}}
 
-Long-distance trains on the country’s main lines with café. Some trains operate as night trains with seat, couchette and sleeping cars. In the journey planner on [Entur](https://entur.no/), the night trains are marked with a crescent moon {{% icon "bedtime" %}}.
+Long-distance trains on the country’s main lines with café. Some trains operate as night trains with seat, couchette and sleeping cars. In the journey planner on [Entur](https://entur.no/), the night trains are marked with a crescent moon {{< icon "bedtime" >}}.
 
 #### Scheduled routes
 

@@ -2,10 +2,10 @@
 title: ŁKA Ticket Machine
 description: Booking information for the ŁKA ticket machines.
 params:
+  type: machine
   fip_50: true
   reservations: true
   additional_info_link: https://lka.lodzkie.pl/biletomaty/
-  type: machine
 ---
 
 At some stations in Poland, ticket machines are available that also sell tickets for ŁKA. Additionally, they can also be found directly on trains on certain routes.
@@ -23,4 +23,5 @@ In the past, "UMOWA" was not always the correct option for FIP tickets. If in do
 ## Reservations
 
 Reservations for ŁS trains can be booked free of charge directly when purchasing a ticket.
+
 {{% /booking-section %}}

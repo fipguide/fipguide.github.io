@@ -2,13 +2,13 @@
 title: MÁV Website
 description: Buchungsinformationen für Buchungswebsite und -app der MÁV.
 params:
+  type: online
   classes:
     first: 990 HUF
     second: 990 HUF
   fip_50: true
   reservations: true
   booking_link: https://jegy.mav.hu/?lang=en
-  type: online
 ---
 
 Auf der Buchungswebsite der MÁV werden FIP 50 Tickets und Reservierungen für Verbindungen der MÁV und GySEV verkauft.
@@ -59,34 +59,33 @@ Für internationale Fahrten mit FIP Freifahrtscheinen müssen Freifahrtscheine f
 ### Rabattoptionen auswählen
 
 {{< float-image
-  src="mav-website-birthday.webp"
-  alt="MÁV Geburtsdatum"
-  width="50%"
-  position="right" >}}
+    src="mav-website-birthday.webp"
+    alt="MÁV Geburtsdatum"
+    width="50%"
+    position="right" >}}
 Um eine Rabattoption hinzuzufügen, muss auf der Startseite der Verbindungssuche unter _Passengers and Discounts_ die Übersicht der Reisenden geöffnet werden. Erst nachdem das Geburtsdatum eingegeben wurde, kann mit _Add Discounts_ die Ermäßigung hinzugefügt werden.
 {{< /float-image >}}
 
 {{< float-image
-  src="mav-website-discounts.webp"
-  alt="MÁV Ermäßigungen"
-  width="50%"
-  position="right" >}}
+    src="mav-website-discounts.webp"
+    alt="MÁV Ermäßigungen"
+    width="50%"
+    position="right" >}}
 Hier kann nun die Rabattoption ausgewählt werden und mit OK bestätigt werden.
 {{< /float-image >}}
 
 ### Reservierungen buchen
 
 {{< float-image
-  src="only-seat-reservation.webp"
-  width="50%"
-  position="right" >}}
+    src="only-seat-reservation.webp"
+    alt=""
+    width="50%"
+    position="right" >}}
 Die Option „I only need seat reservation" ist in den Verbindungsinformationen zu finden. Bei FIP 50 Tickets wird die Reservierung bei reservierungspflichtigen Zügen automatisch ergänzt und mit berechnet.
 {{< /float-image >}}
 
 {{< highlight "important" >}}
-
 Die Option „FIP egyországos szabadjegy" wird möglicherweise noch im MÁV-System angezeigt. Es handelt sich um einen veralteten Eintrag, der **nicht verwendet werden darf**, auch wenn eine Info-Box behauptet, dass er für internationale Fahrten nicht gültig ist. Die MÁV arbeitet an der Entfernung.[^1]
-
 {{< /highlight >}}
 
 {{% /booking-section %}}

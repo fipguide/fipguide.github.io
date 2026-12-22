@@ -2,13 +2,13 @@
 title: ZSSK Ticket Office
 description: Booking information for the ZSSK ticket offices.
 params:
+  type: onsite
   classes:
     first: € 2
     second: € 1
   fip_50: true
   reservations: true
   additional_info_link: https://www.zssk.sk/en/sales-points-and-reservations/
-  type: onsite
 aliases:
   - zssk_ticket_office
 ---
@@ -20,6 +20,7 @@ In Slovakia, there is an extensive network of ticket counters even at smaller st
 ## FIP 50 Tickets
 
 FIP 50 Tickets for domestic journeys can be purchased at the ZSSK ticket office.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -27,4 +28,5 @@ FIP 50 Tickets for domestic journeys can be purchased at the ZSSK ticket office.
 ## Reservations
 
 Reservations can be made for all domestic connections at ZSSK ticket offices.
+
 {{% /booking-section %}}

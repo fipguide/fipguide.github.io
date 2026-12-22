@@ -2,13 +2,13 @@
 title: Téléphone ÖBB
 description: Informations de réservation via la hotline ÖBB.
 params:
+  type: phone
   classes:
     first: 3,50 €
     second: 3,50 €
   fip_50: true
   reservations: true
   additional_info_link: https://www.oebb.at/en/reiseplanung-services/kundenservice/callcenter
-  type: phone
 aliases:
   - obb-phone
   - obb_phone
@@ -31,6 +31,7 @@ Comme Satellite [bloque](https://help.satellite.me/mit-satellite-telefonieren/te
 Les Billets FIP 50 peuvent être achetés pour des voyages en Autriche ainsi que vers de nombreux pays européens.
 
 Les billets sont moins chers s’ils sont achetés à l’avance (1 jour avant le départ ou 15 jours avant le départ).
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -43,4 +44,5 @@ Les réservations de sièges ÖBB peuvent être annulées :
 
 - De 180 à 15 jours avant le départ : remboursement de 100 % du prix de la réservation
 - De 14 à 1 jour avant le départ : remboursement de 50 % du prix de la réservation
-  {{% /booking-section %}}
+
+{{% /booking-section %}}

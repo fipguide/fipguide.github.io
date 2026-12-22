@@ -2,9 +2,9 @@
 title: Attica Verkaufsagenturen
 description: Buchungsinformationen für die Attica Verkaufsagenturen.
 params:
+  type: onsite
   fip_50: true
   reservations: false
-  type: onsite
 ---
 
 Attica bietet ein weltweites Netzwerk an eigenen Büros und Premium Sales Agents an, welche FIP 50 Tickets verkaufen:

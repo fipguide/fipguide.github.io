@@ -2,10 +2,10 @@
 title: NS Ticketschalter
 description: Buchungsinformationen für die NS Ticketschalter.
 params:
+  type: onsite
   fip_50: true
   reservations: true
   additional_info_link: https://www.ns.nl/en/travel-information/facilities/ov-service-and-tickets-shops.html
-  type: onsite
 aliases:
   - ns_ticket_office
 ---
@@ -47,6 +47,7 @@ FIP 50 Tickets für die Niederlande können an NS Ticketschaltern erworben werde
 - Zaandam
 - Zwolle
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -54,4 +55,5 @@ FIP 50 Tickets für die Niederlande können an NS Ticketschaltern erworben werde
 ## Reservierungen
 
 Da in den Niederlanden keine Reservierungen für Züge erwerbbar sind, verkauft die NS nur internationale Reservierungen an NS International Fahrkartenschaltern.
+
 {{% /booking-section %}}

@@ -2,10 +2,10 @@
 title: Site Web Koleo
 description: Informations de réservation pour le site web Koleo.
 params:
+  type: website
   fip_50: true
   reservations: false
   booking_link: https://koleo.pl/en/
-  type: website
 ---
 
 {{% booking-section "fip_50" %}}
@@ -27,4 +27,5 @@ Par la suite, le prix réduit est affiché directement dans la recherche de conn
 {{< highlight important >}}
 Il est recommandé de vérifier à nouveau le prix en état non connecté avant l’achat pour savoir si le prix FIP 50 a effectivement été calculé. Avec certaines compagnies ferroviaires, il y a eu des calculs de prix incorrects dans le passé sans la réduction FIP 50.
 {{< /highlight >}}
+
 {{% /booking-section %}}

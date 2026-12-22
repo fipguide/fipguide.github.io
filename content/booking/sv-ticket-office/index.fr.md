@@ -2,9 +2,9 @@
 title: Guichet Srbija Voz
 description: Informations de réservation pour les guichets Srbija Voz.
 params:
+  type: onsite
   fip_50: true
   reservations: true
-  type: onsite
 ---
 
 Les billets et réservations pour le train de nuit entre la Serbie et le Monténégro peuvent être achetés aux guichets internationaux (Belgrade, Subotica).
@@ -14,6 +14,7 @@ Les billets et réservations pour le train de nuit entre la Serbie et le Montén
 ## Billets FIP 50
 
 Les Billets FIP 50 peuvent être achetés aux guichets Srbija Voz.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -21,4 +22,5 @@ Les Billets FIP 50 peuvent être achetés aux guichets Srbija Voz.
 ## Réservations
 
 Les réservations peuvent être achetées aux guichets Srbija Voz.
+
 {{% /booking-section %}}
