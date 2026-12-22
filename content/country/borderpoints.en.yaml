@@ -838,6 +838,8 @@ lv-ee:
   b:
     country:
       label: Estonia
+    operators:
+      - label: Elron
   points:
     - Valga
 lv-ru:
