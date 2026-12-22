@@ -271,14 +271,15 @@ We recommend speaking to the train staff. If in doubt, the ticket for the short 
 
 From Amsterdam, the cross-border `ICE` to Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to access the DB network. For cross-border journeys, FIP Tickets from NS and DB are required.
 
-There are also various regional trains, but only two on which FIP is valid:
+There are also various regional trains, but only three on which FIP is valid:
 
 - Enschede to Dortmund
-- Enschede to Münster
+- Enschede to Münster (Westf.)
+- Venlo to Hamm (Westf.)
 
 Here, DB Regio operates on the German section. With an additional ticket for the Dutch NS section or a through FIP 50 Ticket, you are covered.
 
-On the `RE` connections Venlo – Hamm and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
+On the `RE` connections Hengelo – Bielefeld and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
 
 ## Sources
 
