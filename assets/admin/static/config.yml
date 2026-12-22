@@ -128,7 +128,10 @@ x_border_side: &border_side
         widget: "string"
         required: false
         i18n: true
-        hint: "Only needed for countries without their own page, or to override the page title."
+        condition:
+          field: id
+          empty: true
+        hint: "Only needed for countries without their own page."
   - label: "Operators"
     name: "operators"
     widget: "list"
@@ -150,6 +153,9 @@ x_border_side: &border_side
         widget: "string"
         required: false
         i18n: true
+        condition:
+          field: id
+          empty: true
         hint: "Only needed for operators without their own page. The short name shown for operators with a page is set on the operator page itself."
 
 collections:
@@ -615,6 +621,9 @@ collections:
             widget: object
             required: false
             i18n: true
+            condition:
+              field: reservations
+              eq: true
             fields:
               - label: "First Class"
                 name: first
@@ -714,6 +723,9 @@ collections:
             widget: object
             required: false
             i18n: true
+            condition:
+              field: type
+              eq: email
             hint: "Email templates for each booking type. Only used when Type is 'email'."
             fields:
               - label: "FIP 50"
@@ -721,6 +733,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_50
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -742,6 +757,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_75
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -763,6 +781,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_global_fare
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -784,6 +805,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.reservations
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
