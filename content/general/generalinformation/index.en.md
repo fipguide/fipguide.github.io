@@ -1,8 +1,6 @@
 ---
 title: General Information
-description: General information about FIP, the FIP Card (International Discount
-  Card for Railway Staff), and the use of international travel concessions such
-  as FIP 50 Tickets and FIP Coupons (free international travel).
+description: General information about FIP, the FIP Card (International Discount Card for Railway Staff), and the use of international travel concessions such as FIP 50 Tickets and FIP Coupons (free international travel).
 toc: true
 aliases:
   - /generalinformation/

@@ -2,9 +2,9 @@
 title: Stena Line Limited Telefon
 description: Buchungsinformationen für die Buchung per Telefon bei Stena Line Limited
 params:
+  type: phone
   fip_50: true
   reservations: true
-  type: phone
 ---
 
 Ein individuelles Angebot kann via Telefon eingeholt und gebucht werden: [+44 3432 081801](tel:+443432081801)

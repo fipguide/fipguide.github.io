@@ -262,8 +262,8 @@ Alternatively, you can also book directly through the [Polregio website](https:/
 /%}}
 
 {{% booking id="sbb-ticket-office"
-    classes=nil
     subtitle="Booking only possible to a limited extent on selected connections"
+    classes=nil
 /%}}
 
 ### On the Train

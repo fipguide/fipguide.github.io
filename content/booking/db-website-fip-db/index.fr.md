@@ -1,8 +1,8 @@
 ---
 title: Site Web FIP DB (employés DB)
-description: Informations de réservation pour les Billets FIP à destination des
-  pays frontaliers pour les employés de la Deutsche Bahn.
+description: Informations de réservation pour les Billets FIP à destination des pays frontaliers pour les employés de la Deutsche Bahn.
 params:
+  type: website
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -10,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.db-reisemarkt.de/reisemarkt/bahnangebote/ausland/FIP-Angebot-13034692
   additional_info_link: https://int.bahn.de/fr/offres/reservation-de-places-assises
-  type: website
 aliases:
   - db_website_fip_db
 ---
@@ -38,6 +37,7 @@ Les Billets FIP 50 peuvent être achetés pour les pays suivants :
 - Belgique
 - France
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -49,6 +49,7 @@ Le tarif de réservation est calculé par trajet. Cela signifie que pour une cor
 Les réservations de sièges peuvent être effectuées via le site web de la Deutsche Bahn. Pour cela, sélectionnez l’option « Réserver uniquement une place assise » dans la recherche.
 
 ![Réserver une place DB](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

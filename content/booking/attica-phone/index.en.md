@@ -2,9 +2,9 @@
 title: Attica Telephone
 description: Booking information for the Attica hotline.
 params:
+  type: phone
   fip_50: true
   reservations: false
-  type: phone
 ---
 
 Attica offers a booking hotline where FIP 50 Tickets can be purchased. FIP must be explicitly mentioned.

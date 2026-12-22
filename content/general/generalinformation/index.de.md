@@ -1,9 +1,6 @@
 ---
 title: Übergreifende Infos
-description: Übergreifende Informationen zu FIP, FIP Ausweis (Internationale
-  Ermäßigungskarte für Eisenbahnpersonal) sowie der Nutzung Internationaler
-  Fahrvergünstigungen wie FIP 50 und FIP Freifahrtscheinen
-  (Auslandsfreifahrten).
+description: Übergreifende Informationen zu FIP, FIP Ausweis (Internationale Ermäßigungskarte für Eisenbahnpersonal) sowie der Nutzung Internationaler Fahrvergünstigungen wie FIP 50 und FIP Freifahrtscheinen (Auslandsfreifahrten).
 toc: true
 aliases:
   - /generalinformation/

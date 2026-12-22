@@ -2,12 +2,12 @@
 title: Distributeur de billets MÁV
 description: Informations de réservation pour les distributeurs de billets MÁV.
 params:
+  type: machine
   classes:
     first: 990 HUF
     second: 990 HUF
   fip_50: true
   reservations: true
-  type: machine
 ---
 
 Les distributeurs de billets MÁV sont disponibles dans de nombreuses gares principales. Les Billets FIP 50 et les réservations pour MÁV et GySEV y sont vendus.
@@ -22,6 +22,7 @@ Pour réserver des Billets FIP 50, sélectionnez l’option _Further Discounts_ 
 
 ![Aperçu des réductions](mav-ticket-machine-add-discounts.webp)
 ![Autres réductions](mav-ticket-machine-further-discounts.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -34,4 +35,5 @@ Pour réserver des réservations sans billet, sélectionnez _Further settings_ d
 
 ![Aperçu des passagers](mav-ticket-machine-passenger-overview.webp)
 ![Paramètres supplémentaires](mav-ticket-machine-further-settings.webp)
+
 {{% /booking-section %}}

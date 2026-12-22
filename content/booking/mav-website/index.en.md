@@ -2,13 +2,13 @@
 title: MÁV Website
 description: Booking information for MÁV booking website and app.
 params:
+  type: online
   classes:
     first: HUF 990
     second: HUF 990
   fip_50: true
   reservations: true
   booking_link: https://jegy.mav.hu/?lang=en
-  type: online
 ---
 
 FIP 50 Tickets and reservations for MÁV and GySEV connections are sold on the MÁV booking website.
@@ -59,34 +59,33 @@ For international journeys using FIP Coupons, you must hold FIP Coupons for all 
 ### Select Discount Options
 
 {{< float-image
-  src="mav-website-birthday.webp"
-  alt="MÁV Date of Birth"
-  width="50%"
-  position="right" >}}
+    src="mav-website-birthday.webp"
+    alt="MÁV Date of Birth"
+    width="50%"
+    position="right" >}}
 To add a discount option, on the connection search page under _Passengers and Discounts_, the passenger overview must be opened. Only after entering the date of birth can the discount be added with _Add Discounts_.
 {{< /float-image >}}
 
 {{< float-image
-  src="mav-website-discounts.webp"
-  alt="MÁV Discounts"
-  width="50%"
-  position="right" >}}
+    src="mav-website-discounts.webp"
+    alt="MÁV Discounts"
+    width="50%"
+    position="right" >}}
 Here the discount option can now be selected and confirmed with OK.
 {{< /float-image >}}
 
 ### Book Reservations
 
 {{< float-image
-  src="only-seat-reservation.webp"
-  width="50%"
-  position="right" >}}
+    src="only-seat-reservation.webp"
+    alt=""
+    width="50%"
+    position="right" >}}
 The option "I only need seat reservation" can be found in the connection information. For FIP 50 Tickets, the reservation is automatically added and charged for trains requiring a reservation.
 {{< /float-image >}}
 
 {{< highlight "important" >}}
-
 The option "FIP egyországos szabadjegy" may still appear in the MÁV system. It is a legacy entry and **must not be used**, even though an infobox claims it is not valid for international travel. MÁV is working on removing it.[^1]
-
 {{< /highlight >}}
 
 {{% /booking-section %}}

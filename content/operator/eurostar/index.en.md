@@ -131,9 +131,9 @@ Checking in, rebooking, canceling, and upgrading tickets is possible via the Eur
 
 {{% booking id="sncf-connect"
     subtitle="Only for SNCF employees"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Telephone

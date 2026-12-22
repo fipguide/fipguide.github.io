@@ -2,6 +2,7 @@
 title: Guichet ZOU!
 description: Informations de réservation pour les guichets ZOU !.
 params:
+  type: onsite
   classes:
     first: 2 € / 16 €
     second: 2 € / 11 €
@@ -9,7 +10,6 @@ params:
   fip_75: true
   reservations: true
   additional_info_link: https://zou.maregionsud.fr/points-de-vente
-  type: onsite
 ---
 
 ZOU! est la marque du réseau tarifaire de la région PACA (Provence-Alpes-Côte d’Azur) dans le sud-est de la France. Aux guichets ZOU !, il est possible d'acheter des billets à tarif réduit FIP et de faire des réservations.[^1] Les conditions devraient être les mêmes qu'aux guichets SNCF.

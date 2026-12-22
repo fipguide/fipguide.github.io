@@ -1,7 +1,7 @@
 ---
-title: "ŽRSM"
+title: ŽRSM
 country:
-  - "north-macedonia"
+  - north-macedonia
 content_images:
   - image.webp
 ---

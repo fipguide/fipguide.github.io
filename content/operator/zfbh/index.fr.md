@@ -1,8 +1,8 @@
 ---
-title: "ŽFBH"
+title: ŽFBH
 shortName: ŽFBH
 country:
-  - "bosnia-and-herzegovina"
+  - bosnia-and-herzegovina
 content_images:
   - image.webp
 ---
@@ -39,6 +39,7 @@ Trains rapides nationaux et internationaux vers la Croatie, qui circulent relati
 #### Réservations
 
 Nous ne savons pas actuellement si des réservations sont proposées et si elles sont obligatoires. Comme les billets ne sont vendus qu’au guichet, il n’y a aucun risque de voyager sans réservation par inadvertance.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -48,7 +49,9 @@ Nous ne savons pas actuellement si des réservations sont proposées et si elles
     fip_accepted=true
     reservation="not-possible"
 %}}
+
 Trains régionaux qui relient de courtes distances autour de la capitale Sarajevo avec toutes les arrêts intermédiaires.
+
 {{% /train-category %}}
 
 ## Achat de billets et réservations

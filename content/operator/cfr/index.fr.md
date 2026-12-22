@@ -160,8 +160,8 @@ Une réservation est nécessaire pour certains trains, indiqués par un _R_.
 {{% booking id="cfr-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Uniquement des places pour certains trains au départ/à destination de la Hongrie et le train de nuit Vienne – Bucarest"
+    fip_50=false
 %}}
 Au guichet DB, des réservations de places pour certains trains au départ/à destination de la Hongrie ainsi que pour le train de nuit Vienne – Bucarest peuvent être achetées.
 {{% /booking %}}

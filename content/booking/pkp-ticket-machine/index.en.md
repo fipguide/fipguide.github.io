@@ -2,9 +2,9 @@
 title: PKP Intercity Ticket Machine
 description: Booking information for PKP Intercity ticket machines.
 params:
+  type: onsite
   fip_50: true
   additional_info_link: https://www.intercity.pl/en/site/for-passengers/buy-a-ticket/use-tens-of-ticket-vending-machines-throughout-poland/informacje-ogolne-en.html
-  type: onsite
 ---
 
 In larger cities, there are sometimes PKP Intercity ticket machines.
@@ -14,4 +14,5 @@ In larger cities, there are sometimes PKP Intercity ticket machines.
 ## FIP 50 Tickets
 
 Discounted FIP 50 Tickets can be purchased at the ticket machines. The discount "50% UMOWA-FIP-MKZ" may be used for this purpose.
+
 {{% /booking-section %}}

@@ -2,6 +2,7 @@
 title: DB Website FIP (International)
 description: Booking information for FIP Tickets with a section in Germany.
 params:
+  type: website
   classes:
     first: € 6,90
     second: € 5,50
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://int.bahn.de/en/buchung/start?KL=2&ET=FIP_SONSTIGE
   additional_info_link: https://int.bahn.de/en/offers/additional-services/seat-reservation
-  type: website
 aliases:
   - db_website_fip_international
 ---
@@ -45,6 +45,7 @@ FIP 50 Tickets can be purchased for the following countries, as long as a sectio
 {.o-section--columns-3}
 
 ![ticket selection](ticket-selection.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -56,6 +57,7 @@ The reservation price is charged per journey. For connections with transfers, yo
 Seat reservations can be purchased via the Deutsche Bahn website. To do so, select the "Seat reservation only" option in the search.
 
 ![Book DB reservation](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

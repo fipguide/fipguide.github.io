@@ -1,5 +1,5 @@
 ---
-title: "Macédoine du Nord"
+title: Macédoine du Nord
 params:
   border_points:
     - rs-mk
@@ -13,8 +13,7 @@ content_images:
 
 En Macédoine du Nord, le transport ferroviaire est assuré par la compagnie ferroviaire nationale [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm).
 
-{{< identify-operator sources="zrsm-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="zrsm-website" />}}
 
 ## Informations générales
 

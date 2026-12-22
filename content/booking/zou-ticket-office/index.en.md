@@ -2,6 +2,7 @@
 title: ZOU! Ticket Office
 description: Booking information for ZOU ! ticket offices.
 params:
+  type: onsite
   classes:
     first: € 2 / € 16
     second: € 2 / € 11
@@ -9,7 +10,6 @@ params:
   fip_75: true
   reservations: true
   additional_info_link: https://zou.maregionsud.fr/en/sales-points
-  type: onsite
 ---
 
 ZOU! is the brand of the fare network in the PACA region (Provence-Alpes-Côte d’Azur) in southeastern France. Tickets and reservations with the FIP discount can be purchased at ZOU! ticket counters.[^1] The terms and conditions should correspond to those at SNCF ticket counters.

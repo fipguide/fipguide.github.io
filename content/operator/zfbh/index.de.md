@@ -1,8 +1,8 @@
 ---
-title: "ŽFBH"
+title: ŽFBH
 shortName: ŽFBH
 country:
-  - "bosnia-and-herzegovina"
+  - bosnia-and-herzegovina
 content_images:
   - image.webp
 ---
@@ -39,6 +39,7 @@ Nationale und nach Kroatien verkehrende internationale Schnellzüge, die mit wen
 #### Reservierung
 
 Uns ist aktuell nicht bekannt, ob Reservierungen angeboten werden und ob diese verpflichtend sind. Da die Tickets jedoch nur personenbedient verkauft werden, besteht keine Gefahr hier versehentlich keine Reservierung zu haben.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -48,7 +49,9 @@ Uns ist aktuell nicht bekannt, ob Reservierungen angeboten werden und ob diese v
     fip_accepted=true
     reservation="not-possible"
 %}}
+
 Regionalzüge, die kurze Strecken rund um die Hauptstadt Sarajevo mit allen Zwischenhalten bedienen.
+
 {{% /train-category %}}
 
 ## Ticket- und Reservierungskauf

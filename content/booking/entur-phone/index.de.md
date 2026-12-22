@@ -2,9 +2,9 @@
 title: Entur Telefon
 description: Buchungsinformationen für die Entur Hotline.
 params:
+  type: phone
   fip_50: true
   reservations: true
-  type: phone
 ---
 
 Über die Hotline können FIP 50 Fahrkarten und Reservierungen gebucht werden.

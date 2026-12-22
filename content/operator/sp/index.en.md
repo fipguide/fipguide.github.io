@@ -1,7 +1,6 @@
 ---
 title: Schweizer Privatbahnen
 shortName: SP
-description: Information on the FIP conditions at the Swiss private railways.
 country:
   - switzerland
   - italy
@@ -919,8 +918,8 @@ Transfer points where you can change between rail and ship are:
 {{% booking id="sbb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Reservations can be purchased for selected SP connections"
+    fip_50=false
 /%}}
 
 In addition, there are ticket offices of the individual SP railways, which usually sell only the tickets of their respective railway.
