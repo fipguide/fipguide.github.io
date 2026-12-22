@@ -125,7 +125,7 @@ Train international entre Rotterdam et Bruxelles avec plusieurs arrêts intermé
     additional_information_url="https://www.ns.nl/en/travel-information/special-routes/intercity-direct.html"
 %}}
 
-Train rapide, partiellement avec supplément, entre Lelystad ou Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal et Breda.
+Train rapide, partiellement avec supplément, entre Groningen, Lelystad ou Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal et Breda.
 
 {{< highlight important >}}
 {{< float-image
