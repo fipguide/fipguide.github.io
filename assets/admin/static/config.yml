@@ -8,7 +8,9 @@ backend:
   preview_context: netlify/fipguide-test/deploy-preview
   prompt_commit_messages: true
   cms_label_prefix: cms/
-publish_mode: editorial_workflow
+publish_mode:
+  type: editorial_workflow
+  change_sets: true
 app_title: "FIP Guide CMS"
 theme:
   colors:
