@@ -116,6 +116,8 @@ Durch die große Vielfalt der Betreiber ist eine Planung der Reise im Voraus sin
 
 Das Schienennetz in Deutschland umfasst rund 39.200 km und ist somit eines der größten in Europa. Neben stark frequentierten Hauptstrecken gibt es eine Vielzahl an Nebenstrecken, welche u. a. durch Vereine und lokale Akteure betrieben werden.
 
+test
+
 Der Deutsche Staat und die Deutsche Bahn investieren derzeit massiv in den Ausbau und die Generalsanierung des Netzes. Bis 2030 sollen zentrale Korridore zu einem Hochleistungsnetz umgebaut werden. In diesem Zuge werden auch viele Bahnhöfe modernisiert und zu Zukunftsbahnhöfen ausgebaut.
 Zu den bedeutendsten Fernverkehrsachsen zählen:
 
