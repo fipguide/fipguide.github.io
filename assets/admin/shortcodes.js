@@ -289,6 +289,7 @@ var highlightFields = [
 registerDualBracketComponent("highlight", {
   label: "Highlight",
   icon: "stylus_highlighter",
+  summary: "{{type.@label}}",
   fields: highlightFields,
   fromBlock: function (match) {
     return { type: match[1].trim(), body: match[2].trim() };
@@ -331,6 +332,7 @@ CMS.registerEditorComponent({
   id: "confusion",
   label: "Risk of confusion",
   icon: "question_exchange",
+  summary: "{{country.@title}}",
   fields: confusionFields,
   pattern: shortcodePattern("confusion", "<"),
   fromBlock: function (match) {
@@ -387,6 +389,7 @@ CMS.registerEditorComponent({
   id: "expander",
   label: "Expander",
   icon: "arrow_drop_down_circle",
+  summary: "{{title}} — {{variant.@label}}",
   fields: expanderFields,
   pattern: shortcodePattern("expander"),
   fromBlock: function (match) {
@@ -462,7 +465,7 @@ CMS.registerEditorComponent({
   label: "FIP Validity Badge",
   icon: "verified",
   collapsed: true,
-  summary: "{{type}} — {{status}}",
+  summary: "{{type.@label}} — {{status.@label}}",
   fields: fipValidityFields,
   pattern: selfClosingPattern("fip-validity"),
   fromBlock: function (match) {
@@ -730,7 +733,7 @@ CMS.registerEditorComponent({
   label: "Booking",
   icon: "confirmation_number",
   collapsed: true,
-  summary: "{{id}}",
+  summary: "{{id.@title}}",
   fields: bookingFields,
   pattern: dualFormPattern("booking"),
   fromBlock: function (match) {
@@ -797,6 +800,7 @@ CMS.registerEditorComponent({
   id: "booking-section",
   label: "Booking Section",
   icon: "transit_ticket",
+  summary: "{{section.@label}}",
   fields: bookingSectionFields,
   pattern: shortcodePattern("booking-section"),
   fromBlock: function (match) {
@@ -835,6 +839,7 @@ CMS.registerEditorComponent({
   id: "button",
   label: "Button",
   icon: "highlight_mouse_cursor",
+  summary: "{{text}}",
   fields: buttonFields,
   pattern: selfClosingPattern("button"),
   fromBlock: function (match) {
@@ -897,6 +902,7 @@ CMS.registerEditorComponent({
   id: "identify-operator",
   label: "Identify Operator",
   icon: "search",
+  summary: "{{sources.@title}}",
   fields: identifyOperatorFields,
   pattern: dualFormPattern("identify-operator"),
   fromBlock: function (match) {
@@ -943,6 +949,7 @@ CMS.registerEditorComponent({
   id: "satellite",
   label: "Satellite Notice",
   icon: "satellite_alt",
+  summary: "{{body}}",
   fields: satelliteFields,
   pattern: dualFormPattern("satellite"),
   fromBlock: function (match) {
@@ -1274,6 +1281,7 @@ CMS.registerEditorComponent({
   id: "update",
   label: "Update",
   icon: "update",
+  summary: "{{date}}",
   fields: updateFields,
   pattern: shortcodePattern("update"),
   fromBlock: function (match) {
@@ -1317,6 +1325,7 @@ CMS.registerEditorComponent({
   id: "column",
   label: "Column",
   icon: "vertical_split",
+  summary: "Column {{width}}",
   fields: columnFields,
   pattern: shortcodePattern("column"),
   fromBlock: function (match) {
@@ -1449,6 +1458,7 @@ CMS.registerEditorComponent({
   id: "fip-validity-table",
   label: "FIP Validity Table",
   icon: "table",
+  summary: "{{type.@label}}",
   fields: fipValidityTableFields,
   pattern: selfClosingPattern("fip-validity-table"),
   fromBlock: function (match) {

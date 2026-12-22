@@ -134,7 +134,7 @@ x_border_side: &border_side
     widget: "list"
     required: false
     i18n: true
-    summary: "{{fields.id}}{{fields.label}}"
+    summary: "{{fields.id.@title}}{{fields.label}}"
     fields:
       - label: "Operator"
         name: "id"
@@ -494,7 +494,7 @@ collections:
         name: "groups"
         widget: "list"
         map_key_field: "id"
-        summary: "{{fields.id}} ({{fields.type}}, {{fields.status}})"
+        summary: "{{fields.id}} ({{fields.type.@label}}, {{fields.status.@label}})"
         hint: "The validity groups available for this issuer. Referenced by ID in the Operators section below."
         fields:
           - label: "ID"
@@ -553,7 +553,7 @@ collections:
         widget: "list"
         map_key_field: "operator"
         collapsed: true
-        summary: "{{fields.operator}}"
+        summary: "{{fields.operator.@title}}"
         hint: "For each target operator, select the applicable validity group per FIP product and target group."
         fields:
           - label: "Operator"
