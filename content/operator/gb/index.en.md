@@ -463,7 +463,7 @@ Transport for Wales operates regional and long-distance trains in Wales and the 
     reservation="not-possible"
 %}}
 
-West Midlands Trains operates local and regional services under two brands: London Northwestern Railway offers connections between London and the West Midlands [(website link)](https://www.londonnorthwesternrailway.co.uk/), while West Midlands Railway serves regional routes within the West Midlands [(website link)](https://www.westmidlandsrailway.co.uk/).
+West Midlands Trains operates local and regional services under two brands: London Northwestern Railway offers connections between London and the West Midlands ([website link](https://www.londonnorthwesternrailway.co.uk/)), while West Midlands Railway serves regional routes within the West Midlands ([website link](https://www.westmidlandsrailway.co.uk/)).
 
 The London Northwestern Railway route map can be found [here](https://www.londonnorthwesternrailway.co.uk/media/45329/download?inline&c=1797521686)
 
