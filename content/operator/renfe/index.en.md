@@ -149,7 +149,7 @@ FIP Coupons are only accepted on regional trains that do not require reservation
 
 #### Reservations
 
-No advance seat reservation is required on the following routes:[^7]
+No seat reservation is required on the following routes:[^7]
 
 - Barcelona – Girona – Figueres – Port Bou[^1]
 - A Coruña – Vigo Guixar, including services to/from Santiago and Vilagarcía

@@ -149,7 +149,7 @@ Les Coupons FIP gratuits ne sont acceptés que dans les trains régionaux sans r
 
 #### Réservations
 
-Aucune réservation préalable de siège n’est nécessaire sur les lignes suivantes :[^7]
+Aucune réservation de siège n’est nécessaire sur les lignes suivantes :[^7]
 
 - Barcelona – Girona – Figueres – Port Bou[^1]
 - A Coruña – Vigo Guixar, y compris les trains au départ ou à destination de Santiago et Vilagarcía

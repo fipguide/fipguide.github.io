@@ -149,7 +149,7 @@ FIP Freifahrtscheine werden im Regionalverkehr nur auf nicht reservierungspflich
 
 #### Reservierungen
 
-Auf folgenden Verbindungen ist keine vorherige Sitzplatzreservierung erforderlich:[^7]
+Auf folgenden Verbindungen ist keine Sitzplatzreservierung erforderlich:[^7]
 
 - Barcelona – Girona – Figueres – Port Bou[^1]
 - A Coruña – Vigo Guixar, einschließlich Verbindungen von/nach Santiago und Vilagarcía
