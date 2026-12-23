@@ -154,7 +154,9 @@ Nur Grenzpunkte an der Landesgrenze zu anderen Ländern. Diese sollten aufgefüh
 
 ### Dänemark
 
-Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert. Alternativ gibt es mehrfach täglich `IC` Züge von Fredericia bis Flensburg.
+Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert.
+
+Da auf der Strecke Taulov – Padborg – Fredericia schrittweise ETCS eingeführt wird, verkehren neben den `ECE` bzw. `RJ` keine weiteren Züge zwischen Padborg und Flensburg, sondern werden durch Busse ersetzt. Diese verkehren mindestens alle zwei Stunden, in verkehrsstarken Zeiten auch stündlich. In Flensburg besteht Anschluss Richtung Hamburg und darüber hinaus.
 
 Per Nahverkehr ist auch eine Einreise über Tønder möglich. Die DSB betreibt als "DSB Vores Tog" den dänischen Streckenabschnitt, auf welchem FIP genutzt werden kann. Für den deutschen Abschnitt wird ein normales Ticket oder alternativ das Deutschlandticket benötigt, da die Züge dort von der NEG betrieben werden. Zudem gibt es die Möglichkeit, per Fähre nach Puttgarden oder Warnemünde einzureisen; hierbei gelten jedoch keine Ermässigungen.
 
