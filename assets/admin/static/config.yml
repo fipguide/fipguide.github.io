@@ -1018,6 +1018,13 @@ collections:
             widget: string
             required: false
             i18n: sync
+      - label: "Image"
+        name: "image"
+        widget: "image"
+        required: false
+        i18n: true
+        hint: "Image displayed with this source."
+        accept: "image/webp"
       - label: "Body"
         name: "body"
         widget: "markdown"
