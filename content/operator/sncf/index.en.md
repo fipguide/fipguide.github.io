@@ -453,7 +453,7 @@ International `TGV` Lyria services from France to Switzerland are reservation-re
 
 NS and SNCB employees can apply for FIP Coupons for Région Nord in addition to those for the entire SNCF network. More information is available on the [FIP Application](/general/fip-validity/) page. The area of validity is shown on the following map.
 
-![SNCF Région Nord area of validity[^11]](sncf_nord.webp)
+![[SNCF Région Nord area of validity (full screen)](/en/operator/sncf/sncf_nord.webp) [^11]](sncf_nord.webp)
 
 ### Trains in Greater Paris
 

@@ -453,7 +453,7 @@ Grenzüberschreitende `TGV` Lyria Verbindungen von Frankreich in die Schweiz sin
 
 Mitarbeitende der NS und SNCB können zusätzlich zum gesamten SNCF Netzwerk Freifahrtscheine für die Région Nord beantragen. Mehr Informationen dazu auf der Seite [FIP Application](/general/fip-validity/). Der Geltungsbereich kann der folgenden Karte entnommen werden.
 
-![Geltungsbereich der SNCF Région Nord[^11]](sncf_nord.webp)
+![[Geltungsbereich der SNCF Région Nord (Vollbild)](/en/operator/sncf/sncf_nord.webp) [^11]](sncf_nord.webp)
 
 ### Züge im Großraum Paris
 

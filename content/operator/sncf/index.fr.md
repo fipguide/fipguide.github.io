@@ -452,7 +452,7 @@ Les trains TGV Lyria internationaux de la France vers la Suisse sont à réserva
 
 Les employés de la NS et de la SNCB peuvent demander des Coupons FIP pour la Région Nord en plus de ceux valables sur l’ensemble du réseau SNCF. Plus d’informations sont disponibles sur la page [Demande FIP](/general/fip-validity/). Le périmètre de validité est indiqué sur la carte suivante.
 
-![Périmètre de validité de la Région Nord SNCF[^11]](sncf_nord.webp)
+![[Périmètre de validité de la Région Nord SNCF (vue complète)](/en/operator/sncf/sncf_nord.webp) [^11]](sncf_nord.webp)
 
 ### Trains en Île-de-France
 
