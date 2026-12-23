@@ -1,4 +1,13 @@
-{{ range sort .Page.Pages "Weight" }}
+{{- $faqPages := .Page.Pages -}}
+{{- with .Get 0 -}}
+  {{- $faqPage := $.Site.GetPage (printf "/general/faq/%s" .) -}}
+  {{- if not $faqPage -}}
+    {{- errorf "faq shortcode: no FAQ found in folder %q" . -}}
+  {{- else -}}
+    {{- $faqPages = slice $faqPage -}}
+  {{- end -}}
+{{- end -}}
+{{ range sort $faqPages "Weight" }}
   {{ partial "expander" (dict
     "Title" .Title
     "Icon" "help"

@@ -242,6 +242,8 @@ Quelques trains `TGV` circulent de Paris à Fribourg et sont entièrement exploi
 
 En plus des grandes lignes, plusieurs liaisons régionales existent. Pour les utiliser sur tout le trajet, il faut des Coupons FIP de la DB et de la SNCF ou un billet FIP 50 valable sur toute la ligne. Exemples : Metz – Sarrebruck ou Wissembourg – Neustadt an der Weinstraße. Les trains Strasbourg – Kehl/Offenburg sont exploités côté allemand par la SWEG, où les Coupons FIP DB ne sont pas valables.
 
+{{% faq "how-do-i-get-from-germany-to-paris" %}}
+
 ### Luxembourg
 
 Depuis le Luxembourg, des trains régionaux transfrontaliers circulent vers Coblence / Wittlich / Trèves. Pour la section luxembourgeoise en 2e classe, aucun billet n’est requis, le trafic régional étant gratuit. En Allemagne, un Coupon FIP (ou FIP 50) DB est nécessaire.
