@@ -63,8 +63,10 @@ From Montenegro, the cross-border connection via Bijelo Polje can be used. A nig
 
 ### Bosnia and Herzegovina
 
-Štrpci station is currently the only station in Bosnia and Herzegovina with a cross-border connection to Serbia. The station in the far east of the country is part of the internal Serbian line from Belgrade to Prijepolje Teretna (partly onwards to Montenegro) and only briefly crosses Bosnian territory. Border controls are usually waived here. An FIP Coupon or FIP discounted ticket from SV is sufficient here, as the operator does not change for the short cross-border section.
+Štrpci station, located in the far east of Bosnia and Herzegovina, is part of the internal Serbian line from Belgrade to Prijepolje Teretna (partly onwards to Montenegro) and only briefly crosses Bosnian territory. Border controls are usually waived here. An FIP Coupon or FIP discounted ticket from SV is sufficient here, as the operator does not change for the short cross-border section.
+
+As of the 2026/2027 timetable change, there is an additional service operating once daily between Zvornik Novi and Belgrade. Since the train traverses only a very short stretch of Bosnian territory, we assume that a FIP free-travel pass or a FIP-discounted ticket issued by the Serbian operator [SV](/operator/sv) is sufficient for travel on this route.
 
 ### Croatia
 
-There are currently no passenger trains between Serbia and Croatia.
+There are currently no passenger trains between Serbia and Croatia. However, for February 2027, the [Serbian ŽRS](/operator/zrs) has announced a new connection between Bihać and Zagreb, involving a transfer at the border station of Volinja.

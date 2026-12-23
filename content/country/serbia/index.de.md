@@ -63,8 +63,10 @@ Aus Montenegro kann die grenzüberschreitende Verbindung via Bijelo Polje genutz
 
 ### Bosnien und Herzegowina
 
-Der Bahnhof Štrpci ist derzeit der einzige Bahnhof in Bosnien und Herzegowina, von dem es eine grenzüberschreitende Verbindung nach Serbien gibt. Der Bahnhof im äußersten Osten des Landes ist Teil der innerserbischen Strecke von Belgrad nach Pirjepolje Teretna (teilweise weiter nach Montenegro) und führt nur ganz kurz über bosnisches Gebiet. Auf Grenzkontrollen wird hier in der Regel verzichtet. Ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket von SV ist hier ausreichend, da der Betreiber für den kurzen grenzüberschreitenden Abschnitt nicht wechselt.
+Der Bahnhof Štrpci im äußersten Osten von Bosnien und Herzegowina ist Teil der innerserbischen Strecke von Belgrad nach Pirjepolje Teretna (teilweise weiter nach Montenegro) und führt nur ganz kurz über bosnisches Gebiet. Auf Grenzkontrollen wird hier in der Regel verzichtet. Hierfür wird ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket der serbischen [SV](/operator/sv) benötigt, da der Betreiber für den kurzen grenzüberschreitenden Abschnitt nicht wechselt. Der Bahnhof ist nicht mit dem restlichen bosnischen Streckennetz verbunden.
+
+Seit dem Fahrplanwechsel 2026/2027 besteht eine weitere Verbindung, welche einmal täglich zwischen Zvornik Novi und Belgrad verkehrt. Da der Zug nur ein sehr kurzes Stück bosnisches Gebiet befährt, vermuten wir, dass für die Nutzung ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket der serbischen [SV](/operator/sv) ausreichend ist.
 
 ### Kroatien
 
-Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien.
+Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien. Für Februar 2027 wurde jedoch von der [serbischen ŽRS)](/operator/zrs) eine neue Verbindung zwischen Bihać und Zagreb mit Umstieg am Grenzbahnhof Volinja angekündigt.
