@@ -242,6 +242,8 @@ Some `TGV` trains run from Paris to Freiburg and are operated entirely by SNCF, 
 
 In addition to long-distance connections, there are also a number of regional train connections. To use these for the entire route, FIP Coupons from DB and SNCF or a through FIP 50 Ticket are required. Examples are the routes between Metz and Saarbrücken or Wissembourg and Neustadt an der Weinstraße. The trains between Strasbourg and Kehl/Offenburg are operated on the German side by SWEG, where DB FIP tickets are not valid.
 
+{{% faq "how-do-i-get-from-germany-to-paris" %}}
+
 ### Luxembourg
 
 From Luxembourg, cross-border regional trains run to Koblenz / Wittlich / Trier. For the Luxembourg section, no ticket is required in second class, as regional transport is free there. For the German section, a FIP Ticket (Coupon or FIP 50) from DB is required.

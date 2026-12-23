@@ -246,6 +246,8 @@ Einige wenige `TGV` Züge verkehren von Paris nach Freiburg und werden vollstän
 
 Neben den Fernverkehrsverbindungen werden noch eine Reihe von Verbindungen mit Nahverkehrszügen angeboten. Um diese auf der kompletten Strecke zu nutzen, sind Freifahrtscheine der DB und SNCF oder ein durchgängiges FIP 50 Ticket erforderlich. Beispiele dafür sind die Routen zwischen Metz und Saarbrücken oder Wissembourg und Neustadt an der Weinstraße. Die Züge zwischen Straßburg und Kehl/Offenburg werden dagegen auf deutscher Seite durch die SWEG betrieben, wo FIP-Fahrscheine der DB keine Gültigkeit haben.
 
+{{% faq "how-do-i-get-from-germany-to-paris" %}}
+
 ### Luxemburg
 
 Von Luxemburg aus verkehren grenzüberschreitende Regionalzüge nach Koblenz / Wittlich / Trier. Für den luxemburgischen Abschnitt ist in der zweiten Klasse kein Ticket erforderlich, da der Nahverkehr dort kostenfrei nutzbar ist. Im deutschen Streckenabschnitt ist ein FIP Ticket (Freifahrtschein oder FIP 50) der DB erforderlich.
