@@ -449,6 +449,12 @@ International `TGV` Lyria services from France to Switzerland are reservation-re
 
 {{% /train-category %}}
 
+### SNCF Région Nord
+
+NS and SNCB employees can apply for FIP Coupons for Région Nord in addition to those for the entire SNCF network. More information is available on the [FIP Application](/general/fip-validity/) page. The area of validity is shown on the following map.
+
+![[SNCF Région Nord area of validity (full screen)](/en/operator/sncf/sncf_nord.webp) [^11]](sncf_nord.webp)
+
 ### Trains in Greater Paris
 
 Île-de-France Mobilités (ÎDF Mobilités) coordinates various transport operators in Greater Paris, including RATP and SNCF.
@@ -567,3 +573,5 @@ SNCF is not the easiest railway company for FIP, as reservations are often requi
 [^9]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
 
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
+
+[^11]: [FIP Guide Community – SNCF Région Nord area of validity](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
