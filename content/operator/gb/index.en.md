@@ -39,6 +39,8 @@ There are no classic train categories in Great Britain. Instead, services are op
     type="highspeed"
     fip_accepted=true
     reservation="possible"
+    route_overview_url="https://www.avantiwestcoast.co.uk/-/media/brand-assets/avanti-route-maps/december-2025-route-map.jpg"
+    additional_information_url="https://www.avantiwestcoast.co.uk/"
 %}}
 
 Avanti West Coast offers fast long-distance connections along the West Coast of Great Britain, including London, Manchester, and Glasgow.
@@ -53,6 +55,8 @@ In First Class, snacks, meals, and (alcoholic) drinks are served. [More informat
     type="highspeed"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.c2c-online.co.uk/app/uploads/2022/09/c2c_Route_OnlyMap.pdf"
+    additional_information_url="https://www.c2c-online.co.uk/"
 %}}
 
 c2c connects London Fenchurch Street with towns in South Essex, mainly serving commuters.
@@ -65,9 +69,11 @@ c2c connects London Fenchurch Street with towns in South Essex, mainly serving c
     type="sleeper"
     fip_accepted=true
     reservation="required"
+    route_overview_url="https://www.sleeper.scot/about/our-trains/"
+    additional_information_url="https://www.sleeper.scot/"
 %}}
 
-The Caledonian Sleeper is a night train between London and Scotland with sleeping, couchette, and seating cars. FIP Coupons only need to be valid for the day of arrival.[^2] \
+The Caledonian Sleeper is a night train between London and Scotland with sleeping, couchette, and seating cars. FIP Coupons only need to be valid for the day of arrival.[^2]
 
 {{% /train-category %}}
 
@@ -77,6 +83,8 @@ The Caledonian Sleeper is a night train between London and Scotland with sleepin
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.chilternrailways.co.uk/sites/default/files/Chiltern%20Railways%20Routemap%20Dec%202025.png"
+    additional_information_url="https://www.chilternrailways.co.uk/"
 %}}
 
 Chiltern Railways offers regional connections between London Marylebone, Birmingham, and Aylesbury.
@@ -89,6 +97,8 @@ Chiltern Railways offers regional connections between London Marylebone, Birming
     type="highspeed"
     fip_accepted=true
     reservation="possible"
+    route_overview_url="https://www.crosscountrytrains.co.uk/sites/default/files/basic_page_docs/12058264_illustrated_route_map_q4_2023_a4_-1.pdf"
+    additional_information_url="https://www.crosscountrytrains.co.uk/"
 %}}
 
 CrossCountry offers long-distance connections between northeast, central, and southwest England, as well as Scotland and Wales. Trains connect cities such as Aberdeen, Birmingham, Bristol, Cardiff, Manchester, and Penzance, serving many regions beyond the main lines.
@@ -103,6 +113,8 @@ In First Class, snacks, meals, and (alcoholic) drinks are sometimes served. [Mor
     type="highspeed"
     fip_accepted=true
     reservation="partially-possible"
+    route_overview_url="https://www.eastmidlandsrailway.co.uk/media/5946/download?inline&c=1784803647"
+    additional_information_url="https://www.eastmidlandsrailway.co.uk/"
 %}}
 
 East Midlands Railway connects London with the East Midlands and Yorkshire in regional and long-distance services.
@@ -115,6 +127,8 @@ East Midlands Railway connects London with the East Midlands and Yorkshire in re
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://content.tfl.gov.uk/elizabeth-line-map.pdf"
+    additional_information_url="https://tfl.gov.uk/modes/elizabeth-line/&lang=en"
 %}}
 
 The Elizabeth Line offers continuous suburban connections from east to west London, complementing the city's public transport network. The Elizabeth Line is part of National Rail and can be used with FIP discounts. It is a good way to travel across the city with FIP. [^1]
@@ -133,6 +147,8 @@ Some Elizabeth Line stations are also served by London Underground lines. Ticket
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.gatwickexpress.com/travel-information/station-information/"
+    additional_information_url="https://www.gatwickexpress.com/"
 %}}
 
 Gatwick Express is a fast direct connection between London Victoria and Gatwick Airport.
@@ -145,6 +161,8 @@ Gatwick Express is a fast direct connection between London Victoria and Gatwick 
     type="highspeed"
     fip_accepted=true
     reservation="possible"
+    route_overview_url="https://www.grandcentralrail.com/popular-routes"
+    additional_information_url="https://www.grandcentralrail.com/"
 %}}
 
 Grand Central offers direct connections between London King’s Cross, Yorkshire, and northeast England, including Sunderland, Bradford, and York.
@@ -159,6 +177,8 @@ In First Class, snacks and drinks are served. [More information about the offer 
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.greatnorthernrail.com/travel-information/station-information/"
+    additional_information_url="https://www.greatnorthernrail.com/"
 %}}
 
 Great Northern offers commuter connections from London to Hertfordshire, Cambridgeshire, and beyond.
@@ -171,6 +191,8 @@ Great Northern offers commuter connections from London to Hertfordshire, Cambrid
     type="highspeed"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.greateranglia.co.uk/media/42510/download?inline"
+    additional_information_url="https://www.greateranglia.co.uk/"
 %}}
 
 Greater Anglia runs from London Liverpool Street to the eastern counties of England and Norwich.
@@ -185,6 +207,8 @@ On the mainline route between Norwich and London, first class passengers can col
     type="highspeed"
     fip_accepted=true
     reservation="partially-required"
+    route_overview_url="https://www.younggreatwesterners.com/routemap"
+    additional_information_url="https://www.gwr.com/"
 %}}
 
 Great Western Railway connects London Paddington with southwest England, South Wales, and Bristol in long-distance and regional services.
@@ -207,6 +231,7 @@ Reservations are required for the Night Riviera Sleeper.
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    additional_information_url="https://www.heathrowexpress.com/"
 %}}
 
 Heathrow Express offers a fast nonstop connection between London Paddington and Heathrow Airport in about 15 minutes. FIP Coupons and FIP 50 / FIP 75 Tickets are accepted.
@@ -221,6 +246,8 @@ At Heathrow, tickets with FIP Discount can be purchased directly at the ticket b
     type="regional"
     fip_accepted=true
     reservation="possible"
+    route_overview_url="https://www.hulltrains.co.uk/travel-information/route-map"
+    additional_information_url="https://www.hulltrains.co.uk/"
 %}}
 
 Hull Trains offers direct connections between London King’s Cross and major cities in Yorkshire, including Hull, Doncaster, and Selby.
@@ -233,6 +260,8 @@ Hull Trains offers direct connections between London King’s Cross and major ci
     type="highspeed"
     fip_accepted=true
     reservation="possible"
+    route_overview_url="https://assets.ctfassets.net/mxack5k9p2sw/1gXLQ3vbrY5zcWx7bsgQ3g/e07a7803190c2eee2e9937ffc9280126/LNER3329_Accessible_Travel_Policy_-_Traction_Type_Route_Map_2026.pdf"
+    additional_information_url="https://www.lner.co.uk/"
 %}}
 
 LNER operates long-distance trains along the East Coast from London to Edinburgh and York.
@@ -247,6 +276,8 @@ In First Class, snacks, meals, and (alcoholic) drinks are served. [More informat
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://content.tfl.gov.uk/london-overground-network-map.pdf"
+    additional_information_url="https://tfl.gov.uk/modes/london-overground/&lang=en"
 %}}
 
 London Overground complements the Underground network as a kind of suburban railway, offering wide-area local connections in London. All London Overground lines are part of National Rail and can be used with FIP discounts. [^1]
@@ -259,6 +290,7 @@ London Overground complements the Underground network as a kind of suburban rail
     type="highspeed"
     fip_accepted=true
     reservation="possible"
+    additional_information_url="https://www.lumo.co.uk/"
 %}}
 
 Lumo operates on two routes in Great Britain:
@@ -275,6 +307,8 @@ Lumo operates on two routes in Great Britain:
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.merseyrail.org/journey-planning/plan-your-journey/network-map/"
+    additional_information_url="https://www.merseyrail.org/"
 %}}
 
 Merseyrail operates the local transport network in Liverpool and the Merseyside region.
@@ -287,6 +321,8 @@ Merseyrail operates the local transport network in Liverpool and the Merseyside 
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.northernrailway.co.uk/sites/default/files/2026-05/Northern%20Network%20March%202026%20WEB%201.pdf"
+    additional_information_url="https://www.northernrailway.co.uk/"
 %}}
 
 Northern operates regional trains in northern England, from major cities to rural areas.
@@ -299,6 +335,8 @@ Northern operates regional trains in northern England, from major cities to rura
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.southwesternrailway.com/destinations-and-offers/island-line"
+    additional_information_url="https://www.southwesternrailway.com/destinations-and-offers/island-line"
 %}}
 
 The Island Line runs on the Isle of Wight and is operated by South Western Railway.
@@ -311,6 +349,8 @@ The Island Line runs on the Isle of Wight and is operated by South Western Railw
     type="regional"
     fip_accepted=true
     reservation="partially-possible"
+    route_overview_url="https://www.scotrail.co.uk/plan-your-journey/our-routes"
+    additional_information_url="https://www.scotrail.co.uk/"
 %}}
 
 ScotRail covers the entire Scottish regional network, including the Highlands and the west coast.
@@ -323,6 +363,8 @@ ScotRail covers the entire Scottish regional network, including the Highlands an
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.southwesternrailway.com/plan-my-journey/our-network"
+    additional_information_url="https://www.southwesternrailway.com/"
 %}}
 
 South Western Railway connects London Waterloo with southwest England and operates many commuter routes.
@@ -335,6 +377,8 @@ South Western Railway connects London Waterloo with southwest England and operat
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.southeasternrailway.co.uk/travel-information/plan-your-journey/explore-our-network"
+    additional_information_url="https://www.southeasternrailway.co.uk/"
 %}}
 
 Southeastern Railway offers commuter and regional services from London to Kent and southeast England.
@@ -347,6 +391,7 @@ Southeastern Railway offers commuter and regional services from London to Kent a
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    additional_information_url="https://www.southernrailway.com/"
 %}}
 
 Southern operates regional and commuter trains between London, Sussex, and Surrey.
@@ -359,6 +404,8 @@ Southern operates regional and commuter trains between London, Sussex, and Surre
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://www.stanstedexpress.com/travel-information/route-map/"
+    additional_information_url="https://www.stanstedexpress.com/"
 %}}
 
 Stansted Express is the fast direct connection between London Liverpool Street and Stansted Airport.
@@ -371,6 +418,7 @@ Stansted Express is the fast direct connection between London Liverpool Street a
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    additional_information_url="https://www.thameslinkrailway.com/"
 %}}
 
 Thameslink offers continuous north-south connections through London, linking cities such as Bedford, Luton, St Albans, London, Gatwick Airport, Brighton, Cambridge, and Peterborough. Trains run around the clock and serve key interchange points and several London stations, including St Pancras International, London Bridge, and Blackfriars. Thameslink is especially suitable for journeys to Gatwick and Luton airports and for connections between northern and southern London suburbs.
@@ -383,6 +431,8 @@ Thameslink offers continuous north-south connections through London, linking cit
     type="highspeed"
     fip_accepted=true
     reservation="partially-possible"
+    route_overview_url="https://www.tpexpress.co.uk/-/media/Travelling-with-us/Routes/Digital-Non-Geo-Route-Map-May-2025.jpg"
+    additional_information_url="https://www.tpexpress.co.uk/"
 %}}
 
 TransPennine Express connects northwest and northeast England as well as Scotland via the Pennines.
@@ -397,6 +447,8 @@ In First Class, snacks, meals, and (alcoholic) drinks are sometimes served. [Mor
     type="regional"
     fip_accepted=true
     reservation="not-possible"
+    route_overview_url="https://tfw.wales/sites/default/files/2026-12/TfW_Rail-Bus_network_map_ENGLISH-A3_WEB.pdf"
+    additional_information_url="https://tfw.wales/"
 %}}
 
 Transport for Wales operates regional and long-distance trains in Wales and the bordering regions of England.
@@ -411,7 +463,11 @@ Transport for Wales operates regional and long-distance trains in Wales and the 
     reservation="not-possible"
 %}}
 
-West Midlands Trains operates local and regional services under two brands: London Northwestern Railway offers connections between London and the West Midlands, while West Midlands Railway serves regional routes within the West Midlands.
+West Midlands Trains operates local and regional services under two brands: London Northwestern Railway offers connections between London and the West Midlands ([website link](https://www.londonnorthwesternrailway.co.uk/)), while West Midlands Railway serves regional routes within the West Midlands ([website link](https://www.westmidlandsrailway.co.uk/)).
+
+The London Northwestern Railway route map can be found [here](https://www.londonnorthwesternrailway.co.uk/media/45329/download?inline&c=1797521686)
+
+The West Midlands Railway route map can be found [here.](https://www.westmidlandsrailway.co.uk/media/48853/download?inline)
 
 {{% /train-category %}}
 
@@ -425,6 +481,11 @@ Great Britain distinguishes between different ticket categories. FIP 50 / FIP 75
   These tickets are cheaper than Anytime Tickets but can only be used at restricted times. Usually, the morning peak is excluded, but exact restrictions vary by ticket and are stated in the ticket conditions. FIP 50 / FIP 75 Discount applies to these tickets. There are Single (one-way) and Return (round-trip) tickets. A Return Ticket is sometimes cheaper than two Single Tickets. Break of journey is not possible.
 - **Advance Tickets:** \
   These tickets are heavily discounted but only valid for the selected train. Tickets can be purchased up to 10 minutes before departure. FIP 50 / FIP 75 Discount does not apply to these tickets.
+
+{{% highlight tip %}}
+Note that these "advance single" tickets can **sometimes** work out to be cheaper in price than the available FIP 50 / FIP 75 tickets for a given journey, and they tend to be cheaper the further out you book. It's worth checking via the [National Rail Journey Planner](https://www.nationalrail.co.uk/) for the public tickets available for your journey. Most of the various Train Operating Company websites (see above) have information regarding how far in the future advance tickets can be purchased for their services.
+{{% /highlight %}}
+
 - **Rovers:** \
   Rovers are day or multi-day tickets valid for unlimited travel in a specific area. FIP 50 / FIP 75 Discount applies to some Rovers. The [National Rail website](https://www.nationalrail.co.uk/ticket-types/promotions/?promotionType=ranger-rover) provides an overview of available Rovers. FIP 50 / FIP 75 Discount is only granted on request.
 
