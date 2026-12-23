@@ -55,6 +55,10 @@ Cependant, les réductions FIP ne sont pas valables en Suède, et la liaison de 
 
 Depuis l’Allemagne, l’`ECE` direct Hambourg – Copenhague est disponible plusieurs fois par jour (toutes les 2h en haute saison). Certains trains circulent en tant que `RJ` sur l’itinéraire Prague – Berlin – Hambourg – Copenhague. Ces trains sont souvent très fréquentés, il est donc conseillé de réserver à l’avance.
 
-En raison de la mise en place progressive du système ETCS sur le tronçon Taulov – Padborg – Fredericia, aucun train — à l'exception des « ECE » et « RJ » — ne circule entre Flensburg et Padborg ; ces liaisons sont assurées par des bus. Ces derniers circulent au moins toutes les deux heures, et toutes les heures aux périodes de forte affluence. À Padborg, des correspondances sont assurées en direction de Fredericia et au-delà.
+En raison de la mise en place progressive du système ETCS sur le tronçon Taulov – Padborg – Fredericia, aucun train — à l'exception des « ECE » et « RJ » — ne circule entre Flensburg et Padborg ; ces liaisons sont assurées par des bus. Ces derniers circulent au moins toutes les deux heures, et toutes les heures aux périodes de forte affluence. À Padborg, des correspondances sont assurées en direction de Fredericia et au-delà.[^1]
 
 Il est également possible d'accéder à l'itinéraire via Tønder en empruntant des trains locaux. La DSB exploite le tronçon danois sous la marque « DSB Vores Tog », ce qui permet d'utiliser les FIP. Pour le tronçon allemand, un billet ordinaire ou le « Deutschlandticket » est nécessaire, car les trains y sont exploités par la NEG. Une autre possibilité pour se rendre au Danemark consiste à emprunter les ferries à destination de Rødby et Gedser ; toutefois, dans ce cas, les tarifs FIP ne s'appliquent pas et vous devrez payer le plein tarif.
+
+## Sources
+
+[^1]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)
