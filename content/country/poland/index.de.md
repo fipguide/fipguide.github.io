@@ -1,6 +1,7 @@
 ---
 title: Polen
 params:
+  iso_code: PL
   operators_without_fip:
     - Arriva
     - Leo Express

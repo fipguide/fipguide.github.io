@@ -1,6 +1,7 @@
 ---
 title: Norway
 params:
+  iso_code: NO
   operators_without_fip:
     - Arctic Train
     - Flåm Railway

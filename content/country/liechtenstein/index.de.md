@@ -1,5 +1,7 @@
 ---
 title: Liechtenstein
+params:
+  iso_code: LI
 content_images:
   - image.webp
 ---

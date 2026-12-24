@@ -1,6 +1,7 @@
 ---
 title: Rumänien
 params:
+  iso_code: RO
   operators_without_fip:
     - Astra Trains Carpatic (ATC)
     - IRC (InterRegional Călători)

@@ -1,6 +1,7 @@
 ---
 title: Serbia
 params:
+  iso_code: RS
   operators_without_fip:
     - Optima Express
   border_points:

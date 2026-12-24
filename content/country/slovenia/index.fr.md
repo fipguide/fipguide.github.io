@@ -1,6 +1,7 @@
 ---
 title: Slovénie
 params:
+  iso_code: SI
   operators_without_fip:
     - Optima Express
   border_points:

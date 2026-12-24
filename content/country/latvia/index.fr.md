@@ -1,6 +1,7 @@
 ---
 title: Lettonie
 params:
+  iso_code: LV
   operators_without_fip:
     - Latvijas dzelzceļš (LDz)
     - AS Pasažieru vilciens (Vivi)

@@ -1,6 +1,7 @@
 ---
 title: Espagne
 params:
+  iso_code: ES
   operators_without_fip:
     - Iryo
     - OUIGO

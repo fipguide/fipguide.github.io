@@ -1,6 +1,7 @@
 ---
 title: Montenegro
 params:
+  iso_code: ME
   border_points:
     - me-rs
 content_images:

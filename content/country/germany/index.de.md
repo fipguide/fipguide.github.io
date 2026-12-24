@@ -1,6 +1,7 @@
 ---
 title: Deutschland
 params:
+  iso_code: DE
   operators_without_fip:
     - Abellio Rail Mitteldeutschland GmbH
     - agilis – ag

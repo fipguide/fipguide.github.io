@@ -1,6 +1,7 @@
 ---
 title: Lituanie
 params:
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (chemin de fer musée)
   border_points:

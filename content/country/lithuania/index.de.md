@@ -1,6 +1,7 @@
 ---
 title: Litauen
 params:
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (Museumsbahn)
   border_points:

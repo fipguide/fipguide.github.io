@@ -1,6 +1,7 @@
 ---
 title: "North Macedonia"
 params:
+  iso_code: MK
   border_points:
     - rs-mk
     - gr-mk

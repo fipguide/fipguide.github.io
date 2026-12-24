@@ -26,6 +26,18 @@ languages:
     weight: 3
     title: "FIP Guide – Rapide. Clair. Basé sur le partage."
 
+outputFormats:
+  TransitousMapping:
+    mediaType: application/json
+    baseName: transitous-mapping
+    isPlainText: true
+    notAlternative: true
+
+outputs:
+  home:
+    - HTML
+    - TransitousMapping
+
 module:
   mounts:
     - source: "assets"
@@ -61,6 +73,7 @@ cascade:
     kind: "page"
 
 params:
+  githubDevUrl: "https://github.dev/fipguide/fipguide.github.io/"
   gitHubUrl: "https://github.com/fipguide/fipguide.github.io"
   taxationRemoteBaseURL: "https://fipguide.gitpages.tech.rz.db.de/taxation/v2.0.0/"
 

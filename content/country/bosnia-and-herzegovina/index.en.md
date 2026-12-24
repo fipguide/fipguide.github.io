@@ -1,6 +1,7 @@
 ---
 title: Bosnia and Herzegovina
 params:
+  iso_code: BA
   border_points:
     - ba-hr
     - ba-rs

@@ -1,6 +1,7 @@
 ---
 title: Frankreich
 params:
+  iso_code: FR
   operators_without_fip:
     - CFC (Chemins de fer de la Corse / Eisenbahnen auf Korsika)
     - '[Frecciarossa (Trenitalia)](/operator/fs/#internationale-frecciarossa-züge-nach-paris

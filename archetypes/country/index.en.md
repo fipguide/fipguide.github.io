@@ -1,12 +1,11 @@
 ---
 title: "{{ .File.ContentBaseName | title }}" # Change the name to the English country name
 params:
+  iso_code: # ISO 3166-1 alpha-2 code, e.g. DE
   operators_without_fip:
-    -  # List operators without FIP here
-  border_points:
-    -  # List border IDs in clockwise order, starting in the north of the country, as defined in `content/country/borderpoints.en.yaml`
-  border_points_footnotes:
-    -  # Optional footnotes shown below the border point table
+    -  # Operator name
+  border_points: []
+  border_points_footnotes: []
 content_images:
   - "image.webp"
 ---

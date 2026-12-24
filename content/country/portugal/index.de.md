@@ -1,6 +1,7 @@
 ---
 title: Portugal
 params:
+  iso_code: PT
   operators_without_fip:
     - Fertagus
   border_points:

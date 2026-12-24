@@ -1,6 +1,7 @@
 ---
 title: Bulgarien
 params:
+  iso_code: BG
   operators_without_fip:
     - Optima Express
     - Ivkoni Express
