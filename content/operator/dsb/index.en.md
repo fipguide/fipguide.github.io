@@ -120,6 +120,18 @@ The Copenhagen S-train is also operated by DSB and can therefore be used with FI
 
 {{% /train-category %}}
 
+{{% train-category
+    id="bus"
+    title="Bus"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
+%}}
+
+FIP discounts do not apply on buses. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
+
+{{% /train-category %}}
+
 ## Ticket and Reservation Purchase
 
 ### Online
@@ -181,6 +193,10 @@ The Copenhagen S-train is also operated by DSB and can therefore be used with FI
 ### Break of Journey
 
 With FIP 50 Tickets, the journey can be interrupted, but it must be confirmed by train staff.[^1]
+
+### Rail Replacement Services
+
+On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
 
 ### Copenhagen Airport
 

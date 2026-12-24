@@ -150,7 +150,9 @@ L’« Allianz pro Schiene » récompense chaque année les plus belles gares 
 
 ### Danemark
 
-Depuis le Danemark, l’`ECE` direct Copenhague – Hambourg circule plusieurs fois par jour (en haute saison toutes les 2 heures). Certains trains circulent en tant que `RJ` sur l’itinéraire Copenhague – Hambourg – Berlin – Prague. Ces trains sont très fréquentés, il est donc conseillé de réserver tôt. Il existe aussi plusieurs `IC` de Fredericia à Flensburg chaque jour.
+Depuis le Danemark, l’`ECE` direct Copenhague – Hambourg circule plusieurs fois par jour (en haute saison toutes les 2 heures). Certains trains circulent en tant que `RJ` sur l’itinéraire Copenhague – Hambourg – Berlin – Prague. Ces trains sont très fréquentés, il est donc conseillé de réserver tôt.
+
+En raison de la mise en place progressive de l'ETCS sur le tronçon Taulov – Padborg – Fredericia, aucun train — à l'exception des `ECE` et `RJ` — ne circule entre Padborg et Flensburg ; ces liaisons sont assurées par des bus. Ces derniers circulent au moins toutes les deux heures, et toutes les heures aux périodes de forte affluence. À Flensburg, des correspondances sont disponibles en direction de Hambourg et au-delà.[^6]
 
 En trafic régional, il est aussi possible d’entrer par Tønder. DSB exploite le tronçon danois de la ligne sous le nom de « DSB Vores Tog », ce qui permet d'utiliser les FIP. Pour le tronçon allemand, un billet ordinaire ou le Deutschlandticket est requis, car les trains y sont exploités par NEG. Il est aussi possible de rejoindre l’Allemagne par ferry à Puttgarden ou Warnemünde ; toutefois, dans ce cas, les tarifs FIP ne s'appliquent pas et vous devrez payer le plein tarif.
 
@@ -291,3 +293,5 @@ Sur les `RE` Venlo – Hamm et Arnhem – Düsseldorf, le Deutschlandticket est 
 [^4]: [DB Mobidig - Où ma réduction de voyage s’applique](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 [^5]: [Communauté FIP Guide - Retour d’information](https://discord.com/channels/1250522473188032512/1480609147828441108/1480609147828441108)
+
+[^6]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)
