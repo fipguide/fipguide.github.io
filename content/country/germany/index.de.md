@@ -277,14 +277,15 @@ Wir empfehlen, das Zugpersonal anzusprechen. Im Zweifel kann das Ticket für den
 
 Von Amsterdam aus kann der grenzüberschreitende `ICE` nach Frankfurt / Köln / Düsseldorf bzw. Berlin / Hannover genutzt werden, um ins Netz der DB zu kommen. Bei grenzüberschreitenden Fahrten werden FIP Tickets der NS und DB benötigt.
 
-Darüber hinaus gibt es diverse Regionalzüge, jedoch nur zwei, auf denen FIP gültig ist:
+Darüber hinaus gibt es diverse Regionalzüge, jedoch nur drei, auf denen FIP gültig ist:
 
 - Enschede nach Dortmund
-- Enschede nach Münster
+- Enschede nach Münster (Westf.)
+- Venlo nach Hamm (Westf.)
 
 Hier fährt die DB Regio auf dem deutschen Abschnitt. Mit einem zusätzlichen Ticket für den niederländischen Abschnitt der NS oder einem durchgehenden FIP 50 Ticket hat man hier ausgesorgt
 
-Auf den `RE` Verbindungen Venlo – Hamm und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
+Auf der `RE` Verbindungen Hengelo – Bielefeld und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
 
 ## Quellen
 

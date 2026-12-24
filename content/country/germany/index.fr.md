@@ -273,14 +273,15 @@ Nous recommandons d’interroger le personnel du train. En cas de doute, le bill
 
 Depuis Amsterdam, l’`ICE` transfrontalier vers Francfort / Cologne / Düsseldorf ou Berlin / Hanovre permet de rejoindre le réseau DB. Pour les trajets transfrontaliers, des Coupons FIP NS et DB sont nécessaires.
 
-Il existe aussi divers trains régionaux, mais seuls deux acceptent le FIP :
+Il existe aussi divers trains régionaux, mais seuls trois acceptent le FIP :
 
-- Enschede – Dortmund
-- Enschede – Münster
+- Enschede à Dortmund
+- Enschede à Münster (Westf.)
+- Venlo à Hamm (Westf.)
 
 La DB Regio circule sur la section allemande. Avec un billet supplémentaire pour la section NS ou un billet FIP 50 valable sur tout le trajet, tout est couvert.
 
-Sur les `RE` Venlo – Hamm et Arnhem – Düsseldorf, le Deutschlandticket est valable sur tout le trajet. Si vous possédez ce billet, vous pouvez donc aussi entrer en Allemagne.
+Sur les `RE` Hengelo – Bielefeld et Arnhem – Düsseldorf, le Deutschlandticket est valable sur tout le trajet. Si vous possédez ce billet, vous pouvez donc aussi entrer en Allemagne.
 
 ## Sources
 
