@@ -253,6 +253,8 @@ satellite:
 search:
   open-aria-label: Ouvrir la zone de recherche
 skipToContent: Aller au contenu
+startpage:
+  explore: Explorer le guide
 support:
   text: >-
     Vous souhaitez partager vos connaissances sur les réglementations FIP ?

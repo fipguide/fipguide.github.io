@@ -244,6 +244,8 @@ satellite:
 search:
   open-aria-label: Open search area
 skipToContent: Skip to content
+startpage:
+  explore: Explore the guide
 support:
   text: >-
     Would you like to share your knowledge about FIP regulations? Check out the
