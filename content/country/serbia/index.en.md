@@ -69,4 +69,4 @@ As of the 2026/2027 timetable change, there is an additional service operating o
 
 ### Croatia
 
-There are currently no passenger trains between Serbia and Croatia. However, for February 2027, the [Serbian ŽRS](/operator/zrs) has announced a new connection between Bihać and Zagreb, involving a transfer at the border station of Volinja.
+There are currently no passenger trains between Serbia and Croatia. However, for February 2027, the [ŽRS](/operator/zrs) has announced a new connection between Bihać and Zagreb, involving a transfer at the border station of Volinja.

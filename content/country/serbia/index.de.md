@@ -69,4 +69,4 @@ Seit dem Fahrplanwechsel 2026/2027 besteht eine weitere Verbindung, welche einma
 
 ### Kroatien
 
-Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien. Für Februar 2027 wurde jedoch von der [serbischen ŽRS)](/operator/zrs) eine neue Verbindung zwischen Bihać und Zagreb mit Umstieg am Grenzbahnhof Volinja angekündigt.
+Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien. Für Februar 2027 wurde jedoch von der [ŽRS)](/operator/zrs) eine neue Verbindung zwischen Bihać und Zagreb mit Umstieg am Grenzbahnhof Volinja angekündigt.
