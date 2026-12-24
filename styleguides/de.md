@@ -1,5 +1,3 @@
-# Styleguide Deutsch — Typografie & Sprache
-
 ## Zweck
 
 Ein praxisorientierter Leitfaden für einheitliche Texte: Bindestrich/Durchkopplung, Gedankenstrich/En-Dash, genderneutrale Formulierungen, Abstände (z. B. Währung), Listen‑Punktation und technische Hinweise für Mitarbeitende.
@@ -103,3 +101,7 @@ Ein praxisorientierter Leitfaden für einheitliche Texte: Bindestrich/Durchkoppl
 | Währung              | `10 €` (NBSP)       |
 | „z. B."              | `z. B.&nbsp;`       |
 | Zahlenbereich        | `10–20`             |
+
+## Glossary
+
+- Use "Freifahrtschein" instead of "Freifahrtsschein"

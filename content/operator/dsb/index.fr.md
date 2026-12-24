@@ -120,6 +120,18 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 
 {{% /train-category %}}
 
+{{% train-category
+    id="bus"
+    title="Bus"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
+%}}
+
+Les réductions FIP ne sont pas valables dans les bus. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
+
+{{% /train-category %}}
+
 ## Achat de billets et réservations
 
 ### En ligne
@@ -181,6 +193,10 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 ### Possibilité d’interrompre le trajet
 
 Avec un Billet FIP 50, le trajet peut être interrompu, mais cela doit être validé par le personnel du train.[^1]
+
+### Services de remplacement ferroviaire
+
+Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
 
 ### Aéroport de Copenhague
 

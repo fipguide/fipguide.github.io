@@ -154,7 +154,9 @@ Nur Grenzpunkte an der Landesgrenze zu anderen Ländern. Diese sollten aufgefüh
 
 ### Dänemark
 
-Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert. Alternativ gibt es mehrfach täglich `IC` Züge von Fredericia bis Flensburg.
+Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert.
+
+Da auf der Strecke Taulov – Padborg – Fredericia schrittweise ETCS eingeführt wird, verkehren neben den `ECE` bzw. `RJ` keine weiteren Züge zwischen Padborg und Flensburg, sondern werden durch Busse ersetzt. Diese verkehren mindestens alle zwei Stunden, in verkehrsstarken Zeiten auch stündlich. In Flensburg besteht Anschluss Richtung Hamburg und darüber hinaus.[^6]
 
 Per Nahverkehr ist auch eine Einreise über Tønder möglich. Die DSB betreibt als "DSB Vores Tog" den dänischen Streckenabschnitt, auf welchem FIP genutzt werden kann. Für den deutschen Abschnitt wird ein normales Ticket oder alternativ das Deutschlandticket benötigt, da die Züge dort von der NEG betrieben werden. Zudem gibt es die Möglichkeit, per Fähre nach Puttgarden oder Warnemünde einzureisen; hierbei gelten jedoch keine Ermässigungen.
 
@@ -275,14 +277,15 @@ Wir empfehlen, das Zugpersonal anzusprechen. Im Zweifel kann das Ticket für den
 
 Von Amsterdam aus kann der grenzüberschreitende `ICE` nach Frankfurt / Köln / Düsseldorf bzw. Berlin / Hannover genutzt werden, um ins Netz der DB zu kommen. Bei grenzüberschreitenden Fahrten werden FIP Tickets der NS und DB benötigt.
 
-Darüber hinaus gibt es diverse Regionalzüge, jedoch nur zwei, auf denen FIP gültig ist:
+Darüber hinaus gibt es diverse Regionalzüge, jedoch nur drei, auf denen FIP gültig ist:
 
 - Enschede nach Dortmund
-- Enschede nach Münster
+- Enschede nach Münster (Westf.)
+- Venlo nach Hamm (Westf.)
 
 Hier fährt die DB Regio auf dem deutschen Abschnitt. Mit einem zusätzlichen Ticket für den niederländischen Abschnitt der NS oder einem durchgehenden FIP 50 Ticket hat man hier ausgesorgt
 
-Auf den `RE` Verbindungen Venlo – Hamm und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
+Auf der `RE` Verbindungen Hengelo – Bielefeld und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
 
 ## Quellen
 
@@ -295,3 +298,5 @@ Auf den `RE` Verbindungen Venlo – Hamm und Arnhem – Düsseldorf gilt derweil
 [^4]: [DB Mobidig - Wo gilt meine Fahrvergünstigung](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 [^5]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1480609147828441108/1480609147828441108)
+
+[^6]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

@@ -102,6 +102,12 @@ If you have saved your work on a page and want to continue, or if you want an ov
 
 Once all comments have been resolved, the FIP Guide team will publish the changes independently. After publication, the change disappears from the workflow view.
 
+## Translations
+
+Translations are primarily created with AI. We need native speakers to review the content in their languages and revise sentences that are linguistically incorrect or unnatural, while preserving the original meaning.
+
+We maintain a styleguide for each language. You can update the styleguides and add translations for technical terminology to the translation index via the CMS.
+
 ## GitHub Contribution
 
 The FIP Guide uses the static website generator [_Hugo_](https://gohugo.io/) to create the website. The page can be edited directly in [GitHub](https://github.com/fipguide/fipguide.github.io/) via the web IDE or your local development environment. Further information and help are available in the [GitHub wiki](https://github.com/fipguide/fipguide.github.io/wiki) and [contribution guide](https://github.com/fipguide/fipguide.github.io/blob/main/CONTRIBUTING.md).
