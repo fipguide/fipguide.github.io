@@ -14,6 +14,9 @@ groups:
         **1 coupon**
 
         <small>Avec 4 champs chacun par an. Chaque champ est valable deux jours.</small>
+      nl: |-
+        **1 coupon**
+        <small>Met elk jaar 4 velden. Elk veld is twee dagen geldig.</small>
     type: fip-coupon
   coupon-not-available:
     status: invalid
@@ -21,6 +24,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   coupon-crossing:
     status: valid
@@ -37,6 +42,9 @@ groups:
         **1 coupon**
 
         <small>Avec 2 champs chacun par an. Chaque champ est valable pour une traversée.</small>
+      nl: |-
+        **1 coupon**
+        <small>Met elk jaar 2 velden. Elk veld is geldig voor één grensovergang.</small>
     type: fip-coupon
   coupon-former-1-onetime:
     status: valid
@@ -50,6 +58,9 @@ groups:
       fr: |
         **1 coupon**
         <small>Unique, dans les 45 mois suivant le départ.</small>
+      nl: |-
+        **1 coupon**
+        <small>Eenmalig, binnen 45 maanden na uitdiensttreding.</small>
     type: fip-coupon
   reduced-50:
     status: valid
@@ -57,6 +68,8 @@ groups:
       de: 50 % Rabatt
       en: 50 % discount
       fr: 50 % de réduction
+      nl: |-
+        50% korting
     type: fip-reduced-ticket
 operators:
   bdz:

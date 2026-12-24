@@ -5,6 +5,8 @@ groups:
       de: 75 % Rabatt
       en: 75 % discount
       fr: 75 % de réduction
+      nl: |-
+        75% korting
     type: fip-reduced-ticket
 operators:
   gb:
