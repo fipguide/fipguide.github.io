@@ -3,7 +3,6 @@ title: Stena Line Email
 description: Booking information for booking by email with Stena Line BV
 params:
   fip_50: true
-  fip_global_fare: nil
   reservations: true
   type: email
   email_templates:
