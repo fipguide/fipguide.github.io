@@ -251,6 +251,9 @@ collections:
           - "update"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "country"
+      - field: "operator"
 
   - name: "country"
     label: "Countries"
@@ -332,6 +335,9 @@ collections:
           - "identify-operator"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "params.border_points"
+      - field: "params.operators_without_fip"
 
   - name: "operator"
     label: "Operators"
@@ -402,6 +408,8 @@ collections:
           - "columns"
           - "footnote"
           - "children-discount"
+    view_filters:
+      - field: "country"
 
   - name: "application"
     label: "FIP Application"
@@ -442,7 +450,6 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
   - name: "fip-validity"
     label: "FIP Validity Tables"
     icon: rule
@@ -668,7 +675,7 @@ collections:
             options:
               - label: "Website"
                 value: "website"
-              - label: "Online"
+              - label: "Online (Website & App)"
                 value: "online"
               - label: "On-Site"
                 value: "onsite"
@@ -807,6 +814,13 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "params.type"
+      - field: "params.fip_50"
+      - field: "params.fip_coupon"
+      - field: "params.fip_global_fare"
+      - field: "params.fip_75"
+      - field: "params.reservations"
 
   - name: "general"
     label: "General Pages"
@@ -979,7 +993,6 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
   - name: "identify-operator"
     label: "Identify Operator"
     icon: manage_search
@@ -1035,7 +1048,6 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
 singletons:
   - name: "borderpoints"
     label: "Border Points"
