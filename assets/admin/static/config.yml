@@ -46,8 +46,6 @@ media_libraries:
         quality: 85
       svg:
         optimize: true
-issue_reports:
-  url: https://github.com/fipguide/fipguide.github.io/issues/new
 display_url: https://fipguide.org/
 
 i18n:
@@ -1042,7 +1040,6 @@ singletons:
   - name: "borderpoints"
     label: "Border Points"
     icon: alt_route
-    label_singular: "Border Point"
     editor:
       second_pane: false
     file: "content/country/borderpoints.{{locale}}.yaml"
