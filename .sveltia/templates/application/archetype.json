@@ -1,0 +1,18 @@
+{
+  "label": "FIP Application Page",
+  "description": "Page skeleton based on the application archetype.",
+  "content": {
+    "en": {
+      "title": "",
+      "body": "<!--\n  This page contains the issuer-specific information for the issuance of FIP.\n  In general, any information can be added that only concerns holders of FIP Cards of a specific issuer.\n-->\n\n{{< wip >}}\n\n## Validity Period of the FIP Card\n\n<!--\n  For which period is the FIP Card valid?\n-->\n\n## Taxation\n\n<!--\n  Is additional taxation of FIP benefits necessary for employees of this issuer?\n-->\n\n## National Discounts (Non-FIP)\n\n<!--\n  Which national (non-FIP) discounts can employees of this issuer use for travel abroad?\n-->\n\n## FIP Coupon\n\n<!--\n  How and when can employees of this issuer request FIP Coupons?\n-->\n\n{{< fip-validity-table type=\"fip-coupon\" >}}\n\n## FIP Reduced Ticket\n\n<!--\n  How and when can employees of this issuer request FIP Reduced Tickets (FIP 50 / FIP 75)?\n-->\n\n{{< fip-validity-table type=\"fip-reduced-ticket\" >}}\n"
+    },
+    "de": {
+      "title": "",
+      "body": "<!--\n  Diese Seite enthält die ausstellerspezifischen Informationen für die Ausstellung von FIP.\n  Grundsätzlich können alle Informationen ergänzt werden, die nur Besitzer von FIP Ausweisen eines bestimmten Ausstellers betreffen.\n-->\n\n{{< wip >}}\n\n## Gültigkeitsdauer des FIP Ausweises\n\n<!--\n  Für welche Periode ist der FIP Ausweis gültig?\n-->\n\n## Versteuerung\n\n<!--\n  Ist für Mitarbeitende dieses Ausstellers eine zusätzliche Versteuerung von FIP Vergünstigungen notwendig?\n-->\n\n## Nationale Vergünstigungen (kein FIP)\n\n<!--\n  Welche nationalen (nicht-FIP) Vergünstigungen können Mitarbeitende dieses Ausstellers für Fahrten ins Ausland nutzen?\n-->\n\n## FIP Freifahrtschein\n\n<!--\n  Wie und wann können Mitarbeitende dieses Ausstellers FIP Freifahrtscheine beantragen?\n-->\n\n{{< fip-validity-table type=\"fip-coupon\" >}}\n\n## FIP Ermäßigtes Ticket\n\n<!--\n  Wie und wann können Mitarbeitende dieses Ausstellers FIP Ermäßigte Tickets (FIP 50 / FIP 75) beantragen?\n-->\n\n{{< fip-validity-table type=\"fip-reduced-ticket\" >}}\n"
+    },
+    "fr": {
+      "title": "",
+      "body": "<!--\n  Cette page contient les informations spécifiques à l’émetteur pour la délivrance du FIP.\n  De manière générale, toute information ne concernant que les détenteurs de Cartes FIP d’un émetteur donné peut être ajoutée.\n-->\n\n{{< wip >}}\n\n## Durée de validité de la Carte FIP\n\n<!--\n  Pour quelle période la Carte FIP est-elle valable ?\n-->\n\n## Imposition\n\n<!--\n  Une imposition supplémentaire des avantages FIP est-elle nécessaire pour les employés de cet émetteur ?\n-->\n\n## Réductions nationales (non-FIP)\n\n<!--\n  Quelles réductions nationales (non-FIP) les employés de cet émetteur peuvent-ils utiliser pour les voyages à l’étranger ?\n-->\n\n## Coupon FIP\n\n<!--\n  Comment et quand les employés de cet émetteur peuvent-ils demander des Coupons FIP ?\n-->\n\n{{< fip-validity-table type=\"fip-coupon\" >}}\n\n## Billet FIP à tarif réduit\n\n<!--\n  Comment et quand les employés de cet émetteur peuvent-ils demander des Billets FIP à tarif réduit (FIP 50 / FIP 75) ?\n-->\n\n{{< fip-validity-table type=\"fip-reduced-ticket\" >}}\n"
+    }
+  }
+}
