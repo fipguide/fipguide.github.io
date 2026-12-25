@@ -953,7 +953,7 @@ collections:
         field: "weight"
         direction: "ascending"
     fields:
-      - label: "Title"
+      - label: "Question"
         name: "title"
         widget: "string"
         i18n: true
@@ -963,7 +963,7 @@ collections:
         required: false
         min: 0
         i18n: sync
-      - label: "Body"
+      - label: "Answer"
         name: "body"
         widget: "markdown"
         i18n: true
