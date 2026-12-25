@@ -12,6 +12,10 @@ content_images:
 
 In Bosnia and Herzegovina, using FIP requires careful planning because there are very few trains per day. Apart from a few privately organised charter trains, only connections that can be used with FIP are available. Due to the country's political structure, these are split between [Željeznice Republike Srpske (ŽRS)](/operator/zrs), which operate rail traffic in the Republika Srpska Federation, and [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in the Federation of Bosnia and Herzegovina.
 
+{{% highlight important %}}
+Passenger rail services of the ŽRS have been suspended at short notice for an indefinite period.[^1] Please check the current situation in good time before travelling.
+{{% /highlight %}}
+
 While FIP discounted tickets are offered for both ŽRS and ŽFBH, FIP Coupons are only available for ŽRS.
 
 FIP discounted tickets can be purchased exclusively on-site. FIP is not always known as a discount, so a ticket with another discount may be issued instead. Some knowledge of the local language is helpful when buying tickets.
@@ -45,3 +49,7 @@ As of the 2026/2027 timetable change, there is an additional service operating o
 ### Montenegro
 
 There is currently no direct rail connection between Montenegro and Bosnia and Herzegovina. A long-distance bus must be used instead.
+
+## Sources
+
+[^1]: [Klix.ba: Suspension of ŽRS passenger rail services](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)

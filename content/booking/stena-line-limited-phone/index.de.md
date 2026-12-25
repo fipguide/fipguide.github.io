@@ -24,7 +24,7 @@ FIP 50 Tickets können gebucht werden.
 
 Kabinenreservierungen sind optional erhältlich.
 
-{{% highlight warning %}}
+{{% highlight important %}}
 Für Reservierungen ist außerdem die Nummer des Stena Line BV FIP Freifahrtscheins erforderlich, der bei der Fahrt genutzt werden soll. Eine Buchung ist daher erst möglich, sobald der FIP Freifahrtschein vorliegt.
 {{% /highlight %}}
 
