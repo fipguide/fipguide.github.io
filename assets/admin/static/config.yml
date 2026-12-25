@@ -1095,6 +1095,7 @@ singletons:
             hint: "One name per crossing, shown in both country tables."
   - name: "styleguide"
     label: "Styleguide"
+    icon: menu_book
     editor:
       second_pane: false
     file: "styleguides/{{locale}}.md"
@@ -1106,6 +1107,7 @@ singletons:
         i18n: true
   - name: "translations"
     label: "Translations"
+    icon: translate
     editor:
       second_pane: false
     file: "styleguides/translation.yaml"
