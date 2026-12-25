@@ -12,8 +12,8 @@ content_images:
 
 In Bosnien und Herzegowina erfordert die Nutzung von FIP aufgrund der sehr wenigen Züge pro Tag eine gute Planung. Dafür gibt es bis auf einzelne privat organisierte Charterzüge nur Verbindungen, die mit FIP genutzt werden können. Aufgrund der politischen Struktur des Landes werden diese durch die Verkehrsunternehmen [Željeznice Republike Srpske (ŽRS)](/operator/zrs), die den Schienenverkehr in der Förderation Republika Srpska betreibt, sowie die [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in der Förderation Bosnien und Herzegowina aufgeteilt.
 
-{{% highlight warning %}}
-Der Personenverkehr der ŽRS wird kurzfristig auf unbestimmte Zeit eingestellt.[^1] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
+{{% highlight important %}}
+Der Personenverkehr der ŽRS ist kurzfristig auf unbestimmte Zeit eingestellt.[^1] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
 {{% /highlight %}}
 
 Während für ŽRS und ŽFBH FIP vergünstigte Tickets angeboten werden, sind FIP Freifahrtscheine nur für die ŽRS verfügbar.

@@ -12,8 +12,8 @@ content_images:
 
 En Bosnie-Herzégovine, l’utilisation du FIP nécessite une bonne planification, car il y a très peu de trains par jour. À l’exception de quelques trains de charters privés, seules les liaisons utilisables avec le FIP sont disponibles. En raison de la structure politique du pays, celles-ci sont réparties entre [Željeznice Republike Srpske (ŽRS)](/operator/zrs), qui exploitent le trafic ferroviaire dans la Fédération de Republika Srpska, et [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) dans la Fédération de Bosnie-Herzégovine.
 
-{{% highlight warning %}}
-Le trafic voyageurs de la ŽRS sera suspendu à court terme pour une durée indéterminée.[^1] Veuillez vous informer de la situation actuelle suffisamment tôt avant le départ.
+{{% highlight important %}}
+Le trafic voyageurs de la ŽRS est suspendu à court terme pour une durée indéterminée.[^1] Veuillez vous informer de la situation actuelle suffisamment tôt avant le départ.
 {{% /highlight %}}
 
 Alors que des billets FIP à tarif réduit sont proposés à la fois par les ŽRS et les ŽFBH, les Coupons FIP ne sont disponibles que pour les ŽRS.

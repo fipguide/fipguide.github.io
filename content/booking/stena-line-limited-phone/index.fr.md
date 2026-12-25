@@ -25,7 +25,7 @@ Les billets FIP 50 peuvent être réservés.
 
 Les réservations de cabine sont disponibles en option.
 
-{{% highlight warning %}}
+{{% highlight important %}}
 Pour les réservations, le numéro du Coupon FIP Stena Line BV à utiliser pour le voyage est également requis. Une réservation n’est donc possible que lorsque le Coupon FIP est disponible.
 {{% /highlight %}}
 
