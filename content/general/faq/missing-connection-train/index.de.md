@@ -1,6 +1,9 @@
 ---
 title: Was passiert, wenn ich meinen Anschlusszug verpasse?
 weight: 17
+updates:
+  - message: "Ergänzt: FIP-Felder und FIP-Freifahrtscheine können bei Anschlussverlust oder Zugausfall um einen Tag verlängert werden."
+    date: 2026-12-05
 ---
 
 Es kann vorkommen, dass du deinen Anschlusszug verpasst.
