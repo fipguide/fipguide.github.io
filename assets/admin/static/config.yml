@@ -614,16 +614,6 @@ collections:
                 value: false
             required: false
             i18n: sync
-          - label: "FIP Coupon"
-            name: fip_coupon
-            widget: select
-            options:
-              - label: "Yes"
-                value: true
-              - label: "No"
-                value: false
-            required: false
-            i18n: sync
           - label: "FIP Global Fare"
             name: fip_global_fare
             widget: select
@@ -818,7 +808,6 @@ collections:
     view_filters:
       - field: "params.type"
       - field: "params.fip_50"
-      - field: "params.fip_coupon"
       - field: "params.fip_global_fare"
       - field: "params.fip_75"
       - field: "params.reservations"
