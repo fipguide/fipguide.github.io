@@ -55,6 +55,10 @@ Il est également possible d’ouvrir la page à modifier via le FIP Guide, puis
 {{% /column %}}
 {{% /columns %}}
 
+{{% highlight important %}}
+Les modifications apportées à plusieurs pages peuvent être vérifiées et publiées ensemble dans un Change Set. Consultez les instructions dans la section [Change Sets](#change-sets).
+{{% /highlight %}}
+
 ### Modifier la page
 
 Dans la vue de modification, la page correspondante peut être mise à jour. Le FIP Guide est disponible en différentes langues. Vous pouvez changer la langue via une option de sélection.
@@ -101,6 +105,12 @@ Si vous avez enregistré votre travail sur une page et souhaitez le reprendre, o
 - **Review:** Modifications qui sont vérifiées par l’équipe du FIP Guide.
 
 Une fois que tous les commentaires ont pu être résolus, l’équipe du FIP Guide publiera les modifications de manière autonome. Après la publication, la modification disparaît de la vue Workflow.
+
+### Change Sets
+
+Un Change Set permet de regrouper des modifications liées apportées à plusieurs pages et fichiers afin que l’équipe du FIP Guide puisse les vérifier ensemble. Démarrez-le avant de commencer les modifications : dans le menu _Workflow_, sélectionnez _New Change Set_ et donnez-lui un nom. Toutes les modifications enregistrées pendant que le Change Set est actif y sont incluses ; celles enregistrées avant son démarrage ne le sont pas.
+
+Après la première sauvegarde, le Change Set apparaît dans le menu _Workflow_ et vous pouvez le retrouver plus tard. Sélectionnez _Review_ pour consulter son contenu. Laissez le statut sur _Draft_ pendant que vous travaillez. Lorsque tout est prêt, passez le statut à _In Review_ depuis l’écran de review. Cela ouvre une seule pull request contenant toutes les modifications. L’équipe du FIP Guide vérifie et publie la contribution. Sélectionnez _Leave_ pour revenir à votre branche habituelle.
 
 ## Traductions
 

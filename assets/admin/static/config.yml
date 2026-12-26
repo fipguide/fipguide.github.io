@@ -8,8 +8,25 @@ backend:
   preview_context: netlify/fipguide-test/deploy-preview
   prompt_commit_messages: true
   cms_label_prefix: cms/
-publish_mode: editorial_workflow
+publish_mode:
+  type: editorial_workflow
+  change_sets: true
 app_title: "FIP Guide CMS"
+theme:
+  colors:
+    accent:
+      light: "#ba3d12"
+      dark: "#ba3d12"
+    neutral:
+      light: "#8b786d"
+      dark: "#718096"
+    background:
+      light: "#ebe9e1"
+      dark: "#0d1117"
+  fonts:
+    body: Roboto, Arial, sans-serif
+    heading: Roboto, Arial, sans-serif
+  border_radius: 8
 editor:
   preview: false
 output:
@@ -29,8 +46,6 @@ media_libraries:
         quality: 85
       svg:
         optimize: true
-issue_reports:
-  url: https://github.com/fipguide/fipguide.github.io/issues/new
 display_url: https://fipguide.org/
 
 i18n:
@@ -113,13 +128,16 @@ x_border_side: &border_side
         widget: "string"
         required: false
         i18n: true
-        hint: "Only needed for countries without their own page, or to override the page title."
+        condition:
+          field: id
+          empty: true
+        hint: "Only needed for countries without their own page."
   - label: "Operators"
     name: "operators"
     widget: "list"
     required: false
     i18n: true
-    summary: "{{fields.id}}{{fields.label}}"
+    summary: "{{fields.id.@title}}{{fields.label}}"
     fields:
       - label: "Operator"
         name: "id"
@@ -135,17 +153,22 @@ x_border_side: &border_side
         widget: "string"
         required: false
         i18n: true
+        condition:
+          field: id
+          empty: true
         hint: "Only needed for operators without their own page. The short name shown for operators with a page is set on the operator page itself."
 
 collections:
   - name: "news"
     label: "News"
+    icon: newspaper
     label_singular: "News Article"
     editor:
       second_pane: false
     folder: "content/news"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/news/{{slug}}/"
+    link_path: "/news/{{slug}}"
     slug:
       auto_increment: true
       hint: "A sequential number used as the article slug, e.g. 1."
@@ -228,15 +251,20 @@ collections:
           - "update"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "country"
+      - field: "operator"
 
   - name: "country"
     label: "Countries"
+    icon: public
     label_singular: "Country"
     editor:
       second_pane: false
     folder: "content/country"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/country/{{slug}}/"
+    link_path: "/country/{{slug}}"
     thumbnail: "/images/flags/{{slug}}.webp"
     create: false
     publish: false
@@ -307,15 +335,20 @@ collections:
           - "identify-operator"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "params.border_points"
+      - field: "params.operators_without_fip"
 
   - name: "operator"
     label: "Operators"
+    icon: train
     label_singular: "Operator"
     editor:
       second_pane: false
     folder: "content/operator"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/operator/{{slug}}/"
+    link_path: "/operator/{{slug}}"
     publish: false
     create: false
     delete: false
@@ -375,15 +408,20 @@ collections:
           - "columns"
           - "footnote"
           - "children-discount"
+    view_filters:
+      - field: "country"
 
   - name: "application"
     label: "FIP Application"
+    icon: assignment
     label_singular: "FIP Application Page"
+    default_template: "archetype"
     editor:
       second_pane: false
     folder: "content/application"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/application/{{slug}}/"
+    link_path: "/application/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -397,45 +435,6 @@ collections:
         name: "body"
         widget: "markdown"
         i18n: true
-        default: |
-          <!--
-            This page contains the issuer specific information for the issuance of FIP.
-            In general, any information can be added that only concerns holders of FIP Cards of a specific issuer.
-          -->
-
-          ## Validity Period of the FIP Card
-
-          <!--
-            For which period is the FIP Card valid?
-          -->
-
-          ## Taxation
-
-          <!--
-            Is additional taxation of FIP benefits necessary for employees of this issuer?
-          -->
-
-          ## National Discounts (Non-FIP)
-
-          <!--
-            Which national (non-FIP) discounts can employees of this issuer use for travel abroad?
-          -->
-
-          ## FIP Coupon
-
-          <!--
-            How and when can employees of this issuer request FIP Coupons?
-          -->
-
-          {{< fip-validity-table type="fip-coupon" >}}
-
-          ## FIP Reduced Ticket
-
-          <!--
-            How and when can employees of this issuer request FIP Reduced Tickets (FIP 50 / FIP 75)?
-          -->
-
-          {{< fip-validity-table type="fip-reduced-ticket" >}}
         editor_components:
           - "image2"
           - "table"
@@ -451,9 +450,9 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
   - name: "fip-validity"
     label: "FIP Validity Tables"
+    icon: rule
     label_singular: "FIP Validity Table"
     editor:
       second_pane: false
@@ -469,8 +468,9 @@ collections:
       - label: "Validity Groups"
         name: "groups"
         widget: "list"
+        collapsed: true
         map_key_field: "id"
-        summary: "{{fields.id}} ({{fields.type}}, {{fields.status}})"
+        summary: "{{fields.id}} ({{fields.type.@label}}, {{fields.status.@label}})"
         hint: "The validity groups available for this issuer. Referenced by ID in the Operators section below."
         fields:
           - label: "ID"
@@ -529,7 +529,7 @@ collections:
         widget: "list"
         map_key_field: "operator"
         collapsed: true
-        summary: "{{fields.operator}}"
+        summary: "{{fields.operator.@title}}"
         hint: "For each target operator, select the applicable validity group per FIP product and target group."
         fields:
           - label: "Operator"
@@ -555,12 +555,15 @@ collections:
 
   - name: "booking"
     label: "Booking Platforms"
+    icon: confirmation_number
     label_singular: "Booking Platform"
+    default_template: "archetype"
     editor:
       second_pane: false
     folder: "content/booking"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/booking/{{slug}}/"
+    link_path: "/booking/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -585,10 +588,13 @@ collections:
         i18n: true
         fields:
           - name: classes
-            label: "Classes"
+            label: "Reservation costs"
             widget: object
             required: false
             i18n: true
+            condition:
+              field: reservations
+              eq: true
             fields:
               - label: "First Class"
                 name: first
@@ -600,16 +606,6 @@ collections:
                 required: false
           - label: "FIP 50"
             name: fip_50
-            widget: select
-            options:
-              - label: "Yes"
-                value: true
-              - label: "No"
-                value: false
-            required: false
-            i18n: sync
-          - label: "FIP Coupon"
-            name: fip_coupon
             widget: select
             options:
               - label: "Yes"
@@ -670,7 +666,7 @@ collections:
             options:
               - label: "Website"
                 value: "website"
-              - label: "Online"
+              - label: "Online (Website & App)"
                 value: "online"
               - label: "On-Site"
                 value: "onsite"
@@ -688,6 +684,9 @@ collections:
             widget: object
             required: false
             i18n: true
+            condition:
+              field: type
+              eq: email
             hint: "Email templates for each booking type. Only used when Type is 'email'."
             fields:
               - label: "FIP 50"
@@ -695,6 +694,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_50
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -716,6 +718,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_75
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -737,6 +742,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.fip_global_fare
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -758,6 +766,9 @@ collections:
                 widget: object
                 required: false
                 i18n: true
+                condition:
+                  field: params.reservations
+                  eq: true
                 fields:
                   - label: "To"
                     name: to
@@ -778,36 +789,6 @@ collections:
         name: "body"
         widget: "markdown"
         i18n: true
-        default: |
-          {{% booking-section "fip_50" %}}
-
-          ## FIP 50 Tickets
-
-          <!--
-              Explain the steps for booking FIP 50 Tickets with this booking platform.
-          -->
-
-          {{% /booking-section %}}
-
-          {{% booking-section "fip_global_fare" %}}
-
-          ## FIP Global Fare
-
-          <!--
-              Explain the steps for booking FIP Global Fares with this booking platform.
-          -->
-
-          {{% /booking-section %}}
-
-          {{% booking-section "reservations" %}}
-
-          ## Reservations
-
-          <!--
-              Explain the steps for booking reservations with this booking platform.
-          -->
-
-          {{% /booking-section %}}
         editor_components:
           - "image2"
           - "table"
@@ -824,9 +805,16 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
+    view_filters:
+      - field: "params.type"
+      - field: "params.fip_50"
+      - field: "params.fip_global_fare"
+      - field: "params.fip_75"
+      - field: "params.reservations"
 
   - name: "general"
     label: "General Pages"
+    icon: article
     i18n: true
     editor:
       second_pane: false
@@ -838,6 +826,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/contribution/"
+        link_path: "/contribution"
         fields:
           - label: "Title"
             name: "title"
@@ -869,6 +858,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/general/generalinformation/"
+        link_path: "/general/generalinformation"
         fields:
           - label: "Title"
             name: "title"
@@ -909,6 +899,7 @@ collections:
         public_folder: ""
         i18n: true
         preview_path: "{{locale}}/general/fip-validity/"
+        link_path: "/general/fip-validity"
         fields:
           - label: "Title"
             name: "title"
@@ -944,12 +935,14 @@ collections:
 
   - name: "faq"
     label: "FAQ"
+    icon: quiz
     label_singular: "FAQ Entry"
     editor:
       second_pane: false
     folder: "content/general/faq"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/general/faq/{{slug}}/"
+    link_path: "/general/faq/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -962,7 +955,7 @@ collections:
         field: "weight"
         direction: "ascending"
     fields:
-      - label: "Title"
+      - label: "Question"
         name: "title"
         widget: "string"
         i18n: true
@@ -972,7 +965,7 @@ collections:
         required: false
         min: 0
         i18n: sync
-      - label: "Body"
+      - label: "Answer"
         name: "body"
         widget: "markdown"
         i18n: true
@@ -990,15 +983,17 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
   - name: "identify-operator"
     label: "Identify Operator"
+    icon: manage_search
     label_singular: "Identify Operator"
+    default_template: "archetype"
     editor:
       second_pane: false
     folder: "content/identify-operator"
     path: "{{slug}}/index"
     preview_path: "{{locale}}/identify-operator/{{slug}}/"
+    link_path: "/identify-operator/{{slug}}"
     publish: false
     create: true
     delete: false
@@ -1043,11 +1038,10 @@ collections:
           - "footnote-reference"
           - "columns"
           - "footnote"
-
 singletons:
   - name: "borderpoints"
     label: "Border Points"
-    label_singular: "Border Point"
+    icon: alt_route
     editor:
       second_pane: false
     file: "content/country/borderpoints.{{locale}}.yaml"
@@ -1060,55 +1054,70 @@ singletons:
         map_key_field: "id"
         i18n: true
         collapsed: true
-        summary: "{{fields.id}}"
+        summary: "{{fields.a.country.id.@title}}{{fields.a.country.label}} ↔ {{fields.b.country.id.@title}}{{fields.b.country.label}} [{{fields.id}}]"
         hint: "Each border is defined once; both country tables are generated from it."
-        fields:
-          - label: "ID"
-            name: "id"
-            widget: "string"
-            pattern:
-              ["^[a-z0-9-]+$", "Use lowercase letters, digits and hyphens only"]
-            i18n: sync
-            hint: 'Unique identifier, e.g. "at-cz". Referenced in the Border Points field on each Country page.'
-          - label: "Side A"
-            name: "a"
-            widget: "object"
-            i18n: true
-            collapsed: true
-            summary: "Country & Operators"
-            fields: *border_side
-          - label: "Side B"
-            name: "b"
-            widget: "object"
-            i18n: true
-            collapsed: true
-            summary: "Country & Operators"
-            fields: *border_side
-          - label: "Border Points"
-            name: "points"
-            widget: "list"
-            i18n: true
-            hint: "One name per crossing, shown in both country tables."
+        field_groups:
+          - name: "id"
+            label: "Border ID"
+            fields:
+              - label: "ID"
+                name: "id"
+                widget: "string"
+                pattern:
+                  [
+                    "^[a-z0-9-]+$",
+                    "Use lowercase letters, digits and hyphens only",
+                  ]
+                i18n: sync
+                hint: 'Unique identifier, e.g. "at-cz". Referenced in the Border Points field on each Country page.'
+          - name: "side-a"
+            label: "Side A"
+            fields:
+              - label: "Side A"
+                name: "a"
+                widget: "object"
+                i18n: true
+                summary: "Country & Operators"
+                fields: *border_side
+          - name: "side-b"
+            label: "Side B"
+            fields:
+              - label: "Side B"
+                name: "b"
+                widget: "object"
+                i18n: true
+                summary: "Country & Operators"
+                fields: *border_side
+          - name: "points"
+            label: "Border Points"
+            fields:
+              - label: "Border Points"
+                name: "points"
+                widget: "list"
+                i18n: true
+                hint: "One name per crossing, shown in both country tables."
   - name: "styleguide"
-    label: "Styleguide"
+    label: "Language Styleguides"
+    icon: menu_book
     editor:
       second_pane: false
     file: "styleguides/{{locale}}.md"
     i18n: true
     fields:
-      - label: "Styleguide"
+      - label: "Language Styleguide"
         name: "body"
         widget: "markdown"
         i18n: true
   - name: "translations"
-    label: "Translations"
+    label: "Translation Glossary"
+    icon: translate
     editor:
       second_pane: false
     file: "styleguides/translation.yaml"
     extension: "yaml"
     format: "yaml"
     fields:
-      - label: "Translations"
+      - label: "Translation Glossary"
         name: "translations"
         widget: "list"
         fields:

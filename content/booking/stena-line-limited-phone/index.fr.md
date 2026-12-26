@@ -4,7 +4,6 @@ description: Informations de réservation pour la réservation par téléphone c
   Stena Line Limited
 params:
   fip_50: true
-  fip_global_fare: nil
   reservations: true
   type: phone
 ---
