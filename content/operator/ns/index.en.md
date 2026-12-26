@@ -50,7 +50,7 @@ High-speed trains of Deutsche Bahn, operated by NS in the Netherlands. They run 
 {{< highlight important >}}
 When using FIP 50 Tickets for domestic travel within the Netherlands, an [ICE supplement](https://www.ns.nl/en/tickets/ice-supplement) of € 3.20 per journey must be paid. No supplement is required with FIP Coupons.
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/ice-supplement), in the NS app, or at ticket machines/counters. On site, the supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/ice-supplement), in the NS app, or at ticket machines/counters. On site, the supplement can be loaded onto an [OV-Pass](https://www.ovpay.nl/en/ov-pas). Without an OV-Pass, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 {{< /highlight >}}
 
 #### Reservations
@@ -91,9 +91,9 @@ Example tickets without supplement required:
 - Brussels - Rotterdam
 - Breda - Rotterdam
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or on site at ticket machines/counters. On site, the supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or on site at ticket machines/counters. On site, the supplement can be loaded onto an [OV-Pass](https://www.ovpay.nl/en/ov-pas). Without an OV-Pass, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 
-Holders of an OV-chipkaart, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Holders of an OV-Pass, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -135,9 +135,9 @@ Partly supplement-required fast train between Groningen, Lelystad or Amersfoort,
     position="right" >}}
 For journeys on the section between Rotterdam and Schiphol, a [supplement](https://www.ns.nl/en/tickets/icd-supplement) of € 3.20 must be paid for FIP 50 Tickets.
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or at ticket machines/counters. The supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or at ticket machines/counters. The supplement can be loaded onto an [OV-Pass](https://www.ovpay.nl/en/ov-pas). Without an OV-Pass, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 
-Holders of an OV-chipkaart, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Holders of an OV-Pass, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -265,7 +265,7 @@ FIP 50 Tickets cannot be purchased on the train. [^1]
 
 ### Free "Kids Vrij" Season Ticket
 
-Alternatively, for children between 4 and 11 years of age (inclusive) travelling accompanied by an adult, the free seasonal ticket ["Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) can be obtained. An OV chipkaart is required for this (one-time fee of € 7.50).
+Alternatively, for children between 4 and 11 years of age (inclusive) travelling accompanied by an adult, the free seasonal ticket ["Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) can be obtained. An [OV-Pass](https://www.ovpay.nl/en/ov-pas) is required for this (one-time fee of € 6).
 
 ## Special Tariff Conditions
 
