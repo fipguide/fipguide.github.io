@@ -187,7 +187,7 @@ Bei einer Reise durch Portugal bietet sich ein Besuch des Nationalen Eisenbahnmu
 {{% highlight tip %}}
 Die CP bietet regelmäßige Fahrten mit dem "Presidential Train" an. Dies ist ein luxuriöser, historischer Zug, welcher seit über einem Jahrhundert Staatsoberhäupter und Präsidenten befördert hat und eines der bedeutensten Relikte der Eisenbahngeschichte Portugals darstellt.
 
-[Weitere Informationen zum Presidential Train](https://comboiopresidencial.pt/en/)
+[Weitere Informationen zum Presidential Train](https://www.cp.pt/info/en/w/presidential-train)
 {{% /highlight %}}
 
 ## Quellen

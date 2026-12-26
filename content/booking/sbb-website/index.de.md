@@ -8,7 +8,7 @@ params:
   fip_50: true
   reservations: true
   booking_link: https://www.sbb.ch/
-  additional_info_link: https://www.sbb.ch/de/billette-angebote/billette/streckenbillette-schweiz/sitzplatzreservierung.html
+  additional_info_link: https://www.sbb.ch/de/angebote/platzreservierung
   type: online
 aliases:
   - sbb_website

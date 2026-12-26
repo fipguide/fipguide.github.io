@@ -187,7 +187,7 @@ When travelling through Portugal we recommend a visit to the National Railway Mu
 {{% highlight tip %}}
 CP operates occasional trips with the "Presidential Train" — a luxurious historic train which has carried heads of state for over a century and is an important relic of Portuguese railway history.
 
-[More information about the Presidential Train](https://comboiopresidencial.pt/en/)
+[More information about the Presidential Train](https://www.cp.pt/info/en/w/presidential-train)
 {{% /highlight %}}
 
 ## Sources

@@ -489,7 +489,7 @@ Note that these "advance single" tickets can **sometimes** work out to be cheape
 {{% /highlight %}}
 
 - **Rovers:** \
-  Rovers are day or multi-day tickets valid for unlimited travel in a specific area. FIP 50 / FIP 75 Discount applies to some Rovers. The [National Rail website](https://www.nationalrail.co.uk/ticket-types/promotions/?promotionType=ranger-rover) provides an overview of available Rovers. FIP 50 / FIP 75 Discount is only granted on request.
+  Rovers are day or multi-day tickets valid for unlimited travel in a specific area. FIP 50 / FIP 75 Discount applies to some Rovers. The [National Rail website](https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/promotions/?promotionType=ranger-rover) provides an overview of available Rovers. FIP 50 / FIP 75 Discount is only granted on request.
 
   [BR Fares](https://www.brfares.com/!roverhome) offers a page where you can enter the Rover name and select "FIP Discount 50%" or "FIP Discount 75%" as discount option. If it shows a result, the Rover is valid with FIP, otherwise it isn't.
 

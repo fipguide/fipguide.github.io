@@ -30,6 +30,6 @@ FIP benefits are **not** valid on the following routes [^1]:
 - Vitznau – Wissifluh (cable car)
 - Brunnen – Urmiberg (cable car)
 
-A cost-effective option for children is also the [SBB Day Pass Children](https://www.sbb.ch/en/tickets-offers/tickets/day-passes/day-pass-children.html).
+A cost-effective option for children is also the [SBB Day Pass Children](https://www.sbb.ch/en/offers/day-pass-children).
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782294-switzerland.html)
