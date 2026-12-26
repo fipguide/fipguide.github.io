@@ -465,6 +465,8 @@ Transport for Wales betreibt Regional- und Fernzüge in Wales und den angrenzend
 
 West Midlands Trains betreibt Nah- und Regionalverkehr unter zwei Marken: London Northwestern Railway bietet Verbindungen zwischen London und den West Midlands, während West Midlands Railway regionale Strecken innerhalb der West Midlands bedient.
 
+Bis 31.03.2027 wird auf den Zügen der London Northwestern Railway die Sitzplatzkategorie "Standard Plus" verprobt. Tickets der zweiten Klasse (Standard Class) können online oder beim Zugpersonal geupgraded werden. Fahrgäste mit einem Ticket der ersten Klasse (First Class) können diese Kategorie ebenfalls nutzen.[^11] Weitere Informationen sind auf der [Website der London Northwestern Railway](https://www.londonnorthwesternrailway.co.uk/travel-information/onboard-facilities/standard-plus) zu finden.
+
 Die Streckenkarte der London Northwestern Railway ist [hier](https://www.londonnorthwesternrailway.co.uk/media/45329/download?inline&c=1797521686) zu finden.
 
 Die Streckenkarte der West Midlands Railway ist [hier](https://www.westmidlandsrailway.co.uk/media/48853/download?inline) zu finden.
@@ -787,3 +789,5 @@ Großbritannien kann auch mit Nachtzügen bereist werden:
 [^9]: [Family & Friends Railcard](https://www.familyandfriends-railcard.co.uk/)
 
 [^10]: [National Rail – 16-17 Saver](https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/promotions/16-17-saver/)
+
+[^11]: [Rail Delivery Group – Standard Plus accommodation on London Northwestern Railway services](https://www.raildeliverygroup.com/rst/stop-press/469787456-standard-plus-accommodation-on-london-northwestern-railway-services.html)
