@@ -1094,19 +1094,19 @@ singletons:
             i18n: true
             hint: "One name per crossing, shown in both country tables."
   - name: "styleguide"
-    label: "Styleguide"
+    label: "Language Styleguides"
     icon: menu_book
     editor:
       second_pane: false
     file: "styleguides/{{locale}}.md"
     i18n: true
     fields:
-      - label: "Styleguide"
+      - label: "Language Styleguide"
         name: "body"
         widget: "markdown"
         i18n: true
   - name: "translations"
-    label: "Translations"
+    label: "Translation Glossary"
     icon: translate
     editor:
       second_pane: false
@@ -1114,7 +1114,7 @@ singletons:
     extension: "yaml"
     format: "yaml"
     fields:
-      - label: "Translations"
+      - label: "Translation Glossary"
         name: "translations"
         widget: "list"
         fields:
