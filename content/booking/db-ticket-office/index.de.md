@@ -7,7 +7,7 @@ params:
     second: 5,50 €
   fip_50: true
   reservations: true
-  additional_info_link: https://www.bahnhof.de/service/reisezentrum
+  additional_info_link: https://db.info/service/reisezentrum
   type: onsite
 aliases:
   - db_ticket_office
