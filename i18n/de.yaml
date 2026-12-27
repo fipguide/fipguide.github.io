@@ -33,7 +33,8 @@ borderPoints:
     Du kannst die Karte jederzeit deaktivieren.
   mapPrivacyControl: >-
     Durch das Laden der Karte wird deine IP-Adresse an OpenRailwayMap und
-    OpenStreetMap übertragen. Du kannst die Karte {{ .Disable }} deaktivieren.
+    OpenStreetMap übertragen. Du kannst die Karte {{ .Disable }} deaktivieren
+    (opt-out).
   mapTitle: Karte der Grenzpunkte
   points: Grenzpunkte
   station: Grenzbahnhof

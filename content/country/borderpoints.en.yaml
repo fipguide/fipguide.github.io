@@ -380,10 +380,12 @@ cz-pl:
     - name: Český Těšín (Gr)
       type: border
       location: '{"type":"Point","coordinates":[18.618734,49.752105]}'
-    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy)"
+    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy) [>Mikulovice]"
+      type: border
+      location: '{"type":"Point","coordinates":[17.352993,50.307582]}'
+    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy) [>Jindřichov ve Slezsku]"
       type: border
       location: '{"type":"Point","coordinates":[17.504463,50.27471]}'
-      secondary_location: '{"type":"Point","coordinates":[17.352993,50.307582]}'
     - name: Harrachov (Gr)
       type: border
       location: '{"type":"Point","coordinates":[15.396293,50.778475]}'
@@ -478,7 +480,6 @@ cz-de:
     - name: Zittau (Gr)
       type: border
       location: '{"type":"Point","coordinates":[14.829051,50.892471]}'
-      secondary_location: '{"type":"Point","coordinates":[14.840023,50.869182]}'
 dk-se:
   a:
     country:
@@ -491,10 +492,9 @@ dk-se:
     operators:
       - label: SJ
   points:
-    - name: Helsingborg (via Helsingør)
+    - name: Helsingborg [>Helsingør]
       type: ferry
       location: '{"type":"Point","coordinates":[12.69595,56.04247]}'
-      secondary_location: '{"type":"Point","coordinates":[12.61256,56.03323]}'
 dk-de:
   a:
     country:
@@ -519,7 +519,6 @@ dk-de:
     - name: Warnemünde (via Gedser)
       type: ferry
       location: '{"type":"Point","coordinates":[12.104867,54.141775]}'
-      secondary_location: '{"type":"Point","coordinates":[11.9252,54.57408]}'
 de-se:
   a:
     country:
@@ -966,14 +965,18 @@ ie-gb-sll:
     operators:
       - id: sll
   points:
-    - name: Dublin Bay / Holyhead
+    - name: Dublin Bay [>Holyhead]
       type: ferry
       location: '{"type":"Point","coordinates":[-6.196624,53.349866]}'
-      secondary_location: '{"type":"Point","coordinates":[-4.63124,53.30765]}'
-    - name: Rosslare / Fishguard
+    - name: Holyhead [>Dublin Bay]
+      type: ferry
+      location: '{"type":"Point","coordinates":[-4.63124,53.30765]}'
+    - name: Rosslare [>Fishguard]
       type: ferry
       location: '{"type":"Point","coordinates":[-6.336032,52.251668]}'
-      secondary_location: '{"type":"Point","coordinates":[-4.98676,52.00952]}'
+    - name: Fishguard [>Rosslare]
+      type: ferry
+      location: '{"type":"Point","coordinates":[-4.98676,52.00952]}'
 it-si:
   a:
     country:
@@ -1184,10 +1187,12 @@ nl-gb-stl:
     operators:
       - id: stl
   points:
-    - name: Hoek van Holland / Harwich P.Q.
+    - name: Hoek van Holland [>Harwich P.Q.]
       type: ferry
       location: '{"type":"Point","coordinates":[4.12753,51.97684]}'
-      secondary_location: '{"type":"Point","coordinates":[1.252731,51.946494]}'
+    - name: Harwich P.Q. [>Hoek van Holland]
+      type: ferry
+      location: '{"type":"Point","coordinates":[1.252731,51.946494]}'
 gb-gb-sll:
   a:
     country:
@@ -1200,16 +1205,18 @@ gb-gb-sll:
     operators:
       - id: sll
   points:
-    - name: Cairnryan
+    - name: Cairnryan [>Belfast]
       type: ferry
       location: '{"type":"Point","coordinates":[-5.032169,54.981261]}'
-    - name: Liverpool
+    - name: Liverpool [>Belfast]
       type: ferry
       location: '{"type":"Point","coordinates":[-3.016542,53.40318]}'
-    - name: Belfast
+    - name: Belfast [>Liverpool]
       type: ferry
       location: '{"type":"Point","coordinates":[-5.892759,54.630042]}'
-      secondary_location: '{"type":"Point","coordinates":[-5.88295,54.63615]}'
+    - name: Belfast [>Cairnryan]
+      type: ferry
+      location: '{"type":"Point","coordinates":[-5.88295,54.63615]}'
 lv-ee:
   a:
     country:
@@ -1583,4 +1590,3 @@ pt-es:
     - name: V. Real de Sto António Guardiana [> Ayamonte]
       type: ferry
       location: '{"type":"Point","coordinates":[-7.41316,37.19508]}'
-      secondary_location: '{"type":"Point","coordinates":[-7.40894,37.21135]}'

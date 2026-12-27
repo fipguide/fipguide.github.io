@@ -826,14 +826,6 @@ collection_groups:
                         center: [12, 49]
                         zoom: 4
                         hint: "For names marked (Gr), (fr) or equivalent, select the crossing on the border. For a station, select the station itself."
-                      - label: "Second location"
-                        name: "secondary_location"
-                        widget: "map"
-                        i18n: true
-                        required: false
-                        center: [12, 49]
-                        zoom: 4
-                        hint: "Use when a table entry names two terminals or covers two crossings."
 
   - name: "fip-applications"
     label: "FIP Applications"
