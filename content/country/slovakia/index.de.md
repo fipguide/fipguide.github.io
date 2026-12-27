@@ -1,6 +1,7 @@
 ---
 title: Slowakei
 params:
+  openstreetmap_relation: 14296
   operators_without_fip:
     - RegioJet
     - Leo Express

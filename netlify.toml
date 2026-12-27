@@ -6,6 +6,7 @@
   rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
   export PATH="${HOME}/.local/dart-sass:${PATH}" && \
   FIPGUIDE_BRANCH="$HEAD" npm run build:admin && \
+  BORDER_POINTS_CACHE_DIR=/opt/build/cache/border-points npm run build:border-points && \
   echo 'resourceDir: /opt/build/cache/resources_cache' >> hugo.yaml && \
   hugo --gc --minify -b "$DEPLOY_PRIME_URL" && \
   npx -y pagefind --site public"""

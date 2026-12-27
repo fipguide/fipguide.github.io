@@ -1,6 +1,7 @@
 ---
 title: Deutschland
 params:
+  openstreetmap_relation: 51477
   operators_without_fip:
     - Abellio Rail Mitteldeutschland GmbH
     - agilis – ag

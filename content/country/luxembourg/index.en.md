@@ -1,6 +1,7 @@
 ---
 title: Luxembourg
 params:
+  openstreetmap_relation: 2171347
   border_points:
     - be-lu
     - de-lu

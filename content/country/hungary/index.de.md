@@ -1,6 +1,7 @@
 ---
 title: Ungarn
 params:
+  openstreetmap_relation: 21335
   operators_without_fip:
     - RegioJet
     - BKV Zrt. (Budapesti Közlekedési Zártkörűen Működő Részvénytársaság)

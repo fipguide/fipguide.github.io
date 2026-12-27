@@ -22,6 +22,7 @@
     {{- with $points -}}
       {{- $rows = $rows | append (dict
         "label" (partial "./side-label" (dict "side" (index $border $other) "page" $page))
+        "ownLabel" (partial "./side-label" (dict "side" (index $border $own) "page" $page))
         "points" .)
       -}}
     {{- end -}}

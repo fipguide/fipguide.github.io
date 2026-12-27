@@ -1,6 +1,7 @@
 ---
 title: Montenegro
 params:
+  openstreetmap_relation: 53296
   border_points:
     - me-rs
 content_images:

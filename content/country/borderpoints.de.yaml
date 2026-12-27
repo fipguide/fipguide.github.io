@@ -10,10 +10,18 @@ at-cz:
     operators:
       - id: cd
   points:
-    - Bernhardsthal (Gr) / Břeclav (Gr)
-    - Unterretzbach (Gr) / Retz (Gr)
-    - Gmünd (Gr) / Česká Skalice (Gr)
-    - Summerau (Gr) / Horní Dvořiště (Gr)
+    - name: Bernhardsthal (Gr) / Břeclav (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.868438,48.71256]}'
+    - name: Unterretzbach (Gr) / Retz (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.014679,48.773666]}'
+    - name: Gmünd (Gr) / Česká Skalice (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.967416,48.764786]}'
+    - name: Summerau (Gr) / Horní Dvořiště (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.433697,48.593087]}'
 at-sk:
   a:
     country:
@@ -26,8 +34,12 @@ at-sk:
     operators:
       - id: zssk
   points:
-    - Marchegg (Gr)
-    - Kittsee (Gr)
+    - name: Marchegg (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.94663,48.241185]}'
+    - name: Kittsee (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.084192,48.102871]}'
 at-hu-gysev:
   a:
     country:
@@ -40,9 +52,15 @@ at-hu-gysev:
     operators:
       - id: gysev
   points:
-    - Pamhagen (Gr)
-    - Szentgotthárd
-    - Sopron
+    - name: Pamhagen (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.883924,47.68823]}'
+    - name: Szentgotthárd
+      type: station
+      location: '{"type":"Point","coordinates":[16.264236,46.95741]}'
+    - name: Sopron
+      type: station
+      location: '{"type":"Point","coordinates":[16.586733,47.677904]}'
 at-hu-mav:
   a:
     country:
@@ -55,8 +73,12 @@ at-hu-mav:
     operators:
       - id: mav
   points:
-    - Hegyeshalom (Gr)
-    - Sopron
+    - name: Hegyeshalom (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.095425,47.938588]}'
+    - name: Sopron
+      type: station
+      location: '{"type":"Point","coordinates":[16.586733,47.677904]}'
 at-si:
   a:
     country:
@@ -69,9 +91,15 @@ at-si:
     operators:
       - id: sz
   points:
-    - "Bleiburg (Gr) (Slowenisch: Pliberk)"
-    - "Rosenbach (Gr) / Jesenice (Gr) (Deutsch: Assling)"
-    - "Spielfeld-Strass (Gr) / Spielfeld (Gr) (Slowenisch: Špilje)"
+    - name: "Bleiburg (Gr) (Slowenisch: Pliberk)"
+      type: border
+      location: '{"type":"Point","coordinates":[14.839909,46.566692]}'
+    - name: "Rosenbach (Gr) / Jesenice (Gr) (Deutsch: Assling)"
+      type: border
+      location: '{"type":"Point","coordinates":[14.021488,46.481947]}'
+    - name: "Spielfeld-Strass (Gr) / Spielfeld (Gr) (Slowenisch: Špilje)"
+      type: border
+      location: '{"type":"Point","coordinates":[15.640329,46.692059]}'
 at-it:
   a:
     country:
@@ -84,9 +112,15 @@ at-it:
     operators:
       - id: fs
   points:
-    - Brennero/Brenner
-    - San Candido/Innichen
-    - Tarvisio Boscoverde
+    - name: Brennero/Brenner
+      type: station
+      location: '{"type":"Point","coordinates":[11.505428,47.002338]}'
+    - name: San Candido/Innichen
+      type: station
+      location: '{"type":"Point","coordinates":[12.272037,46.732733]}'
+    - name: Tarvisio Boscoverde
+      type: station
+      location: '{"type":"Point","coordinates":[13.607214,46.506358]}'
 at-ch:
   a:
     country:
@@ -99,8 +133,12 @@ at-ch:
     operators:
       - id: sbb
   points:
-    - Buchs SG
-    - St. Margrethen
+    - name: Buchs SG
+      type: station
+      location: '{"type":"Point","coordinates":[9.47863,47.168395]}'
+    - name: St. Margrethen
+      type: station
+      location: '{"type":"Point","coordinates":[9.63819,47.45315]}'
 at-de:
   a:
     country:
@@ -113,12 +151,24 @@ at-de:
     operators:
       - id: db
   points:
-    - Kufstein
-    - Lindau-Reutin
-    - Mittenwald (Gr)
-    - Passau Hbf
-    - Salzburg Hbf (im NV bis Salzburg Liefering)
-    - Simbach am Inn
+    - name: Kufstein
+      type: station
+      location: '{"type":"Point","coordinates":[12.165551,47.583077]}'
+    - name: Lindau-Reutin
+      type: station
+      location: '{"type":"Point","coordinates":[9.703115,47.552455]}'
+    - name: Mittenwald (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[11.267523,47.397814]}'
+    - name: Passau Hbf
+      type: station
+      location: '{"type":"Point","coordinates":[13.450775,48.573634]}'
+    - name: Salzburg Hbf (im NV bis Salzburg Liefering)
+      type: station
+      location: '{"type":"Point","coordinates":[13.045819,47.813046]}'
+    - name: Simbach am Inn
+      type: station
+      location: '{"type":"Point","coordinates":[13.023014,48.262724]}'
 be-nl:
   a:
     country:
@@ -131,8 +181,12 @@ be-nl:
     operators:
       - id: ns
   points:
-    - Roosendaal (fr)
-    - Visé (fr)
+    - name: Roosendaal (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[4.448917,51.469154]}'
+    - name: Visé (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[5.70305,50.758808]}'
 be-de:
   a:
     country:
@@ -145,7 +199,9 @@ be-de:
     operators:
       - id: db
   points:
-    - Aachen Süd (Gr)
+    - name: Aachen Süd (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.041318,50.718534]}'
 be-lu:
   a:
     country:
@@ -158,9 +214,15 @@ be-lu:
     operators:
       - id: cfl
   points:
-    - Athus
-    - Gouvy (fr)
-    - Sterpenich (fr)
+    - name: Athus
+      type: station
+      location: '{"type":"Point","coordinates":[5.828947,49.563346]}'
+    - name: Gouvy (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[5.965338,50.173041]}'
+    - name: Sterpenich (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[5.904227,49.643894]}'
 be-fr:
   a:
     country:
@@ -173,11 +235,21 @@ be-fr:
     operators:
       - id: sncf
   points:
-    - Blandain (fr)
-    - Givet (fr)
-    - Jeumont (fr)
-    - Quévy (fr)
-    - Tourcoing (fr)
+    - name: Blandain (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[3.263773,50.617468]}'
+    - name: Givet (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[4.823525,50.168929]}'
+    - name: Jeumont (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[4.109141,50.30269]}'
+    - name: Quévy (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[3.908386,50.328891]}'
+    - name: Tourcoing (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[3.196118,50.722151]}'
 ba-hr:
   a:
     country:
@@ -191,11 +263,21 @@ ba-hr:
     operators:
       - label: HŽ
   points:
-    - Brčko (Gr)
-    - Martin Brod (Gr)
-    - Metković (Gr)
-    - Slavonski Šamac (Gr)
-    - Volinja (Gr)
+    - name: Brčko (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.830901,44.868234]}'
+    - name: Martin Brod (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.21273,44.352332]}'
+    - name: Metković (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.657393,43.058747]}'
+    - name: Slavonski Šamac (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.496122,45.060762]}'
+    - name: Volinja (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.482303,45.189503]}'
 ba-rs:
   a:
     country:
@@ -209,7 +291,9 @@ ba-rs:
     operators:
       - id: sv
   points:
-    - Zvornik
+    - name: Zvornik
+      type: station
+      location: '{"type":"Point","coordinates":[19.13269,44.41937]}'
 bg-ro:
   a:
     country:
@@ -222,8 +306,12 @@ bg-ro:
     operators:
       - id: cfr
   points:
-    - "Ruse (fr) (bulgarisch: Русе)"
-    - Vidin (fr)
+    - name: "Ruse (fr) (bulgarisch: Русе)"
+      type: border
+      location: '{"type":"Point","coordinates":[26.006098,43.888633]}'
+    - name: Vidin (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[22.948158,44.003278]}'
 bg-tr:
   a:
     country:
@@ -236,7 +324,9 @@ bg-tr:
     operators:
       - label: TCDD
   points:
-    - Kapikule (fr)
+    - name: Kapikule (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[26.34737,41.721859]}'
 bg-gr:
   a:
     country:
@@ -249,8 +339,12 @@ bg-gr:
     operators:
       - id: ht
   points:
-    - "Kulata (fr) (bulgarisch: Кулата)"
-    - "Svilengrad (fr) (bulgarisch: Свиленград)"
+    - name: "Kulata (fr) (bulgarisch: Кулата)"
+      type: border
+      location: '{"type":"Point","coordinates":[23.364424,41.379433]}'
+    - name: "Svilengrad (fr) (bulgarisch: Свиленград)"
+      type: border
+      location: '{"type":"Point","coordinates":[26.166687,41.747585]}'
 bg-rs:
   a:
     country:
@@ -263,7 +357,9 @@ bg-rs:
     operators:
       - id: sv
   points:
-    - "Dimitrovgrad (fr) (bulgarisch: Цариброд, Tsaribrod)"
+    - name: "Dimitrovgrad (fr) (bulgarisch: Цариброд, Tsaribrod)"
+      type: border
+      location: '{"type":"Point","coordinates":[22.835245,42.998277]}'
 cz-pl:
   a:
     country:
@@ -278,13 +374,26 @@ cz-pl:
       - id: kd
       - id: ks
   points:
-    - Bohumín (Gr)
-    - Český Těšín (Gr)
-    - "Głuchołazy (Gr) (tschechisch: Hlucholazy)"
-    - Harrachov (Gr)
-    - Lichkov (Gr) (Plhy City)
-    - Zebrzydowice (Gr)
-    - Schlesische Woiwodschaft (Silesian Voivodeship)
+    - name: Bohumín (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.322486,49.916433]}'
+    - name: Český Těšín (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.618734,49.752105]}'
+    - name: "Głuchołazy (Gr) (tschechisch: Hlucholazy)"
+      type: border
+      location: '{"type":"Point","coordinates":[17.504463,50.27471]}'
+      secondary_location: '{"type":"Point","coordinates":[17.352993,50.307582]}'
+    - name: Harrachov (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.396293,50.778475]}'
+    - name: Lichkov (Gr) (Plhy City)
+      type: border
+      location: '{"type":"Point","coordinates":[16.691135,50.098512]}'
+    - name: Zebrzydowice (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.570369,49.88448]}'
+    - name: Schlesische Woiwodschaft (Silesian Voivodeship)
 cz-sk:
   a:
     country:
@@ -297,13 +406,27 @@ cz-sk:
     operators:
       - id: zssk
   points:
-    - Čadca (Gr)
-    - Hodonín (Gr)
-    - Horní Lideč (Gr)
-    - Kúty (Gr)
-    - Myjava (Gr)
-    - Nemšová (Gr)
-    - Skalica na Slovensku (Gr)
+    - name: Čadca (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.764291,49.49445]}'
+    - name: Hodonín (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.127063,48.836963]}'
+    - name: Horní Lideč (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.130989,49.180033]}'
+    - name: Kúty (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.000158,48.711324]}'
+    - name: Myjava (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.51889,48.829242]}'
+    - name: Nemšová (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.05714,49.028592]}'
+    - name: Skalica na Slovensku (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.239104,48.868348]}'
 cz-de:
   a:
     country:
@@ -316,19 +439,46 @@ cz-de:
     operators:
       - id: db
   points:
-    - "Bayerisch Eisenstein (tschechisch: Bavorská Železná ruda)"
-    - Cheb (Gr)
-    - Furth im Wald (Gr)
-    - Kraslice (Gr)
-    - Potůčky (Gr)
-    - Rumburk (Gr)
-    - Schöna (Gr)
-    - Sebnitz (Gr) / Dolní Poustevna (Gr)
-    - Selb-Plößberg (Gr) / Aš (Gr)
-    - Vejprty (Gr)
-    - Vojtanov (Gr)
-    - Waidhaus (Gr)
-    - Zittau (Gr)
+    - name: "Bayerisch Eisenstein (tschechisch: Bavorská Železná ruda)"
+      type: station
+      location: '{"type":"Point","coordinates":[13.209819,49.121859]}'
+    - name: Cheb (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.25373,50.087009]}'
+    - name: Furth im Wald (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.879491,49.332927]}'
+    - name: Kraslice (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.467373,50.354149]}'
+    - name: Potůčky (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.734562,50.432359]}'
+    - name: Rumburk (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.579726,50.997694]}'
+    - name: Schöna (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.22222,50.859422]}'
+    - name: Sebnitz (Gr) / Dolní Poustevna (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.279111,50.981122]}'
+    - name: Selb-Plößberg (Gr) / Aš (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.173507,50.212506]}'
+    - name: Vejprty (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[13.031599,50.505075]}'
+    - name: Vojtanov (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.324025,50.171922]}'
+    - name: Waidhaus (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[12.5215,49.64234]}'
+    - name: Zittau (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.829051,50.892471]}'
+      secondary_location: '{"type":"Point","coordinates":[14.840023,50.869182]}'
 dk-se:
   a:
     country:
@@ -341,7 +491,10 @@ dk-se:
     operators:
       - label: SJ
   points:
-    - Helsingborg (über Helsingør)
+    - name: Helsingborg (über Helsingør)
+      type: ferry
+      location: '{"type":"Point","coordinates":[12.69595,56.04247]}'
+      secondary_location: '{"type":"Point","coordinates":[12.61256,56.03323]}'
 dk-de:
   a:
     country:
@@ -354,10 +507,19 @@ dk-de:
     operators:
       - id: db
   points:
-    - Flensburg (Gr)
-    - Puttgarden (MS) (über Rødby Faerge)
-    - Tønder (Gr)
-    - Warnemünde (über Gedser)
+    - name: Flensburg (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[9.363035,54.815312]}'
+    - name: Puttgarden (MS) (über Rødby Faerge)
+      type: border
+      location: '{"type":"Point","coordinates":[11.281,54.577]}'
+    - name: Tønder (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[8.872878,54.899414]}'
+    - name: Warnemünde (über Gedser)
+      type: ferry
+      location: '{"type":"Point","coordinates":[12.104867,54.141775]}'
+      secondary_location: '{"type":"Point","coordinates":[11.9252,54.57408]}'
 de-se:
   a:
     country:
@@ -370,9 +532,15 @@ de-se:
     operators:
       - label: SJ
   points:
-    - Lübeck-Travemünde Hafen
-    - Lübeck-Travemünde Skandinavienkai
-    - Sassnitz (Gr)
+    - name: Lübeck-Travemünde Hafen
+      type: station
+      location: '{"type":"Point","coordinates":[10.866744,53.958802]}'
+    - name: Lübeck-Travemünde Skandinavienkai
+      type: station
+      location: '{"type":"Point","coordinates":[10.853818,53.95055]}'
+    - name: Sassnitz (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[13.33,55.013]}'
 de-pl:
   a:
     country:
@@ -386,15 +554,33 @@ de-pl:
       - id: pkp
       - id: kd
   points:
-    - Ahlbeck (Gr)
-    - Forst (Gr)
-    - Frankfurt (Oder) (Gr)
-    - Grambow (Gr)
-    - Gubin (Gr)
-    - Horka (Gr)
-    - Kostrzyn (Gr)
-    - Tantow (Gr)
-    - Zgorzelec (Gr)
+    - name: Ahlbeck (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.216736,53.921804]}'
+    - name: Forst (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.662025,51.736517]}'
+    - name: Frankfurt (Oder) (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.576435,52.321188]}'
+    - name: Grambow (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.37331,53.415972]}'
+    - name: Gubin (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.706825,51.973643]}'
+    - name: Horka (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.03226,51.286203]}'
+    - name: Kostrzyn (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.626668,52.579451]}'
+    - name: Tantow (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.414605,53.325813]}'
+    - name: Zgorzelec (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.990362,51.142978]}'
 de-bsb:
   a:
     country:
@@ -405,13 +591,27 @@ de-bsb:
     operators:
       - id: bsb
   points:
-    - Friedrichshafen
-    - Langenargen
-    - Lindau
-    - Konstanz
-    - Radolfzell
-    - Schaffhausen
-    - Überlingen
+    - name: Friedrichshafen
+      type: ferry
+      location: '{"type":"Point","coordinates":[9.482819,47.651206]}'
+    - name: Langenargen
+      type: ferry
+      location: '{"type":"Point","coordinates":[9.539271,47.596102]}'
+    - name: Lindau
+      type: ferry
+      location: '{"type":"Point","coordinates":[9.682263,47.543785]}'
+    - name: Konstanz
+      type: ferry
+      location: '{"type":"Point","coordinates":[9.17834,47.65795]}'
+    - name: Radolfzell
+      type: ferry
+      location: '{"type":"Point","coordinates":[8.969328,47.735102]}'
+    - name: Schaffhausen
+      type: ferry
+      location: '{"type":"Point","coordinates":[8.63903,47.69313]}'
+    - name: Überlingen
+      type: ferry
+      location: '{"type":"Point","coordinates":[9.158848,47.76625]}'
 de-ch:
   a:
     country:
@@ -426,10 +626,18 @@ de-ch:
       - id: bls
       - id: sp
   points:
-    - Basel Bad Bf
-    - Konstanz
-    - Schaffhausen
-    - Waldshut
+    - name: Basel Bad Bf
+      type: station
+      location: '{"type":"Point","coordinates":[7.607284,47.568147]}'
+    - name: Konstanz
+      type: station
+      location: '{"type":"Point","coordinates":[9.177312,47.658757]}'
+    - name: Schaffhausen
+      type: station
+      location: '{"type":"Point","coordinates":[8.633536,47.698849]}'
+    - name: Waldshut
+      type: station
+      location: '{"type":"Point","coordinates":[8.219529,47.621371]}'
 de-fr:
   a:
     country:
@@ -442,13 +650,27 @@ de-fr:
     operators:
       - id: sncf
   points:
-    - Apach (fr)
-    - Forbach (fr)
-    - Hanweiler (Gr)
-    - Kehl (Gr)
-    - Lauterbourg (fr)
-    - Neuenburg (Bd) (Gr)
-    - Wissembourg (fr)
+    - name: Apach (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.369605,49.469065]}'
+    - name: Forbach (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.944294,49.214053]}'
+    - name: Hanweiler (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.057253,49.111994]}'
+    - name: Kehl (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.801047,48.575661]}'
+    - name: Lauterbourg (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[8.195401,48.97536]}'
+    - name: Neuenburg (Bd) (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.546363,47.814309]}'
+    - name: Wissembourg (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.97881,49.027136]}'
 de-lu:
   a:
     country:
@@ -461,7 +683,9 @@ de-lu:
     operators:
       - id: cfl
   points:
-    - Igel (Gr)
+    - name: Igel (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.506594,49.713826]}'
 de-eurostar:
   a:
     country:
@@ -472,12 +696,24 @@ de-eurostar:
     operators:
       - id: eurostar
   points:
-    - Aachen
-    - Duisburg
-    - Düsseldorf
-    - Düsseldorf Airport
-    - Essen
-    - Köln
+    - name: Aachen
+      type: station
+      location: '{"type":"Point","coordinates":[6.091495,50.767802]}'
+    - name: Duisburg
+      type: station
+      location: '{"type":"Point","coordinates":[6.775906,51.429786]}'
+    - name: Düsseldorf
+      type: station
+      location: '{"type":"Point","coordinates":[6.794316,51.21996]}'
+    - name: Düsseldorf Airport
+      type: station
+      location: '{"type":"Point","coordinates":[6.786837,51.292008]}'
+    - name: Essen
+      type: station
+      location: '{"type":"Point","coordinates":[7.014795,51.451351]}'
+    - name: Köln
+      type: station
+      location: '{"type":"Point","coordinates":[6.95907,50.94278]}'
 de-nl:
   a:
     country:
@@ -490,13 +726,27 @@ de-nl:
     operators:
       - id: ns
   points:
-    - Bad Bentheim (Gr)
-    - Emmerich (Gr)
-    - Gronau (Westf) (Gr)
-    - Herzogenrath (Gr)
-    - Laarwald (Gr)
-    - Venlo (Gr)
-    - Weener (Gr)
+    - name: Bad Bentheim (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.040038,52.309137]}'
+    - name: Emmerich (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.137642,51.901279]}'
+    - name: Gronau (Westf) (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.979904,52.218031]}'
+    - name: Herzogenrath (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.084943,50.880365]}'
+    - name: Laarwald (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.735936,52.640663]}'
+    - name: Venlo (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.192566,51.341002]}'
+    - name: Weener (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.210405,53.187483]}'
 gr-mk:
   a:
     country:
@@ -509,7 +759,9 @@ gr-mk:
     operators:
       - id: zrsm
   points:
-    - "Gevgelija (fr) (Mazedonisch: Гевгелија)"
+    - name: "Gevgelija (fr) (Mazedonisch: Гевгелија)"
+      type: border
+      location: '{"type":"Point","coordinates":[22.517322,41.127493]}'
 gr-tr:
   a:
     country:
@@ -522,7 +774,9 @@ gr-tr:
     operators:
       - label: TCDD
   points:
-    - Pythio (Πύθιο)
+    - name: Pythio (Πύθιο)
+      type: station
+      location: '{"type":"Point","coordinates":[26.6216,41.3697]}'
 gr-it:
   a:
     country:
@@ -535,9 +789,15 @@ gr-it:
     operators:
       - id: attica
   points:
-    - Patras (Πάτρα) [>Ancona, >Bari]
-    - Ancona [>Igoumenitsa, >Patras]
-    - Bari [>Igoumenitsa, >Patras]
+    - name: Patras (Πάτρα) [>Ancona, >Bari]
+      type: ferry
+      location: '{"type":"Point","coordinates":[21.71529,38.22668]}'
+    - name: Ancona [>Igoumenitsa, >Patras]
+      type: ferry
+      location: '{"type":"Point","coordinates":[13.50241,43.62178]}'
+    - name: Bari [>Igoumenitsa, >Patras]
+      type: ferry
+      location: '{"type":"Point","coordinates":[16.8669,41.13303]}'
 hu-sk-mav:
   a:
     country:
@@ -550,12 +810,24 @@ hu-sk-mav:
     operators:
       - id: zssk
   points:
-    - Bánréve (Gr)
-    - Čaňa (Gr)
-    - Fiľakovo (Gr)
-    - Komárom (Gr)
-    - Sátoraljaújhely (Gr)
-    - Szob (Gr)
+    - name: Bánréve (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[20.337431,48.301524]}'
+    - name: Čaňa (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[21.261645,48.528621]}'
+    - name: Fiľakovo (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[19.82,48.168103]}'
+    - name: Komárom (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.086179,47.7563]}'
+    - name: Sátoraljaújhely (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[21.664923,48.392032]}'
+    - name: Szob (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.85259,47.823657]}'
 hu-sk-gysev:
   a:
     country:
@@ -568,7 +840,9 @@ hu-sk-gysev:
     operators:
       - id: gysev
   points:
-    - Rajka (Gr)
+    - name: Rajka (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[17.179529,48.01374]}'
 hu-ua:
   a:
     country:
@@ -581,7 +855,9 @@ hu-ua:
     operators:
       - label: UZ
   points:
-    - Záhony (Gr)
+    - name: Záhony (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[22.184908,48.415245]}'
 hu-ro:
   a:
     country:
@@ -594,10 +870,18 @@ hu-ro:
     operators:
       - id: cfr
   points:
-    - Biharkeresztes (fr)
-    - "Curtici (fr) (ungarisch: Kürtös)"
-    - Nyirábrány (fr)
-    - "Salonta (fr) (ungarisch: Nagyszalonta, Szalonta)"
+    - name: Biharkeresztes (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[21.791894,47.124695]}'
+    - name: "Curtici (fr) (ungarisch: Kürtös)"
+      type: border
+      location: '{"type":"Point","coordinates":[21.252546,46.409757]}'
+    - name: Nyirábrány (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[22.03066,47.525014]}'
+    - name: "Salonta (fr) (ungarisch: Nagyszalonta, Szalonta)"
+      type: border
+      location: '{"type":"Point","coordinates":[21.485222,46.760206]}'
 hu-rs:
   a:
     country:
@@ -610,8 +894,12 @@ hu-rs:
     operators:
       - id: sv
   points:
-    - Röszke (Gr)
-    - Subotica (Gr)
+    - name: Röszke (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[19.998587,46.176252]}'
+    - name: Subotica (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[19.631356,46.169271]}'
 hu-hr:
   a:
     country:
@@ -624,9 +912,15 @@ hu-hr:
     operators:
       - label: HŽ
   points:
-    - Koprivnica (Gr)
-    - Kotoriba (Gr)
-    - Magyarbóly (Gr)
+    - name: Koprivnica (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.943673,46.246841]}'
+    - name: Kotoriba (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.850968,46.358962]}'
+    - name: Magyarbóly (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.556873,45.798051]}'
 hu-si:
   a:
     country:
@@ -640,7 +934,9 @@ hu-si:
     operators:
       - id: sz
   points:
-    - Hodoš (Gr) (Őrihodos)
+    - name: Hodoš (Gr) (Őrihodos)
+      type: border
+      location: '{"type":"Point","coordinates":[16.340607,46.81961]}'
 ie-gb-rail:
   a:
     country:
@@ -653,7 +949,9 @@ ie-gb-rail:
     operators:
       - id: nir
   points:
-    - Dundalk
+    - name: Dundalk
+      type: station
+      location: '{"type":"Point","coordinates":[-6.411718,54.000091]}'
 ie-gb-sll:
   a:
     country:
@@ -666,8 +964,14 @@ ie-gb-sll:
     operators:
       - id: sll
   points:
-    - Dublin Bay / Holyhead
-    - Rosslare / Fishguard
+    - name: Dublin Bay / Holyhead
+      type: ferry
+      location: '{"type":"Point","coordinates":[-6.196624,53.349866]}'
+      secondary_location: '{"type":"Point","coordinates":[-4.63124,53.30765]}'
+    - name: Rosslare / Fishguard
+      type: ferry
+      location: '{"type":"Point","coordinates":[-6.336032,52.251668]}'
+      secondary_location: '{"type":"Point","coordinates":[-4.98676,52.00952]}'
 it-si:
   a:
     country:
@@ -680,8 +984,12 @@ it-si:
     operators:
       - id: sz
   points:
-    - Nova Gorica (fr)
-    - "Villa Opicina (fr) (Slowenisch: Opčine, Triestisch: Opcina)"
+    - name: Nova Gorica (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[13.626895,45.923152]}'
+    - name: "Villa Opicina (fr) (Slowenisch: Opčine, Triestisch: Opcina)"
+      type: border
+      location: '{"type":"Point","coordinates":[13.833536,45.687596]}'
 fr-it:
   a:
     country:
@@ -694,10 +1002,18 @@ fr-it:
     operators:
       - id: fs
   points:
-    - Limone-Confine
-    - Modane (fr)
-    - Piene (fr)
-    - Ventimiglia (fr)
+    - name: Limone-Confine
+      type: border
+      location: '{"type":"Point","coordinates":[7.569941,44.15293]}'
+    - name: Modane (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.684248,45.139829]}'
+    - name: Piene (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.530923,43.890274]}'
+    - name: Ventimiglia (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.529593,43.785347]}'
 it-ch:
   a:
     country:
@@ -712,16 +1028,36 @@ it-ch:
       - id: bls
       - id: sp
   points:
-    - Chiasso
-    - Domodossola
-    - Domodossola [> Locarno]
-    - Iselle di Trasquera [> Domodossola]
-    - Iselle transito [> Brig]
-    - Locarno [> Domodossola]
-    - Lugano [> Porto Ceresio]
-    - Pino transito
-    - Porto Ceresio [> Lugano]
-    - Tirano
+    - name: Chiasso
+      type: station
+      location: '{"type":"Point","coordinates":[9.031426,45.832167]}'
+    - name: Domodossola
+      type: station
+      location: '{"type":"Point","coordinates":[8.296666,46.115453]}'
+    - name: Domodossola [> Locarno]
+      type: station
+      location: '{"type":"Point","coordinates":[8.296666,46.115453]}'
+    - name: Iselle di Trasquera [> Domodossola]
+      type: station
+      location: '{"type":"Point","coordinates":[8.206998,46.207242]}'
+    - name: Iselle transito [> Brig]
+      type: border
+      location: '{"type":"Point","coordinates":[8.09753,46.272289]}'
+    - name: Locarno [> Domodossola]
+      type: station
+      location: '{"type":"Point","coordinates":[8.80098,46.17267]}'
+    - name: Lugano [> Porto Ceresio]
+      type: station
+      location: '{"type":"Point","coordinates":[8.946873,46.005506]}'
+    - name: Pino transito
+      type: border
+      location: '{"type":"Point","coordinates":[8.756731,46.103709]}'
+    - name: Porto Ceresio [> Lugano]
+      type: station
+      location: '{"type":"Point","coordinates":[8.9005,45.9038]}'
+    - name: Tirano
+      type: station
+      location: '{"type":"Point","coordinates":[10.166763,46.215152]}'
 fr-ch:
   a:
     country:
@@ -736,14 +1072,30 @@ fr-ch:
       - id: bls
       - id: sp
   points:
-    - Annemasse
-    - Basel SBB
-    - Delle (fr)
-    - Genève [> Bellegarde]
-    - Le Châtelard-Frontière (fr)
-    - Le Locle-Col-des-Roches
-    - Les Verrières (fr)
-    - Vallorbe
+    - name: Annemasse
+      type: station
+      location: '{"type":"Point","coordinates":[6.23652,46.199222]}'
+    - name: Basel SBB
+      type: station
+      location: '{"type":"Point","coordinates":[7.58917,47.547076]}'
+    - name: Delle (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[7.012875,47.502829]}'
+    - name: Genève [> Bellegarde]
+      type: station
+      location: '{"type":"Point","coordinates":[6.142428,46.210208]}'
+    - name: Le Châtelard-Frontière (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.947897,46.051235]}'
+    - name: Le Locle-Col-des-Roches
+      type: station
+      location: '{"type":"Point","coordinates":[6.726068,47.049879]}'
+    - name: Les Verrières (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.458982,46.899147]}'
+    - name: Vallorbe
+      type: station
+      location: '{"type":"Point","coordinates":[6.370529,46.712427]}'
 lu-fr:
   a:
     country:
@@ -756,8 +1108,12 @@ lu-fr:
     operators:
       - id: sncf
   points:
-    - Bettembourg (fr)
-    - Rodange (fr)
+    - name: Bettembourg (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[6.107874,49.472107]}'
+    - name: Rodange (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[5.810513,49.543292]}'
 es-fr:
   a:
     country:
@@ -770,10 +1126,18 @@ es-fr:
     operators:
       - id: sncf
   points:
-    - Canfranc (fr)
-    - Hendaye (fr)
-    - Port Bou (fr)
-    - La Tour-de-Carol-Enveitg
+    - name: Canfranc (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-0.542973,42.793546]}'
+    - name: Hendaye (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-1.786016,43.35054]}'
+    - name: Port Bou (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[3.159743,42.43504]}'
+    - name: La Tour-de-Carol-Enveitg
+      type: station
+      location: '{"type":"Point","coordinates":[1.904503,42.459046]}'
 fr-eurostar:
   a:
     country:
@@ -784,8 +1148,12 @@ fr-eurostar:
     operators:
       - id: eurostar
   points:
-    - Paris
-    - Lille
+    - name: Paris
+      type: station
+      location: '{"type":"Point","coordinates":[2.355151,48.880185]}'
+    - name: Lille
+      type: station
+      location: '{"type":"Point","coordinates":[3.07571,50.63898]}'
 gb-eurostar:
   a:
     country:
@@ -798,7 +1166,9 @@ gb-eurostar:
     operators:
       - id: eurostar
   points:
-    - London St. Pancras International
+    - name: London St. Pancras International
+      type: station
+      location: '{"type":"Point","coordinates":[-0.126361,51.531921]}'
 nl-gb-stl:
   a:
     country:
@@ -811,7 +1181,10 @@ nl-gb-stl:
     operators:
       - id: stl
   points:
-    - Hoek van Holland / Harwich P.Q.
+    - name: Hoek van Holland / Harwich P.Q.
+      type: ferry
+      location: '{"type":"Point","coordinates":[4.12753,51.97684]}'
+      secondary_location: '{"type":"Point","coordinates":[1.252731,51.946494]}'
 gb-gb-sll:
   a:
     country:
@@ -824,9 +1197,16 @@ gb-gb-sll:
     operators:
       - id: sll
   points:
-    - Cairnryan
-    - Liverpool
-    - Belfast
+    - name: Cairnryan
+      type: ferry
+      location: '{"type":"Point","coordinates":[-5.032169,54.981261]}'
+    - name: Liverpool
+      type: ferry
+      location: '{"type":"Point","coordinates":[-3.016542,53.40318]}'
+    - name: Belfast
+      type: ferry
+      location: '{"type":"Point","coordinates":[-5.892759,54.630042]}'
+      secondary_location: '{"type":"Point","coordinates":[-5.88295,54.63615]}'
 lv-ee:
   a:
     country:
@@ -839,8 +1219,12 @@ lv-ee:
     operators:
       - label: Elron
   points:
-    - Valga
-    - Turmantas
+    - name: Valga
+      type: station
+      location: '{"type":"Point","coordinates":[26.052916,57.77468]}'
+    - name: Turmantas
+      type: station
+      location: '{"type":"Point","coordinates":[26.465554,55.699467]}'
 lv-ru:
   a:
     country:
@@ -853,7 +1237,7 @@ lv-ru:
     operators:
       - label: RZD
   points:
-    - Grenze gesperrt
+    - name: Grenze gesperrt
 lv-by:
   a:
     country:
@@ -866,7 +1250,7 @@ lv-by:
     operators:
       - label: BC
   points:
-    - Grenze gesperrt
+    - name: Grenze gesperrt
 lv-lt:
   a:
     country:
@@ -879,7 +1263,9 @@ lv-lt:
     operators:
       - id: ltg
   points:
-    - Joniškis
+    - name: Joniškis
+      type: station
+      location: '{"type":"Point","coordinates":[23.599255,56.231095]}'
 lt-by:
   a:
     country:
@@ -892,7 +1278,7 @@ lt-by:
     operators:
       - label: BC
   points:
-    - Grenze gesperrt
+    - name: Grenze gesperrt
 lt-pl:
   a:
     country:
@@ -905,7 +1291,9 @@ lt-pl:
     operators:
       - id: pkp
   points:
-    - Mockava (Gr)
+    - name: Mockava (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[23.229956,54.264922]}'
 lt-ru:
   a:
     country:
@@ -918,7 +1306,7 @@ lt-ru:
     operators:
       - label: RZD
   points:
-    - Kein Ein-/Ausstieg im Transitverkehr Russland-Belarus-Litauen-Kaliningrad
+    - name: Kein Ein-/Ausstieg im Transitverkehr Russland-Belarus-Litauen-Kaliningrad
 me-rs:
   a:
     country:
@@ -931,7 +1319,9 @@ me-rs:
     operators:
       - id: sv
   points:
-    - Bijelo Polje (Gr)
+    - name: Bijelo Polje (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[19.777928,43.137891]}'
 no-se:
   a:
     country:
@@ -944,10 +1334,18 @@ no-se:
     operators:
       - label: SJ
   points:
-    - Bjørnfjell (Gr)
-    - Halden (Kornsjø (Gr))
-    - Kongsvinger (Charlottenberg (Gr))
-    - Storlien
+    - name: Bjørnfjell (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[18.105709,68.430073]}'
+    - name: Halden (Kornsjø (Gr))
+      type: border
+      location: '{"type":"Point","coordinates":[11.669857,58.934801]}'
+    - name: Kongsvinger (Charlottenberg (Gr))
+      type: border
+      location: '{"type":"Point","coordinates":[12.243246,59.931879]}'
+    - name: Storlien
+      type: station
+      location: '{"type":"Point","coordinates":[12.10041,63.316147]}'
 pl-ru:
   a:
     country:
@@ -960,7 +1358,9 @@ pl-ru:
     operators:
       - label: RZD
   points:
-    - Braniewo (Gr)
+    - name: Braniewo (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[19.873596,54.436642]}'
 pl-by:
   a:
     country:
@@ -973,9 +1373,15 @@ pl-by:
     operators:
       - label: BC
   points:
-    - Brest (Gr) (Брэст)
-    - Bruzgi / Bruzhi (Gr)
-    - Czeremcha (Gr) (Podlaskie Voivodeship)
+    - name: Brest (Gr) (Брэст)
+      type: border
+      location: '{"type":"Point","coordinates":[23.616448,52.093086]}'
+    - name: Bruzgi / Bruzhi (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[23.651552,53.544359]}'
+    - name: Czeremcha (Gr) (Podlaskie Voivodeship)
+      type: border
+      location: '{"type":"Point","coordinates":[23.352491,52.464603]}'
 pl-ua:
   a:
     country:
@@ -988,8 +1394,12 @@ pl-ua:
     operators:
       - label: UZ
   points:
-    - Jagodin (Gr) (Yahodyn, Yagodyn oder Ягодин)
-    - Medyka (Gr)
+    - name: Jagodin (Gr) (Yahodyn, Yagodyn oder Ягодин)
+      type: border
+      location: '{"type":"Point","coordinates":[23.81289,51.17998]}'
+    - name: Medyka (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[22.961589,49.805101]}'
 pl-sk:
   a:
     country:
@@ -1002,7 +1412,9 @@ pl-sk:
     operators:
       - id: zssk
   points:
-    - Lupkow (Gr)
+    - name: Lupkow (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[22.038472,49.250716]}'
 ro-ua:
   a:
     country:
@@ -1015,7 +1427,9 @@ ro-ua:
     operators:
       - label: UZ
   points:
-    - Vicsani (fr)
+    - name: Vicsani (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[25.964015,47.973152]}'
 ro-md:
   a:
     country:
@@ -1028,8 +1442,12 @@ ro-md:
     operators:
       - label: CFM
   points:
-    - Iasi
-    - Ungheni (fr)
+    - name: Iasi
+      type: station
+      location: '{"type":"Point","coordinates":[27.56972,47.16556]}'
+    - name: Ungheni (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[27.786935,47.199935]}'
 ro-rs:
   a:
     country:
@@ -1042,8 +1460,12 @@ ro-rs:
     operators:
       - id: sv
   points:
-    - "Jimbolia (fr) (serbisch: Жомбољ)"
-    - "Vršac (fr) (serbisch: Вршац)"
+    - name: "Jimbolia (fr) (serbisch: Жомбољ)"
+      type: border
+      location: '{"type":"Point","coordinates":[20.65801,45.805477]}'
+    - name: "Vršac (fr) (serbisch: Вршац)"
+      type: border
+      location: '{"type":"Point","coordinates":[21.251425,45.243073]}'
 rs-mk:
   a:
     country:
@@ -1056,7 +1478,9 @@ rs-mk:
     operators:
       - id: zrsm
   points:
-    - "Tabanovci (fr) (Serbisch: Табановце; Albanisch: Tabanoc)"
+    - name: "Tabanovci (fr) (Serbisch: Табановце; Albanisch: Tabanoc)"
+      type: border
+      location: '{"type":"Point","coordinates":[21.69734,42.232654]}'
 mk-xk:
   a:
     country:
@@ -1069,7 +1493,9 @@ mk-xk:
     operators:
       - label: Trainkos
   points:
-    - "Elez Han (Serbisch: Елез Хан)"
+    - name: "Elez Han (Serbisch: Елез Хан)"
+      type: station
+      location: '{"type":"Point","coordinates":[21.294052,42.14941]}'
 rs-hr:
   a:
     country:
@@ -1082,8 +1508,12 @@ rs-hr:
     operators:
       - label: HŽ
   points:
-    - "Erdut (Gr) (Serbisch: Ердут)"
-    - "Šid (Gr) (Serbisch: Шид)"
+    - name: "Erdut (Gr) (Serbisch: Ердут)"
+      type: border
+      location: '{"type":"Point","coordinates":[19.086806,45.523918]}'
+    - name: "Šid (Gr) (Serbisch: Шид)"
+      type: border
+      location: '{"type":"Point","coordinates":[19.164343,45.147286]}'
 si-hr:
   a:
     country:
@@ -1096,14 +1526,30 @@ si-hr:
     operators:
       - label: HŽ
   points:
-    - Buzet (Gr)
-    - Čakovec (Gr)
-    - Dobova (Gr)
-    - Kumrovec (Gr)
-    - Metlika (Gr)
-    - Mursko Središće (Gr)
-    - Rogatec (Gr)
-    - Šapjane (Gr)
+    - name: Buzet (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[13.95266,45.456021]}'
+    - name: Čakovec (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.304171,46.388275]}'
+    - name: Dobova (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.680071,45.89073]}'
+    - name: Kumrovec (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.605664,46.116278]}'
+    - name: Metlika (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.342993,45.645541]}'
+    - name: Mursko Središće (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[16.44401,46.515532]}'
+    - name: Rogatec (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[15.776742,46.212364]}'
+    - name: Šapjane (Gr)
+      type: border
+      location: '{"type":"Point","coordinates":[14.244245,45.505186]}'
 pt-es:
   a:
     country:
@@ -1116,9 +1562,22 @@ pt-es:
     operators:
       - id: renfe
   points:
-    - Badajoz (fr)
-    - Barca de Alva (fr)
-    - Fuentes de Oñoro (fr)
-    - Valença (fr)
-    - Valencia de Alcántara (fr)
-    - V. Real de Sto António Guardiana [> Ayamonte]
+    - name: Badajoz (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-7.030263,38.920382]}'
+    - name: Barca de Alva (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-6.930393,41.026959]}'
+    - name: Fuentes de Oñoro (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-6.826,40.605737]}'
+    - name: Valença (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-8.646803,42.036274]}'
+    - name: Valencia de Alcántara (fr)
+      type: border
+      location: '{"type":"Point","coordinates":[-7.297012,39.459888]}'
+    - name: V. Real de Sto António Guardiana [> Ayamonte]
+      type: ferry
+      location: '{"type":"Point","coordinates":[-7.41316,37.19508]}'
+      secondary_location: '{"type":"Point","coordinates":[-7.40894,37.21135]}'

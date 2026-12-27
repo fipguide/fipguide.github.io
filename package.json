@@ -4,6 +4,7 @@
   "main": "index.html",
   "scripts": {
     "build:admin": "vite build",
+    "build:border-points": "node scripts/build-border-points.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -23,11 +24,14 @@
     "@material-symbols/svg-700": "^0.51.0",
     "@panzoom/panzoom": "^4.6.2",
     "@sveltia/cms": "^5.26.1",
+    "leaflet": "^1.9.4",
     "pagefind": "^1.6.0",
     "prettier": "^3.10.3"
   },
   "devDependencies": {
     "prettier-plugin-go-template": "^0.0.15",
-    "vite": "8.4.6"
+    "simplify-js": "^1.2.4",
+    "vite": "8.4.6",
+    "yaml": "^2.9.1"
   }
 }

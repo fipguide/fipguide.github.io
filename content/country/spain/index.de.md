@@ -1,6 +1,7 @@
 ---
 title: Spanien
 params:
+  openstreetmap_relation: 1311341
   operators_without_fip:
     - Iryo
     - '[OUIGO](/operator/sncf#Fernverkehr "OUIGO")'

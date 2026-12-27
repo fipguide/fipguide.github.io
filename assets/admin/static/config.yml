@@ -302,6 +302,19 @@ collection_groups:
                 required: false
                 i18n: sync
                 hint: "Border IDs in clockwise order, starting in the north of the country. To add or edit borders, see the [Border Points](/admin/#/collections/_singletons/entries/borderpoints) singleton."
+              - name: "openstreetmap_relation"
+                label: "OpenStreetMap Boundary Relation ID"
+                widget: "number"
+                min: 1
+                step: -1
+                required: false
+                i18n: sync
+                hint: >-
+                  Search for the country on [OpenStreetMap](https://www.openstreetmap.org/),
+                  open the administrative boundary for the area to show, and copy the number
+                  after `/relation/` in its URL. For example, enter `52411` for
+                  [Belgium](https://www.openstreetmap.org/relation/52411).
+                  This ID is used for the outline on the border points map.
               - label: "Border Points Footnotes"
                 name: "border_points_footnotes"
                 widget: "list"
@@ -783,7 +796,39 @@ collection_groups:
                     name: "points"
                     widget: "list"
                     i18n: true
-                    hint: "One name per crossing, shown in both country tables."
+                    summary: "{{fields.name}}"
+                    hint: "Entries appear in both country tables."
+                    fields:
+                      - label: "Name"
+                        name: "name"
+                        widget: "string"
+                        i18n: true
+                      - label: "Type"
+                        name: "type"
+                        widget: "select"
+                        i18n: true
+                        required: false
+                        options:
+                          - { label: "Border point", value: "border" }
+                          - { label: "Train station", value: "station" }
+                          - { label: "Ferry terminal", value: "ferry" }
+                        hint: "Leave empty for a notice without a map location."
+                      - label: "Location"
+                        name: "location"
+                        widget: "map"
+                        i18n: true
+                        required: false
+                        center: [12, 49]
+                        zoom: 4
+                        hint: "For names marked (Gr), (fr) or equivalent, select the crossing on the border. For a station, select the station itself."
+                      - label: "Second location"
+                        name: "secondary_location"
+                        widget: "map"
+                        i18n: true
+                        required: false
+                        center: [12, 49]
+                        zoom: 4
+                        hint: "Use when a table entry names two terminals or covers two crossings."
 
   - name: "fip-applications"
     label: "FIP Application"
