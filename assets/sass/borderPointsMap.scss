@@ -1,0 +1,110 @@
+.o-border-points-map {
+  margin-top: 1.5rem;
+
+  @media print {
+    display: none;
+  }
+
+  &__consent .a-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  &__canvas {
+    height: clamp(30rem, 55vh, 52rem);
+    margin-top: 1rem;
+    border-radius: var(--border-radius-m);
+    isolation: isolate;
+  }
+
+  &__legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    list-style: none;
+    margin: 0.6rem 0 0;
+    padding: 0;
+  }
+
+  &__key {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    &::before {
+      content: "";
+      box-sizing: border-box;
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+
+    &--outline::before {
+      height: 0.3rem;
+      background: #5b3091;
+    }
+  }
+
+  &__canvas .leaflet-control-attribution {
+    font-size: 1.1rem;
+    text-align: right;
+  }
+
+  &__canvas .leaflet-bottom {
+    max-width: 50%;
+  }
+
+  &__canvas .leaflet-bottom &__privacy {
+    margin: 0;
+    padding: 0 5px;
+    color: #333;
+    background: rgb(255 255 255 / 80%);
+    font-size: 1.1rem;
+    line-height: 1.4;
+
+    button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: #005b91;
+      font: inherit;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  }
+
+  &__canvas .leaflet-popup-content {
+    font-family: var(--font-family);
+    font-size: 1.6rem;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  &__popup-entry + &__popup-entry,
+  &__popup-parties + &__popup-parties {
+    margin-top: 0.5em;
+  }
+
+  &__marker {
+    border: 2px solid white;
+    box-sizing: border-box;
+    box-shadow: 0 0 2px #202020;
+  }
+
+  &__marker--border,
+  &__key--border::before {
+    background: #a22231;
+    border-radius: 50%;
+  }
+
+  &__marker--station,
+  &__key--station::before {
+    background: #005b91;
+    border-radius: 2px;
+  }
+
+  &__marker--ferry,
+  &__key--ferry::before {
+    background: #137259;
+    border-radius: 50% 50% 2px 2px;
+  }
+}

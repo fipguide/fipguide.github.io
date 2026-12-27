@@ -1,6 +1,7 @@
 ---
 title: Irlande
 params:
+  openstreetmap_relation: 62273
   operators_without_fip:
     - Transdev (Luas - Tramway de Dublin)
   border_points:

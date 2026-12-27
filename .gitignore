@@ -1,4 +1,5 @@
 /assets/jsconfig.json
+/assets/border-points/generated/
 node_modules/
 public/
 resources/

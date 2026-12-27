@@ -1,5 +1,7 @@
 ---
 title: Liechtenstein
+params:
+  openstreetmap_relation: 1155955
 content_images:
   - image.webp
 ---

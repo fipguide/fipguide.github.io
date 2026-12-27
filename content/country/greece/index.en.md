@@ -1,6 +1,7 @@
 ---
 title: Greece
 params:
+  openstreetmap_relation: 192307
   operators_without_fip:
     - STASY (Urban Rail Transport S.A.)
     - THEMA S.A. – Thessaloniki Metro

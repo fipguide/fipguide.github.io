@@ -18,8 +18,27 @@ booking:
   visit-booking-website: To Booking Website
 borderPoints:
   country: Country
+  countryOutline: Country outline (generalised)
+  crossing: Border tariff point
+  disableHere: here
+  ferry: Ferry terminal
+  hideMap: Disable map
+  loadMap: Load OpenRailwayMap
+  mapError: Some map data could not be loaded.
+  mapLegend: Map legend
+  mapPrivacy: >-
+    In addition to the list of border points, we offer an interactive map.
+    Loading the map sends your IP address to OpenRailwayMap and OpenStreetMap.
+    Your choice is saved in this browser. You can disable the map at any time.
+  mapPrivacyControl: >-
+    Loading the map sends your IP address to OpenRailwayMap and OpenStreetMap.
+    You can disable the map {{ .Disable }}.
+  mapTitle: Map of border points
   points: Border Points
+  station: Border station
   title: Border Points
+  zoomIn: Zoom in
+  zoomOut: Zoom out
 childrenDiscount: >-
   The FIP Discount generally applies to adult fares and not to children's fares.
   For this reason, it should be checked whether public fares are cheaper. The

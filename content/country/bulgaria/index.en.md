@@ -1,6 +1,7 @@
 ---
 title: Bulgaria
 params:
+  openstreetmap_relation: 186382
   operators_without_fip:
     - Optima Express
     - Ivkoni Express

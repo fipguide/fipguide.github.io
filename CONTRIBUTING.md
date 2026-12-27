@@ -39,6 +39,12 @@ The CMS admin interface (`/admin`) is bundled separately with Vite and is not re
 npm run build:admin
 ```
 
+To include the country outlines on border-point maps, fetch and generate them before starting Hugo. The command reads `params.openstreetmap_relation` from the country pages and reuses cached outlines on subsequent runs:
+
+```zsh
+npm run build:border-points
+```
+
 Then, we can start the integrated hugo server with:
 
 ```zsh

@@ -1,6 +1,7 @@
 ---
 title: Belgium
 params:
+  openstreetmap_relation: 52411
   operators_without_fip:
     - European Sleeper
     - OUIGO

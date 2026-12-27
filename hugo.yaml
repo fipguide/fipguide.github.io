@@ -36,6 +36,8 @@ module:
       target: "static/css/@fontsource"
     - source: "node_modules/@material-symbols/svg-700/rounded"
       target: "static/icons/material-symbols-rounded"
+    - source: "node_modules/leaflet/dist/leaflet.css"
+      target: "assets/vendor/leaflet/leaflet.css"
   hugoVersion:
     min: "0.172.1"
 

@@ -1,6 +1,7 @@
 ---
 title: "{{ .File.ContentBaseName | title }}" # Change le nom par le nom du pays français
 params:
+  openstreetmap_relation: # Recherchez le pays sur https://www.openstreetmap.org/, ouvrez la limite administrative de la zone à afficher et copiez le numéro après /relation/ dans l’URL (p. ex. 52411 pour la Belgique).
   operators_without_fip:
     -  # Listez ici les opérateurs ne participant pas au FIP
   border_points:

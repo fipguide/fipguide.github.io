@@ -1,6 +1,7 @@
 ---
 title: Italy
 params:
+  openstreetmap_relation: 365331
   operators_without_fip:
     - Azienda Regionale Sarda Trasporti
     - Circumflegrea

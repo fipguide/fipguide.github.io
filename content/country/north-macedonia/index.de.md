@@ -1,6 +1,7 @@
 ---
 title: "Nordmazedonien"
 params:
+  openstreetmap_relation: 53293
   border_points:
     - rs-mk
     - gr-mk

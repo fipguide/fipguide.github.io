@@ -18,8 +18,28 @@ booking:
   visit-booking-website: Aller sur le site de réservation
 borderPoints:
   country: Pays
+  countryOutline: Frontière nationale (simplifiée)
+  crossing: Point tarifaire frontière
+  disableHere: ici
+  ferry: Terminal de ferry
+  hideMap: Désactiver la carte
+  loadMap: Charger OpenRailwayMap
+  mapError: Certaines données cartographiques n’ont pas pu être chargées.
+  mapLegend: Légende de la carte
+  mapPrivacy: >-
+    En plus de la liste des points frontières, nous proposons une carte
+    interactive. Le chargement de la carte transmet votre adresse IP à
+    OpenRailwayMap et à OpenStreetMap. Votre choix est enregistré dans ce
+    navigateur. Vous pouvez désactiver la carte à tout moment.
+  mapPrivacyControl: >-
+    Le chargement de la carte transmet votre adresse IP à OpenRailwayMap et à
+    OpenStreetMap. Vous pouvez désactiver la carte {{ .Disable }}.
+  mapTitle: Carte des points frontières
   points: Points frontières
+  station: Gare frontière
   title: Points frontières
+  zoomIn: Zoom avant
+  zoomOut: Zoom arrière
 childrenDiscount: >-
   La Remise FIP s’applique en principe aux tarifs adultes et non aux tarifs
   enfants. Pour cette raison, il convient de vérifier si les tarifs publics sont
