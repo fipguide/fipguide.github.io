@@ -32,7 +32,7 @@ borderPoints:
     Your choice is saved in this browser. You can disable the map at any time.
   mapPrivacyControl: >-
     Loading the map sends your IP address to OpenRailwayMap and OpenStreetMap.
-    You can disable the map {{ .Disable }}.
+    You can disable the map {{ .Disable }} (opt-out).
   mapTitle: Map of border points
   points: Border Points
   station: Border station

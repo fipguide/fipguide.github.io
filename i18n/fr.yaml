@@ -33,7 +33,7 @@ borderPoints:
     navigateur. Vous pouvez désactiver la carte à tout moment.
   mapPrivacyControl: >-
     Le chargement de la carte transmet votre adresse IP à OpenRailwayMap et à
-    OpenStreetMap. Vous pouvez désactiver la carte {{ .Disable }}.
+    OpenStreetMap. Vous pouvez désactiver la carte {{ .Disable }} (opt-out).
   mapTitle: Carte des points frontières
   points: Points frontières
   station: Gare frontière
