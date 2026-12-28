@@ -171,10 +171,6 @@ HŽ bietet weitere Ermäßigungen für Senioren, Gruppen oder punktuelle Aktione
 
 Die Fahrt kann unterbrochen werden, wenn die Unterbrechung auf der Fahrkarte dokumentiert wird. Dies kann entweder beim Ausstieg an einem mit Personal besetzen Bahnhof oder bei einem unbesetzten Bahnhof durch den Zugbegleiter im Zug passieren. Ist der Bahnhof eigentlich besetzt, nur zu der Zeit nicht, kann die Dokumentation am nächsten Werktag oder am nächstgrößeren Bahnhof erfolgen.[^1]
 
-### Änderungen und Stornierungen von FIP 50 Tickets
-
-Verpflichtend für die InterCity und internationalen Züge (EC / EN).
-
 ### Klassenwechsel
 
 Der Klassenwechsel in die 1. Klasse für ein FIP 50 Ticket der 2. Klasse oder FIP Freifahrtschein der 2. Klasse kann entweder vorab am Schalter oder direkt im Zug gekauft werden.
