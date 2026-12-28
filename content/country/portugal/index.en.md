@@ -2,6 +2,7 @@
 title: Portugal
 params:
   openstreetmap_relation: 295480
+  iso_code: PT
   operators_without_fip:
     - Fertagus
   border_points:

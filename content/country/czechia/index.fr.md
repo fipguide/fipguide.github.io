@@ -2,6 +2,7 @@
 title: Tchéquie
 params:
   openstreetmap_relation: 51684
+  iso_code: CZ
   operators_without_fip:
     - ARRIVA vlaky s. r. o.
     - AŽD Praha s.r.o.

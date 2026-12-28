@@ -2,6 +2,7 @@
 title: Belgien
 params:
   openstreetmap_relation: 52411
+  iso_code: BE
   operators_without_fip:
     - European Sleeper
     - OUIGO

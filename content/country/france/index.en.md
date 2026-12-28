@@ -2,6 +2,7 @@
 title: France
 params:
   openstreetmap_relation: 1403916
+  iso_code: FR
   operators_without_fip:
     - CFC (Chemins de fer de la Corse / Railways in Corsica)
     - '[Frecciarossa (Trenitalia)](/operator/fs/#international-frecciarossa-trains-to-paris

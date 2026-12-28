@@ -2,6 +2,7 @@
 title: Litauen
 params:
   openstreetmap_relation: 72596
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (Museumsbahn)
   border_points:

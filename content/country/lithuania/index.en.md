@@ -2,6 +2,7 @@
 title: Lithuania
 params:
   openstreetmap_relation: 72596
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (heritage railway)
   border_points:

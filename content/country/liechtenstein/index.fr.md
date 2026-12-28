@@ -2,6 +2,7 @@
 title: Liechtenstein
 params:
   openstreetmap_relation: 1155955
+  iso_code: LI
 content_images:
   - image.webp
 ---

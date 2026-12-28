@@ -1,16 +1,8 @@
 {{- $points := slice -}}
 {{- range $row, $entry := .rows -}}
   {{- range $entry.points -}}
-    {{- if reflect.IsMap . -}}
-      {{- $point := . -}}
-      {{- with $point.location -}}
-        {{- $geo := try (transform.Unmarshal .) -}}
-        {{- with $geo.Value -}}
-          {{- if and (reflect.IsMap .) (eq .type "Point") (reflect.IsSlice .coordinates) (eq (len .coordinates) 2) -}}
-            {{- $points = $points | append (dict "name" $point.name "type" ($point.type | default "station") "coordinates" .coordinates "row" $row) -}}
-          {{- end -}}
-        {{- end -}}
-      {{- end -}}
+    {{- with partial "border-points/location" . -}}
+      {{- $points = $points | append (merge . (dict "row" $row)) -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

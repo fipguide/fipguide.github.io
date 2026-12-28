@@ -1,0 +1,13 @@
+{{- $location := false -}}
+{{- if reflect.IsMap . -}}
+  {{- $point := . -}}
+  {{- with $point.location -}}
+    {{- $geo := try (transform.Unmarshal .) -}}
+    {{- with $geo.Value -}}
+      {{- if and (reflect.IsMap .) (eq .type "Point") (reflect.IsSlice .coordinates) (eq (len .coordinates) 2) -}}
+        {{- $location = dict "name" $point.name "type" ($point.type | default "station") "coordinates" .coordinates -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $location -}}

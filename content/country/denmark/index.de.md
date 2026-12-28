@@ -2,6 +2,7 @@
 title: Dänemark
 params:
   openstreetmap_relation: 50046
+  iso_code: DK
   operators_without_fip:
     - Lokaltog
     - Øresundståg

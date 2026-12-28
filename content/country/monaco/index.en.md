@@ -2,6 +2,7 @@
 title: Monaco
 params:
   openstreetmap_relation: 1124039
+  iso_code: MC
 content_images:
   - image.webp
 ---

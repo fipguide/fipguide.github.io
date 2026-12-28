@@ -2,6 +2,7 @@
 title: Allemagne
 params:
   openstreetmap_relation: 51477
+  iso_code: DE
   operators_without_fip:
     - Abellio Rail Mitteldeutschland GmbH
     - agilis – ag

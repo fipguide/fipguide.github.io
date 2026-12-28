@@ -2,6 +2,7 @@
 title: Slovaquie
 params:
   openstreetmap_relation: 14296
+  iso_code: SK
   operators_without_fip:
     - RegioJet
     - Leo Express

@@ -2,6 +2,7 @@
 title: Niederlande
 params:
   openstreetmap_relation: 47796
+  iso_code: NL
   operators_without_fip:
     - Arriva Nederland
     - Breng

@@ -2,6 +2,7 @@
 title: "North Macedonia"
 params:
   openstreetmap_relation: 53293
+  iso_code: MK
   border_points:
     - rs-mk
     - gr-mk

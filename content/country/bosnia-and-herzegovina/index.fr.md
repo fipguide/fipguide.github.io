@@ -2,6 +2,7 @@
 title: Bosnie-Herzégovine
 params:
   openstreetmap_relation: 2528142
+  iso_code: BA
   border_points:
     - ba-hr
     - ba-rs

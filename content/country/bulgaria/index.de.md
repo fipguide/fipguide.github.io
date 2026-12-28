@@ -2,6 +2,7 @@
 title: Bulgarien
 params:
   openstreetmap_relation: 186382
+  iso_code: BG
   operators_without_fip:
     - Optima Express
     - Ivkoni Express

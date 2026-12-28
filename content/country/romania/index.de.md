@@ -2,6 +2,7 @@
 title: Rumänien
 params:
   openstreetmap_relation: 90689
+  iso_code: RO
   operators_without_fip:
     - Astra Trains Carpatic (ATC)
     - IRC (InterRegional Călători)

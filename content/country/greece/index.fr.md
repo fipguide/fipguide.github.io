@@ -2,6 +2,7 @@
 title: Grèce
 params:
   openstreetmap_relation: 192307
+  iso_code: GR
   operators_without_fip:
     - STASY (Urban Rail Transport S.A.)
     - THEMA S.A. – Thessaloniki Metro

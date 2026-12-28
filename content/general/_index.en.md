@@ -8,3 +8,4 @@ On this pages you can find useful, general information regarding FIP.
 - [FIP Application](general/fip-validity)
 - [DB Tax Calculator](general/taxation)
 - [FAQ](general/faq)
+- [Route Planner](general/route-planner)

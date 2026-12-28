@@ -2,6 +2,7 @@
 title: Serbia
 params:
   openstreetmap_relation: 1741311
+  iso_code: RS
   operators_without_fip:
     - Optima Express
   border_points:

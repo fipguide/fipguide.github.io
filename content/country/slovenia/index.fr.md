@@ -2,6 +2,7 @@
 title: Slovénie
 params:
   openstreetmap_relation: 218657
+  iso_code: SI
   operators_without_fip:
     - Optima Express
   border_points:

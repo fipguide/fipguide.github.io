@@ -2,6 +2,7 @@
 title: Lituanie
 params:
   openstreetmap_relation: 72596
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (chemin de fer musée)
   border_points:

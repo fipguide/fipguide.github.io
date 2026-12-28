@@ -2,6 +2,7 @@
 title: Luxemburg
 params:
   openstreetmap_relation: 2171347
+  iso_code: LU
   border_points:
     - be-lu
     - de-lu

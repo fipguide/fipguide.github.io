@@ -2,6 +2,7 @@
 title: Norvège
 params:
   openstreetmap_relation: 1059668
+  iso_code: NO
   operators_without_fip:
     - Arctic Train
     - Chemin de fer de Flåm

@@ -172,7 +172,6 @@ Die Züge der Kategorie Sneltrein / Regional-Express `RE`, unter anderem die Ver
 
 Eine Ausnahme gilt für den Dreiländerzug (Liège-Guillemins – Maastricht – Heerlen – Aachen): Zwischen Maastricht und Liège-Guillemins wird der Zug im Auftrag der NS und SNCB betrieben, NS/SNCB-Tickets einschließlich FIP bleiben gültig. Zwischen Maastricht und Aachen (über Heerlen) wird der Zug von Arriva betrieben und FIP ist nicht gültig.
 {{< /confusion >}}
-
 {{% /train-category %}}
 
 {{% train-category

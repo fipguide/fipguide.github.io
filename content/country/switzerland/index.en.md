@@ -2,6 +2,7 @@
 title: Switzerland
 params:
   openstreetmap_relation: 51701
+  iso_code: CH
   operators_without_fip:
     - European Sleeper
     - Heimwehfluhbahn (Interlaken – Heimwehfluh)

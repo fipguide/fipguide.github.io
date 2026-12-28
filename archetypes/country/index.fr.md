@@ -2,12 +2,11 @@
 title: "{{ .File.ContentBaseName | title }}" # Change le nom par le nom du pays français
 params:
   openstreetmap_relation: # Recherchez le pays sur https://www.openstreetmap.org/, ouvrez la limite administrative de la zone à afficher et copiez le numéro après /relation/ dans l’URL (p. ex. 52411 pour la Belgique).
+  iso_code: # Code ISO 3166-1 alpha-2, p.ex. DE
   operators_without_fip:
-    -  # Listez ici les opérateurs ne participant pas au FIP
-  border_points:
-    -  # IDs des points frontières dans le sens horaire, en commençant par le nord du pays, comme défini dans `content/country/borderpoints.fr.yaml`
-  border_points_footnotes:
-    -  # Notes de bas de page facultatives sous le tableau des points frontières
+    -  # Nom de l'opérateur
+  border_points: []
+  border_points_footnotes: []
 content_images:
   - "image.webp"
 ---
