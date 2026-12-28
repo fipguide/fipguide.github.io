@@ -24,10 +24,10 @@ borderPoints:
   ferry: Ferry terminal
   hideMap: Disable map
   loadMap: Load OpenRailwayMap
+  mapDescription: In addition to the list of border points, we offer an interactive map.
   mapError: Some map data could not be loaded.
   mapLegend: Map legend
   mapPrivacy: >-
-    In addition to the list of border points, we offer an interactive map.
     Loading the map sends your IP address to OpenRailwayMap and OpenStreetMap.
     Your choice is saved in this browser. You can disable the map at any time.
   mapPrivacyControl: >-
@@ -281,8 +281,7 @@ routePlanner:
   fromPlaceholder: e.g. Brussels-Midi
   internationalJourney: 'International journey! Please check the border points on the country pages:'
   loading: Searching for connections…
-  mapBackground: OpenStreetMap background
-  mapPrivacy: Enabling the background sends your IP address to OpenStreetMap.
+  mapDescription: The interactive map shows your route and its border points.
   mapTitle: Route and border points
   noResults: No connections found.
   openGitHubIssue: Open GitHub issue

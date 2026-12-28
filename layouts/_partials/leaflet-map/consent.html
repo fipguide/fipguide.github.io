@@ -1,0 +1,17 @@
+<div class="o-card o-border-points-map__consent" data-map-consent hidden>
+  <p data-map-notice {{ with .id }}id="{{ . }}-notice"{{ end }}>
+    {{ T .description }}
+    {{ T "borderPoints.mapPrivacy" }}
+  </p>
+  <button
+    type="button"
+    class="a-button"
+    data-map-toggle
+    {{ with .id }}
+      aria-controls="{{ . }}" aria-describedby="{{ . }}-notice"
+    {{ end }}
+    aria-expanded="false"
+  >
+    {{ T "borderPoints.loadMap" }}
+  </button>
+</div>

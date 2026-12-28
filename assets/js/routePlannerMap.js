@@ -1,13 +1,6 @@
-import {
-  control,
-  divIcon,
-  featureGroup,
-  latLng,
-  map,
-  marker,
-  polyline,
-  tileLayer,
-} from "leaflet";
+import { featureGroup, latLng, polyline } from "leaflet";
+import { bindLeafletMap } from "./leafletMap.js";
+import { borderPointMarker } from "./borderPointMarker.js";
 
 function decodeGeometry(geometry) {
   if (!geometry?.points || !Number.isInteger(geometry.precision)) return [];
@@ -121,48 +114,11 @@ export function bindItineraryMap(details, legs) {
     return;
 
   const template = document.getElementById("route-planner-map-template");
-  const panel = template.content.firstElementChild.cloneNode(true);
-  details.querySelector(".o-route-planner__itinerary-content").append(panel);
-  const canvas = panel.querySelector("[data-map-canvas]");
-  const background = panel.querySelector("[data-map-tiles]");
-  const error = panel.querySelector("[data-map-error]");
-  let activeMap;
+  const parties = template.content.querySelectorAll("[data-map-parties]");
+  const root = template.content.firstElementChild.cloneNode(true);
+  details.querySelector(".o-route-planner__itinerary-content").append(root);
 
-  function showMap() {
-    if (!details.open) return;
-    if (activeMap) {
-      activeMap.invalidateSize({ pan: false });
-      return;
-    }
-
-    activeMap = map(canvas, {
-      scrollWheelZoom: false,
-      zoomControl: false,
-      maxZoom: 19,
-    });
-    activeMap.attributionControl.setPrefix(false);
-    control
-      .zoom({
-        zoomInTitle: config.labels.zoomIn,
-        zoomOutTitle: config.labels.zoomOut,
-      })
-      .addTo(activeMap);
-
-    const tiles = tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution:
-        '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>',
-      maxZoom: 19,
-    }).on("tileerror", () => {
-      error.hidden = false;
-    });
-    background.addEventListener("click", () => {
-      const enabled = !activeMap.hasLayer(tiles);
-      if (enabled) tiles.addTo(activeMap);
-      else tiles.remove();
-      error.hidden = true;
-      background.setAttribute("aria-pressed", String(enabled));
-    });
-
+  return bindLeafletMap(root, (activeMap) => {
     const features = featureGroup().addTo(activeMap);
     for (const { mode, geometry, stops } of route) {
       const path = geometry.length >= 2 ? geometry : stops;
@@ -186,37 +142,19 @@ export function bindItineraryMap(details, legs) {
 
       const key = `${point.type}:${point.coordinates}`;
       if (!locations.has(key)) {
-        locations.set(key, { position, type: point.type, names: new Set() });
+        locations.set(key, { position, type: point.type, entries: new Map() });
       }
-      locations.get(key).names.add(point.name);
+      const entries = locations.get(key).entries;
+      if (!entries.has(point.name)) entries.set(point.name, new Set());
+      entries.get(point.name).add(point.row);
     }
-    for (const { position, type, names } of locations.values()) {
-      const label = document.createElement("span");
-      label.textContent = [...names].join(" / ");
-      const pin = marker(position, {
-        title: label.textContent,
-        icon: divIcon({
-          className: `o-border-points-map__marker o-border-points-map__marker--${type}`,
-          iconSize: [14, 14],
-        }),
-      }).bindPopup(label);
-      pin
-        .on("add", () => {
-          pin.getElement().setAttribute("aria-label", label.textContent);
-        })
-        .addTo(features);
+    for (const { position, type, entries } of locations.values()) {
+      borderPointMarker(position, type, entries, parties).addTo(features);
     }
 
     activeMap.fitBounds(features.getBounds(), {
       padding: [24, 24],
       maxZoom: 12,
     });
-  }
-
-  details.addEventListener("toggle", showMap);
-  showMap();
-  return () => {
-    details.removeEventListener("toggle", showMap);
-    activeMap?.remove();
-  };
+  });
 }

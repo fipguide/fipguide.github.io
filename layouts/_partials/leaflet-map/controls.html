@@ -1,0 +1,17 @@
+<p role="status" data-map-error hidden>{{ T "borderPoints.mapError" }}</p>
+<template data-map-privacy-control>
+  {{- $here := T "borderPoints.disableHere" | htmlEscape -}}
+  {{- $disable := printf "<button type=\"button\" aria-label=\"%s (%s)\">%s</button>" $here (T "borderPoints.hideMap" | htmlEscape) $here -}}
+  <div class="o-border-points-map__privacy">
+    {{ T "borderPoints.mapPrivacyControl" (dict "Disable" $disable) | safeHTML }}
+  </div>
+</template>
+<template data-map-attribution>
+  <a href="https://www.openstreetmap.org/copyright"
+    >© OpenStreetMap contributors</a
+  >
+  · <a href="https://www.openrailwaymap.org/">OpenRailwayMap</a> (<a
+    href="https://creativecommons.org/licenses/by-sa/2.0/"
+    >CC BY-SA 2.0</a
+  >)
+</template>

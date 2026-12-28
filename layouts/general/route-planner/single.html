@@ -2,6 +2,7 @@
   {{- $borderData := partial "border-points/data" . -}}
   {{- $borderPoints := dict -}}
   {{- $borderLocations := slice -}}
+  {{- $borderParties := slice -}}
   {{- $borderCountryCodes := dict -}}
   {{- range where (where site.Pages "Type" "country") "IsPage" true -}}
     {{- $page := . -}}
@@ -10,6 +11,8 @@
     {{- end -}}
   {{- end -}}
   {{- range $borderData -}}
+    {{- $row := len $borderParties -}}
+    {{- $hasLocation := false -}}
     {{- $countryAKey := "" -}}
     {{- with .a.country -}}
       {{- $countryAKey = .id | default .label -}}
@@ -33,13 +36,19 @@
     {{- $points := index $borderPoints $key | default slice -}}
     {{- range .points -}}
       {{- with partial "border-points/location" . -}}
-        {{- $borderLocations = $borderLocations | append (merge . (dict "countryPair" $key "operators" $operators)) -}}
+        {{- $hasLocation = true -}}
+        {{- $borderLocations = $borderLocations | append (merge . (dict "countryPair" $key "operators" $operators "row" $row)) -}}
       {{- end -}}
       {{- $name := . -}}
       {{- if reflect.IsMap . -}}
         {{- $name = .name -}}
       {{- end -}}
       {{- $points = $points | append $name -}}
+    {{- end -}}
+    {{- if $hasLocation -}}
+      {{- $sideA := partial "border-points/side-label" (dict "side" .a "page" $) -}}
+      {{- $sideB := partial "border-points/side-label" (dict "side" .b "page" $) -}}
+      {{- $borderParties = $borderParties | append (dict "sides" (slice $sideA $sideB)) -}}
     {{- end -}}
     {{- if $key -}}
       {{- $borderPoints = merge $borderPoints (dict $key (uniq $points)) -}}
@@ -170,24 +179,25 @@
     id="route-planner-map-template"
     data-module="{{ $mapScript.RelPermalink }}"
   >
-    <div class="o-route-planner__map">
-      <div
-        class="o-route-planner__map-canvas"
-        data-map-canvas
-        role="region"
-        aria-label="{{ T "routePlanner.mapTitle" }}"
-      ></div>
-      <button
-        type="button"
-        class="a-button a-button__internal"
-        data-map-tiles
-        aria-pressed="false"
-      >
-        {{ T "routePlanner.mapBackground" }}
-      </button>
-      <small>{{ T "routePlanner.mapPrivacy" }}</small>
-      <p role="status" data-map-error hidden>{{ T "borderPoints.mapError" }}</p>
+    <div
+      class="o-border-points-map o-route-planner__map"
+      data-zoom-in-label="{{ T "borderPoints.zoomIn" }}"
+      data-zoom-out-label="{{ T "borderPoints.zoomOut" }}"
+    >
+      {{ partial "leaflet-map/consent" (dict "description" "routePlanner.mapDescription") }}
+      <div data-map-panel hidden>
+        <div
+          class="o-border-points-map__canvas o-route-planner__map-canvas"
+          data-map-canvas
+          role="region"
+          aria-label="{{ T "routePlanner.mapTitle" }}"
+        ></div>
+        {{ partial "leaflet-map/controls" . }}
+      </div>
     </div>
+    {{- range $borderParties }}
+      {{ partial "border-points/map-parties" .sides }}
+    {{- end }}
   </template>
 
   <script>
@@ -222,9 +232,7 @@
         openGitHubIssue: "{{ T "routePlanner.openGitHubIssue" }}",
         close: "{{ T "dialog.close" }}",
         internationalJourney: "{{ T "routePlanner.internationalJourney" }}",
-        borderPoint: "{{ T "routePlanner.borderPoint" }}",
-        zoomIn: "{{ T "borderPoints.zoomIn" }}",
-        zoomOut: "{{ T "borderPoints.zoomOut" }}"
+        borderPoint: "{{ T "routePlanner.borderPoint" }}"
       }
     };
   </script>

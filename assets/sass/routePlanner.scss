@@ -232,23 +232,13 @@
   }
 
   &__map {
+    margin-top: 0;
     padding: 1.25rem;
-    font-size: 1.5rem;
-
-    @media print {
-      display: none;
-    }
-
-    .a-button {
-      margin: 0.6rem 0.4rem 0.4rem 0;
-    }
   }
 
   &__map-canvas {
     height: clamp(24rem, 40vh, 38rem);
-    border-radius: var(--border-radius-m);
-    isolation: isolate;
-    background: #e8e7e1;
+    margin-top: 0;
   }
 
   &__leg-connector {

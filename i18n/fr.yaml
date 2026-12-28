@@ -24,13 +24,15 @@ borderPoints:
   ferry: Terminal de ferry
   hideMap: Désactiver la carte
   loadMap: Charger OpenRailwayMap
+  mapDescription: >-
+    En plus de la liste des points frontières, nous proposons une carte
+    interactive.
   mapError: Certaines données cartographiques n’ont pas pu être chargées.
   mapLegend: Légende de la carte
   mapPrivacy: >-
-    En plus de la liste des points frontières, nous proposons une carte
-    interactive. Le chargement de la carte transmet votre adresse IP à
-    OpenRailwayMap et à OpenStreetMap. Votre choix est enregistré dans ce
-    navigateur. Vous pouvez désactiver la carte à tout moment.
+    Le chargement de la carte transmet votre adresse IP à OpenRailwayMap et à
+    OpenStreetMap. Votre choix est enregistré dans ce navigateur. Vous pouvez
+    désactiver la carte à tout moment.
   mapPrivacyControl: >-
     Le chargement de la carte transmet votre adresse IP à OpenRailwayMap et à
     OpenStreetMap. Vous pouvez désactiver la carte {{ .Disable }} (opt-out).
@@ -293,8 +295,7 @@ routePlanner:
     Trajet international ! Veuillez vérifier les points frontières sur les pages
     des pays :
   loading: Recherche de connexions…
-  mapBackground: Fond de carte OpenStreetMap
-  mapPrivacy: L’activation du fond de carte transmet votre adresse IP à OpenStreetMap.
+  mapDescription: La carte interactive affiche votre itinéraire et ses points frontières.
   mapTitle: Itinéraire et points frontières
   noResults: Aucune connexion trouvée.
   openGitHubIssue: Ouvrir un ticket GitHub

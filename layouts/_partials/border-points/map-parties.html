@@ -1,0 +1,10 @@
+<template data-map-parties>
+  <div class="o-border-points-map__popup-parties">
+    {{- range $index, $side := complement (slice "") (uniq .) }}
+      {{- if $index }}
+        <div>{{ partial "icon" "swap_vert" }}</div>
+      {{- end }}
+      <div>{{ $side | safeHTML }}</div>
+    {{- end }}
+  </div>
+</template>
