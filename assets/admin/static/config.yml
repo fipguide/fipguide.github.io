@@ -791,7 +791,7 @@ collection_groups:
                     hint: "One name per crossing, shown in both country tables."
 
   - name: "fip-applications"
-    label: "FIP Applications"
+    label: "FIP Application"
     collections:
       - name: "application"
         label: "FIP Application"
@@ -832,112 +832,103 @@ collection_groups:
               - "footnote-reference"
               - "columns"
               - "footnote"
-
-      - name: "fip-validity"
-        label: "FIP Validity Tables"
-        icon: rule
-        label_singular: "FIP Validity Table"
-        editor:
-          second_pane: false
-        folder: "content/application"
-        path: "{{slug}}/validity"
-        extension: "yaml"
-        format: "yaml"
-        summary: "{{dirname}}"
-        create: true
-        publish: false
-        delete: false
-        fields:
-          - label: "Validity Groups"
-            name: "groups"
-            widget: "list"
-            collapsed: true
-            map_key_field: "id"
-            summary: "{{fields.id}} ({{fields.type.@label}}, {{fields.status.@label}})"
-            hint: "The validity groups available for this issuer. Referenced by ID in the Operators section below."
+        companion_files:
+          - name: "validity"
+            label: "FIP Validity Table"
+            path: "{{slug}}/validity"
+            extension: "yaml"
+            format: "yaml"
             fields:
-              - label: "ID"
-                name: "id"
-                widget: "string"
-                pattern:
-                  [
-                    "^[a-z0-9-]+$",
-                    "Use lowercase letters, digits and hyphens only",
-                  ]
-                hint: 'Unique identifier of this group, e.g. "coupon-1".'
-              - label: "Status"
-                name: "status"
-                widget: "select"
-                options:
-                  - label: "Valid"
-                    value: "valid"
-                  - label: "Invalid"
-                    value: "invalid"
-                  - label: "Unknown"
-                    value: "unknown"
-              - label: "Text"
-                name: "text"
-                widget: "object"
+              - label: "Validity Groups"
+                name: "groups"
+                widget: "list"
+                collapsed: true
+                map_key_field: "id"
+                summary: "{{fields.id}} ({{fields.type.@label}}, {{fields.status.@label}})"
+                hint: "The validity groups available for this issuer. Referenced by ID in the Operators section below."
                 fields:
-                  - label: "Deutsch"
-                    name: "de"
-                    widget: "markdown"
-                    editor_components:
-                      - "icon"
-                      - "footnote-reference"
-                    minimal: true
-                  - label: "English"
-                    name: "en"
-                    widget: "markdown"
-                    editor_components:
-                      - "icon"
-                      - "footnote-reference"
-                    minimal: true
-                  - label: "Français"
-                    name: "fr"
-                    widget: "markdown"
-                    editor_components:
-                      - "icon"
-                      - "footnote-reference"
-                    minimal: true
-              - label: "Type"
-                name: "type"
-                widget: "select"
-                options:
+                  - label: "ID"
+                    name: "id"
+                    widget: "string"
+                    pattern:
+                      [
+                        "^[a-z0-9-]+$",
+                        "Use lowercase letters, digits and hyphens only",
+                      ]
+                    hint: 'Unique identifier of this group, e.g. "coupon-1".'
+                  - label: "Status"
+                    name: "status"
+                    widget: "select"
+                    options:
+                      - label: "Valid"
+                        value: "valid"
+                      - label: "Invalid"
+                        value: "invalid"
+                      - label: "Unknown"
+                        value: "unknown"
+                  - label: "Text"
+                    name: "text"
+                    widget: "object"
+                    fields:
+                      - label: "Deutsch"
+                        name: "de"
+                        widget: "markdown"
+                        editor_components:
+                          - "icon"
+                          - "footnote-reference"
+                        minimal: true
+                      - label: "English"
+                        name: "en"
+                        widget: "markdown"
+                        editor_components:
+                          - "icon"
+                          - "footnote-reference"
+                        minimal: true
+                      - label: "Français"
+                        name: "fr"
+                        widget: "markdown"
+                        editor_components:
+                          - "icon"
+                          - "footnote-reference"
+                        minimal: true
+                  - label: "Type"
+                    name: "type"
+                    widget: "select"
+                    options:
+                      - label: "FIP Coupon"
+                        value: "fip-coupon"
+                      - label: "FIP Reduced Ticket"
+                        value: "fip-reduced-ticket"
+                    required: false
+                    hint: "Which FIP product this group applies to. Restricts which dropdowns it shows up in below. Leave unset to show it under both."
+              - label: "Operators"
+                name: "operators"
+                widget: "list"
+                map_key_field: "operator"
+                collapsed: true
+                summary: "{{fields.operator.@title}}"
+                hint: "For each target operator, select the applicable validity group per FIP product and target group."
+                fields:
+                  - label: "Operator"
+                    name: "operator"
+                    widget: "relation"
+                    collection: "operator"
+                    search_fields: ["title"]
+                    value_field: "{{slug}}"
+                    display_fields: ["title"]
+                    hint: "The operator this validity information applies to."
                   - label: "FIP Coupon"
-                    value: "fip-coupon"
+                    name: "fip-coupon"
+                    widget: "object"
+                    summary: "Target groups"
+                    hint: "Number and validity of FIP Coupons available to this target group."
+                    fields: *fip_validity_target_fields_coupon
                   - label: "FIP Reduced Ticket"
-                    value: "fip-reduced-ticket"
-                required: false
-                hint: "Which FIP product this group applies to. Restricts which dropdowns it shows up in below. Leave unset to show it under both."
-          - label: "Operators"
-            name: "operators"
-            widget: "list"
-            map_key_field: "operator"
-            collapsed: true
-            summary: "{{fields.operator.@title}}"
-            hint: "For each target operator, select the applicable validity group per FIP product and target group."
-            fields:
-              - label: "Operator"
-                name: "operator"
-                widget: "relation"
-                collection: "operator"
-                search_fields: ["title"]
-                value_field: "{{slug}}"
-                display_fields: ["title"]
-                hint: "The operator this validity information applies to."
-              - label: "FIP Coupon"
-                name: "fip-coupon"
-                widget: "object"
-                summary: "Target groups"
-                hint: "Number and validity of FIP Coupons available to this target group."
-                fields: *fip_validity_target_fields_coupon
-              - label: "FIP Reduced Ticket"
-                name: "fip-reduced-ticket"
-                widget: "object"
-                summary: "Target groups"
-                hint: "Discount on FIP Reduced Tickets (FIP 50 / FIP 75) available to this target group."
-                fields: *fip_validity_target_fields_reduced
+                    name: "fip-reduced-ticket"
+                    widget: "object"
+                    summary: "Target groups"
+                    hint: "Discount on FIP Reduced Tickets (FIP 50 / FIP 75) available to this target group."
+                    fields: *fip_validity_target_fields_reduced
 
   - name: "site-pages"
     label: "Site Pages"

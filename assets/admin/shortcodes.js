@@ -1379,22 +1379,8 @@ var fipValidityTableFields = [
       { label: "FIP Coupon", value: "fip-coupon" },
       { label: "FIP Reduced Ticket", value: "fip-reduced-ticket" },
     ],
+    hint: "Edit the FIP validity table in the separate FIP Validity Table tab.",
     param: { required: true },
-  },
-  {
-    name: "validity_data_link",
-    label: "FIP Validity Table",
-    widget: "cms-edit-link",
-    get_value: function () {
-      var match = window.location.hash.match(
-        /#\/collections\/application\/entries\/([^/]+)/,
-      );
-      return match ? match[1] : "";
-    },
-    href: "#/collections/fip-validity/entries/{value}/validity",
-    label_template:
-      "Edit the FIP Validity Table for \u201c{value}\u201d \u2192",
-    empty_hint: "Save this page first to link its FIP Validity Table.",
   },
 ];
 
