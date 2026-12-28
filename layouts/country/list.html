@@ -22,16 +22,18 @@
             {{ end }}
           </ul>
         </div>
+        {{ $countries := resources.Get "content-not-available-yet.json" | transform.Unmarshal }}
+        {{ with $countries }}
         <div>
-          {{ $lang := .Site.Language.Lang | upper }}
-          {{ $countries := resources.Get "content-not-available-yet.json" | transform.Unmarshal }}
+          {{ $lang := $.Site.Language.Lang | upper }}
           <p>{{ T "interactiveMap.legend.pending" }}:</p>
           <ul class="o-list__list">
-            {{ range $countries }}
+            {{ range . }}
               <li>{{ index . $lang }}</li>
             {{ end }}
           </ul>
         </div>
+        {{ end }}
         <!-- Only show Countries/Operators without FIP to avoid displaying this page to users who would like to find an operator page -->
         <div data-pagefind-body>
           <h2 id="countries-without-fip">{{ T "countries.without-fip" }}</h2>
@@ -84,7 +86,11 @@
           </div>
         </div>
         <div class="o-interactive-map__legend">
-          {{ range (slice "available" "unavailable" "pending") }}
+          {{ $legendItems := slice "available" "unavailable" }}
+          {{ with $countries }}
+            {{ $legendItems = $legendItems | append "pending" }}
+          {{ end }}
+          {{ range $legendItems }}
             <div class="o-interactive-map__legend-item">
               <div
                 class="o-interactive-map__legend-color o-interactive-map__legend-color--{{ . }}"

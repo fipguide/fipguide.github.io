@@ -34,7 +34,7 @@ Die Infrastruktur wird teilweise modernisiert, gleichzeitig gibt es weiterhin St
 | Ukraine (UZ)                                                 | Záhony (Gr)                                                                          |
 | [Rumänien](/country/romania) ([CFR](/operator/cfr))          | Biharkeresztes (fr), Curtici (Gr), Nyirábrány (Gr), Salonta (Gr)                     |
 | [Serbien](/country/serbia) ([SV](/operator/sv))              | Röszke (Gr), Subotica (Gr)                                                           |
-| Kroatien (HŽ)                                                | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
+| [Kroatien](/country/croatia) ([HŽ](/operator/hz))                                               | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
 | [Slowenien](/country/slovenia) ([SŽ](/operator/sz))          | Hodos (Gr)                                                                           |
 | [Österreich](/country/austria) ([ÖBB](/operator/oebb))       | Hegyshalom (Gr), Sopron                                                              |
 | [Österreich](/country/austria) ([GySEV](/operator/gysev))    | Pamhagen (Gr), Szentgotthárd, Sopron                                                 |
@@ -57,9 +57,9 @@ Von Belgrad aus kann Budapest mit zwei Umstiegen (Subotica und Szeged) erreicht 
 
 ### Kroatien
 
-Über die Grenzübergänge Gyékényes und Letenye ist Ungarn aus Kroatien mit dem Zug erreichbar. Diese Züge verbinden insbesondere Zagreb mit Budapest und stellen eine wichtige Verbindung zwischen den beiden Ländern dar.
+Von Kroatien aus ist Ungarn  direkt aktuell nur einmal täglich über den Grenzübergang Koprivnica verbunden. Hier verkehrt ein durchgängiger InterCity Zug zwischen Budapest und Zagreb. Die Nutzung von FIP auf dieser Verbindung erfordert einen FIP Freifahrtschein für die ungarische MÁV sowie die kroatische HŽ oder ein FIP 50 Ticket für die gesamte Strecke. Für internationale Züge ist in der Regel eine Reservierung erforderlich. Die Tickets sind an den Schaltern der großen kroatischen und ungarischen Bahnhöfe erhältlich.
 
-Für die Nutzung mit FIP auf diesen Strecken werden entweder ein FIP ermäßigtes Ticket oder FIP Freifahrtscheine der MÁV und HŽ nötig. Für internationale Züge, insbesondere InterCity- und EuroCity-Verbindungen, ist in der Regel eine Reservierung erforderlich.
+Weitere Verbindungen zwischen den beiden Ländern sind oft mit einem Umweg und Umstieg in Slowenien verbunden.
 
 ### Slowenien
 

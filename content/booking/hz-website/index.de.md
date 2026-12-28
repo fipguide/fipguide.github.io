@@ -4,11 +4,11 @@ title: "Hrvatske željeznice Website"
 description: "Buchungsinformationen für die Hrvatske željeznice Website."
 params:
   classes:
-    first: "kostenlos"
-    second: "kostenlos"
+    first: "1,06 €"
+    second: "1,06 €"
   fip_50: true
   fip_global_fare: false
-  reservations: true
+  reservations: false
   booking_link: "https://www.hzpp.hr/en"
   type: "website"
 ---
@@ -17,14 +17,12 @@ params:
 
 ## FIP 50 Fahrkarten
 
-FIP 50 Tickets können nicht auf der Website gebucht werden.
-
-## Buchungsprozess
-
-...
+{{< highlight inofficial >}}
+Es besteht die Möglichkeit im Buchungsprozess den Rabatt "P-4 Railway companies" auszuwählen. Dieser scheint dem FIP 50 Rabatt zu entsprechen. Allerdings ist uns bisher nicht bekannt, ob dies auch offiziell als FIP 50 anerkannt wird.
+{{% /highlight %}}
 
 ## Reservierungen
 
-...
+Auf der Website werden reservierungspflichtige Verbindungen einschließlich der Reservierung verkauft, jedoch besteht keine Möglichkeit nur die Reservierung zu kaufen.
 
 {{% /booking-section %}}

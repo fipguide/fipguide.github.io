@@ -4,8 +4,8 @@ title: "Hrvatske željeznice Ticketschalter"
 description: "Buchungsinformationen für die Hrvatske željeznice Ticketschalter."
 params:
   classes:
-    first: "kostenlos"
-    second: "kostenlos"
+    first: "1,06 €"
+    second: "1,06 €"
   fip_50: true
   fip_global_fare: true
   reservations: true

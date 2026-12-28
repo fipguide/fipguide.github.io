@@ -36,7 +36,7 @@ Die Züge in Serbien sind abseits der Hauptstrecken meist eher älter und wenige
 | [Nordmazedonien](/country/north-macedonia) ([ŽRSM](/operator/zrsm))                                        | Tabanovci (fr) (Serbisch: Табановце; Albanisch: Tabanoc) |
 | [Montenegro](/country/montenegro) ([ŽPCG](/operator/zpcg))                                                 | Bijelo Polje (Gr)                                        |
 | [Bosnien und Herzegowina](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Zvornik                                                  |
-| Kroatien (HŽ)                                                                                              | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид)   |
+| [Kroatien](/country/croatia) ([HŽ](/operator/hz))                                                                                              | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид)   |
 
 {{% /expander %}}
 
@@ -50,7 +50,7 @@ Zurzeit verkehren keine Personenzüge zwischen Serbien und Rumänien.
 
 ### Bulgarien
 
-Aktuell verkehrt nur der private Optima Express einmal wöchentlich über die Grenze zwischen Serbien und Bulgarien. Ein Ein- und Ausstieg ist weder in Bulgarien noch in Serbien möglich.
+Aktuell verkehrt nur der private Optima Express saisonal einmal wöchentlich über die Grenze zwischen Serbien und Bulgarien. Ein Ein- und Ausstieg ist weder in Bulgarien noch in Serbien möglich.
 
 ### Nordmazedonien
 
@@ -72,4 +72,4 @@ Der Bahnhof Štrpci ist derzeit der einzige Bahnhof in Bosnien und Herzegowina, 
 
 ### Kroatien
 
-Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien.
+Aktuell verkehrt nur der private Optima Express saisonal einmal wöchentlich über die Grenze zwischen Serbien und Kroatien. Ein Ein- und Ausstieg ist weder in Kroatien noch in Serbien möglich.
