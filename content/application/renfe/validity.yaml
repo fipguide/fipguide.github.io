@@ -5,6 +5,8 @@ groups:
       de: "**1 Freifahrtschein**"
       en: "**1 coupon**"
       fr: "**1 coupon**"
+      nl: |-
+        **1 coupon**
     type: fip-coupon
   coupon-free-ltg:
     status: valid
@@ -12,6 +14,8 @@ groups:
       de: "**1 Freifahrtschein** <small>Bei LTG Link nur für aktive Beschäftigte und Vorruheständler.</small>"
       en: "**1 coupon** <small>For LTG Link, only for active staff and pre-retirees.</small>"
       fr: "**1 coupon** <small>Pour LTG Link, uniquement pour le personnel actif et les préretraités.</small>"
+      nl: |-
+        **1 coupon** <small>Voor LTG Link alleen voor actieve medewerkers en medewerkers die bijna met pensioen gaan.</small>
     type: fip-coupon
   coupon-not-available:
     status: invalid
@@ -19,6 +23,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   reduced-50:
     status: valid
@@ -26,6 +32,8 @@ groups:
       de: 50 % Rabatt
       en: 50 % discount
       fr: 50 % de réduction
+      nl: |-
+        50% korting
     type: fip-reduced-ticket
 operators:
   attica:

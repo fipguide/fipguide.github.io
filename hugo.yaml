@@ -25,6 +25,11 @@ languages:
     locale: "fr"
     weight: 3
     title: "FIP Guide – Rapide. Clair. Basé sur le partage."
+  nl:
+    label: "Nederlands"
+    locale: "nl"
+    weight: 4
+    title: "FIP Guide – Snel. Duidelijk. Samen."
 
 module:
   mounts:

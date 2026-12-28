@@ -1,0 +1,368 @@
+anchorLink:
+  copied: Link gekopieerd naar het klembord
+  copy: Link naar deze sectie kopiëren
+booking:
+  bookable: te boeken
+  classes:
+    first: 1e klas
+    second: 2e klas
+  fee: Boekingskosten
+  fip-50: FIP 50-tickets
+  fip-75: FIP 75-tickets
+  fip-global-fare: FIP Global Fare
+  not-bookable: niet te boeken
+  reservation: Reservering
+  reservation-costs: Reserveringskosten
+  send-mail: E-mail verzenden
+  visit-additional-information-website: Meer informatie
+  visit-booking-website: Naar de boekingswebsite
+borderPoints:
+  country: Land
+  points: Grenspunten
+  title: Grenspunten
+childrenDiscount: >-
+  De FIP-korting geldt doorgaans voor reguliere tarieven voor volwassenen en
+  niet voor kindertarieven. Controleer daarom of openbare tarieven voordeliger
+  zijn. De kortingen in de volgende tabel gelden alleen voor openbare tarieven
+  en komen niet boven op de FIP-korting. Meer informatie vind je in de
+  [veelgestelde vragen](/general/faq/#children-travel).
+contact:
+  accessibility:
+    label: 'Feedback over de website: toegankelijkheid'
+    message: 'Beschrijf hoe we de website kunnen verbeteren:'
+    webpage: Betreffende pagina (URL)
+  content:
+    label: 'Feedback over de website: inhoud toevoegen of corrigeren'
+  emailLabel: 'E-mailadres:'
+  emailSubject: Nieuw bericht van FIP Guide
+  empty: Selecteer …
+  feedback:
+    label: 'Feedback over de website: complimenten en kritiek'
+    note: >-
+      We verwelkomen alle feedback om de website te verbeteren voor onze
+      collega’s die FIP-reiziger zijn.
+  fipcard:
+    label: Aanvraag van een FIP-kaart en FIP-coupons
+    note: >-
+      Helaas kunnen we je hierbij niet helpen. We zijn een onafhankelijk
+      communityproject en hebben daarom geen invloed op de uitgifte van
+      FIP-kaarten en FIP-coupons. Alle informatie die we hebben over het
+      aanvragen van FIP-kaarten en FIP-coupons vind je op de pagina
+      [FIP-aanvraag](/general/fip-validity).
+
+      Neem voor meer informatie contact op met je HR-afdeling.
+  formAriaLabel: Contactformulier
+  general:
+    label: Algemene vraag over het gebruik van FIP
+    note: >-
+      Algemene vragen beantwoorden we op de pagina [Algemene
+      informatie](/general/generalinformation). Gebruik gerust de zoekfunctie
+      voor specifieke termen.
+
+      Gedetailleerde informatie vind je op de [landpagina’s](/country) en
+      [pagina’s van spoorbedrijven](/operator).
+
+      Specifieke vragen worden beantwoord door de community en het FIP
+      Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
+  messageLabel: 'Bericht:'
+  nameLabel: 'Naam:'
+  others:
+    label: Overig
+    topicLabel: 'Samenvatting:'
+  routes:
+    label: Vraag over reisroutes en treinen
+    note: >-
+      Gebruik de zoekfunctie om relevante informatie voor je reis te vinden.
+
+      Gedetailleerde informatie vind je op de [landpagina’s](/country) en
+      [pagina’s van spoorbedrijven](/operator).
+
+      Specifieke vragen worden beantwoord door de community en het FIP
+      Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
+  submitButton: Verzenden
+  successMessage: >-
+    Bedankt! Je bericht is verzonden. We nemen zo snel mogelijk contact met je
+    op.
+  tickets:
+    label: Vraag over ticketverkoop en reserveringen
+    note: >-
+      We kunnen geen tickets of reserveringen voor treinen verkopen.
+
+      Informatie over boekingsmogelijkheden vind je op de [pagina van het
+      spoorbedrijf](/operator).
+
+      Specifieke vragen worden beantwoord door de community en het FIP
+      Guide-team op [Discord](https://discord.gg/5nWS9Eu9zz).
+  topicLabel: 'Categorie:'
+contentNavigation:
+  button: Inhoudsoverzicht openen en sluiten
+  relatedCountries: Landen waar het spoorbedrijf actief is
+  title: Inhoudsoverzicht
+countries:
+  descriptionTemplate: >-
+    Informatie over de FIP-voorwaarden voor %s en over spoorbedrijven die
+    kortingen aanbieden, zoals FIP 50-tickets en FIP-coupons.
+  overview: Landen waar FIP wordt geaccepteerd
+  without-fip: Landen waar FIP niet wordt geaccepteerd
+country:
+  many: landen
+  one: land
+  other: landen
+dialog:
+  close: Sluiten
+  open: Dialoogvenster openen
+discord: FIP Guide-community
+donation: Doneren
+editPage: Pagina bewerken
+fipValidity:
+  active: Actieve medewerkers
+  active-relatives: Gezinsleden van actieve medewerkers
+  additional: Overig
+  buttonLabel: Meer informatie over de geldigheid van FIP weergeven
+  card-validityHeading: Geldigheidsduur van de FIP-kaart
+  card-validityMissingInfo: We hebben momenteel geen informatie over de geldigheidsduur.
+  fip-coupon: FIP-coupon
+  fip-coupon-description: >-
+    Selecteer eerst de uitgever van je FIP-kaart. Als je in aanmerking komt, kun
+    je de FIP-coupons aanvragen via je werkgever. Houd er rekening mee dat we
+    niet kunnen helpen bij de uitgifte van FIP-coupons. Een overzicht van alle
+    FIP-coupons vind je op de pagina [FIP-aanvraag](/general/fip-validity).
+  fip-global-fare: FIP Global Fare
+  fip-reduced-ticket: FIP-kortingsticket
+  fip-reduced-ticket-description: >-
+    Spoorbedrijven bieden doorgaans korting met FIP, ook bekend als FIP 50 of
+    FIP 75. De korting is meestal 50% en soms 75%. Selecteer eerst de uitgever
+    van je FIP-kaart om te zien welke korting voor jou geldt. Een overzicht van
+    alle kortingen vind je op de pagina [FIP-aanvraag](/general/fip-validity).
+  general: Algemeen
+  issuer: Uitgever van de FIP-kaart
+  national-discountsHeading: Nationale kortingen (niet-FIP)
+  national-discountsMissingInfo: >-
+    We hebben momenteel geen informatie over nationale kortingen die kunnen
+    helpen bij reizen naar het buitenland.
+  noIssuers: Helaas is er nog geen informatie beschikbaar voor dit spoorbedrijf.
+  retired: Gepensioneerden
+  retired-relatives: Gezinsleden van gepensioneerden
+  rules: Regels
+  selectIssuer: 'Selecteer de uitgever van je FIP-kaart:'
+  selectIssuerFirst: Selecteer eerst een uitgever van een FIP-kaart.
+  selectIssuerPlaceholder: Selecteer de uitgever van de FIP-kaart
+  taxationHeading: Belasting
+  taxationMissingInfo: We hebben momenteel geen informatie over belasting.
+  unknown: Onbekend
+  validity: Geldigheid
+  widows: Weduwen, weduwnaars en wezen
+footer-love:
+  aria-label: Met liefde gemaakt in Europa
+  text: Gemaakt met ♥️ in Europa
+gallery:
+  aria-label: Afbeeldingengalerij
+  next: Volgende afbeelding
+  previous: Vorige afbeelding
+highlight:
+  confusion: Risico op verwarring
+  country-link: Hier kun je het spoorbedrijf identificeren.
+  important: Belangrijke informatie
+  inofficial: Niet-officiële informatie
+  success: Gelukt
+  tip: Persoonlijke tip
+home-page-text: FIP Guide-homepagina
+identify-operator:
+  learn-more: Naar de website
+  title: Spoorbedrijven herkennen en verbindingen zoeken
+information-disclaimer-short: >-
+  De informatie is niet-officieel en wordt zonder garantie verstrekt. Er bestaat
+  geen juridische band met FIP of spoorbedrijven.
+interactiveMap:
+  legend:
+    available: Informatie beschikbaar in FIP Guide
+    pending: Informatie nog niet beschikbaar in FIP Guide
+    unavailable: FIP wordt niet geaccepteerd
+  loading: Interactieve kaart laden…
+  resetZoom: Zoom resetten
+  title: Interactieve landenkaart
+  zoomIn: Inzoomen
+  zoomOut: Uitzoomen
+language-switcher:
+  aria-label: Taal wijzigen
+  dropdown-label: Beschikbare talen
+menu:
+  close:
+    label: Sluiten
+    title: Menu sluiten
+  country-dropdown:
+    aria-label: Landenmenu openen
+    dropdown-label: Beschikbare landen
+    label: Landen
+    title: Landenmenu openen
+  generalinformation-dropdown:
+    aria-label: Menu Algemeen openen
+    dropdown-label: Beschikbare pagina’s onder Algemeen
+    label: Algemeen
+    title: Menu Algemeen openen
+  open:
+    label: Menu
+    title: Menu openen
+  operator-dropdown:
+    aria-label: Menu Spoorbedrijven openen
+    dropdown-label: Beschikbare spoorbedrijven
+    label: Spoorbedrijven
+    title: Menu Spoorbedrijven openen
+  theme:
+    switch-to-auto: Automatische modus inschakelen
+    switch-to-dark: Donkere modus inschakelen
+    switch-to-light: Lichte modus inschakelen
+navigate-to-country: Naar land navigeren
+news:
+  all: Al het nieuws
+  further: Ander nieuws
+  headline: Wat is er nieuw?
+  updated: Bijgewerkt op
+operators:
+  descriptionTemplate: >-
+    Informatie over FIP-voorwaarden bij %s: geldigheid, aankoop van tickets en
+    reserveringen, bijzondere tariefvoorwaarden
+  listTitle: Spoorbedrijven die FIP accepteren
+  withoutFIP: Spoorbedrijven zonder FIP
+related:
+  booking: Te gebruiken bij deze spoorbedrijven
+  countries: Gerelateerde landen
+  news: Gerelateerd nieuws
+  operators: Gerelateerde spoorbedrijven
+  operators-nearby: Naburige spoorbedrijven
+reportError: Fout melden
+satellite:
+  content: >-
+    Om extra kosten voor bellen naar het buitenland te vermijden, kun je de app
+    [Satellite](https://www.satellite.me/) gebruiken. Deze biedt maandelijks 100
+    gratis minuten voor internationale gesprekken. Voor registratie is een Duits
+    woonadres vereist; de registratie kan enkele dagen duren.
+search:
+  open-aria-label: Zoekvenster openen
+skipToContent: Naar de inhoud
+support:
+  text: >-
+    Wil je je kennis over FIP-regelingen delen? Ga naar het onderdeel
+    [Bijdragen](/contribution) om inhoud aan te vullen of bij te werken. Je kunt
+    ook [contact met ons opnemen](/contact).
+
+    FIP Guide is een opensourceproject. Informatie kan rechtstreeks worden
+    bewerkt via onze
+    [GitHub-repository](https://github.com/fipguide/fipguide.github.io).
+  title: Help ons
+taxation:
+  add:
+    admission: Belastbaar voordeel toevoegen
+    month: Maand toevoegen
+    national: Nationale korting toevoegen
+    operator: Spoorbedrijf toevoegen
+  card-persons:
+    plural: '{{ .Count }} personen'
+    single: 1 persoon
+  category:
+    admission: Overig
+    international: Internationale FIP-coupons
+    national: Nationale kortingen
+  children: Kinderen
+  decrease: Verlagen
+  distribution: Verdeling
+  field-count-heading: Velden per persoon
+  first-class: 1e klas
+  highlight-important: Waarschuwing
+  increase: Verhogen
+  intranet-only-warning: >-
+    De belastingcalculator is alleen toegankelijk via het intranet van Deutsche
+    Bahn.
+
+
+    Je browser vraagt daarom of andere apparaten op het lokale netwerk mogen
+    worden benaderd. Kies ‘Toestaan’ zodat de belastingcalculator kan laden.
+  loading: Laden…
+  lock: Toewijzing vastzetten
+  no-first-class: Alleen 2e klas
+  optimization-month: Maand
+  optimize: Optimaliseren
+  other-placeholder: Bedrag invoeren in €
+  person: Persoon
+  person-limit: Aantal personen
+  person-limit-not-supported-warning: >-
+    Voor een of meer geselecteerde spoorbedrijven worden geen coupons voor
+    gezinsleden uitgegeven. Voor deze maatschappijen wordt de berekening met één
+    persoon uitgevoerd.
+  person-one: Persoon
+  person-other: Personen
+  planning: Plannen en optimaliseren
+  planning-description: >
+    Met de functie ‘Optimaliseren’ worden je coupons optimaal over de maanden
+    verdeeld.
+
+
+    Heb je een specifieke coupon in een bepaalde maand nodig, versleep die dan
+    naar die maand. De coupon blijft daar vastgezet totdat je de toewijzing
+    ontgrendelt. ‘Optimaliseren’ houdt rekening met deze vastgezette
+    toewijzingen en past de overige coupons daarop aan. Coupons die afzonderlijk
+    boven de drempel uitkomen, worden zo vroeg mogelijk gegroepeerd.
+  planning-focus: Belastingen optimaliseren
+  price-per:
+    field: per veld
+    ticket: per ticket
+  remove: Verwijderen
+  reset: Resetten
+  second-class: 2e klas
+  sum: Totaal
+  summary:
+    all-assigned-ok: >-
+      Alle coupons zijn aan maanden toegewezen en geen enkele maand overschrijdt
+      €{{ .Threshold }}.
+    all-assigned-over-month: >-
+      Alle coupons zijn toegewezen, maar minstens één maand overschrijdt de
+      drempel van €{{ .Threshold }}. In dat geval is het volledige maandbedrag
+      belastbaar, niet alleen het deel boven de drempel.
+    over-limit-unassigned: >-
+      Het totaal overschrijdt de drempel van €{{ .Threshold }}. Het volledige
+      maandbedrag is belastbaar, niet alleen het deel boven de drempel. Verdeel
+      het bedrag over meerdere maanden om de belastingimpact te optimaliseren.
+    under-limit: >-
+      Het totaal blijft binnen de drempel van €{{ .Threshold }}. Er is geen
+      aanvullende belasting van toepassing.
+  ticket-count-heading: Aantal tickets
+  unassigned: Niet toegewezen
+  unlock: Toewijzing verwijderen
+teamMembers:
+  lennart:
+    name: Lennart Rommeiß
+    position: Cloudspecialist @ DB Systel
+  linkedin: LinkedIn-profiel van {{ . }}
+  moritz:
+    name: Moritz Weber
+    position: Expert digitalisering van spoorwegactiviteiten @ DB InfraGO
+  robert:
+    name: Robert Schuster
+    position: UX-consultant @ DB Systel
+  willy:
+    name: Willy Schreiter
+    position: Product Owner bij
+toc_name: Inhoud
+trainCategory:
+  acceptance:
+    accepted: FIP geaccepteerd
+    notAccepted: FIP niet geaccepteerd
+    partiallyAccepted: FIP gedeeltelijk geaccepteerd
+    unknown: FIP-acceptatie onbekend
+  additionalInformation: Aanvullende informatie
+  importantInformation: Belangrijke informatie
+  reservation:
+    notPossible: Reserveren niet mogelijk
+    partiallyPossible: Reserveren gedeeltelijk mogelijk
+    partiallyRequired: Reserveren gedeeltelijk verplicht
+    possible: Reserveren mogelijk
+    required: Reserveren verplicht
+  riskOfConfusion: Risico op verwarring
+  routeOverview: Routeoverzicht
+updateDate:
+  aria-label: Wijzigingsgeschiedenis van de pagina openen
+  label: Laatst bijgewerkt
+wip: >-
+  Aan deze pagina wordt nog gewerkt en de inhoud kan onvolledig zijn. We
+  waarderen het als je helpt deze pagina te verbeteren. [Meer informatie op
+  GitHub](https://github.com/fipguide/fipguide.github.io/wiki/English).

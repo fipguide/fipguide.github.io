@@ -5,6 +5,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   coupon-1:
     status: valid
@@ -19,6 +21,9 @@ groups:
         **1 coupon**
 
         <small>Avec 4 champs par an. Chaque champ est valable deux jours.</small>
+      nl: |-
+        **1 coupon**
+        <small>Met 4 velden per jaar. Elk veld is twee dagen geldig.</small>
     type: fip-coupon
   coupon-2:
     status: valid
@@ -33,6 +38,9 @@ groups:
         **2 coupons**
 
         <small>Avec 4 champs par an. Chaque champ est valable deux jours.</small>
+      nl: |-
+        **2 coupons**
+        <small>Met 4 velden per jaar. Elk veld is twee dagen geldig.</small>
     type: fip-coupon
   coupon-3:
     status: valid
@@ -47,6 +55,9 @@ groups:
         **3 coupons**
 
         <small>Avec 4 champs par an. Chaque champ est valable deux jours.</small>
+      nl: |-
+        **3 coupons**
+        <small>Met 4 velden per jaar. Elk veld is twee dagen geldig.</small>
     type: fip-coupon
   coupon-crossing-1:
     status: valid
@@ -63,6 +74,9 @@ groups:
         **1 coupon**
 
         <small>Avec 2 champs par an. Chaque champ est valable pour une traversée.</small>
+      nl: |-
+        **1 coupon**
+        <small>Met 2 velden per jaar. Elk veld is geldig voor één grensovergang.</small>
     type: fip-coupon
   coupon-zssk:
     status: valid
@@ -77,6 +91,9 @@ groups:
         **Illimité**
 
         <small>Valable uniquement avec une «In Karta» dans l'application ŽP.</small>
+      nl: |-
+        **Onbeperkt**
+        <small>Alleen geldig in combinatie met een ‘In Karta’ in de ŽP-app.</small>
     type: fip-coupon
 operators:
   attica:

@@ -5,6 +5,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   free-travel:
     status: valid
@@ -21,6 +23,9 @@ groups:
         **Illimité**
 
         <small>Un nombre illimité de coupons pays peut être demandé (un coupon par demande).</small>
+      nl: |-
+        **Onbeperkt**
+        <small>Een onbeperkt aantal landencoupons aan te vragen (één coupon per aanvraag).</small>
     type: fip-coupon
   coupon-1:
     status: valid
@@ -34,6 +39,9 @@ groups:
       fr: |
         **1 coupon**
         <small>Par an.</small>
+      nl: |-
+        **1 coupon**
+        <small>Per jaar.</small>
     type: fip-coupon
   coupon-2:
     status: valid
@@ -47,6 +55,9 @@ groups:
       fr: |
         **2 coupons**
         <small>Par an.</small>
+      nl: |-
+        **2 coupons**
+        <small>Per jaar.</small>
     type: fip-coupon
   coupon-4:
     status: valid
@@ -60,6 +71,9 @@ groups:
       fr: |
         **4 coupons**
         <small>Par an.</small>
+      nl: |-
+        **4 coupons**
+        <small>Per jaar.</small>
     type: fip-coupon
   coupon-1-onetime:
     status: valid
@@ -73,6 +87,9 @@ groups:
       fr: |
         **1 coupon**
         <small>Unique, dans les 45 mois suivant le départ.</small>
+      nl: |-
+        **1 coupon**
+        <small>Eenmalig, binnen 45 maanden na uitdiensttreding.</small>
     type: fip-coupon
   relatives-sncf-active:
     status: valid
@@ -89,6 +106,9 @@ groups:
         **1 / 3 coupons**
 
         <small>Réseau entier : 1 coupon par an. Région Nord : 3 coupons par an.</small>
+      nl: |-
+        **1 / 3 coupons**
+        <small>Volledige netwerk: 1 coupon per jaar. Région Nord: 3 coupons per jaar.</small>
     type: fip-coupon
 operators:
   attica:

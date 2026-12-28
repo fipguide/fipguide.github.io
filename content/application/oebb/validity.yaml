@@ -5,6 +5,8 @@ groups:
       de: Nicht verfügbar
       en: Not available
       fr: Non disponible
+      nl: |-
+        Niet beschikbaar
     type: fip-coupon
   coupon-1:
     status: valid
@@ -15,6 +17,8 @@ groups:
         **1 coupon** <small>Full-time only</small>
       fr: |
         **1 coupon** <small>Temps plein uniquement</small>
+      nl: |-
+        **1 coupon** <small>Alleen fulltime</small>
     type: fip-coupon
   coupon-1-1:
     status: valid
@@ -27,6 +31,8 @@ groups:
       fr: >
         **1 coupon** <small>Temps plein <hr> Temps partiel (min. 50%): 1
         coupon</small>
+      nl: |-
+        **1 coupon** <small>Fulltime <hr> Parttime (min. 50%): 1 coupon</small>
     type: fip-coupon
   coupon-2-1:
     status: valid
@@ -40,6 +46,8 @@ groups:
       fr: >
         **2 coupons** <small>Temps plein <hr> Temps partiel (min. 50%): 1
         coupon</small>
+      nl: |-
+        **2 coupons** <small>Fulltime <hr> Parttime (min. 50%): 1 coupon</small>
     type: fip-coupon
   coupon-3-1:
     status: valid
@@ -53,6 +61,8 @@ groups:
       fr: >
         **3 coupons** <small>Temps plein <hr> Temps partiel (min. 50%): 1
         coupon</small>
+      nl: |-
+        **3 coupons** <small>Fulltime <hr> Parttime (min. 50%): 1 coupon</small>
     type: fip-coupon
   coupon-y1-9x1-45x0:
     status: valid
@@ -70,6 +80,8 @@ groups:
         **1 / 1 / 0 coupons** <small> Annuel: 1 coupon <hr> **Unique dans les 9
         mois** après le départ à la retraite: 1 coupon <hr> **Unique dans les 45
         mois** après le départ à la retraite: 0 coupon </small>
+      nl: |-
+        **1 / 1 / 0 coupons** <small> Jaarlijks: 1 coupon <hr> **Eenmalig binnen 9 maanden** na pensionering: 1 coupon <hr> **Eenmalig binnen 45 maanden** na pensionering: 0 coupons </small>
     type: fip-coupon
   coupon-y0-9x1-45x1:
     status: valid
@@ -87,6 +99,8 @@ groups:
         **0 / 1 / 1 coupons** <small> Annuel: 0 coupon <hr> **Unique dans les 9
         mois** après le départ à la retraite: 1 coupon <hr> **Unique dans les 45
         mois** après le départ à la retraite: 1 coupon </small>
+      nl: |-
+        **0 / 1 / 1 coupons** <small> Jaarlijks: 0 coupons <hr> **Eenmalig binnen 9 maanden** na pensionering: 1 coupon <hr> **Eenmalig binnen 45 maanden** na pensionering: 1 coupon </small>
     type: fip-coupon
   coupon-y0-9x2-45x1:
     status: valid
@@ -104,6 +118,8 @@ groups:
         **0 / 2 / 1 coupons** <small> Annuel: 0 coupon <hr> **Unique dans les 9
         mois** après le départ à la retraite: 2 coupons <hr> **Unique dans les
         45 mois** après le départ à la retraite: 1 coupon </small>
+      nl: |-
+        **0 / 2 / 1 coupons** <small> Jaarlijks: 0 coupons <hr> **Eenmalig binnen 9 maanden** na pensionering: 2 coupons <hr> **Eenmalig binnen 45 maanden** na pensionering: 1 coupon </small>
     type: fip-coupon
   coupon-y1-9x3-45x0:
     status: valid
@@ -121,6 +137,8 @@ groups:
         **1 / 3 / 0 coupons** <small> Annuel: 1 coupon <hr> **Unique dans les 9
         mois** après le départ à la retraite: 3 coupons <hr> **Unique dans les
         45 mois** après le départ à la retraite: 0 coupon </small>
+      nl: |-
+        **1 / 3 / 0 coupons** <small> Jaarlijks: 1 coupon <hr> **Eenmalig binnen 9 maanden** na pensionering: 3 coupons <hr> **Eenmalig binnen 45 maanden** na pensionering: 0 coupons </small>
     type: fip-coupon
   coupon-y0-9x0-45x1:
     status: valid
@@ -138,6 +156,8 @@ groups:
         **0 / 0 / 1 coupons** <small> Annuel: 0 coupon <hr> **Unique dans les 9
         mois** après le départ à la retraite: 0 coupon <hr> **Unique dans les 45
         mois** après le départ à la retraite: 1 coupon </small>
+      nl: |-
+        **0 / 0 / 1 coupons** <small> Jaarlijks: 0 coupons <hr> **Eenmalig binnen 9 maanden** na pensionering: 0 coupons <hr> **Eenmalig binnen 45 maanden** na pensionering: 1 coupon </small>
     type: fip-coupon
   reduced-50:
     status: valid
@@ -145,6 +165,8 @@ groups:
       de: 50 % Rabatt
       en: 50 % discount
       fr: 50 % de réduction
+      nl: |-
+        50% korting
     type: fip-reduced-ticket
   reduced-no-discount:
     status: invalid
@@ -152,6 +174,8 @@ groups:
       de: Kein Rabatt
       en: No discount
       fr: Pas de réduction
+      nl: |-
+        Geen korting
     type: fip-reduced-ticket
 operators:
   attica:

@@ -12,14 +12,25 @@
 {{- with $page.Resources.Get .Destination -}}
   {{- $image = . -}}
 {{- else -}}
+  {{- range $page.Translations -}}
+    {{- with .Resources.Get $.Destination -}}
+      {{- $image = . -}}
+    {{- end -}}
+  {{- end -}}
   <!-- Otherwise look for the image in the static folders -->
-  {{- with resources.Get .Destination -}}
-    {{- $image = . -}}
+  {{- if not $image -}}
+    {{- with resources.Get .Destination -}}
+      {{- $image = . -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 
 {{- if $image -}}
   {{- partial "image" (dict "image" $image "caption" .Text) -}}
+{{- else if or (strings.HasPrefix .Destination "/") (strings.HasPrefix .Destination "http") -}}
+  <figure>
+    <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy" />
+  </figure>
 {{- else -}}
   {{- warnf "Image resource '%s' could not be found. Used in '%s'" .Destination $page.File.Path -}}
 {{- end -}}
