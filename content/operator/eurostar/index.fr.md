@@ -169,7 +169,6 @@ La réservation de Billets FIP vers ou depuis Londres (Eurostar Bleu) n’est pa
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### Tarif Global FIP
 
 Lors de la réservation, les cartes FIP de tous les voyageurs doivent être présentées.
@@ -180,7 +179,6 @@ Lors de la réservation, les cartes FIP de tous les voyageurs doivent être pré
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### Tarif Global FIP
 
 Lors de la réservation, les cartes FIP de tous les voyageurs doivent être présentées.

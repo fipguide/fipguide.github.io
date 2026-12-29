@@ -132,7 +132,7 @@ Les trains vers l’Italie sont soumis à supplément et réservation obligatoir
 
 - 1ʳᵉ classe : 13€
 - 2ᵉ classe : 11€
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Réservations
 

@@ -138,7 +138,7 @@ Die Züge Richtung Italien sind ab der italienischen Grenze aufschlags- und rese
 
 - 1\. Klasse: 13 €
 - 2\. Klasse: 11 €
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Reservierungen
 

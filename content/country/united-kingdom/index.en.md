@@ -76,7 +76,7 @@ Stena Line Limited and Irish Ferries offer tickets that allow combined train and
 
 - [Information at Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Information at Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}
 
 From Dublin, the Enterprise train also runs to Belfast in Northern Ireland, which can be used at a discount with FIP. To use this train, a FIP Coupon for Ireland (CIE) and Northern Ireland (NIR) or a through FIP 50 Ticket is required.
 
@@ -91,4 +91,4 @@ Stena Line Limited and Irish Ferries offer tickets that allow combined train and
 
 - [Information at Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Information at Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}

@@ -169,7 +169,6 @@ Booking FIP Tickets to or from London (Eurostar Blue) is not possible via the ho
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Global Fare
 
 When booking, the FIP Cards of all travelers must be presented.
@@ -180,7 +179,6 @@ When booking, the FIP Cards of all travelers must be presented.
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Global Fare
 
 When booking, the FIP Cards of all travelers must be presented.

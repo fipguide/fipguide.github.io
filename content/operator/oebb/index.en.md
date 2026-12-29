@@ -208,7 +208,7 @@ Including:
 - S-Bahn Salzburg: S1 Salzburg – Lamprechtshausen, S11 Salzburg – Ostermiething (Salzburger Lokalbahn)
 - S-Bahn Styria: S11 Graz – Übelbach (Steiermarkbahn)
 - S6, S61 Graz – Wies-Eibiswald, S7 Graz – Köflach (Graz-Köflacher Eisenbahn)
-  {{< /confusion >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -229,7 +229,6 @@ FIP Tickets are not valid on ÖBB Postbus. On rail replacement buses, FIP discou
 ### Online
 
 {{% booking id="oebb-website" %}}
-
 ##### Brenner Supplement
 
 {{% float-image

@@ -208,7 +208,7 @@ Exemples :
 - S-Bahn Salzbourg : S1 Salzburg – Lamprechtshausen, S11 Salzburg – Ostermiething (Salzburger Lokalbahn)
 - S-Bahn Styrie : S11 Graz – Übelbach (Steiermarkbahn)
 - S6, S61 Graz – Wies-Eibiswald, S7 Graz – Köflach (Graz-Köflacher Eisenbahn)
-  {{< /confusion >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -229,7 +229,6 @@ Les Billets FIP ne sont pas valables sur ÖBB Postbus. Dans les bus de remplacem
 ### En ligne
 
 {{% booking id="oebb-website" %}}
-
 ##### Supplément Brenner
 
 {{% float-image

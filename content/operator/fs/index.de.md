@@ -208,7 +208,7 @@ Innerhalb Italiens sind die Züge aufschlags- und reservierungspflichtig. Günst
 
 - 1\. Klasse: 13 €
 - 2\. Klasse: 11 €
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Reservierungen
 

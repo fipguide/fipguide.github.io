@@ -17,7 +17,7 @@ Below we explain the general FIP basics. However, specific information may vary 
 
 - [Overview of Railway Operators](/operator "Overview of Railway Operators")
 - [Overview of Countries](/country "Overview of Countries")
-  {{% /highlight %}}
+{{% /highlight %}}
 
 FIP discounts often apply only to rail travel and not to buses, subways, or trams. However, there may be exceptions, which are described on the relevant [operator pages](/operator). In the case of rail replacement buses, FIP discounts apply if the rail replacement service replaces a train where FIP would have been valid.
 
