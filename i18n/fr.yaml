@@ -7,12 +7,15 @@ booking:
     first: 1re classe
     second: 2re classe
   fee: Frais de réservation
+  filter-label: Filtrer les plateformes de réservation
   fip-50: Billets FIP 50
   fip-75: Billets FIP 75
   fip-global-fare: Tarif Global FIP
   not-bookable: non réservable
   reservation: Réservation
   reservation-costs: Frais de réservation
+  results-one: 1 plateforme de réservation affichée
+  results-other: '{{ .Count }} plateformes de réservation affichées'
   send-mail: Envoyer un e-mail
   visit-additional-information-website: Informations complémentaires
   visit-booking-website: Aller sur le site de réservation

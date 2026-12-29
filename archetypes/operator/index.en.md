@@ -126,6 +126,17 @@ Further important information can be added here.
 
 ## Ticket and Reservation Purchase
 
+<!--
+  Add the booking filters that apply to this operator. Remove any that do not apply.
+-->
+
+{{% booking-filters
+  reservations=true
+  fip_global_fare=true
+  fip_50=true
+  fip_75=true
+%}}
+
 ### Online
 
 <!--

@@ -126,6 +126,17 @@ D’autres informations importantes peuvent être ajoutées ici.
 
 ## Achat de billets et réservations
 
+<!--
+  Ajoutez les filtres de réservation qui s’appliquent à cet opérateur. Supprimez ceux qui ne s’appliquent pas.
+-->
+
+{{% booking-filters
+  reservations=true
+  fip_global_fare=true
+  fip_50=true
+  fip_75=true
+%}}
+
 ### En ligne
 
 <!--

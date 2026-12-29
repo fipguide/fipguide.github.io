@@ -399,6 +399,7 @@ collection_groups:
               - "fip-validity"
               - "train-category"
               - "booking"
+              - "booking-filters"
               - "button"
               - "dialog"
               - "dialog-trigger"

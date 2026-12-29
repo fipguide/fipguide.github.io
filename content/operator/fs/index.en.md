@@ -302,6 +302,11 @@ For FIP 50 Tickets, the price is likewise made up of the supplement and a 50% di
 | `ICN` InterCity Notte | 50% Tariffa Regionale + Combio Servizio | Combio Servizio        | Combio Servizio Notte     |
 | Regional              | 50% Tariffa Regionale                   | No supplement required | No supplement required    |
 
+{{% booking-filters
+  reservations=true
+  fip_50=true
+%}}
+
 ### Online
 
 {{% booking id="db-website-fip-db"
