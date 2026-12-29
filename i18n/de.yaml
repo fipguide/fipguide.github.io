@@ -291,7 +291,7 @@ routePlanner:
   fromPlaceholder: z. B. Brüssel-Midi
   internationalJourney: 'Internationale Fahrt! Bitte prüfe die Grenzpunkte auf den Länderseiten:'
   loading: Verbindungen werden gesucht…
-  mapDescription: Die interaktive Karte zeigt deine Route und ihre Grenzpunkte.
+  mapDescription: Zusätzlich zur Route bieten wir eine interaktive Karte an.
   mapTitle: Route und Grenzpunkte
   noResults: Keine Verbindungen gefunden.
   openGitHubIssue: GitHub-Issue öffnen

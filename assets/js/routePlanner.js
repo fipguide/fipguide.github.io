@@ -477,10 +477,10 @@ function renderLeg({ leg, fipStatus, borderPoints }) {
     const mins = Math.round(leg.duration / 60);
     return `
       <div class="o-route-planner__leg o-route-planner__leg--walk">
-        <div class="o-route-planner__leg-icon">🚶</div>
-        <div class="o-route-planner__leg-info">
-          <span class="o-route-planner__leg-walk">${cfg.labels.walk} ${mins}min</span>
+        <div class="o-route-planner__leg-icon">
+          <span class="a-icon" aria-hidden="true" style="--icon-url: url('/icons/material-symbols-rounded/directions_walk.svg');"></span>
         </div>
+        <span class="o-route-planner__leg-walk">${cfg.labels.walk} ${mins}min</span>
       </div>`;
   }
 

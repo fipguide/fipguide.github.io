@@ -282,7 +282,7 @@ routePlanner:
   fromPlaceholder: e.g. Brussels-Midi
   internationalJourney: 'International journey! Please check the border points on the country pages:'
   loading: Searching for connections…
-  mapDescription: The interactive map shows your route and its border points.
+  mapDescription: In addition to the route, we offer an interactive map.
   mapTitle: Route and border points
   noResults: No connections found.
   openGitHubIssue: Open GitHub issue

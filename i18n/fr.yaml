@@ -296,7 +296,7 @@ routePlanner:
     Trajet international ! Veuillez vérifier les points frontières sur les pages
     des pays :
   loading: Recherche de connexions…
-  mapDescription: La carte interactive affiche votre itinéraire et ses points frontières.
+  mapDescription: En plus de l’itinéraire, nous proposons une carte interactive.
   mapTitle: Itinéraire et points frontières
   noResults: Aucune connexion trouvée.
   openGitHubIssue: Ouvrir un ticket GitHub
