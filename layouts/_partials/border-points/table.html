@@ -15,11 +15,7 @@
           <td>
             {{- range $index, $point := .points -}}
               {{- if $index }}{{ ", " }}{{ end -}}
-              {{- if reflect.IsMap $point -}}
-                {{- $point.name -}}
-              {{- else -}}
-                {{- $point -}}
-              {{- end -}}
+              {{- $point.name -}}
             {{- end -}}
           </td>
         </tr>

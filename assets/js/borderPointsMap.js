@@ -1,3 +1,26 @@
+/**
+ * Renders the border points of a country as an interactive Leaflet map.
+ *
+ * Every element with `data-border-points-map` gets a map with one marker per
+ * border point location, the country outline and OpenStreetMap and
+ * OpenRailwayMap tiles. The map only loads after the visitor has consented to
+ * the external tile requests. The consent is stored in localStorage and shared
+ * between all maps and browser tabs. Inside a <details> element, the map is
+ * created when the element is opened.
+ *
+ * Terminology:
+ * - Point: a border point with a name, a type (station, border crossing or
+ *   ferry) and coordinates, belonging to one table row.
+ * - Location: all points with the same type and coordinates. Each location gets
+ *   one marker.
+ * - Entry: a point name within a location, shown as one section of the popup.
+ * - Row: a row of the border points table, i.e. one border between the current
+ *   country and a neighboring one. Points reference it by index.
+ * - Parties: the two sides of a border, each a country with its operators. They
+ *   are rendered on the server as one `data-map-parties` template per row and
+ *   cloned into the popup.
+ */
+
 import {
   control,
   divIcon,
@@ -22,12 +45,21 @@ try {
   storage = null;
 }
 
+/**
+ * Updates the in-memory consent state and notifies all maps on the page if it
+ * changed.
+ * @param {boolean} granted
+ */
 function setConsent(granted) {
   if (optedIn === granted) return;
   optedIn = granted;
   consentChanges.dispatchEvent(new Event("change"));
 }
 
+/**
+ * Persists the consent in localStorage (if available) and applies it.
+ * @param {boolean} granted
+ */
 function saveConsent(granted) {
   try {
     if (granted) storage?.setItem(consentKey, "granted");
@@ -38,6 +70,9 @@ function saveConsent(granted) {
   setConsent(granted);
 }
 
+/**
+ * Keeps the consent in sync when it is changed in another browser tab.
+ */
 window.addEventListener("storage", (event) => {
   if (
     event.storageArea === storage &&
@@ -47,10 +82,147 @@ window.addEventListener("storage", (event) => {
   }
 });
 
-for (const root of document.querySelectorAll("[data-border-points-map]")) {
-  if (root.hasAttribute("data-map-initialized")) continue;
-  root.setAttribute("data-map-initialized", "");
+/**
+ * Groups the border points by type and coordinates, so that points sharing a
+ * location result in a single marker. Each location maps the point names to
+ * the indexes of the table rows (parties) they belong to.
+ * @param {Array<object>} points
+ * @returns {Map<string, object>}
+ */
+function groupByLocation(points) {
+  const locations = new Map();
+  for (const point of points) {
+    const key = `${point.type}:${point.coordinates}`;
+    if (!locations.has(key)) {
+      locations.set(key, { ...point, entries: new Map() });
+    }
+    const entries = locations.get(key).entries;
+    if (!entries.has(point.name)) entries.set(point.name, new Set());
+    entries.get(point.name).add(point.row);
+  }
+  return locations;
+}
 
+/**
+ * Builds the popup content of a location: one entry per point name, each with
+ * the parties of its rows cloned from the server-rendered templates.
+ * @param {object} location
+ * @param {NodeListOf<HTMLTemplateElement>} parties
+ * @returns {HTMLElement}
+ */
+function createPopupContent(location, parties) {
+  const content = document.createElement("div");
+  for (const [name, rows] of location.entries) {
+    const entry = document.createElement("div");
+    entry.className = "o-border-points-map__popup-entry";
+    const title = document.createElement("strong");
+    title.textContent = name;
+    entry.append(title);
+    for (const row of rows) {
+      entry.append(parties[row].content.cloneNode(true));
+    }
+    content.append(entry);
+  }
+  return content;
+}
+
+/**
+ * Adds one marker with a popup per location.
+ * @param {import("leaflet").Map} leafletMap
+ * @param {Map<string, object>} locations
+ * @param {NodeListOf<HTMLTemplateElement>} parties
+ * @returns {import("leaflet").FeatureGroup} The group containing all markers.
+ */
+function addMarkers(leafletMap, locations, parties) {
+  const markers = featureGroup().addTo(leafletMap);
+  for (const location of locations.values()) {
+    const [longitude, latitude] = location.coordinates;
+    marker([latitude, longitude], {
+      title: [...location.entries.keys()].join(" / "),
+      icon: divIcon({
+        className: `o-border-points-map__marker o-border-points-map__marker--${location.type}`,
+        iconSize: [14, 14],
+      }),
+    })
+      .bindPopup(createPopupContent(location, parties))
+      .addTo(markers);
+  }
+  return markers;
+}
+
+/**
+ * Adds the OpenStreetMap base layer and the OpenRailwayMap overlay.
+ * @param {import("leaflet").Map} leafletMap
+ * @param {() => void} onError Called whenever a tile fails to load.
+ */
+function addTileLayers(leafletMap, onError) {
+  tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+  })
+    .on("tileerror", onError)
+    .addTo(leafletMap);
+  tileLayer("https://tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png", {
+    minZoom: 2,
+    maxZoom: 19,
+    referrerPolicy: "strict-origin-when-cross-origin",
+  })
+    .on("tileerror", onError)
+    .addTo(leafletMap);
+}
+
+/**
+ * Adds a map control with the privacy notice.
+ * @param {import("leaflet").Map} leafletMap
+ * @param {HTMLTemplateElement} template
+ * @param {() => void} onRevoke Called when the notice's button is clicked.
+ */
+function addPrivacyControl(leafletMap, template, onRevoke) {
+  const notice = template.content.firstElementChild.cloneNode(true);
+  DomEvent.disableClickPropagation(notice);
+  notice.querySelector("button").addEventListener("click", onRevoke);
+  const privacyControl = control({ position: "bottomleft" });
+  privacyControl.onAdd = () => notice;
+  privacyControl.addTo(leafletMap);
+}
+
+/**
+ * Adds the zoom buttons with translated titles.
+ * @param {import("leaflet").Map} leafletMap
+ * @param {string} zoomInTitle
+ * @param {string} zoomOutTitle
+ */
+function addZoomControl(leafletMap, zoomInTitle, zoomOutTitle) {
+  control.zoom({ zoomInTitle, zoomOutTitle }).addTo(leafletMap);
+}
+
+/**
+ * Fetches the country outline, draws it on the map and extends the bounds to
+ * include it. Does nothing if the request was aborted in the meantime.
+ * @param {import("leaflet").Map} leafletMap
+ * @param {import("leaflet").LatLngBounds} bounds
+ * @param {string} url
+ * @param {AbortSignal} signal
+ * @throws {Error} If the outline cannot be loaded.
+ */
+async function addOutline(leafletMap, bounds, url, signal) {
+  const response = await fetch(url, { signal });
+  if (!response.ok) throw new Error("Country outline unavailable");
+  const outline = await response.json();
+  if (signal.aborted) return;
+  geoJSON(outline, {
+    interactive: false,
+    style: { color: "#5b3091", weight: 3, fill: false },
+  }).addTo(leafletMap);
+  bounds.extend(GeoJSON.coordsToLatLngs(outline.coordinates[0]));
+}
+
+/**
+ * Sets up one border points map element: shows the consent prompt, and creates
+ * or removes the Leaflet map depending on the consent and the state of a
+ * surrounding <details> element.
+ * @param {HTMLElement} root
+ */
+function initBorderPointsMap(root) {
   const consent = root.querySelector("[data-map-consent]");
   const expander = root.closest("details");
   const toggle = root.querySelector("[data-map-toggle]");
@@ -60,19 +232,14 @@ for (const root of document.querySelectorAll("[data-border-points-map]")) {
   const privacyTemplate = root.querySelector("[data-map-privacy-control]");
   const attribution = root.querySelector("[data-map-attribution]");
   const parties = root.querySelectorAll("[data-map-parties]");
-  const locations = new Map();
-  for (const point of JSON.parse(root.dataset.points)) {
-    const key = `${point.type}:${point.coordinates}`;
-    if (!locations.has(key)) {
-      locations.set(key, { ...point, entries: new Map() });
-    }
-    const entries = locations.get(key).entries;
-    if (!entries.has(point.name)) entries.set(point.name, new Set());
-    entries.get(point.name).add(point.row);
-  }
+  const locations = groupByLocation(JSON.parse(root.dataset.points));
   let activeMap;
   let outlineRequest;
 
+  /**
+   * Creates the Leaflet map with all controls, layers and markers, then zooms
+   * to fit the markers and the country outline.
+   */
   async function showMap() {
     panel.hidden = false;
     error.hidden = true;
@@ -82,93 +249,42 @@ for (const root of document.querySelectorAll("[data-border-points-map]")) {
       scrollWheelZoom: false,
       zoomControl: false,
     });
-
     activeMap.attributionControl
       .setPrefix(false)
       .addAttribution(attribution.innerHTML.trim());
 
-    const notice = privacyTemplate.content.firstElementChild.cloneNode(true);
-    DomEvent.disableClickPropagation(notice);
-    notice.querySelector("button").addEventListener("click", () => {
+    addPrivacyControl(activeMap, privacyTemplate, () => {
       saveConsent(false);
       toggle.focus();
     });
-    const privacyControl = control({ position: "bottomleft" });
-    privacyControl.onAdd = () => notice;
-    privacyControl.addTo(activeMap);
-
-    control
-      .zoom({
-        zoomInTitle: root.dataset.zoomInLabel,
-        zoomOutTitle: root.dataset.zoomOutLabel,
-      })
-      .addTo(activeMap);
-
-    const showTileError = () => {
+    addZoomControl(
+      activeMap,
+      root.dataset.zoomInLabel,
+      root.dataset.zoomOutLabel,
+    );
+    addTileLayers(activeMap, () => {
       error.hidden = false;
-    };
-    tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-    })
-      .on("tileerror", showTileError)
-      .addTo(activeMap);
-    tileLayer("https://tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png", {
-      minZoom: 2,
-      maxZoom: 19,
-      referrerPolicy: "strict-origin-when-cross-origin",
-    })
-      .on("tileerror", showTileError)
-      .addTo(activeMap);
+    });
 
-    const markers = featureGroup().addTo(activeMap);
-    for (const point of locations.values()) {
-      const [longitude, latitude] = point.coordinates;
-      const label = document.createElement("div");
-      for (const [name, rows] of point.entries) {
-        const entry = document.createElement("div");
-        entry.className = "o-border-points-map__popup-entry";
-        const title = document.createElement("strong");
-        title.textContent = name;
-        entry.append(title);
-        for (const row of rows) {
-          entry.append(parties[row].content.cloneNode(true));
-        }
-        label.append(entry);
-      }
-      marker([latitude, longitude], {
-        title: [...point.entries.keys()].join(" / "),
-        icon: divIcon({
-          className: `o-border-points-map__marker o-border-points-map__marker--${point.type}`,
-          iconSize: [14, 14],
-        }),
-      })
-        .bindPopup(label)
-        .addTo(markers);
-    }
+    const bounds = addMarkers(activeMap, locations, parties).getBounds();
 
-    const bounds = markers.getBounds();
     if (root.dataset.outline) {
       outlineRequest = new AbortController();
       const { signal } = outlineRequest;
       try {
-        const response = await fetch(root.dataset.outline, { signal });
-        if (!response.ok) throw new Error("Country outline unavailable");
-        const outline = await response.json();
-        if (signal.aborted) return;
-        geoJSON(outline, {
-          interactive: false,
-          style: { color: "#5b3091", weight: 3, fill: false },
-        }).addTo(activeMap);
-        bounds.extend(GeoJSON.coordsToLatLngs(outline.coordinates[0]));
+        await addOutline(activeMap, bounds, root.dataset.outline, signal);
       } catch {
-        if (signal.aborted) return;
-        error.hidden = false;
+        if (!signal.aborted) error.hidden = false;
       }
+      if (signal.aborted) return;
     }
 
     activeMap.fitBounds(bounds, { padding: [24, 24], maxZoom: 12 });
   }
 
+  /**
+   * Cancels a pending outline request and removes the Leaflet map.
+   */
   function hideMap() {
     outlineRequest?.abort();
     activeMap.remove();
@@ -177,6 +293,10 @@ for (const root of document.querySelectorAll("[data-border-points-map]")) {
     toggle.setAttribute("aria-expanded", "false");
   }
 
+  /**
+   * Brings the map in line with the consent and the expanded state: removes it
+   * without consent, creates it on first display and otherwise resizes it.
+   */
   function updateMap() {
     consent.hidden = optedIn;
     if (!optedIn) {
@@ -196,4 +316,10 @@ for (const root of document.querySelectorAll("[data-border-points-map]")) {
   expander?.addEventListener("toggle", updateMap);
   consentChanges.addEventListener("change", updateMap);
   updateMap();
+}
+
+for (const root of document.querySelectorAll("[data-border-points-map]")) {
+  if (root.hasAttribute("data-map-initialized")) continue;
+  root.setAttribute("data-map-initialized", "");
+  initBorderPointsMap(root);
 }

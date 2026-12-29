@@ -1,3 +1,16 @@
+/**
+ * Builds simplified country outlines for the border points map.
+ *
+ * Reads `params.openstreetmap_relation` from each country page in
+ * content/country/, downloads the matching boundary from
+ * polygons.openstreetmap.fr, simplifies it into a MultiLineString and writes it
+ * to assets/border-points/generated/{country}-{relation}.geojson.
+ *
+ * Downloads are cached for 7 days (override the location with the
+ * BORDER_POINTS_CACHE_DIR environment variable). A stale cache entry is used as
+ * a fallback if a download fails.
+ */
+
 import {
   mkdir,
   readdir,
@@ -40,6 +53,12 @@ for (let offset = 0; offset < countries.length; offset += batchSize) {
   );
 }
 
+/**
+ * Collects the OpenStreetMap relation of every country page that defines
+ * `params.openstreetmap_relation` in its front matter.
+ * @returns {Promise<Array<[string, number]>>} Unique [country, relation] pairs.
+ * @throws {Error} If a page has no front matter or an invalid relation.
+ */
 async function readCountryRelations() {
   const contentDirectory = fileURLToPath(
     new URL("../content/country/", import.meta.url),
@@ -74,6 +93,15 @@ async function readCountryRelations() {
   return [...relations.values()];
 }
 
+/**
+ * Returns the outline of a country, from the cache if it is younger than 7
+ * days, otherwise freshly downloaded and cached. If the download fails, a stale
+ * cache entry is used.
+ * @param {string} country
+ * @param {number} relation
+ * @returns {Promise<string | Buffer>} The GeoJSON outline.
+ * @throws {Error} If the download fails and there is no cached outline.
+ */
 async function loadOutline(country, relation) {
   const cachePath = join(cacheDirectory, `${country}-${relation}.geojson`);
   const cached = await stat(cachePath).catch((error) => {
@@ -97,6 +125,13 @@ async function loadOutline(country, relation) {
   return outline;
 }
 
+/**
+ * Downloads the boundary polygon of a relation as GeoJSON. Retries once after a
+ * timeout or network error.
+ * @param {number} relation
+ * @returns {Promise<object>} The GeoJSON geometry.
+ * @throws {Error} If the request fails with an HTTP error or twice in a row.
+ */
 async function fetchPolygon(relation) {
   const url = `https://polygons.openstreetmap.fr/relation/${relation}.geojson`;
   const fetchRaw = async () => {
@@ -119,6 +154,13 @@ async function fetchPolygon(relation) {
   }
 }
 
+/**
+ * Converts a Polygon or MultiPolygon into a MultiLineString of simplified
+ * rings, with the rings of the polygon with the largest area first.
+ * @param {{ type: string, coordinates: Array }} geometry
+ * @returns {{ type: "MultiLineString", coordinates: Array }}
+ * @throws {Error} If the geometry is not a non-empty Polygon or MultiPolygon.
+ */
 function makeOutline({ type, coordinates }) {
   const polygons = type === "Polygon" ? [coordinates] : coordinates;
   if (!["Polygon", "MultiPolygon"].includes(type) || !polygons?.length) {
@@ -139,6 +181,11 @@ function makeOutline({ type, coordinates }) {
   return { type: "MultiLineString", coordinates: lines };
 }
 
+/**
+ * Calculates the area of a ring with the shoelace formula.
+ * @param {Array<[number, number]>} ring
+ * @returns {number} The area in squared coordinate units.
+ */
 function ringArea(ring) {
   let area = 0;
   for (let index = 1; index < ring.length; index += 1) {
@@ -149,6 +196,12 @@ function ringArea(ring) {
   return Math.abs(area / 2);
 }
 
+/**
+ * Writes a file via a temporary file and a rename, so readers never see a
+ * partially written file.
+ * @param {string} path
+ * @param {string | Buffer} contents
+ */
 async function writeAtomically(path, contents) {
   const temporary = `${path}.${process.pid}.tmp`;
   await writeFile(temporary, contents);
