@@ -259,6 +259,11 @@ startpage:
   destination-preposition: nach
   destination-suffix: reisen
   explore: Guide entdecken
+  stats-countries: Länder
+  stats-faq: FAQ-Einträge
+  stats-issuers: FIP Ausweis Aussteller
+  stats-members: Community-Mitglieder
+  stats-operators: Betreiber
 support:
   text: >
     Du möchtest dein Wissen rund um FIP-Regelungen teilen? Schau im Bereich

@@ -262,6 +262,11 @@ startpage:
   destination-preposition: en
   destination-suffix: avec FIP
   explore: Explorer le guide
+  stats-countries: Pays
+  stats-faq: Questions dans la FAQ
+  stats-issuers: Émetteurs de la carte FIP
+  stats-members: Membres de la communauté
+  stats-operators: Opérateurs
 support:
   text: >-
     Vous souhaitez partager vos connaissances sur les réglementations FIP ?

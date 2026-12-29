@@ -1,0 +1,28 @@
+{{- $countries := site.GetPage "country" -}}
+<div class="o-startpage__ticker" data-pagefind-ignore="all">
+  <div class="o-startpage__ticker-track">
+    {{ range $copy := slice 1 2 }}
+      <ul
+        class="o-startpage__ticker-list"
+        {{- if eq $copy 2 }}
+          aria-hidden="true"
+        {{- end }}
+      >
+        {{ range $countries.Pages }}
+          <li>
+            <a
+              class="o-startpage__ticker-link"
+              href="{{ .RelPermalink }}"
+              {{- if eq $copy 2 }}
+                tabindex="-1"
+              {{- end }}
+            >
+              {{ partial "flag" (dict "country" .File.ContentBaseName) }}
+              <span>{{ .Title }}</span>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </div>
+</div>

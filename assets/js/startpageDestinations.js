@@ -116,7 +116,6 @@ function initStartpageDestinations() {
       clearTimeout(leavingTimers.get(entry.img));
       entry.img.classList.remove("is-leaving");
       entry.img.classList.add("is-active");
-      slides.parentElement.classList.add("has-slide");
       activeSlide = entry.img;
     });
   }

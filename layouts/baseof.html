@@ -26,7 +26,11 @@
         class="o-bookingpage"
       {{- end -}}
     >
-      <div class="o-container">
+      <div
+        {{- if not .IsHome }}
+          class="o-container"
+        {{- end }}
+      >
         {{ block "main" . }}{{ end }}
       </div>
     </main>

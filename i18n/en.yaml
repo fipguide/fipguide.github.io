@@ -253,6 +253,11 @@ startpage:
   destination-preposition: to
   destination-suffix: with FIP
   explore: Explore the guide
+  stats-countries: Countries
+  stats-faq: FAQ entries
+  stats-issuers: FIP Card issuers
+  stats-members: Community members
+  stats-operators: Operators
 support:
   text: >-
     Would you like to share your knowledge about FIP regulations? Check out the
