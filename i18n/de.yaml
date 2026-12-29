@@ -250,6 +250,8 @@ satellite:
 search:
   open-aria-label: Suchbereich öffnen
 skipToContent: Zum Inhalt springen
+startpage:
+  explore: Guide entdecken
 support:
   text: >
     Du möchtest dein Wissen rund um FIP-Regelungen teilen? Schau im Bereich

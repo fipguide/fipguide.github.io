@@ -1,6 +1,11 @@
 <div class="m-teaser m-teaser--shortcut-tile">
-  <a href="{{ .RelPermalink }}" class="m-teaser__wrapper">
-    <h2 class="m-teaser__headline">{{ .Title }}</h2>
-    {{- partial "icon" "arrow_forward" -}}
+  <a href="{{ .page.RelPermalink }}" class="m-teaser__wrapper">
+    <div class="m-teaser__shortcut-content">
+      <span class="m-teaser__icon">{{ partial "icon" .icon }}</span>
+      <h3 class="m-teaser__headline">{{ .page.Title }}</h3>
+    </div>
+    <span class="m-teaser__shortcut-arrow">
+      {{ partial "icon" "arrow_forward" }}
+    </span>
   </a>
 </div>
