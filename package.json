@@ -21,6 +21,7 @@
     "@fontsource/roboto": "^6.0.0",
     "@fontsource/sansita": "^6.0.0",
     "@material-symbols/svg-700": "^0.51.0",
+    "@motis-project/motis-client": "^2.10.2",
     "@panzoom/panzoom": "^4.6.2",
     "@sveltia/cms": "^5.26.1",
     "pagefind": "^1.6.0",

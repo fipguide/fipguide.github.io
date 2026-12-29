@@ -1,6 +1,7 @@
 ---
 title: Ungarn
 params:
+  iso_code: HU
   operators_without_fip:
     - RegioJet
     - BKV Zrt. (Budapesti Közlekedési Zártkörűen Működő Részvénytársaság)

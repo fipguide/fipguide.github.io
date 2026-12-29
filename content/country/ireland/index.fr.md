@@ -1,6 +1,7 @@
 ---
 title: Irlande
 params:
+  iso_code: IE
   operators_without_fip:
     - Transdev (Luas - Tramway de Dublin)
   border_points:

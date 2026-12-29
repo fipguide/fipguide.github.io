@@ -1,6 +1,7 @@
 ---
 title: Irland
 params:
+  iso_code: IE
   operators_without_fip:
     - Transdev (Luas - Straßenbahn Dublin)
   border_points:

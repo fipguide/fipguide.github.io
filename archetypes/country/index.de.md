@@ -1,12 +1,11 @@
 ---
 title: "{{ .File.ContentBaseName | title }}" # Ändere den Name auf den deutschen Ländernamen
 params:
+  iso_code: # ISO 3166-1 alpha-2 Code, z. B. DE
   operators_without_fip:
-    -  # Liste Betreiber, die kein FIP akzeptieren
-  border_points:
-    -  # Grenzpunkt-IDs im Uhrzeigersinn, startend im Norden des Landes, wie in `content/country/borderpoints.de.yaml` definiert
-  border_points_footnotes:
-    -  # Optionale Fußnoten unter der Grenzpunkt-Tabelle
+    -  # Betreibername
+  border_points: []
+  border_points_footnotes: []
 content_images:
   - "image.webp"
 ---

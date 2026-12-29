@@ -128,3 +128,42 @@ That's the recommended way. However, you can still use other frontend ends like 
 
 - Use the [BEM methodology](https://getbem.com/) for CSS class names.
 - Organize reusable UI components according to Atomic Design, and use BEM for their class names.
+
+### Route planner and Transitous mappings
+
+The route planner in `assets/js/routePlanner.js` uses Transitous to geocode places and request itineraries. Each returned transit leg is matched against the mapping data loaded from `/{language}/transitous-mapping.json`. Hugo generates this JSON from `transitous.yaml` page resources:
+
+- `content/operator/<operator>/transitous.yaml` contains rules for an operator.
+- `content/country/<country>/transitous.yaml` identifies operators that do not accept FIP in that country. A matching country rule is treated as not accepting FIP and links to that country page.
+
+An operator rule has a JavaScript expression in `query` and may include fields such as:
+
+```yaml
+- query: >-
+    agencyName == "DB Fernverkehr AG" &&
+    displayName.startsWith("ICE") &&
+    ((fromCountry == "DE" && toCountry == "FR") ||
+    (fromCountry == "FR" && toCountry == "DE"))
+  category: ice
+  fip_accepted: true
+  reservation_required: true
+  priority: 10
+  border_point: "Kehl (Gr)"
+  message:
+    en: "Reservation required for cross-border journeys to France."
+    de: "Reservierungspflicht bei grenzüberschreitenden Fahrten nach Frankreich."
+    fr: "Réservation obligatoire pour les trajets transfrontaliers vers la France."
+```
+
+`query` is evaluated as JavaScript against fields from the Transitous leg. Available names include `agencyId`, `agencyName`, `routeShortName`, `displayName`, `mode`, `routeId`, `tripShortName`, `fromStopId`, `toStopId`, `fromName`, `toName`, `fromCountry`, `toCountry`, and `startTime`. The country fields are ISO country codes resolved from the leg’s stops. Use the planner’s debug dialog to inspect the matched leg fields and query when adding or troubleshooting a rule.
+
+All operator and country rules are sorted by descending `priority` (default `0`); the first matching rule wins. Give narrow exceptions a higher priority than general rules, and keep a general fallback after them. Rules with the same priority can be ambiguous, so prefer distinct priorities when they overlap.
+
+For operator rules:
+
+- `category` links to the matching train-category section on the operator page.
+- `fip_accepted` can be `true`, `false`, or `"partially"`; omit it when the rule should inherit the category’s FIP status.
+- `reservation_required` can be `true`, `false`, or `"partially"`. A value provided here takes precedence over Transitous’ reservation data, including an explicit `false`. If omitted, `COMPULSORY` from the API shows the reservation-required badge and `NONE` does not.
+- `message` is optional localized content (`en`, `de`, and `fr`) shown with the leg. `border_point` adds a border-point label, and `disable_border_warning` suppresses the automatic international-journey warning.
+
+Use the API values and the actual leg endpoints when writing rules: an operator or train name alone may match multiple services with different FIP or reservation conditions. Transitous data can be incomplete, so retain explicit mapping rules where the guide has more specific or current information.

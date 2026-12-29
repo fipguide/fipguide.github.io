@@ -1,6 +1,7 @@
 ---
 title: Slowakei
 params:
+  iso_code: SK
   operators_without_fip:
     - RegioJet
     - Leo Express

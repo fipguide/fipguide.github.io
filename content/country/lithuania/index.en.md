@@ -1,6 +1,7 @@
 ---
 title: Lithuania
 params:
+  iso_code: LT
   operators_without_fip:
     - Aukštaitijos siaurasis geležinkelis (heritage railway)
   border_points:

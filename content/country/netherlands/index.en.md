@@ -1,6 +1,7 @@
 ---
 title: Netherlands
 params:
+  iso_code: NL
   operators_without_fip:
     - Arriva Nederland
     - Breng

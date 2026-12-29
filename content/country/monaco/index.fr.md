@@ -1,5 +1,7 @@
 ---
 title: Monaco
+params:
+  iso_code: MC
 content_images:
   - image.webp
 ---

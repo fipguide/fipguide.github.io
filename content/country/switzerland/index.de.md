@@ -1,6 +1,7 @@
 ---
 title: Schweiz
 params:
+  iso_code: CH
   operators_without_fip:
     - European Sleeper
     - Heimwehfluhbahn (Interlaken – Heimwehfluh)

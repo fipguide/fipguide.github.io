@@ -1,6 +1,7 @@
 ---
 title: Denmark
 params:
+  iso_code: DK
   operators_without_fip:
     - Lokaltog
     - Øresundståg

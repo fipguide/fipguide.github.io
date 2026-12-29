@@ -1,6 +1,7 @@
 ---
 title: Vereinigtes Königreich
 params:
+  iso_code: GB
   operators_without_fip:
     - Blackpool Tramway
     - Caledonian MacBrayne Ferries

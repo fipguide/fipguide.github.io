@@ -1,6 +1,7 @@
 ---
 title: Belgique
 params:
+  iso_code: BE
   operators_without_fip:
     - European Sleeper
     - OUIGO
