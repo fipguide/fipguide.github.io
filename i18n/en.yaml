@@ -14,6 +14,8 @@ booking:
   not-bookable: not bookable
   reservation: Reservation
   reservation-costs: Reservation Costs
+  results-one: 1 booking platform shown
+  results-other: '{{ .Count }} booking platforms shown'
   send-mail: Send email
   visit-additional-information-website: Additional Information
   visit-booking-website: To Booking Website

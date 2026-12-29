@@ -29,4 +29,13 @@
       </button>
     {{- end -}}
   </div>
+  <p
+    class="sr-only"
+    role="status"
+    aria-live="polite"
+    aria-atomic="true"
+    data-booking-filter-status
+    data-message-one="{{ T "booking.results-one" }}"
+    data-message-other="{{ T "booking.results-other" (dict "Count" "__COUNT__") }}"
+  ></p>
 {{- end -}}
