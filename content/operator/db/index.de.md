@@ -472,6 +472,10 @@ Dieser Betreiber ist Teil von HOTNAT (Hop on the Next Available Train). [Weitere
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
 
+### Stornierung
+
+Vor dem ersten Reisetag ist die Stornierung kostenfrei. Ab dem ersten Reisetag wird ein Entgelt von 30,00 € erhoben.
+
 ## Loungezugang
 
 DB Lounges an ausgewählten größeren Bahnhöfen sind mit FIP Freifahrtscheinen und FIP 50 Tickets nicht zugänglich. Weitere Informationen stehen auf der [Informationsseite zu den DB Lounges](https://www.bahn.de/service/zug/db-lounge).

@@ -11,6 +11,6 @@ Avant d’utiliser le calculateur fiscal, familiarisez-vous avec les principes g
 Nous n’assumons aucune responsabilité ni garantie quant à l’exactitude des données calculées. Les résultats sont fournis à titre indicatif, sont sans engagement, peuvent contenir des erreurs et ne constituent pas un conseil fiscal.
 {{% /highlight %}}
 
-## Calculateur d’imposition 2026
+## Calculateur d’imposition 2027
 
 {{< taxation-embed >}}

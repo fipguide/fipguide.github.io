@@ -398,10 +398,10 @@ FIP-Freifahrtscheine für die 1. Klasse lohnen sich bei der PKP nur bedingt. Sin
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782287-poland.html)
 
-[^2]: [PKP Intercity - EIP](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-premium-eip.html)
+[^2]: [PKP Intercity - EIP](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip)
 
-[^3]: [PKP Intercity - EIC](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/express-intercity-eic.html)
+[^3]: [PKP Intercity - EIC](https://www.intercity.pl/en/site/for-passengers/trains/about-eic.html)
 
-[^4]: [PKP Intercity - IC](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/intercity-ic.html)
+[^4]: [PKP Intercity - IC](https://www.intercity.pl/en/site/for-passengers/trains/intercity/)
 
-[^5]: [PKP Intercity - TLK](https://www.intercity.pl/de/site/fur-fahrgast/informacje/unsere-zuge/twoje-linie-kolejowe-tlk.html)
+[^5]: [PKP Intercity - TLK](https://www.intercity.pl/en/site/for-passengers/trains/about-tlk.html)

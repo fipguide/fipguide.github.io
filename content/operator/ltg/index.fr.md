@@ -110,7 +110,7 @@ Le transport de vélos est possible dans tous les trains. Dans les trains avec r
 
 ## Accès aux salons
 
-Le salon VIP de LTG Link à la gare de Vilnius est accessible gratuitement avec un Coupon FIP ou un Billet FIP 50 de 1re classe pour les trajets d’au moins une heure. Les billets FIP des autres classes ne donnent pas accès gratuitement au salon. Consultez la [page d’information de LTG Link sur le salon](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+Le salon VIP de LTG Link à la gare de Vilnius est accessible gratuitement avec un Coupon FIP ou un Billet FIP 50 de 1re classe pour les trajets d’au moins une heure. Les billets FIP des autres classes ne donnent pas accès gratuitement au salon. Consultez la [page d’information de LTG Link sur le salon](https://ltglink.lt/en/vip-lounge).
 
 ## Recommandations
 

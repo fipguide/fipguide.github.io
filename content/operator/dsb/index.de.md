@@ -120,6 +120,18 @@ Die S-Bahn Kopenhagen wird ebenfalls von der DSB betrieben und kann daher auch m
 
 {{% /train-category %}}
 
+{{% train-category
+    id="bus"
+    title="Bus"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
+%}}
+
+FIP-Vergünstigungen gelten nicht in Bussen. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+
+{{% /train-category %}}
+
 ## Ticket- und Reservierungskauf
 
 ### Online
@@ -182,6 +194,10 @@ Die S-Bahn Kopenhagen wird ebenfalls von der DSB betrieben und kann daher auch m
 
 Bei FIP 50 Tickets kann die Reise zwischenzeitlich unterbrochen werden, muss jedoch vom Zugpersonal bestätigt werden.[^1]
 
+### Schienenersatzverkehr
+
+In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+
 ### Kopenhagen Flughafen
 
 FIP-Angebote sind nicht gültig in Øresundståg-Zügen von Københavns Hovedbanegård (Kopenhagen Hauptbahnhof) bis Københavns Lufthavn Station (Bahnhof Kopenhagen Flughafen), da diese nicht von der DSB betrieben werden.
@@ -208,8 +224,8 @@ Die DSB bietet einen zuverlässigen und komfortablen Service. Die 1. Klasse lohn
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782261-denmark.html)
 
-[^2]: [DSB 1'](https://www.dsb.dk/find-produkter-og-services/dsb-1-billetter/dsb-1-tillaeg/)
+[^2]: [DSB 1'](https://www.dsb.dk/en/all-tickets/dsb1-addon)
 
 [^3]: [DSB – Dänemark mit dem Zug erkunden](https://www.dsb.dk/en/explore-denmark-by-train/)
 
-[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/baredygtighed/virksomheden/vorestog/)
+[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)

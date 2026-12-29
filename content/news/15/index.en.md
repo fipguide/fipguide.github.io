@@ -25,4 +25,4 @@ The following services can now be used with FIP:
 
 More information about the Neckar Valley network is available on the [DB Regio website](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal).
 
-[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/db-regio-stuttgart)
+[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal)

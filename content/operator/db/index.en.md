@@ -466,6 +466,10 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+### Cancellation
+
+Cancellation is free of charge before the first travel day. From the first travel day onward, a €30.00 fee applies.
+
 ## Lounge access
 
 DB Lounges at selected major stations are not accessible with FIP Coupons or FIP 50 Tickets. See the [DB Lounge information](https://www.bahn.de/service/zug/db-lounge).

@@ -187,13 +187,13 @@ Lors d’un voyage au Portugal, nous recommandons la visite du Musée national d
 {{% highlight tip %}}
 La CP propose régulièrement des trajets avec le "Presidential Train" — un train historique et luxueux qui a transporté des chefs d’État pendant plus d’un siècle et constitue un élément important du patrimoine ferroviaire portugais.
 
-[Plus d’informations sur le Presidential Train](https://comboiopresidencial.pt/en/)
+[Plus d’informations sur le Presidential Train](https://www.cp.pt/info/en/w/presidential-train)
 {{% /highlight %}}
 
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782288-portugal.html)
 
-[^2]: [CP](https://www.cp.pt/passageiros/en/discounts-benefits/Benefits-and-special-offers/national-railway-museum)
+[^2]: [CP](https://www.cp.pt/info/en/w/national-railway-museum)
 
 [^3]: [CP – Billets enfants à moitié prix](https://www.cp.pt/info/en/w/children)

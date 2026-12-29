@@ -55,6 +55,10 @@ Da in Schweden keine FIP-Ermäßigungen gelten müssen und die Öresund-Strecke 
 
 Von Deutschland aus kann der durchgängige `ECE` Hamburg – Kopenhagen genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Prag – Berlin – Hamburg – Kopenhagen. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert.
 
-Alternativ gibt es mehrfach täglich `IC` Züge von Flensburg bis Fredericia, wo gute Umsteigemöglichkeiten in Richtung Aarhus/Aalborg und Kopenhagen bestehen.
+Da auf der Strecke Taulov – Padborg – Fredericia schrittweise ETCS eingeführt wird, verkehren neben den `ECE` bzw. `RJ` keine weiteren Züge zwischen Flensburg und Padborg, sondern werden durch Busse ersetzt. Diese verkehren mindestens alle zwei Stunden, in verkehrsstarken Zeiten auch stündlich. In Padborg besteht Anschluss Richtung Fredericia und darüber hinaus.[^1]
 
 Per Nahverkehr ist auch eine Einreise über Tønder möglich. Die DSB betreibt als "DSB Vores Tog" den dänischen Streckenabschnitt, auf welchem FIP genutzt werden kann. Für den deutschen Abschnitt wird ein normales Ticket oder alternativ das Deutschlandticket benötigt, da die Züge dort von der NEG betrieben werden. Zudem gibt es die Möglichkeit, per Fähre nach Rødby oder Gedser einzureisen; hierbei gelten jedoch keine Ermässigungen.
+
+## Quellen
+
+[^1]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

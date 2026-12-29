@@ -38,7 +38,9 @@ Die weiteren Grenzübergänge werden aktuell nicht befahren. Eine Möglichkeit i
 
 ### Serbien
 
-Der Bahnhof Štrpci ist derzeit der einzige Bahnhof in Bosnien und Herzegowina, zu dem es eine grenzüberschreitende Verbindung von Serbien gibt. Der Bahnhof im äußersten Osten des Landes ist Teil der innerserbischen Strecke von Belgrad nach Pirjepolje Teretna (teilweise weiter nach Montenegro) und führt nur ganz kurz über bosnisches Gebiet. Auf Grenzkontrollen wird hier in der Regel verzichtet. Hierfür wird ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket der serbischen [SV](/operator/sv) benötigt, da der Betreiber für den kurzen grenzüberschreitenden Abschnitt nicht wechselt. Der Bahnhof ist nicht mit dem restlichen bosnischen Streckennetz verbunden.
+Der Bahnhof Štrpci im äußersten Osten von Bosnien und Herzegowina ist Teil der innerserbischen Strecke von Belgrad nach Pirjepolje Teretna (teilweise weiter nach Montenegro) und führt nur ganz kurz über bosnisches Gebiet. Auf Grenzkontrollen wird hier in der Regel verzichtet. Hierfür wird ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket der serbischen [SV](/operator/sv) benötigt, da der Betreiber für den kurzen grenzüberschreitenden Abschnitt nicht wechselt. Der Bahnhof ist nicht mit dem restlichen bosnischen Streckennetz verbunden.
+
+Seit dem Fahrplanwechsel 2026/2027 besteht eine weitere Verbindung, welche einmal täglich zwischen Zvornik Novi und Belgrad verkehrt. Da der Zug nur ein sehr kurzes Stück bosnisches Gebiet befährt, vermuten wir, dass für die Nutzung ein FIP-Freifahrtschein oder FIP-ermäßigtes Ticket der serbischen [SV](/operator/sv) ausreichend ist.
 
 ### Montenegro
 

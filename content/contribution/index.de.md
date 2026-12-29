@@ -102,6 +102,12 @@ Wenn du deine Arbeit an einer Seite gespeichert hast und fortsetzen willst oder 
 
 Sobald alle Kommentare geklärt werden konnten, wir das FIP Guide Team die Änderungen selbstständig veröffentlichen. Nach der Veröffentlichung verschwindet die Änderung aus der Workflow-Sicht.
 
+## Übersetzungen
+
+Übersetzungen werden hauptsächlich mithilfe von KI erstellt. Wir bitten Personen, die die jeweilige Sprache als Muttersprache sprechen, die Inhalte zu prüfen und sprachlich nicht ganz korrekte oder unnatürlich klingende Sätze zu überarbeiten, ohne den ursprünglichen Sinn zu verändern.
+
+Für jede Sprache pflegen wir einen eigenen Styleguide. Im CMS können die Styleguides aktualisiert und Übersetzungen für Fachterminologie im Übersetzungsindex ergänzt werden.
+
 ## GitHub Contribution
 
 Der FIP Guide nutzt den Static Website Generator [_Hugo_](https://gohugo.io/) zum Erstellen der Website. Die Seite kann direkt in [GitHub](https://github.com/fipguide/fipguide.github.io/) über die Web-IDE oder deine lokale Entwicklungsumgebung bearbeitet werden. Weitere Informationen und Hilfe sind im [GitHub Wiki](https://github.com/fipguide/fipguide.github.io/wiki) und [Contribution-Guide](https://github.com/fipguide/fipguide.github.io/blob/main/CONTRIBUTING.md) verfügbar.

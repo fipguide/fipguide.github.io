@@ -120,6 +120,18 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 
 {{% /train-category %}}
 
+{{% train-category
+    id="bus"
+    title="Bus"
+    type="bus"
+    fip_accepted=false
+    reservation="not-possible"
+%}}
+
+Les réductions FIP ne sont pas valables dans les bus. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
+
+{{% /train-category %}}
+
 ## Achat de billets et réservations
 
 ### En ligne
@@ -182,6 +194,10 @@ Le réseau S-tog de Copenhague est également exploité par DSB. Trains fréquen
 
 Avec un Billet FIP 50, le trajet peut être interrompu, mais cela doit être validé par le personnel du train.[^1]
 
+### Services de remplacement ferroviaire
+
+Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
+
 ### Aéroport de Copenhague
 
 Les titres FIP ne sont pas valables sur les trains Øresundståg entre Copenhague H et l’aéroport de Copenhague.
@@ -208,8 +224,8 @@ La DSB offre un service fiable et confortable. La 1ʳᵉ classe est particulièr
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782261-denmark.html)
 
-[^2]: [DSB 1’](https://www.dsb.dk/find-produkter-og-services/dsb-1-billetter/dsb-1-tillaeg/)
+[^2]: [DSB 1’](https://www.dsb.dk/en/all-tickets/dsb1-addon)
 
 [^3]: [DSB – Explore Denmark by Train](https://www.dsb.dk/en/explore-denmark-by-train/)
 
-[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/baredygtighed/virksomheden/vorestog/)
+[^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)

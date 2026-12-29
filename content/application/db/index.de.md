@@ -12,7 +12,7 @@ FIP Freifahrtscheine von Mitarbeitenden in Deutschland gelten als _Geldwerter Vo
 
 Der angerechnete Wert unterscheidet sich je nach Streckennetzlänge die mit dem jeweiligen Freifahrtschein gefahren werden kann und wird jährlich aktualisiert. Eine Liste der genauen aktuellen Beträge ist im [Steuerrechner](/general/taxation/), im DB Reisemarkt oder meineDB verfügbar.
 
-Monatlich werden alle Sachbezugswerte zusammengerechnet (auch andere geldwerte Vorteile wie nationale Freifahrten). Wenn die Summe den monatlichen Grenzwert übersteigt (50 € in 2026) wird der gesamte Betrag (nicht nur, was über dem Grenzwert liegt, sondern alles) auf das zu versteuernde Einkommen (üblicherweise das Bruttogehalt) aufgeschlagen. Dementsprechend höher fallen in diesem Monat dann Steuer- und Sozialabgaben aus.
+Monatlich werden alle Sachbezugswerte zusammengerechnet (auch andere geldwerte Vorteile wie nationale Freifahrten). Wenn die Summe den monatlichen Grenzwert übersteigt (50 € in 2027) wird der gesamte Betrag (nicht nur, was über dem Grenzwert liegt, sondern alles) auf das zu versteuernde Einkommen (üblicherweise das Bruttogehalt) aufgeschlagen. Dementsprechend höher fallen in diesem Monat dann Steuer- und Sozialabgaben aus.
 
 Diese Regelung stellt eine Freigrenze dar. Das bedeutet, dass bereits bei geringfügigem Überschreiten die vollständige Besteuerung erfolgt.
 
@@ -38,21 +38,21 @@ Weiterführende Informationen sind in meineDB zu finden.
 
 {{% expander "Beispiel für einen ausgeschöpften Rabattfreibetrag" info %}}
 
-Eine Person der DB Fernverkehr AG löst im Laufe des Jahres wiederholt das TagesTicket M Fern F der 2. Klasse ein (Sachbezugswert je 49,96 €). Die folgende Tabelle zeigt, welcher Anteil in den jährlichen Rabattfreibetrag (1.080 €) fällt, welcher Anteil individuell versteuert wird und ab wann die monatliche Freigrenze von 50 € greift:
+Eine Person der DB Fernverkehr AG löst im Laufe des Jahres wiederholt das TagesTicket M Fern F der 2. Klasse ein (Sachbezugswert je 49,81 €). Die folgende Tabelle zeigt, welcher Anteil in den jährlichen Rabattfreibetrag (1.080 €) fällt, welcher Anteil individuell versteuert wird und ab wann die monatliche Freigrenze von 50 € greift:
 
 | Ticket                                                             | Sachbezugswert | Jährlicher Rabattfreibetrag – 1.080 € | Individualversteuerung | Monatliche Freigrenze (Geldwerter Vorteil) – 50 € |
 | ------------------------------------------------------------------ | -------------- | ------------------------------------- | ---------------------- | ------------------------------------------------- |
-| 1.–21. TagesTicket M Fern F (2. Klasse)                            | 21 × 49,96 €   | 1.049,16 €                            | –                      | –                                                 |
-| 22. TagesTicket M Fern F (2. Klasse)                               | 49,96 €        | 30,84 €                               | 19,12 €                | –                                                 |
-| **gleicher Monat:**<br>Weitere TagesTicket M Fern F (2. Klasse)    | je 49,96 €     | –                                     | je 49,96 €             | –                                                 |
-| **ab dem Folgemonat:**<br>Weitere TagesTicket M Fern F (2. Klasse) | je 49,96 €     | –                                     | –                      | je 49,96 €                                        |
+| 1.–21. TagesTicket M Fern F (2. Klasse)                            | 21 × 49,81 €   | 1.046,01 €                            | –                      | –                                                 |
+| 22. TagesTicket M Fern F (2. Klasse)                               | 49,81 €        | 33,99 €                               | 15,82 €                | –                                                 |
+| **gleicher Monat:**<br>Weitere TagesTicket M Fern F (2. Klasse)    | je 49,81 €     | –                                     | je 49,81 €             | –                                                 |
+| **ab dem Folgemonat:**<br>Weitere TagesTicket M Fern F (2. Klasse) | je 49,81 €     | –                                     | –                      | je 49,81 €                                        |
 
 **Erläuterung:**
 
-- **Tickets 1–21:** Der Sachbezugswert von 21 × 49,96 € = 1.049,16 € liegt vollständig innerhalb des jährlichen Rabattfreibetrags von 1.080 €. Es fällt keine Versteuerung an; der Rabattfreibetrag ist danach bis auf 30,84 € ausgeschöpft.
-- **22. Ticket:** Der Sachbezugswert von 49,96 € wird aufgeteilt. 30,84 € werden auf den verbleibenden Rabattfreibetrag angerechnet (Rabattfreibetrag danach 0 €), die übersteigenden 19,12 € werden individuell versteuert.
-- **Weitere Tickets im selben Monat:** Der Rabattfreibetrag ist ausgeschöpft. Alle weiteren TagesTickets M Fern desselben Monats werden vollständig individuell versteuert (je 49,96 €). Die monatliche Freigrenze greift in diesem Monat nicht mehr, da der Rabattfreibetrag genau in diesem Monat überschritten wurde.
-- **Ab dem Folgemonat:** Für die Varianten des TagesTicket M Fern F gilt nun die monatliche Freigrenze von 50 €, in die auch internationale Fahrvergünstigungen (z. B. FIP Freifahrtscheine) einfließen. Mit 49,96 € bleibt ein einzelnes Ticket knapp darunter; wird die Grenze durch weitere Vergünstigungen überschritten, ist der gesamte Monatsbetrag steuerpflichtig.
+- **Tickets 1–21:** Der Sachbezugswert von 21 × 49,81 € = 1.046,01 € liegt vollständig innerhalb des jährlichen Rabattfreibetrags von 1.080 €. Es fällt keine Versteuerung an; der Rabattfreibetrag ist danach bis auf 33,99 € ausgeschöpft.
+- **22. Ticket:** Der Sachbezugswert von 49,81 € wird aufgeteilt. 33,99 € werden auf den verbleibenden Rabattfreibetrag angerechnet (Rabattfreibetrag danach 0 €), die übersteigenden 15,82 € werden individuell versteuert.
+- **Weitere Tickets im selben Monat:** Der Rabattfreibetrag ist ausgeschöpft. Alle weiteren TagesTickets M Fern desselben Monats werden vollständig individuell versteuert (je 49,81 €). Die monatliche Freigrenze greift in diesem Monat nicht mehr, da der Rabattfreibetrag genau in diesem Monat überschritten wurde.
+- **Ab dem Folgemonat:** Für die Varianten des TagesTicket M Fern F gilt nun die monatliche Freigrenze von 50 €, in die auch internationale Fahrvergünstigungen (z. B. FIP Freifahrtscheine) einfließen. Mit 49,81 € bleibt ein einzelnes Ticket knapp darunter; wird die Grenze durch weitere Vergünstigungen überschritten, ist der gesamte Monatsbetrag steuerpflichtig.
 
 {{% /expander %}}
 

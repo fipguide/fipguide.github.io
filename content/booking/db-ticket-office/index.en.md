@@ -7,7 +7,7 @@ params:
     second: € 5.50
   fip_50: true
   reservations: true
-  additional_info_link: https://www.bahnhof.de/en/service/travel-centre
+  additional_info_link: https://db.info/en/service/travel-centre
   type: onsite
 aliases:
   - db_ticket_office

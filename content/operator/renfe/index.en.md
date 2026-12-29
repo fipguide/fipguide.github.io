@@ -71,7 +71,7 @@ Low-cost high-speed trains (up to 300 km/h).
 
 {{% train-category
     id="euromed"
-    title="Euromed"
+    title="AVE Euromed"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
@@ -88,32 +88,14 @@ High-speed trains that can be re-gauged (Figueres {{< icon "arrow_range" >}} Ali
 {{% /train-category %}}
 
 {{% train-category
-    id="alvia"
-    title="Alvia"
-    type="highspeed"
-    fip_accepted=partially
-    reservation="required"
-%}}
-
-High-speed trains that can be re-gauged (up to 250 km/h). FIP Coupons are not accepted.
-
-**FIP Global Fare (regardless of distance):**[^5]
-
-- € 6,50 (Elige Estándar)
-- € 10 (Elige Confort)
-- € 23,50 (Prémium)
-
-{{% /train-category %}}
-
-{{% train-category
     id="ic"
-    title="Intercity (IC)"
+    title="Intercity"
     type="highspeed"
     fip_accepted=partially
     reservation="required"
 %}}
 
-Passenger trains between regional and high-speed services (up to 250 km/h). FIP Coupons are not accepted.
+Intercity services are variable-gauge high-speed trains (up to 250 km/h). FIP Coupons are not accepted.
 
 **FIP Global Fare (regardless of distance):**[^5]
 
@@ -155,19 +137,30 @@ High-speed trains, travel time < 90 minutes. FIP Coupons are not accepted.
 
 {{% train-category
     id="md"
-    title="MD"
-    type="highspeed"
+    title="Regional"
+    type="regional"
     fip_accepted=partially
     reservation="partially-required"
 %}}
 
-Accelerated regional transport. FIP Coupons are only accepted on trains that do not require reservations. Currently, this is only the case on the Barcelona (Girona-Figueres)-Port Bou route.
+FIP Coupons are only accepted on regional trains that do not require reservations.
 
 **FIP Global Fare (regardless of distance):** € 4 [^5]
 
 #### Reservations
 
-Reservations are required, except on the Barcelona(-Girona-Figueres)-Port Bou route[^1].
+No seat reservation is required on the following routes:[^7]
+
+- Barcelona – Girona – Figueres – Port Bou[^1]
+- A Coruña – Vigo Guixar, including services to/from Santiago and Vilagarcía
+- A Coruña – Ferrol
+- Valencia – Alicante – Murcia – Cartagena
+- Cáceres – Valencia de Alcántara
+- Badajoz – Villanueva de la Serena (on Madrid – Puertollano – Badajoz services)
+- Mérida – Zafra (on Madrid – Plasencia – Sevilla services)
+- Burgos – Vitoria – Pamplona – Zaragoza
+- Valencia – Teruel – Zaragoza
+- Salamanca – Valladolid – Palencia
 
 {{% /train-category %}}
 
@@ -175,7 +168,7 @@ Reservations are required, except on the Barcelona(-Girona-Figueres)-Port Bou ro
 
 {{% train-category
     id="regional"
-    title="Cercanías / Rodalia / Aldiriak"
+    title="Cercanías"
     type="regional"
     fip_accepted=true
     reservation="not-possible"
@@ -262,6 +255,10 @@ FIP discounts also apply to the narrow-gauge network of Renfe Feve (Ferrocarrile
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+### Rebookings & Cancellations
+
+FIP Global Fare tickets cannot be exchanged. If canceled before departure, 85% of the ticket price is refunded.[^8]
+
 ## Recommendations
 
 On the Zugpost website, there is a [worth reading travel report about the FEVE network (German only)](https://zugpost.org/feve-schmalspurbahn/).
@@ -281,3 +278,7 @@ Renfe can often be compared more to an airline than to other railway companies. 
 [^5]: [Renfe FIP prices (PKP, April 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
 
 [^6]: [Renfe – Children](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
+
+[^7]: [Renfe: A more flexible Media Distancia and Regional travel model without advance seat reservations](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)

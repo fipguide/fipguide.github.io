@@ -102,6 +102,12 @@ Si vous avez enregistré votre travail sur une page et souhaitez le reprendre, o
 
 Une fois que tous les commentaires ont pu être résolus, l’équipe du FIP Guide publiera les modifications de manière autonome. Après la publication, la modification disparaît de la vue Workflow.
 
+## Traductions
+
+Les traductions sont principalement réalisées à l’aide de l’IA. Nous avons besoin de personnes de langue maternelle pour relire le contenu dans leur langue et corriger les phrases qui ne sont pas tout à fait correctes ou naturelles sur le plan linguistique, sans en modifier le sens d’origine.
+
+Nous tenons un guide de style pour chaque langue. Dans le CMS, vous pouvez mettre à jour les guides de style et ajouter des traductions de termes techniques à l’index des traductions.
+
 ## Contribution GitHub
 
 Le FIP Guide utilise le générateur de sites statiques [_Hugo_](https://gohugo.io/) pour créer le site web. La page peut être modifiée directement dans [GitHub](https://github.com/fipguide/fipguide.github.io/) via l’IDE web ou votre environnement de développement local. Vous trouverez plus d’informations et d’aide dans le [wiki GitHub](https://github.com/fipguide/fipguide.github.io/wiki) et le [guide de contribution](https://github.com/fipguide/fipguide.github.io/blob/main/CONTRIBUTING.md).

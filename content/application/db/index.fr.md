@@ -12,7 +12,7 @@ Les Coupons FIP pour les employés en Allemagne sont considérés comme une _ré
 
 La valeur évaluée varie selon la longueur du réseau qui peut être couverte avec le coupon respectif et est mise à jour annuellement. Une liste des montants actuels est disponible dans le [calculateur d’imposition](/general/taxation/), sur le marché des voyages DB ou le meineDB.
 
-Chaque mois, tous les avantages imposables sont additionnés (y compris les autres avantages non monétaires tels que les réductions FIP de voyage nationales). Si la somme dépasse le seuil mensuel (50 € en 2026), le montant entier (pas seulement ce qui dépasse le seuil, mais tout) est ajouté au revenu imposable (généralement le salaire brut). En conséquence, les impôts et les cotisations sociales sont plus élevés ce mois-là.
+Chaque mois, tous les avantages imposables sont additionnés (y compris les autres avantages non monétaires tels que les réductions FIP de voyage nationales). Si la somme dépasse le seuil mensuel (50 € en 2027), le montant entier (pas seulement ce qui dépasse le seuil, mais tout) est ajouté au revenu imposable (généralement le salaire brut). En conséquence, les impôts et les cotisations sociales sont plus élevés ce mois-là.
 
 Cette règle constitue une franchise (Freigrenze). Cela signifie que même un dépassement minime entraîne l’imposition intégrale.
 
@@ -38,21 +38,21 @@ De plus amples informations sont disponibles sur meineDB.
 
 {{% expander "Exemple d’un abattement épuisé" info %}}
 
-Au cours de l’année, un employé de DB Fernverkehr AG utilise à plusieurs reprises le TagesTicket M Fern F en 2e classe (valeur d’avantage en nature de 49,96 € chacun). Le tableau suivant montre quelle part relève de l’abattement annuel sur les réductions (1 080 €), quelle part est imposée individuellement et à partir de quand la franchise mensuelle de 50 € s’applique :
+Au cours de l’année, un employé de DB Fernverkehr AG utilise à plusieurs reprises le TagesTicket M Fern F en 2e classe (valeur d’avantage en nature de 49,81 € chacun). Le tableau suivant montre quelle part relève de l’abattement annuel sur les réductions (1 080 €), quelle part est imposée individuellement et à partir de quand la franchise mensuelle de 50 € s’applique :
 
 | Billet                                                                    | Valeur d’avantage en nature | Abattement annuel sur les réductions – 1 080 € | Imposition individuelle | Franchise mensuelle (avantage en nature) – 50 € |
 | ------------------------------------------------------------------------- | --------------------------- | ---------------------------------------------- | ----------------------- | ----------------------------------------------- |
-| 1er–21e TagesTicket M Fern F (2e classe)                                  | 21 × 49,96 €                | 1 049,16 €                                     | –                       | –                                               |
-| 22e TagesTicket M Fern F (2e classe)                                      | 49,96 €                     | 30,84 €                                        | 19,12 €                 | –                                               |
-| **même mois :**<br>Autres TagesTicket M Fern F (2e classe)                | 49,96 € chacun              | –                                              | 49,96 € chacun          | –                                               |
-| **à partir du mois suivant :**<br>Autres TagesTicket M Fern F (2e classe) | 49,96 € chacun              | –                                              | –                       | 49,96 € chacun                                  |
+| 1er–21e TagesTicket M Fern F (2e classe)                                  | 21 × 49,81 €                | 1 046,01 €                                     | –                       | –                                               |
+| 22e TagesTicket M Fern F (2e classe)                                      | 49,81 €                     | 33,99 €                                        | 15,82 €                 | –                                               |
+| **même mois :**<br>Autres TagesTicket M Fern F (2e classe)                | 49,81 € chacun              | –                                              | 49,81 € chacun          | –                                               |
+| **à partir du mois suivant :**<br>Autres TagesTicket M Fern F (2e classe) | 49,81 € chacun              | –                                              | –                       | 49,81 € chacun                                  |
 
 **Explication :**
 
-- **Billets 1 à 21 :** La valeur d’avantage en nature de 21 × 49,96 € = 1 049,16 € reste entièrement dans l’abattement annuel de 1 080 €. Aucune imposition ne s’applique ; l’abattement est ensuite épuisé, à l’exception de 30,84 €.
-- **22e billet :** La valeur d’avantage en nature de 49,96 € est répartie. 30,84 € sont imputés sur l’abattement restant (RFB ensuite à 0 €), et les 19,12 € excédentaires sont imposés individuellement.
-- **Billets suivants le même mois :** L’abattement est épuisé. Tous les autres TagesTickets M Fern du même mois sont intégralement imposés individuellement (49,96 € chacun). La franchise mensuelle ne s’applique pas ce mois-là, car l’abattement a été dépassé au cours de ce même mois.
-- **À partir du mois suivant :** Les variantes du TagesTicket M Fern F sont désormais soumises à la franchise mensuelle de 50 €, laquelle inclut également les facilités de transport internationales (p. ex. les Coupons FIP). Avec 49,96 €, un billet seul reste juste en dessous ; si la limite est dépassée par d’autres facilités, la totalité du montant mensuel est imposable.
+- **Billets 1 à 21 :** La valeur d’avantage en nature de 21 × 49,81 € = 1 046,01 € reste entièrement dans l’abattement annuel de 1 080 €. Aucune imposition ne s’applique ; l’abattement est ensuite épuisé, à l’exception de 33,99 €.
+- **22e billet :** La valeur d’avantage en nature de 49,81 € est répartie. 33,99 € sont imputés sur l’abattement restant (RFB ensuite à 0 €), et les 15,82 € excédentaires sont imposés individuellement.
+- **Billets suivants le même mois :** L’abattement est épuisé. Tous les autres TagesTickets M Fern du même mois sont intégralement imposés individuellement (49,81 € chacun). La franchise mensuelle ne s’applique pas ce mois-là, car l’abattement a été dépassé au cours de ce même mois.
+- **À partir du mois suivant :** Les variantes du TagesTicket M Fern F sont désormais soumises à la franchise mensuelle de 50 €, laquelle inclut également les facilités de transport internationales (p. ex. les Coupons FIP). Avec 49,81 €, un billet seul reste juste en dessous ; si la limite est dépassée par d’autres facilités, la totalité du montant mensuel est imposable.
 
 {{% /expander %}}
 
