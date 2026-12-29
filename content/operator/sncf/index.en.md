@@ -521,9 +521,9 @@ They are issued exclusively at Transilien ticket counters and not at machines or
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Transilien no longer issues paper tickets. Reduced-rate tickets (50 %) are available on the _Navigo Easy_, a reusable card with a one-time cost of € 2. They can also be bought in the app.
+Since December 2026, Transilien no longer issues paper tickets. Ticket barriers that accepted paper tickets have been removed. For SNCF staff, reduced-rate tickets (50 %) are issued on the _Navigo Easy_ card. The card is reusable and only has to be purchased once ([more information from Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/supports/passe-navigo-easy)). The reduced-rate tickets can then also be bought in the app.
 
-It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also available on the _Navigo Easy_.
+It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also available on the _Navigo Easy_ card.
 
 More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

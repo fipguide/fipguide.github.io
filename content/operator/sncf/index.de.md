@@ -520,9 +520,9 @@ Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an A
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Seit Dezember 2026 werden bei Transilien keine Papiertickets mehr ausgegeben und Ticketbarrieren die Papiertickets akzeptieren zurückgebaut. Für SNCF-Mitarbeitende werden ermäßigte Tickets (50 %) auf der _Navigo Easy_-Karte ausgegeben. Dies ist eine wiederverwendbare Karte, die einmalig erworben werden muss, [weitere Informationen auf der Website von Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/de/titres-et-tarifs/supports/passe-navigo-easy). Die vergünstigten Tickets können anschließend auch in der App gekauft werden.
+Seit Dezember 2026 gibt Transilien keine Papiertickets mehr aus. Ticketschranken, die Papiertickets akzeptierten, wurden zurückgebaut. Für SNCF-Mitarbeitende werden ermäßigte Tickets (50 %) auf der _Navigo Easy_-Karte ausgegeben. Die Karte ist wiederverwendbar und muss einmalig erworben werden ([weitere Informationen bei Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/de/titres-et-tarifs/supports/passe-navigo-easy)). Die ermäßigten Tickets können anschließend auch in der App gekauft werden.
 
-Ob auch FIP Tickets und die _Contremarque de Passage_ für FIP Freifahrtscheine über die _Navigo Easy_-Karte ausgegeben werden, ist noch nicht offiziell bestätigt.
+Ob FIP Tickets sowie die _Contremarque de Passage_ für FIP Freifahrtscheine auf der _Navigo Easy_-Karte erhältlich sind, ist noch nicht offiziell bestätigt.
 
 Weitere Informationen in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
