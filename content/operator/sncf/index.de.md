@@ -520,7 +520,7 @@ Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an A
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Auch nach der für Dezember 2026 geplanten Abschaffung der Papiertickets im `RER`-Netz sollen _Contremarques de Passage_ vorerst an den Transilien-Ticketschaltern erhältlich bleiben. Diese Tickets sind eher ungewöhnlich und werden vom Personal nur selten ausgegeben. Die Mitarbeitenden sind jedoch angehalten, sie für die Nutzung der `RER`-Linien auszugeben.
+Transilien SNCF Voyageurs und die Verkehrsbehörde Île-de-France Mobilités haben sich geeinigt: Die Ausgabe und Nutzung der Papiertickets wurde eingestellt. Ermäßigte Tickets (50 %) können nun auf einem _Navigo Easy_ Pass ausgegeben werden, gegebenenfalls auch inklusive der _Contremarque de Passage_ für Angehörige von SNCF-Mitarbeitenden. Dafür muss der Pass einmalig für 2 € erworben werden, er ist wiederverwendbar. Das ermäßigte Ticket kann auch in der App gekauft werden. Ob dies auch für FIP-Berechtigte gilt, ist noch nicht offiziell bestätigt.
 
 Weitere Informationen in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
