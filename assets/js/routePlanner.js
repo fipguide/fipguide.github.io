@@ -555,19 +555,20 @@ function renderItinerary(itinerary, legs, index) {
     .map((leg) => renderLeg(leg))
     .join('<div class="o-route-planner__leg-connector"></div>');
 
-  return `
-    <details class="o-route-planner__itinerary" ${index === 0 ? "open" : ""}>
-      <summary class="o-route-planner__itinerary-summary">
-        <span class="o-route-planner__itinerary-times">${depTime} – ${arrTime}</span>
-        <span class="o-route-planner__itinerary-duration">${duration}</span>
-        ${transfers > 0 ? `<span class="o-route-planner__itinerary-transfers">${transfers} ${cfg.labels.transfer}</span>` : ""}
-      </summary>
-      <div class="o-route-planner__itinerary-content">
-        <div class="o-route-planner__itinerary-legs">
-          ${legsHtml}
-        </div>
-      </div>
-    </details>`;
+  const template = document.getElementById("route-planner-itinerary-template");
+  const details = template.content.firstElementChild.cloneNode(true);
+  details.classList.add("o-route-planner__itinerary");
+  details.open = index === 0;
+  details.querySelector(".o-expander__title-text").innerHTML = `
+    <span class="o-route-planner__itinerary-summary">
+      <span class="o-route-planner__itinerary-times">${depTime} – ${arrTime}</span>
+      <span class="o-route-planner__itinerary-duration">${duration}</span>
+      ${transfers > 0 ? `<span class="o-route-planner__itinerary-transfers">${transfers} ${cfg.labels.transfer}</span>` : ""}
+    </span>`;
+  const content = details.querySelector(".o-expander__content");
+  content.classList.add("o-route-planner__itinerary-content");
+  content.innerHTML = `<div class="o-route-planner__itinerary-legs">${legsHtml}</div>`;
+  return details;
 }
 
 let latestSearch = 0;
@@ -667,9 +668,9 @@ async function search() {
         };
       }),
     );
-    itinerariesEl.innerHTML = itineraries
-      .map((it, i) => renderItinerary(it, itineraryLegs[i], i))
-      .join("");
+    itinerariesEl.replaceChildren(
+      ...itineraries.map((it, i) => renderItinerary(it, itineraryLegs[i], i)),
+    );
     itinerariesEl.querySelectorAll("dialog").forEach((dialog) => {
       bindDialog(dialog);
       bindDebugActions(dialog);

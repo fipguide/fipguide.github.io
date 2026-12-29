@@ -158,38 +158,12 @@
     font-style: italic;
   }
 
-  &__itinerary {
-    border: 1px solid var(--border-visible);
-    border-radius: var(--border-radius-m);
-    margin-bottom: 1rem;
-    overflow: hidden;
-
-    &[open] > summary .a-icon {
-      transform: rotate(180deg);
-    }
-  }
-
   &__itinerary-summary {
     display: flex;
     align-items: center;
-    gap: 1rem;
-    padding: 0.875rem 1rem;
-    cursor: pointer;
-    background: var(--bg-neutral);
     flex-wrap: wrap;
-    list-style: none;
-
-    &::-webkit-details-marker {
-      display: none;
-    }
-
-    &:hover {
-      background: darken(#ebe9e1, 5%);
-
-      [data-theme="dark"] & {
-        background: rgba(255, 255, 255, 0.12);
-      }
-    }
+    gap: 0.5rem 1rem;
+    font-weight: normal;
   }
 
   &__itinerary-times {
@@ -215,7 +189,6 @@
   }
 
   &__itinerary-legs {
-    padding: 1.25rem;
     display: flex;
     flex-direction: column;
     gap: 0;
@@ -225,15 +198,15 @@
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     align-items: start;
+    gap: 1.25rem;
 
-    @media (max-width: $breakpoint-md) {
+    @media (max-width: $breakpoint-md), print {
       grid-template-columns: minmax(0, 1fr);
     }
   }
 
   &__map {
     margin-top: 0;
-    padding: 1.25rem;
   }
 
   &__map-canvas {

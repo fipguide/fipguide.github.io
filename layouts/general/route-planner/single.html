@@ -164,6 +164,10 @@
     </div>
   </article>
 
+  <template id="route-planner-itinerary-template">
+    {{ partial "expander" (dict "Icon" "route" "Title" "" "Content" "") }}
+  </template>
+
   {{- $mapScript := resources.Get "js/routePlannerMap.js" | js.Build (dict "format" "esm" "minify" hugo.IsProduction) | fingerprint }}
   <template
     id="route-planner-map-template"
