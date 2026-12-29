@@ -50,7 +50,7 @@ Trains à grande vitesse de la Deutsche Bahn, exploités aux Pays-Bas par NS. Il
 {{< highlight important >}}
 Lors de l’utilisation de Billets FIP 50 pour des trajets nationaux aux Pays-Bas, un [supplément ICE](https://www.ns.nl/en/tickets/ice-supplement) de 3,20 € par trajet doit être payé. Aucun supplément n’est requis avec un Coupon FIP.
 
-Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/ice-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
+Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/ice-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 {{< /highlight >}}
 
 #### Réservations
@@ -91,9 +91,9 @@ Exemples de billets sans supplément requis :
 - Bruxelles - Rotterdam
 - Breda - Rotterdam
 
-Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
+Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 
-Les détenteurs d’une carte OV-chipkaart, de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Les détenteurs d’un OV-pas, d’une carte de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -135,9 +135,9 @@ Train rapide, partiellement avec supplément, entre Groningen, Lelystad ou Amers
     position="right" >}}
 Pour les trajets sur le tronçon entre Rotterdam et Schiphol, un [supplément](https://www.ns.nl/en/tickets/icd-supplement) de 3,20 € est requis pour les Billets FIP 50.
 
-Ce supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
+Ce supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 
-Les détenteurs d’une carte OV-chipkaart, d’une carte de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Les détenteurs d’un OV-pas, d’une carte de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -265,7 +265,7 @@ Les Billets FIP 50 ne peuvent pas être achetés à bord. [^1]
 
 ### Abonnement gratuit « Kids Vrij »
 
-Alternativement, pour les enfants entre 4 et 11 ans inclus voyageant accompagnés d’un adulte, l’abonnement saisonnier gratuit [« Kids Vrij »](https://www.ns.nl/en/season-tickets/kids-vrij.html) peut être obtenu. Une OV chipkaart est nécessaire à cet effet (frais uniques de 7,50 €).
+Alternativement, pour les enfants entre 4 et 11 ans inclus voyageant accompagnés d’un adulte, l’abonnement saisonnier gratuit [« Kids Vrij »](https://www.ns.nl/en/season-tickets/kids-vrij.html) peut être obtenu. Un [OV-pas](https://www.ovpay.nl/en/ov-pas) est nécessaire à cet effet (frais uniques de 6 €).
 
 ## Conditions tarifaires spéciales
 
