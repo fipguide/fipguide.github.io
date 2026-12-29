@@ -521,9 +521,9 @@ They are issued exclusively at Transilien ticket counters and not at machines or
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Paper tickets are no longer issued by Transilien. Reduced-rate tickets (50 %) are available on the _Navigo Easy_, a reusable card that costs € 2 once. They can also be bought in the app.
+Transilien no longer issues paper tickets. Reduced-rate tickets (50 %) are available on the _Navigo Easy_, a reusable card with a one-time cost of € 2. They can also be bought in the app.
 
-It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also issued on the _Navigo Easy_.
+It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also available on the _Navigo Easy_.
 
 More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

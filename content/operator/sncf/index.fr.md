@@ -522,7 +522,7 @@ Elles sont délivrées exclusivement aux guichets Transilien, et non aux distrib
 {{% highlight tip %}}
 Transilien ne délivre plus de billets papier. Les billets à tarif réduit (50 %) sont disponibles sur la carte _Navigo Easy_, réutilisable et achetée une seule fois pour 2 €. Ils peuvent aussi être achetés dans l’application.
 
-Il n’est pas encore officiellement confirmé que les Billets FIP et la _Contremarque de Passage_ pour les Coupons FIP soient également délivrés sur la _Navigo Easy_.
+Il n’est pas encore officiellement confirmé que les Billets FIP et la _Contremarque de Passage_ pour les Coupons FIP soient également disponibles sur la _Navigo Easy_.
 
 Plus d’informations dans la [Communauté FIP Guide](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
