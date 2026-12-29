@@ -1,6 +1,9 @@
 ---
-title: "Bosnie-Herzégovine"
-country: "bosnia-and-herzegovina"
+title: Bosnie-Herzégovine
+params:
+  border_points:
+    - ba-hr
+    - ba-rs
 content_images:
   - image.webp
 ---
@@ -8,6 +11,10 @@ content_images:
 ## Informations FIP
 
 En Bosnie-Herzégovine, l’utilisation du FIP nécessite une bonne planification, car il y a très peu de trains par jour. À l’exception de quelques trains de charters privés, seules les liaisons utilisables avec le FIP sont disponibles. En raison de la structure politique du pays, celles-ci sont réparties entre [Željeznice Republike Srpske (ŽRS)](/operator/zrs), qui exploitent le trafic ferroviaire dans la Fédération de Republika Srpska, et [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) dans la Fédération de Bosnie-Herzégovine.
+
+{{% highlight important %}}
+Le trafic voyageurs de la ŽRS peut être suspendu à court terme pour une durée indéterminée.[^3] Veuillez vous informer de la situation actuelle suffisamment tôt avant le départ.
+{{% /highlight %}}
 
 Alors que des billets FIP à tarif réduit sont proposés à la fois par les ŽRS et les ŽFBH, les Coupons FIP ne sont disponibles que pour les ŽRS.
 
@@ -25,13 +32,7 @@ La ligne Sarajevo–Mostar relie non seulement les deux villes les plus touristi
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-| Pays | Points frontières |
-| --- | --- |
-| Croatie (HŽPP) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
-| [Serbie](/country/serbia) ([SV](/operator/sv)) | Zvornik |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Croatie
 
@@ -41,8 +42,14 @@ Les autres passages frontaliers ne sont actuellement pas exploités. Une possibi
 
 ### Serbie
 
-La gare de Štrpci est actuellement la seule gare de Bosnie-Herzégovine offrant une liaison transfrontalière vers la Serbie. La gare située à l’extrême est du pays fait partie de la ligne intérieure serbe de Belgrade à Prijepolje Teretna (partiellement continuation vers le Monténégro) et ne traverse que brièvement le territoire bosniaque. Les contrôles frontaliers y sont généralement supprimés. Un Coupon FIP ou un billet FIP à tarif réduit de la [SV](/operator/sv) serbe est requis ici, car l’opérateur ne change pas sur le court tronçon transfrontalier. La gare n’est pas reliée au reste du réseau ferroviaire bosniaque.
+La gare de Štrpci, située à l'extrême est de la Bosnie-Herzégovine, fait partie de la ligne serbe reliant Belgrade à Prijepolje Teretna (partiellement continuation vers le Monténégro) et ne traverse que brièvement le territoire bosniaque. Les contrôles frontaliers y sont généralement supprimés. Un Coupon FIP ou un billet FIP à tarif réduit de la [SV](/operator/sv) serbe est requis ici, car l’opérateur ne change pas sur le court tronçon transfrontalier. La gare n’est pas reliée au reste du réseau ferroviaire bosniaque.
+
+Depuis le changement d'horaires 2026/2027, une liaison supplémentaire est assurée quotidiennement entre Zvornik Novi et Belgrade. Étant donné que le train ne parcourt qu'une très courte portion du territoire bosnien, nous supposons qu'un titre de transport gratuit ou un billet à tarif réduit FIP, émis par la compagnie serbe [SV](/operator/sv), suffit pour effectuer ce trajet.
 
 ### Monténégro
 
 Il n’existe actuellement pas de liaison ferroviaire directe entre le Monténégro et la Bosnie-Herzégovine. Il faut utiliser un car à longue distance.
+
+## Sources
+
+[^3]: [Klix.ba : suspension du trafic voyageurs de la ŽRS](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)

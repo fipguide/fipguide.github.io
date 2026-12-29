@@ -1,8 +1,8 @@
 ---
 title: DB
+shortName: DB
 country:
   - germany
-operator: db
 content_images:
   - image.webp
 aliases:
@@ -39,8 +39,7 @@ There is no reservation requirement except for certain cross-border connections 
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 The `ICE` is a high-speed train and the highest train category of DB. It connects major cities in Germany at up to 300 km/h and also operates to some neighboring countries. Especially fast connections with few stops are called `ICE Sprinter`.
@@ -49,7 +48,7 @@ The `ICE` is a high-speed train and the highest train category of DB. It connect
 
 Reservation required for cross-border journeys to France.
 
-In the past, there was a reservation requirement for cross-border journeys in summer months to Austria, Belgium, Denmark and the Nederlands. This may change from year to year. A reservation requirement is indicated in the [DB journey planner](https://www.bahn.de).
+In the past, there was a reservation requirement for cross-border journeys in summer months to Austria, Belgium, Denmark and the Netherlands. This may change from year to year. A reservation requirement is indicated in the [DB journey planner](https://www.bahn.de).
 
 {{% /train-category %}}
 
@@ -58,15 +57,14 @@ In the past, there was a reservation requirement for cross-border journeys in su
     title="Train à grande vitesse (TGV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Cross-border high-speed trains of SNCF in cooperation with DB. These run from Frankfurt, Mannheim, Karlsruhe, Saarbrücken, Stuttgart, and Munich to Paris.
 
-{{< highlight confusion >}}
+{{< confusion germany >}}
 Some `TGV` trains run from Paris to Freiburg and are operated entirely by SNCF, including within Germany. Only SNCF is listed as the operator for these trains, see [Identify train operators and search connections](#fip-information). On these trains, DB Coupons and national travel concessions for DB employees are not valid in Germany. Instead, SNCF FIP Global Fare tickets can be purchased.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservations
 
@@ -79,8 +77,7 @@ Reservation required for cross-border journeys to France.
     title="Railjet (RJ) / Railjet Xpress (RJX)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 International high-speed trains of the highest category.
@@ -109,8 +106,7 @@ For Railjets to Italy, a surcharge is required from the Italian border onward (s
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Intercity trains are an important addition to the ICE network. They run at lower speeds than ICE trains, connect many cities, and also serve many holiday and vacation regions.
@@ -124,8 +120,7 @@ Some [Nightjet](#nj) services are operated using `IC` coaches. These coaches may
     title="Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 An international express train between Frankfurt and Milan as well as between Munich and Zurich. Since December 2025, the train category is also used for further services between Switzerland and Germany and trains on the Hamburg – Copenhagen route.
@@ -150,8 +145,7 @@ Reservation required for cross-border journeys to Italy and during the high seas
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Eurocity trains are international long-distance trains connecting Germany with other European countries. They are similar to Intercity trains but often consist of carriages from various railway companies, including both Deutsche Bahn and foreign partners. Sometimes they have foreign dining cars, e.g., on connections from Berlin to Poland.
@@ -168,8 +162,7 @@ In the past, there was a reservation requirement for cross-border journeys in su
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Night trains of ÖBB in cooperation with DB to various European countries. The trains offer sleeper, couchette, and seating cars and are operated abroad in cooperation with other railway companies.
@@ -191,6 +184,20 @@ Some Nightjet services operate with [Intercity](#ic) coaches. These coaches may 
 
 {{% /train-category %}}
 
+{{% train-category
+    id="ferry"
+    title="Ferry Wangerooge – Harlesiel"
+    type="ship"
+    fip_accepted=true
+    reservation="not-possible"
+%}}
+
+DB Fernverkehr operates the ferry connection between Wangerooge and Harlesiel in the North Sea. FIP 50 Tickets and FIP Coupons are accepted for the crossing.
+
+Only long-distance tickets are valid, not local transport tickets such as the _Deutschlandticket_. This does not need to be considered when purchasing FIP 50 Tickets for this route, as they are always issued as long-distance tickets in this case. Further information in the section [Tariff Distinction between Local and Long-Distance Transport](#tariff-distinction-between-local-and-long-distance-transport).
+
+{{% /train-category %}}
+
 ### Local Transport
 
 Local trains are often operated by other companies that do not accept FIP. In the [DB journey planner](https://www.bahn.de), trains of all operators are listed. Only trains with _DB_ in the operator name in the _journey information_ can be used with FIP.
@@ -204,15 +211,14 @@ Local trains are often operated by other companies that do not accept FIP. In th
     title="Regionalexpress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
 %}}
 
 Regional express trains connect towns and cities with stops at the main stations. Sometimes the trains also run long-distance routes.
 
-{{< highlight confusion >}}
+{{< confusion germany >}}
 Trains of the `RE` category are often operated by other companies.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -221,15 +227,14 @@ Trains of the `RE` category are often operated by other companies.
     title="Regionalbahn (RB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
 %}}
 
 Regional trains connect towns and cities with stops at almost all stations.
 
-{{< highlight confusion >}}
+{{< confusion germany >}}
 Trains of the `RB` category are often operated by other companies.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -238,15 +243,14 @@ Trains of the `RB` category are often operated by other companies.
     title="S-Bahn (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local trains in large cities and metropolitan regions with stops at all stations.
 
-{{< highlight confusion >}}
+{{< confusion germany >}}
 Trains of the `S` category are often operated by other companies.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -255,8 +259,7 @@ Trains of the `S` category are often operated by other companies.
     title="Metropolexpress (MEX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains connecting Stuttgart and the surrounding area. In the surrounding area, `MEX` trains stop at many stations, whereas in the S-Bahn vicinity trains only stop at a handful of stations.
@@ -272,8 +275,7 @@ Trains of the `MEX` category are often operated by other companies.
     title="Flughafenexpress (FEX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local express train between Berlin Central Station and Berlin Willy Brandt Airport (BER).
@@ -285,8 +287,7 @@ Local express train between Berlin Central Station and Berlin Willy Brandt Airpo
     title="Harz-Berlin-Express (HBX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Weekend excursion train between Berlin and Thale or Goslar in the Harz.
@@ -298,8 +299,7 @@ Weekend excursion train between Berlin and Thale or Goslar in the Harz.
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP discounts do not apply on buses. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.[^1]
@@ -318,6 +318,12 @@ FIP 50 Tickets are considered _Flexpreis_ tickets and can therefore be cancelled
     subtitle="Domestic and cross-border FIP 50 Tickets for the entire route (not valid in the country of issue of the FIP Card)."
 /%}}
 
+{{% booking id="sncf-connect"
+    subtitle="Only for SNCF employees and only for cross-border TGV connections"
+    reservations=false
+    fip_75=nil
+/%}}
+
 ### Telephone
 
 {{% booking id="oebb-phone"
@@ -325,7 +331,7 @@ FIP 50 Tickets are considered _Flexpreis_ tickets and can therefore be cancelled
     classes.first="€ 6,90"
     classes.second="€ 5,50"
 %}}
-Reservations for domestic German connections cost € 5.50 (2nd class) or € 6.90 (1st class). Cross-border connections cost € 3.
+Reservations for domestic German connections cost € 5.50 (2nd class) or € 6.90 (1st class). Cross-border connections cost € 3,50.
 {{% highlight inofficial %}}
 Currently, no FIP 50 Tickets for domestic travel within Germany can be sold via the ÖBB hotline. However, cross-border bookings of FIP 50 Tickets are still possible (see [Discord FIP Community ÖBB Hotline Feedback](https://discord.com/channels/1250522473188032512/1433782574806728804/1501610707274301501)).
 {{% /highlight %}}
@@ -338,6 +344,11 @@ Currently, no FIP 50 Tickets for domestic travel within Germany can be sold via 
 %}}
 Reservation for individual trains without transfer is cheaper via ÖBB.
 {{% /booking %}}
+
+{{% booking id="sbb-ticket-office"
+    classes.first="CHF 6"
+    classes.second="CHF 6"
+/%}}
 
 ### On the Train
 
@@ -379,7 +390,7 @@ A [map](https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Linienn
 
 ### DB Regio Bayern
 
-The trains of DB Regio Bayern between Nürnberg Hbf and Regensburg Hbf are operated on behalf of the railway operator agilis. Therefore, no FIP discounts are recognized on this section. [^2]
+The trains of DB Regio Bayern between Nürnberg Hbf and Regensburg Hbf are operated on behalf of the railway operator agilis. Therefore, no FIP discounts are recognized on this section. On other lines of DB Regio Bayern, FIP applies. [^2]
 
 ### Journeys in Transport Associations
 
@@ -401,6 +412,14 @@ In the following example, the selected connection is within the transport associ
 ![Ticket selection VRS](ticket_vrs.en.webp)
 
 {{% /expander %}}
+
+#### Cross-Association Tariffs
+
+In some federal states, several transport associations cooperate to jointly offer uniform tickets for local transport. FIP 50 Tickets are generally not issued within these cross-association tariffs. The following federal states have transport-association-spanning tariffs:
+
+- **Baden-Württemberg**: _bwtarif_ [Open overview](https://assets.static-bahn.de/dam/jcr:45aead8a-90e4-4856-966f-1eaf38c04f0a/bwegt_Karte_bwtarif_07-01-2025_barrierefrei.2025-08-01-13-22-45.pdf)
+- **Niedersachsen**: _Niedersachsen-Tarif_ [Open overview](https://www.niedersachsentarif.de/fahrkarten/niedersachsen-ticket/)
+- **Nordrhein-Westfalen**: _NRW-Tarif_ [Open overview](https://infoportal.mobil.nrw/nrw-tarif/nrw-tarif-im-ueberblick.html)
 
 ### Tariff Distinction between Local and Long-Distance Transport
 
@@ -446,6 +465,14 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 #### AJC
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
+
+### Cancellation
+
+Cancellation is free of charge before the first travel day. From the first travel day onward, a €30.00 fee applies.
+
+## Lounge access
+
+DB Lounges at selected major stations are not accessible with FIP Coupons or FIP 50 Tickets. See the [DB Lounge information](https://www.bahn.de/service/zug/db-lounge).
 
 ## Recommendations
 

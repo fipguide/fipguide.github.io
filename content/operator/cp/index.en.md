@@ -1,8 +1,8 @@
 ---
 title: CP
+shortName: CP
 country:
   - portugal
-operator: cp
 content_images:
   - image.webp
 aliases:
@@ -37,8 +37,7 @@ Reservations are only mandatory on long-distance services (`AP` and `IC`).
     title="Alfa Pendular (AP)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed tilting trains (Pendolino) operating on the main axis between Braga, Porto, Lisbon and Faro with few stops. Trains offer a high level of comfort, Wi‑Fi, power sockets at every seat and a cafeteria/bar service.
@@ -54,8 +53,7 @@ FIP Coupons (regardless of pass class) are only valid in second class. [^1]
     title="Intercidades (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Fast national services formed by locomotive-hauled coaches serving main routes. They offer Wi‑Fi, power sockets in some first-class seats and a bistro service.
@@ -69,8 +67,7 @@ Fast national services formed by locomotive-hauled coaches serving main routes. 
     title="Serviço InterRegional (IR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional services that cover longer distances with few stops.
@@ -82,8 +79,7 @@ Regional services that cover longer distances with few stops.
     title="Serviço Regional (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains with many stops.
@@ -95,8 +91,7 @@ Regional trains with many stops.
     title="Comboios Urbanos (U)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Commuter trains serving the urban networks of Lisbon, Porto and Coimbra (similar to S‑trains). FIP Coupons are valid without restrictions.
@@ -135,8 +130,7 @@ Single line between Coimbra and Figueira da Foz.
     title="Celta: Porto – Vigo"
     type="regional"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 The Celta is an international cooperation service between CP and Renfe from Porto to Vigo. FIP Coupons are not accepted.
@@ -159,6 +153,8 @@ The Celta is an international cooperation service between CP and Renfe from Port
 ### On the Train
 
 If no CP sales office is available at the origin station or it is not staffed more than 24 hours before departure, tickets can be purchased on board. [^1]
+
+This is particularly relevant for cross-border trains, such as the Badajoz–Entroncamento connection, where no CP sales offices are available.
 
 ## Discounts
 
@@ -191,13 +187,13 @@ When travelling through Portugal we recommend a visit to the National Railway Mu
 {{% highlight tip %}}
 CP operates occasional trips with the "Presidential Train" — a luxurious historic train which has carried heads of state for over a century and is an important relic of Portuguese railway history.
 
-[More information about the Presidential Train](https://comboiopresidencial.pt/en/)
+[More information about the Presidential Train](https://www.cp.pt/info/en/w/presidential-train)
 {{% /highlight %}}
 
 ## Sources
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782288-portugal.html)
 
-[^2]: [CP](https://www.cp.pt/passageiros/en/discounts-benefits/Benefits-and-special-offers/national-railway-museum)
+[^2]: [CP](https://www.cp.pt/info/en/w/national-railway-museum)
 
 [^3]: [CP – Half-price children's tickets](https://www.cp.pt/info/en/w/children)

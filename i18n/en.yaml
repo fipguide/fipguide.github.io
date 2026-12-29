@@ -16,6 +16,10 @@ booking:
   send-mail: Send email
   visit-additional-information-website: Additional Information
   visit-booking-website: To Booking Website
+borderPoints:
+  country: Country
+  points: Border Points
+  title: Border Points
 childrenDiscount: >-
   The FIP Discount generally applies to adult fares and not to children's fares.
   For this reason, it should be checked whether public fares are cheaper. The
@@ -161,6 +165,7 @@ gallery:
   previous: Previous Image
 highlight:
   confusion: Risk of Confusion
+  country-link: Here you can identify the train operator.
   important: Important Information
   inofficial: Unofficial Information
   success: Success
@@ -248,6 +253,7 @@ support:
 
     The FIP Guide is an open-source project. Information can be edited directly
     via our [GitHub Repository](https://github.com/fipguide/fipguide.github.io).
+  title: Support us
 taxation:
   add:
     admission: Add taxable benefit

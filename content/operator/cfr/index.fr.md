@@ -1,8 +1,8 @@
 ---
 title: CFR Călători
+shortName: CFR
 country:
   - romania
-operator: cfr
 content_images:
   - image.webp
 aliases:
@@ -34,15 +34,14 @@ Les catégories de trains sont en partie également utilisées par d’autres op
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains nationaux longue distance avec peu d’arrêts intermédiaires et un confort comparativement plus élevé. Ils circulent principalement au départ de Bucarest dans les différentes directions du pays.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Les trains `IC` sont en partie également exploités par d’autres opérateurs en Roumanie. Pour l’utilisation de la FIP, il est important de vérifier que l’opérateur est CFR Călători.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -57,15 +56,14 @@ Une réservation de place assise est obligatoire. Si le train est complet, une r
     title="InterRegio (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains relativement rapides reliant les grandes villes du pays avec peu d’arrêts intermédiaires. Certains circulent également en transfrontalier, notamment vers la Hongrie.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Les trains `IR` sont en partie également exploités par d’autres opérateurs en Roumanie. Pour l’utilisation de la FIP, il est important de vérifier que l’opérateur est CFR Călători.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -80,17 +78,16 @@ Une réservation de place assise est obligatoire. Si le train est complet, une r
     title="InterRegio Noapte (IRN)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains principalement internationaux circulant de nuit. Ils sont aussi parfois référencés comme `D` dans les recherches de correspondances d’autres fournisseurs.
 
 Ces trains comprennent généralement des voitures-couchettes ou voitures-lits, qui peuvent être utilisées avec une réservation correspondante.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Les trains `IRN` sont en partie également exploités par d’autres opérateurs en Roumanie. Pour l’utilisation de la FIP, il est important de vérifier que l’opérateur est CFR Călători.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -107,17 +104,16 @@ Pour les voitures-couchettes et voitures-lits, les tarifs suivants s’appliquen
     title="Autres trains internationaux"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Les trains internationaux vers la Bulgarie, la Moldavie et l’Ukraine circulent sans catégorie de train spécifique et n’ont qu’un numéro de train.
 
 Ces trains comprennent souvent des voitures-couchettes ou voitures-lits, qui peuvent être utilisées avec une réservation correspondante.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Ces trains sont en partie également exploités par d’autres opérateurs en Roumanie. Pour l’utilisation de la FIP, il est important de vérifier que l’opérateur est CFR Călători.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -134,15 +130,14 @@ Pour les voitures-couchettes et voitures-lits, les tarifs suivants s’appliquen
     title="Regio (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Trains régionaux desservant également les petites localités. Les différents trains sur une même ligne n’ont souvent pas de schéma d’arrêt fixe, ce qui signifie que les petits arrêts ne sont desservis que par certains trains `R`.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Les trains `R` sont en partie également exploités par d’autres opérateurs en Roumanie. Pour l’utilisation de la FIP, il est important de vérifier que l’opérateur est CFR Călători.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -165,9 +160,10 @@ Une réservation est nécessaire pour certains trains, indiqués par un _R_.
 {{% booking id="cfr-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Pour le train de nuit Vienne – Bucarest et les InterCity"
+    fip_50=false
+    subtitle="Uniquement des places pour certains trains au départ/à destination de la Hongrie et le train de nuit Vienne – Bucarest"
 %}}
-Au guichet DB, des Billets FIP 50 et des réservations pour le train de nuit Vienne – Bucarest peuvent être achetés. Les réservations peuvent être effectuées 90 jours à l’avance. Des réservations sont disponibles pour les InterCity.
+Au guichet DB, des réservations de places pour certains trains au départ/à destination de la Hongrie ainsi que pour le train de nuit Vienne – Bucarest peuvent être achetées.
 {{% /booking %}}
 
 ### À bord du train

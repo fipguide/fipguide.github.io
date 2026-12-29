@@ -1,8 +1,8 @@
 ---
 title: CFR Călători
+shortName: CFR
 country:
   - romania
-operator: cfr
 content_images:
   - image.webp
 aliases:
@@ -34,15 +34,14 @@ Die Zugkategorien werden teilweise auch von anderen Betreibern in Rumänien genu
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Nationale Fernverkehrszüge mit wenige Zwischenhalten und einem vergleichsweise höherem Komfort. Sie fahren hauptsächlich von Bukarest aus in die verschiedenen Richtungen des Landes.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Die `IC` Züge werden teilweise auch von anderen Betreibern in Rumänien betrieben. Für die FIP-Nutzung ist es wichtig zu beachten, dass der Betreiber die CFR Călători ist.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -57,15 +56,14 @@ Eine Sitzplatzreservierung ist verpflichtend. Ist der Zug ausgebucht, kann die R
     title="InterRegio (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Vergleichsweise schnelle Züge, die größere Städte des Landes mit wenig Zwischenhalten verbinden. Teilweise verkehren sie auch grenzüberschreitend, insbesondere nach Ungarn.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Die `IR` Züge werden teilweise auch von anderen Betreibern in Rumänien betrieben. Für die FIP-Nutzung ist es wichtig zu beachten, dass der Betreiber die CFR Călători ist.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -80,17 +78,16 @@ Eine Sitzplatzreservierung ist verpflichtend. Ist der Zug ausgebucht, kann die R
     title="InterRegio Noapte (IRN)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Meist internationale Züge, die über Nacht verkehren. Sie werden in der Verbindungsauskunft bei anderen Anbietern auch teilweise als `D` gekennzeichnet.
 
 Bei den Zügen sind meist auch Liege- oder Schlafwagen eingereiht, die mit einer entsprechenden Reservierung genutzt werden können.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Die `IRN` Züge werden teilweise auch von anderen Betreibern in Rumänien betrieben. Für die FIP-Nutzung ist es wichtig zu beachten, dass der Betreiber die CFR Călători ist.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -107,17 +104,16 @@ Für Liege- und Schlafwagen gelten folgende Preise auf nationalen Relationen: [P
     title="Andere internationale Züge"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Internationale Züge nach Bulgarien, Moldau und der Ukraine verkehren ohne eigene Zugkategorie und haben lediglich eine Zugnummer.
 
 Bei den Zügen sind oft auch Liege- oder Schlafwagen eingereiht, die mit einer entsprechenden Reservierung genutzt werden können.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Die Züge werden teilweise auch von anderen Betreibern in Rumänien betrieben. Für die FIP-Nutzung ist es wichtig zu beachten, dass der Betreiber die CFR Călători ist.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -134,15 +130,14 @@ Für Liege- und Schlafwagen gelten folgende Preise auf nationalen Relationen: [P
     title="Regio (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Regionalzüge, die auch kleinere Orte mit anbinden. Dabei haben die verschiedenen Züge auf einer Strecke oft kein festes Halteschema, d. h. die kleineren Halte werden nur von manchen `R` Zügen angefahren.
 
-{{< highlight confusion >}}
+{{< confusion romania >}}
 Die `R` Züge werden teilweise auch von anderen Betreibern in Rumänien betrieben. Für die FIP-Nutzung ist es wichtig zu beachten, dass der Betreiber die CFR Călători ist.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -165,9 +160,10 @@ Eine Reservierung ist für einige Züge erforderlich, diese sind mit _R_ gekennz
 {{% booking id="cfr-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Für den Nachtzug Wien – Bukarest und InterCitys"
+    fip_50=false
+    subtitle="Nur Sitzplätze für einzelne Züge von/nach Ungarn und den Nachtzug Wien – Bukarest"
 %}}
-Im DB Reisezentrum können FIP 50 Tickets und Reservierungen für den Nachtzug Wien – Bukarest erworben werden. Die Buchung ist 90 Tage im Voraus möglich. Für InterCitys sind Reservierungen erhältlich.
+Im DB Reisezentrum können Sitzplatzreservierungen für einzelne Züge von/nach Ungarn sowie für den Nachtzug Wien – Bukarest erworben werden.
 {{% /booking %}}
 
 ### Im Zug

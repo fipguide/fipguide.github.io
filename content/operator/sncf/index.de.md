@@ -1,5 +1,6 @@
 ---
 title: SNCF Voyageurs
+shortName: SNCF
 country:
   - france
   - germany
@@ -8,7 +9,6 @@ country:
   - spain
   - belgium
   - luxembourg
-operator: sncf
 content_images:
   - image.webp
 aliases:
@@ -50,8 +50,7 @@ An Bahnhöfen der SNCF wird das Gleis in der Regel 20 Minuten vor der Abfahrt be
     title="Train à grande vitesse inOui (TGV inOui) / TGV Lyria"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://www.sncf-connect.com/assets/media/2021-05/2014_axes-tgv_0.pdf"
 %}}
 
@@ -59,9 +58,9 @@ Der `TGV` inOui ist der Hochgeschwindigkeitszug von SNCF Voyageurs und verbindet
 
 Der Zugang zum Bahnsteig (bei Stationen mit Bahnsteigschranken) sowie zu den Zügen ist bis zwei Minuten vor der Abfahrt möglich. Die Türen schließen zwei Minuten vor Abfahrt des Zuges. Das Ticket sollte bereitgehalten werden, da das Zugpersonal diese vor dem Einstieg in den Zug kontrollieren könnte.[^7] In Deutschland gelten diese Regelungen nicht.[^8]
 
-{{< highlight confusion >}}
+{{< confusion france >}}
 Die SNCF betreibt auch Low-Cost-Fernzüge unter dem Namen OUIGO, diese sind jedoch nicht mit FIP nutzbar.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{< highlight important >}}
 Es gelten Besonderheiten für grenzüberschreitende Verbindungen, siehe [Grenzüberschreitende TGV inOui / ICE Züge](#grenzüberschreitende-tgv-inoui--ice-züge).
@@ -83,17 +82,16 @@ Die Reservierungspreise unterscheiden sich zwischen Zügen zur Hauptverkehrszeit
     title="OUIGO (Grande Vitesse / Train Classique)"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Der OUIGO (Grand Vitesse) ist der Low-Cost-Hochgeschwindigkeitszug der SNCF und verbindet zahlreiche Städte in Frankreich sowie internationale Ziele. Zusätzlich gibt es OUIGO Classique Züge, die aus herkömmlichen Reisezugwagen bestehen.
 
 Der Zugang zum Zug ist fünf Minuten vor der Abfahrt nicht mehr gewährleistet.[^7]
 
-{{< highlight confusion >}}
+{{< confusion france >}}
 Die SNCF betreibt auch `TGV` Züge unter dem Namen inOui, welche mit FIP nutzbar sind.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -102,8 +100,7 @@ Die SNCF betreibt auch `TGV` Züge unter dem Namen inOui, welche mit FIP nutzbar
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Internationale Hochgeschwindigkeitszüge der SNCF in Kooperation mit der Deutschen Bahn, die zwischen Frankreich (Paris Est, Straßburg) und Deutschland (Karlsruhe, Mannheim, Frankfurt am Main, Erfurt, Halle (Saale) und Berlin bzw. Stuttgart und München) verkehren. Im Juli und August gibt es samstags zudem [Direktzüge zwischen Frankfurt (Main) und Bordeaux](https://www.bahn.de/angebot/urlaub/bahnreisen/summerrail/bordeaux).
@@ -131,8 +128,7 @@ Die Reservierungspreise unterscheiden sich zwischen Zügen zur Hauptverkehrszeit
     title="Intercité (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Intercity-Züge der SNCF, die verschiedene Städte in Frankreich verbinden und meistens reservierungspflichtig sind.
@@ -157,8 +153,7 @@ Die Reservierungspreise unterscheiden sich zwischen Zügen zur Hauptverkehrszeit
     title="Intercité de nuit"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Nachtzüge der SNCF im französischen Inland. Internationale Nachtzugverbindungen per Nightjet sind seit Dezember 2025 eingestellt.
@@ -180,8 +175,7 @@ Es gibt keine Unterscheidung zwischen Hauptverkehrszeit (Peak) und außerhalb de
     title="Train express régional (TER)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Der `TER` ist ein Regionalzug, der verschiedene Städte in Frankreich verbindet.
@@ -189,9 +183,9 @@ Auf einigen Linien von Paris aus gibt es eine Reservierungspflicht, siehe [Reser
 
 Der Zugang zum Bahnsteig (bei Stationen mit Bahnsteigschranken) sowie zu den Zügen ist bis zwei Minuten vor der Abfahrt möglich. Die Türen schließen zwei Minuten vor Abfahrt des Zuges. Das Ticket sollte bereitgehalten werden, da das Zugpersonal diese vor dem Einstieg in den Zug kontrollieren könnte.[^7]
 
-{{< highlight confusion >}}
+{{< confusion france >}}
 Auf der Strecke Marseille – Nice betreibt Transdev die Züge, weshalb FIP nicht akzeptiert wird. Auf der Strecke Marseille – Toulon werden jedoch auch Züge der SNCF eingesetzt, bei denen FIP akzeptiert wird. Eine vorige Prüfung des Betreibers ist hier zwingend notwendig.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -200,8 +194,7 @@ Auf der Strecke Marseille – Nice betreibt Transdev die Züge, weshalb FIP nich
     title="Réseau Express Régional (RER)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Der RER ist ein S-Bahn ähnlicher Zug der SNCF, der in Île de France (Großraum Paris) und umliegenden Städten verkehrt.
@@ -213,12 +206,28 @@ FIP gilt nur eingeschränkt in `RER` Zügen, siehe [Züge im Großraum Paris](#z
 {{% /train-category %}}
 
 {{% train-category
+    id="lex"
+    title="Léman-Express (LEX / L)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+    route_overview_url="https://www.lemanexpress.com/de/die-6-lex-linien/"
+%}}
+
+Im Raum Genf verkehren grenzüberschreitende Regionalzüge unter dem Namen Léman Express, betrieben von SBB und SNCF.
+
+In der Fahrplanauskunft der SNCF werden Verbindungen des Léman Express als `LEX` + Liniennummer (L1, L2, usw.) angezeigt. In der Fahrplanauskunft der SBB werden die Züge manchmal als `RL` angezeigt, teilweise auch als `TER`.
+
+Innerhalb Frankreichs und innerhalb der Schweiz gelten FIP Vergünstigungen wie gewohnt. Auf grenzüberschreitenden Fahrten gilt FIP nur bei Fahrt über den Grenzpunkt Annemasse. Für grenzüberschreitenden Fahrten zwischen La Plaine und Bellegarde (Gr) müssen Normalpreistickets erworben werden. [^9]<sup>, </sup>[^10]
+
+{{% /train-category %}}
+
+{{% train-category
     id="bus"
     title="Bus"
     type="bus"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP Vergünstigungen gelten auch in Bussen, die von der SNCF betrieben werden. Ausgenommen davon sind reine Fernbusverbindungen (z. B. BlaBlaCar Bus). In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre. [^1]
@@ -230,6 +239,11 @@ FIP Vergünstigungen gelten auch in Bussen, die von der SNCF betrieben werden. A
 ### Online
 
 Nationale Verbindungen können online leider nicht erworben werden.
+
+{{% booking id="sncf-connect"
+    subtitle="Nur für SNCF Mitarbeitende"
+    fip_global_fare=nil
+/%}}
 
 {{% booking id="db-website-fip-db"
     subtitle="Grenzüberschreitende FIP 50 Tickets für TGV/ICE und Regionalzüge zwischen Deutschland und Frankreich, mit Ticketanteil nur für den französischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
@@ -269,13 +283,38 @@ Nationale Verbindungen können online leider nicht erworben werden.
 
 {{% booking id="sncf-ticket-office" /%}}
 
+{{% booking id="sncf-nomad-ticket-machine"
+    subtitle="Vermutlich nur Verkauf für NOMAD TER-Züge möglich"
+/%}}
+
 {{% booking id="zou-ticket-office" /%}}
 
 {{% booking id="transilien-ticket-office"
     subtitle="Für Züge im Großraum Paris"
 /%}}
 
+{{% booking id="cfl-ticket-office"
+    classes.first="2 € / 16 €"
+    classes.second="2 € / 11 €"
+/%}}
+
+{{% booking id="dsb-ticket-office"
+    classes.first="2 € / 16 €"
+    classes.second="2 € / 11 €"
+/%}}
+
+{{% booking id="sncb-ticket-office"
+    classes.first="2 € / 16 €"
+    classes.second="2 € / 11 €"
+/%}}
+
 {{% booking id="ns-ticket-office"
+    classes.first="2 € / 16 €"
+    classes.second="2 € / 11 €"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Buchung nur für Mitarbeitende der SBB und SNCF möglich"
     classes.first="2 € / 16 €"
     classes.second="2 € / 11 €"
 /%}}
@@ -286,7 +325,7 @@ Nationale Verbindungen können online leider nicht erworben werden.
     classes.second="nil"
     reservations=nil
 %}}
-Im DB Reisezentrum können grenzüberschreitende FIP 50 Tickets für grenzüberschreitende `TGV`/`ICE` Züge zwischen Deutschland und Frankreich gekauft werden. Ob auch eine Buchung von französischen Inlandszügen möglich ist, ist uns derzeit nicht bekannt.
+Im DB Reisezentrum können grenzüberschreitende FIP 50 Tickets für grenzüberschreitende `TGV`/`ICE` Züge zwischen Deutschland und Frankreich gekauft werden.
 {{% /booking %}}
 
 ### Im Zug
@@ -334,6 +373,8 @@ Diese Reservierungspflicht gilt auf folgenden Linien:
 - Paris – Argentan – Granville
 - Paris – Dieppe
 
+Für diese Züge können Reservierungen vor Ort an den [SNCF Nomad Ticketautomaten](#sncf-nomad-ticket-machine) erworben werden.
+
 #### TER Grand Est
 
 - Line 1: Paris – Épernay – Châlons – Strasbourg
@@ -346,8 +387,7 @@ Diese Reservierungspflicht gilt auf folgenden Linien:
     title="TGV/ICE-Züge nach Deutschland"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Grenzüberschreitende `TGV` und `ICE` Züge sind im französischen Abschnitt reservierungspflichtig. Innerhalb von Deutschland sind die Züge nicht reservierungspflichtig und mit FIP Freifahrtscheinen nutzbar.
@@ -371,8 +411,7 @@ Einige wenige `TGV` Züge verkehren von Paris nach Freiburg und werden vollstän
     title="TGV-Züge nach Italien, Spanien und Belgien"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Grenzüberschreitende `TGV` Verbindungen von Frankreich nach Italien, Spanien oder Belgien sind im gesamten Abschnitt reservierungspflichtig und es gelten keine FIP Freifahrtscheine. Stattdessen können FIP Globalpreise erworben werden. Diese können jedoch teilweise sehr teuer sein (bis zu 130€).
@@ -384,8 +423,7 @@ Grenzüberschreitende `TGV` Verbindungen von Frankreich nach Italien, Spanien od
     title="TGV Züge nach Luxemburg"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Grenzüberschreitende `TGV` Verbindungen von Frankreich nach Luxemburg sind im gesamten Abschnitt reservierungspflichtig und es gelten keine FIP Freifahrtscheine. Stattdessen können FIP Globalpreise erworben werden.
@@ -404,13 +442,18 @@ Die Preise betragen Stand 2026: [^4]
     title="TGV Lyria Züge in die Schweiz"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=false
+    reservation="partially-required"
 %}}
 
 Grenzüberschreitende `TGV` Lyria Verbindungen von Frankreich in die Schweiz sind im französischen Abschnitt reservierungspflichtig und es gelten keine FIP Freifahrtscheine. Stattdessen können FIP Globalpreise erworben werden. Im Schweizer Abschnitt sind die Züge nicht reservierungspflichtig und mit FIP Freifahrtscheinen nutzbar.
 
 {{% /train-category %}}
+
+### SNCF Région Nord
+
+Mitarbeitende der NS und SNCB können zusätzlich zum gesamten SNCF Netzwerk Freifahrtscheine für die Région Nord beantragen. Mehr Informationen dazu auf der Seite [FIP Application](/general/fip-validity/). Der Geltungsbereich kann der folgenden Karte entnommen werden.
+
+![[Geltungsbereich der SNCF Région Nord (Vollbild)](/en/operator/sncf/sncf_nord.webp) [^11]](sncf_nord.webp)
 
 ### Züge im Großraum Paris
 
@@ -423,8 +466,6 @@ Die RATP betreibt die Pariser Métro (Métro de Paris), Buslinien sowie einen Te
     title="RER Züge"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
 %}}
 
 Ein Teil des RER-Netzes wird von der SNCF betrieben. FIP Vergünstigungen gelten in folgenden Abschnitten:
@@ -446,8 +487,6 @@ Der Zugang zu einigen Stationen wird durch Ticketbarrieren eingeschränkt. Bei N
     title="Transilien Züge"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=nil
 %}}
 
 FIP Vergünstigungen gelten auf allen Transilien Linien H, J, K, L, N, P, R, U, und V.
@@ -461,8 +500,6 @@ Der Zugang zu einigen Stationen wird durch Ticketbarrieren eingeschränkt. Bei N
     title="Straßenbahnen"
     type="tram"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=nil
 %}}
 
 FIP Vergünstigungen gelten nicht in Straßenbahnen im Großraum Paris.[^3]
@@ -477,8 +514,18 @@ FIP Vergünstigungen gelten nicht in Straßenbahnen im Großraum Paris.[^3]
     width="60%"
     position="right"
 %}}
-Vergünstigte FIP Tickets für `RER` und Transilien-Züge können an Transilien Ticketschaltern gekauft werden. Bei Nutzung der Züge mit einem SNCF FIP Freifahrtschein muss pro Fahrt am Transilien Ticketschalter eine kostenlose _Contremarque de Passage_ (Temporäre Zugangskarte) abgeholt werden. Üblicherweise werden davon leider nur wenige auf einmal ausgegeben.
+Vergünstigte FIP Tickets für `RER` und Transilien-Züge können nur an Transilien Ticketschaltern gekauft werden. Bei Nutzung der Züge mit einem SNCF FIP Freifahrtschein muss pro Fahrt am Transilien Ticketschalter eine kostenlose _Contremarque de Passage_ (Temporäre Zugangskarte) abgeholt werden. Üblicherweise werden davon leider nur wenige auf einmal ausgegeben.
+
+Die Ausgabe erfolgt ausschließlich an Transilien Ticketschaltern und nicht an Automaten oder an Ticketschaltern, die von anderen Betreibern betrieben werden.
 {{% /float-image %}}
+
+{{% highlight tip %}}
+Seit Dezember 2026 gibt Transilien keine Papiertickets mehr aus. Ticketschranken, die Papiertickets akzeptierten, wurden zurückgebaut. Für SNCF-Mitarbeitende werden ermäßigte Tickets (50 %) auf der _Navigo Easy_-Karte ausgegeben. Die Karte ist wiederverwendbar und muss einmalig erworben werden ([weitere Informationen bei Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/de/titres-et-tarifs/supports/passe-navigo-easy)). Die ermäßigten Tickets können anschließend auch in der App gekauft werden.
+
+Ob FIP Tickets sowie die _Contremarque de Passage_ für FIP Freifahrtscheine auf der _Navigo Easy_-Karte erhältlich sind, ist noch nicht offiziell bestätigt.
+
+Weitere Informationen in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
+{{% /highlight %}}
 
 {{% highlight important %}}
 Viele Stationen mit Ticketschranken sind nicht mit Personal besetzt. Es gibt zwar Hilfssprechanlagen, diese funktionieren aber unzuverlässig. Ohne die _Contremarque de Passage_ (Temporäre Zugangskarte) besteht daher oft keine Möglichkeit, Zugang zu den Stationen zu erhalten.
@@ -523,3 +570,9 @@ Die SNCF ist nicht die einfachste Bahngesellschaft, was FIP betrifft, da in viel
 [^7]: [SNCF Connect – Boarding Train](https://www.sncf-connect.com/en-en/help/boarding-train)
 
 [^8]: [DB – Was muss ich bei meiner Reise mit der SNCF beachten?](https://www.bahn.de/faq/internationale-reise-sncf-was-beachten)
+
+[^9]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
+
+[^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
+
+[^11]: [FIP Guide Community - Geltungsbereich Région Nord](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)

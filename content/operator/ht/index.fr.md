@@ -1,8 +1,8 @@
 ---
 title: Hellenic Train
+shortName: HT
 country:
   - greece
-operator: ht
 content_images:
   - image.webp
 aliases:
@@ -30,8 +30,7 @@ Hellenic Train S.A. (Ελληνικοί Σιδηρόδρομοι Α.Ε.) exploit
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Ces trains relient Athènes (Αθήνα) et Thessalonique (Θεσσαλονίκη) ainsi que Larisa (Λάρισα) et d’autres grandes villes. La ligne est électrifiée et offre les temps de trajet les plus courts du pays. Le FIP est pleinement accepté, mais une réservation de siège gratuite est obligatoire.
@@ -54,17 +53,16 @@ Comme les réservations individuelles ne sont pas disponibles en ligne, réserve
     title="Train régional (REG)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Les trains régionaux relient les villes et régions en dehors de l’axe principal.
 
 Certains trains sont désignés sous le nom de Proastiakos ou Suburban Railway, ce qui est comparable à un S-Bahn. Dans le planificateur de voyage, ces services apparaissent également comme trains régionaux `REG`.
 
-{{< highlight confusion >}}
+{{< confusion greece >}}
 Les services touristiques comme le Pelion Train sont également indiqués comme `REG` dans le planificateur de voyage, mais le FIP n’y est pas valable.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -73,8 +71,7 @@ Les services touristiques comme le Pelion Train sont également indiqués comme 
     title="Bus"
     type="bus"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Les bus exploités par Hellenic Train acceptent les avantages FIP.[^1]
@@ -86,8 +83,7 @@ Les bus exploités par Hellenic Train acceptent les avantages FIP.[^1]
     title="Trains touristiques et historiques"
     type="regional"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Hellenic Train exploite trois liaisons ferroviaires touristiques ou historiques sur lesquelles le FIP n’est pas accepté.[^1]

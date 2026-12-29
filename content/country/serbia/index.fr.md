@@ -1,9 +1,16 @@
 ---
 title: Serbie
-country: serbia
 params:
   operators_without_fip:
     - Optima Express
+  border_points:
+    - hu-rs
+    - ro-rs
+    - bg-rs
+    - rs-mk
+    - me-rs
+    - ba-rs
+    - rs-hr
 content_images:
   - image.webp
 ---
@@ -26,19 +33,7 @@ Les trains en Serbie sont majoritairement plus anciens et moins modernes, à l�
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                                                                  | Points frontières                                       |
-| ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| [Hongrie](/country/hungary) ([MÁV](/operator/mav))                                                    | Röszke (Gr), Subotica (Gr)                              |
-| [Roumanie](/country/romania) ([CFR](/operator/cfr))                                                   | Jimbolia (fr), Vršac (fr)                               |
-| [Bulgarie](/country/bulgaria) ([BDZ](/operator/bdz))                                                  | Dimitrovgrad (fr)                                       |
-| [Macédoine du Nord](/country/north-macedonia) ([ŽRSM](/operator/zrsm))                                | Tabanovci (fr) (serbe : Табановце ; albanais : Tabanoc) |
-| [Monténégro](/country/montenegro) ([ŽPCG](/operator/zpcg))                                            | Bijelo Polje (Gr)                                       |
-| [Bosnie-Herzégovine](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Zvornik                                                 |
-| Croatie (HŽPP)                                                                                        | Erdut (Gr) (serbe : Ердут), Šid (Gr) (serbe : Шид)      |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Hongrie
 
@@ -68,8 +63,10 @@ Depuis le Monténégro, la liaison transfrontalière via Bijelo Polje peut être
 
 ### Bosnie-Herzégovine
 
-La gare de Štrpci est actuellement la seule gare de Bosnie-Herzégovine à proposer une liaison transfrontalière vers la Serbie. La gare, située à l’extrême est du pays, fait partie de la ligne intérieure serbe de Belgrade à Prijepolje Teretna (parfois en continuation vers le Monténégro) et ne traverse que brièvement le territoire bosniaque. Les contrôles frontaliers y sont généralement supprimés. Un Coupon FIP ou un billet FIP à tarif réduit de SV est suffisant ici, car l’opérateur ne change pas sur le court tronçon transfrontalier.
+La gare de Štrpci, située à l'extrême est de la Bosnie-Herzégovine, fait partie de la ligne serbe reliant Belgrade à Prijepolje Teretna (se prolongeant parfois vers le Monténégro) et ne traverse le territoire bosnien que sur une très courte distance. En règle générale, aucun contrôle frontalier n'y est effectué. Pour ce trajet, un titre de transport gratuit ou un billet à tarif réduit FIP ​​émis par la compagnie serbe [SV](/operator/sv) est requis, l'opérateur ferroviaire restant le même sur ce court tronçon transfrontalier. Cette gare n'est pas reliée au reste du réseau ferroviaire bosnien.
+
+Depuis le changement d'horaires 2026/2027, une liaison supplémentaire est assurée quotidiennement entre Zvornik Novi et Belgrade. Étant donné que le train ne parcourt qu'une très courte portion du territoire bosnien, nous supposons qu'un titre de transport gratuit ou un billet à tarif réduit FIP, émis par la compagnie serbe [SV](/operator/sv), suffit pour effectuer ce trajet.
 
 ### Croatie
 
-Il n’y a actuellement pas de trains de voyageurs entre la Serbie et la Croatie.
+!!!Il n’y a actuellement pas de trains de voyageurs entre la Serbie et la Croatie. Toutefois, une nouvelle liaison entre Bihać et Zagreb, avec correspondance à la gare frontalière de Volinja, a été annoncée par la [ŽRS](/operator/zrs) pour février 2027.

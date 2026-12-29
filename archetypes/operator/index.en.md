@@ -5,7 +5,6 @@ country:
   - "country1"
   - "country2"
   - "country3"
-operator: "{{ .File.ContentBaseName }}"
 content_images:
   - "image.webp"
 ---
@@ -58,8 +57,7 @@ content_images:
   - `title`: Title of the train category
   - `type`: `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` or `ship`
   - `fip_accepted`: true, false, partially
-  - `reservation_required`: true, false, partially
-  - `reservation_possible`: true, false, partially (default false, can be omitted if reservation_required is true)
+  - `reservation`: required, partially-required, possible, partially-possible, not-possible (or can be omitted if no reservation applies)
   - `route_overview_url`: Link to a page with an overview of the routes of this category (can be omitted if not available)
   - `additional_information_url`: Link to a page with additional information about this category (can be omitted if not available)
 -->
@@ -69,8 +67,7 @@ content_images:
     title="title"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://example.com"
     additional_information_url="https://example.com"
 %}}
@@ -79,9 +76,9 @@ content_images:
   A description of the train category can be added here.
 -->
 
-{{% highlight confusion %}}
-This highlight can be added if there is a risk that the train category could be confused with another one.
-{{% /highlight %}}
+{{% confusion country %}}
+This snippet can be added if there is a risk that the train category could be confused with another one. The country where the confusion might arise should be specified as a parameter using its English abbreviation, so that a link can be generated to the relevant section where the train operator can be identified.
+{{% /confusion %}}
 
 {{% highlight important %}}
 Further important information can be added here.
@@ -185,6 +182,8 @@ Further important information can be added here.
 <!--
   Description of the special condition, if there are special regulations on certain routes.
 -->
+
+## Lounge access
 
 ## Recommendations
 

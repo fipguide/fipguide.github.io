@@ -1,6 +1,5 @@
 ---
 title: Denmark
-country: denmark
 params:
   operators_without_fip:
     - Lokaltog
@@ -9,6 +8,9 @@ params:
     - Nordjyske Jernbaner
     - SJ
     - Snälltåget
+  border_points:
+    - dk-se
+    - dk-de
 content_images:
   - image.webp
 ---
@@ -38,14 +40,7 @@ Trains in Denmark typically run on a regular schedule and are generally punctual
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                          | Border Points                                                                  |
-| ------------------------------------------------ | ------------------------------------------------------------------------------ |
-| Sweden (SJ)                                      | Helsingborg (via Helsingør)                                                    |
-| [Germany](/country/germany) ([DB](/operator/db)) | Flensburg (Gr), Puttgarden (via Rødby Faerge), Tønder, Warnemünde (via Gedser) |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Sweden
 
@@ -60,6 +55,10 @@ Since FIP discounts do not apply in Sweden and the Øresund route is operated by
 
 From Germany, the direct `ECE` Hamburg - Copenhagen can be used, operating multiple times daily (every 2 hours during the peak season). Some services operate as `RJ` on the Prague - Berlin - Hamburg - Copenhagen route. These trains are always very crowded, so early reservation booking is recommended.
 
-Alternatively, there are multiple daily `IC` trains from Flensburg to Fredericia, with good connections to Aarhus/Aalborg and Copenhagen.
+As ETCS is being introduced in stages along the Taulov – Padborg – Fredericia line, no trains other than the `ECE` and `RJ` services will operate between Flensburg and Padborg; these have been replaced by buses. The buses run at least every two hours, with hourly service during peak periods. In Padborg, connections are available toward Fredericia and beyond.[^1]
 
 Entry via Tønder is also possible using local trains. DSB operates the Danish section of the route under the name "DSB Vores Tog", meaning FIP can be used. For the German section, a standard ticket or the Deutschlandticket is required, as the trains there are operated by NEG. Alternatively, you can enter by ferry to Rødby or Gedser; however, FIP facilities are not valid in this case and the full fare must be paid.
+
+## Sources
+
+[^1]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

@@ -2,6 +2,10 @@
 date: 2026-10-04
 title: "DB Regio dans la vallée de la Neckar désormais utilisable avec FIP"
 description: DB Regio Stuttgart a été entièrement intégré à DB Regio Bade-Wurtemberg depuis le 01.08.2026 et les trains dans la vallée de la Neckar peuvent donc être utilisés avec FIP.
+country:
+  - germany
+operator:
+  - db
 content_images:
   - image.webp
 ---
@@ -21,4 +25,4 @@ Les lignes suivantes peuvent désormais être utilisées avec FIP :
 
 Pour plus d'informations sur le réseau Neckartal, consultez le [site web de DB Regio](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal).
 
-[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/db-regio-stuttgart)
+[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal)

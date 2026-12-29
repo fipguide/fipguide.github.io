@@ -1,6 +1,5 @@
 ---
 title: Pays-Bas
-country: netherlands
 params:
   operators_without_fip:
     - Arriva Nederland
@@ -11,6 +10,10 @@ params:
     - Keolis Nederland
     - Qbuzz
     - VIAS Rail
+  border_points:
+    - de-nl
+    - be-nl
+    - nl-gb-stl
 content_images:
   - image.webp
 ---
@@ -37,28 +40,21 @@ Particularité : la plupart des grandes gares sont équipées de portiques. L’
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                                    | Points frontières                                                                                 |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Allemagne](/country/germany) ([DB](/operator/db))                      | Bad Bentheim (Gr), Emmerich (Gr), Gronau (Westf) (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr) |
-| [Belgique](/country/belgium) ([SNCB](/operator/sncb))                   | Roosendaal (fr), Visé                                                                             |
-| [Royaume-Uni](/country/united-kingdom) ([Stena Line BV](/operator/stl)) | Hoek van Holland                                                                                  |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Allemagne
 
-Depuis l’Allemagne, l’ `ICE` Francfort / Cologne / Düsseldorf ou Berlin / Hanovre permet d’entrer sur le réseau NS. Un Billet FIP DB est requis pour la partie allemande du trajet.
+Depuis l’Allemagne, l’ `ICE` Francfort / Cologne / Düsseldorf ou Berlin / Hanovre permet d’entrer sur le réseau NS.
 
-Certaines lignes régionales sont aussi disponibles, mais seules deux lignes sont valides avec FIP :
+Certaines lignes régionales sont aussi disponibles, mais seules trois lignes sont valides avec FIP :
 
-- Dortmund – Enschede
-- Münster – Enschede
+- Dortmund à Enschede
+- Münster (Westf.) à Enschede
+- Hamm (Westf.) à Venlo
 
 Sur ces lignes, DB Regio opère la section allemande. Avec un billet DB pour cette portion, le FIP couvre la suite.
 
-Sur les lignes `RE` Hamm – Venlo et Düsseldorf – Arnhem, le Deutschlandticket est valable sur l’ensemble du trajet. Si vous disposez de ce billet, vous pouvez entrer aux Pays-Bas sans souci.
+Sur les lignes `RE` Bielefeld – Hengelo et Düsseldorf – Arnhem, le Deutschlandticket est valable sur l’ensemble du trajet. Si vous disposez de ce billet, vous pouvez entrer aux Pays-Bas sans souci.
 
 ### Belgique
 

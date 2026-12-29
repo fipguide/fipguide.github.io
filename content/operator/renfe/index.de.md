@@ -1,9 +1,9 @@
 ---
 title: Renfe
+shortName: Renfe
 country:
   - spain
   - france
-operator: renfe
 content_images:
   - image.webp
 aliases:
@@ -40,8 +40,7 @@ Nur S-Bahnen sind mit FIP Freifahrtscheinen uneingeschränkt nutzbar. In anderen
     title="AVE"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Langstreckenverbindungen mit normalspurigen und umspurbaren Hochgeschwindigkeitszügen (bis 300 km/h). FIP Freifahrtscheine werden nicht anerkannt.
@@ -63,8 +62,7 @@ Die internationalen AVE von / nach Frankreich haben je nach Streckenabschnitt un
     title="Avlo"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Niedrigpreis-Hochgeschwindigkeitszüge (bis 300 km/h).
@@ -73,11 +71,10 @@ Niedrigpreis-Hochgeschwindigkeitszüge (bis 300 km/h).
 
 {{% train-category
     id="euromed"
-    title="Euromed"
+    title="AVE Euromed"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Umspurbare Hochgeschwindigkeitszüge (Figueres {{< icon "arrow_range" >}} Alicante). FIP Freifahrtscheine werden nicht anerkannt.
@@ -91,34 +88,14 @@ Umspurbare Hochgeschwindigkeitszüge (Figueres {{< icon "arrow_range" >}} Alican
 {{% /train-category %}}
 
 {{% train-category
-    id="alvia"
-    title="Alvia"
-    type="highspeed"
-    fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
-%}}
-
-Umspurbare Hochgeschwindigkeitszüge (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
-
-**FIP Globalpreis (Distanzunabhängig):**[^5]
-
-- Elige: 6,50 €
-- Elige Confort: 10 €
-- Prémium: 23,50 €
-
-{{% /train-category %}}
-
-{{% train-category
     id="ic"
-    title="Intercity (IC)"
+    title="Intercity"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
-Reisezüge zwischen Regional- und Hochgeschwindkeitsverkehr (bis 250 km/h). FIP Freifahrtscheine werden nicht anerkannt.
+Intercity-Züge verkehren als umspurbarer Hochgeschwindigkeitsverkehr bis 250 km/h. FIP Freifahrtscheine werden nicht anerkannt.
 
 **FIP Globalpreis (Distanzunabhängig):**[^5]
 
@@ -133,8 +110,7 @@ Reisezüge zwischen Regional- und Hochgeschwindkeitsverkehr (bis 250 km/h). FIP 
     title="Celta: Porto – Vigo"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Der Celta ist ein internationaler Kooperationszug zwischen der Renfe und der portugiesischen CP von Porto nach Vigo. FIP Freifahrtscheine werden nicht anerkannt.
@@ -150,8 +126,7 @@ Der Celta ist ein internationaler Kooperationszug zwischen der Renfe und der por
     title="Avant"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Hochgeschwindkeitszüge, Reisedauer < 90 Minuten. FIP Freifahrtscheine werden nicht anerkannt.
@@ -162,20 +137,30 @@ Hochgeschwindkeitszüge, Reisedauer < 90 Minuten. FIP Freifahrtscheine werden ni
 
 {{% train-category
     id="md"
-    title="MD"
-    type="highspeed"
+    title="Regional"
+    type="regional"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
-Beschleunigter Regionalverkehr. FIP Freifahrtscheine werden nur auf nicht reservierungspflichtigen Zügen dieser Kategorie anerkannt. Aktuell ist das nur auf der Route Barcelona(-Girona-Figueres)-Port Bou der Fall.
+FIP Freifahrtscheine werden im Regionalverkehr nur auf nicht reservierungspflichtigen Zügen anerkannt.
 
 **FIP Globalpreis (Distanzunabhängig):** 4 € [^5]
 
 #### Reservierungen
 
-Es besteht Reservierungspflicht, außer auf der Route Barcelona(-Girona-Figueres)-Port Bou[^1].
+Auf folgenden Verbindungen ist keine Sitzplatzreservierung erforderlich:[^7]
+
+- Barcelona – Girona – Figueres – Port Bou[^1]
+- A Coruña – Vigo Guixar, einschließlich Verbindungen von/nach Santiago und Vilagarcía
+- A Coruña – Ferrol
+- Valencia – Alicante – Murcia – Cartagena
+- Cáceres – Valencia de Alcántara
+- Badajoz – Villanueva de la Serena (in den Verbindungen Madrid – Puertollano – Badajoz)
+- Mérida – Zafra (in den Verbindungen Madrid – Plasencia – Sevilla)
+- Burgos – Vitoria – Pamplona – Zaragoza
+- Valencia – Teruel – Zaragoza
+- Salamanca – Valladolid – Palencia
 
 {{% /train-category %}}
 
@@ -183,11 +168,10 @@ Es besteht Reservierungspflicht, außer auf der Route Barcelona(-Girona-Figueres
 
 {{% train-category
     id="regional"
-    title="Cercanías / Rodalia / Aldiriak"
+    title="Cercanías"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Pendlerzüge, vergleichbar mit einer S-Bahn. FIP Freifahrtscheine sind hier uneingeschränkt gültig.
@@ -217,6 +201,14 @@ Teilweise sind die Cercanías nur über Zugangsschranken erreichbar. Vor Ort mus
 
 ## Ticket- und Reservierungskauf
 
+{{% highlight important %}}
+Seit dem 13.12.2026 werden in DB Reisezentren keine FIP Tickets für Spanien mehr verkauft.
+
+Die Renfe führt derzeit ein neues Ticketsystem ein. Dies hat auch Auswirkungen auf die Buchung von FIP Tickets über externe Agenturen. Derzeit wird von Einschränkungen bei der Buchung berichtet. Sobald uns konkrete Informationen vorliegen, werden wir diese Seite aktualisieren.
+
+Weitere Updates kannst du in der [FIP Guide Community](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424) verfolgen.
+{{% /highlight %}}
+
 ### Online
 
 Die Buchung von Reservierungen, FIP Globalpreis oder FIP 50 ist online nicht möglich.
@@ -226,17 +218,6 @@ Die Buchung von Reservierungen, FIP Globalpreis oder FIP 50 ist online nicht mö
 Eine telefonische Buchung bei Renfe scheint nicht möglich zu sein. Bei der Hotline wird man lediglich an Ticketschalter verwiesen, wenn man nach FIP-Tickets fragt.
 
 ### Vor Ort
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### FIP Globalpreis
-
-In den DB Reisezentren können Tickets für reservierungspflichtige Züge verkauft werden. Hier ist darauf zu achten, dass als Klasse entweder "T" (für Turista) oder "P" (für Preferente) angegeben wird. Wenn als Klasse die 1. Klasse oder 2. Klasse ausgewählt wird, schlägt das Ausstellen der Tickets mit einer Fehlermeldung fehl. Es wurde zudem berichtet, dass die Buchung der Klasse "P" teilweise fehlschlägt, in diesem Fall funktioniert eine Buchung der Klasse "T" oftmals. Eine Buchungsgebühr wird nicht erhoben.
-![Beispielticket AVE von Malaga nach Madrid in Klasse T](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 
@@ -262,17 +243,21 @@ In `AVE` (Hochgeschwindigkeit), internationalen `AVE`-Zügen zwischen Spanien un
 
 ## Tarifliche Besonderheiten
 
-### Fahrtunterberchungen
+### Fahrtunterbrechungen
 
 Bei FIP 50 und FIP Globalpreis Tickets darf die Reise zwischenzeitlich nicht unterbrochen werden.[^2]
 
 ### Renfe Feve
 
-FIP Fahrvergünstigungen gelten auch auch auf dem Meterspurnetz der Renfe Feve (Ferrocarriles de Vía Estrecha) zwischen Ferrol und Bilbao in Nordspanien.
+FIP Fahrvergünstigungen gelten auch auf dem Meterspurnetz der Renfe Feve (Ferrocarriles de Vía Estrecha) zwischen Ferrol und Bilbao in Nordspanien.
 
 ### Anschlüsse – AJC
 
 Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere Informationen im FAQ.](/general/faq/#ajc)
+
+### Umbuchungen & Stornierungen
+
+FIP Globalpreis-Tickets sind nicht umtauschbar. Bei einer Stornierung vor der Abfahrt werden 85 % des Ticketpreises erstattet.[^8]
 
 ## Empfehlungen
 
@@ -293,3 +278,7 @@ Die Renfe ist in vielen Fällen mehr mit einer Fluggesellschaft als mit anderen 
 [^5]: [Renfe FIP-Preise (PKP, April 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
 
 [^6]: [Renfe – Kinder](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
+
+[^7]: [Renfe: Vereinfachung der Reise in Media Distancia und Regional durch ein flexibleres Modell ohne vorherige Sitzplatzreservierung](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)

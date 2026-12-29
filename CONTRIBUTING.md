@@ -100,6 +100,10 @@ To add a new booking platform:
 hugo new booking/${PLATFORM} # Replace ${PLATFORM} with the name of the booking platform
 ```
 
+### Translations
+
+Translations are primarily created with AI. We rely on native speakers to review the content in their languages and revise sentences that are linguistically incorrect or unnatural, while preserving the original meaning.
+
 ### Use AI for translation and quality checks
 
 We provide commands to automatically translate and check pages. To define the commands, we use the [OpenCode AI framework](https://opencode.ai/). It's open source and can be used with different providers, models (OpenAI, GitHub Copilot, Anthropic), and [IDEs](https://opencode.ai/docs/ide/#installation).
@@ -117,3 +121,10 @@ Inside the OpenCode Terminal, you can ask any question, similarly to GitHub Copi
 - `/check {page}`: Check the page for common mistakes and report them. `{page}` can be the name of an operator, a country, a booking plattform, or a path to a file.
 
 That's the recommended way. However, you can still use other frontend ends like GitHub Copilot Chat and Claude Code. We provide an [`AGENTS.md`](https://agents.md/) file for these providers in the repository, but the custom commands are not available without OpenCode.
+
+## Technical Contributions
+
+### Coding guidelines
+
+- Use the [BEM methodology](https://getbem.com/) for CSS class names.
+- Organize reusable UI components according to Atomic Design, and use BEM for their class names.

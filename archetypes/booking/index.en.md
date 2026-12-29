@@ -8,6 +8,7 @@ params:
     first: "X.XX€"
     second: "X.XX€"
   fip_50: true # Define if FIP 50 Tickets can be booked with this booking platform
+  fip_75: true # Define if FIP 75 Tickets can be booked with this booking platform
   fip_global_fare: true # Define if FIP Global Fare tickets can be booked with this booking platform
   reservations: true # Define if reservations can be booked with this booking platform
   booking_link: "https://example.com" # Add a link to the booking platform
@@ -21,6 +22,18 @@ params:
 
 <!--
     Explain the steps for booking FIP 50 Tickets with this booking platform.
+    Remove this booking section if it is not relevant.
+-->
+
+{{% /booking-section %}}
+
+{{% booking-section "fip_75" %}}
+
+## FIP 75 Tickets
+
+<!--
+    Explain the steps for booking FIP 75 Tickets with this booking platform.
+    Remove this booking section if it is not relevant.
 -->
 
 {{% /booking-section %}}
@@ -31,6 +44,7 @@ params:
 
 <!--
     Explain the steps for booking FIP Global Fares with this booking platform.
+    Remove this booking section if it is not relevant.
 -->
 
 {{% /booking-section %}}
@@ -41,6 +55,7 @@ params:
 
 <!--
     Explain the steps for booking reservations with this booking platform.
+    Remove this booking section if it is not relevant.
 -->
 
 {{% /booking-section %}}

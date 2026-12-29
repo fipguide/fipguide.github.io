@@ -112,6 +112,11 @@ function renderMultilineOpen(bracket, name, params, opts) {
       return pad + p;
     }),
   );
+  if (bracket === "<") {
+    var lastIndex = lines.length - 1;
+    lines[lastIndex] = lines[lastIndex] + " " + close;
+    return lines.join("\n");
+  }
   return lines.join("\n") + "\n" + close;
 }
 
@@ -157,6 +162,102 @@ function makeToBlock(name, cfg) {
   };
 }
 
+function registerDualBracketComponent(name, cfg) {
+  function register(id, bracket, fields) {
+    var component = {
+      id: id,
+      label: cfg.label,
+      icon: cfg.icon,
+      fields: fields,
+      pattern: shortcodePattern(name, bracket),
+      fromBlock: cfg.fromBlock,
+      toBlock: makeToBlock(
+        name,
+        Object.assign({ bracket: bracket }, cfg.toBlockOptions),
+      ),
+      toPreview: function () {
+        return "";
+      },
+    };
+    if (cfg.collapsed !== undefined) component.collapsed = cfg.collapsed;
+    if (cfg.summary !== undefined) component.summary = cfg.summary;
+    if (cfg.thumbnail !== undefined) component.thumbnail = cfg.thumbnail;
+    CMS.registerEditorComponent(component);
+  }
+
+  var rawFields = cfg.fields.map(function (field) {
+    if (!field.editor_components) return field;
+    return Object.assign({}, field, {
+      editor_components: field.editor_components.map(function (component) {
+        if (component === "highlight" || component === "float-image") {
+          return component + "-raw";
+        }
+        return component;
+      }),
+    });
+  });
+
+  register(name, "%", cfg.fields);
+  register(name + "-raw", "<", rawFields);
+}
+
+var imagePattern =
+  /!\[((?:[^\[\]]|\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\])*)\]\(([^) "]+)(?: "([^"]*)")?\)/;
+
+var imageFields = [
+  {
+    name: "src",
+    label: "Source",
+    widget: "image",
+    param: { required: true },
+  },
+  {
+    name: "alt",
+    label: "Alt Text / Caption",
+    widget: "markdown",
+    required: false,
+    minimal: true,
+    multiline: false,
+    hint: "Describes the image for accessibility and is also shown as a visible caption below the image.",
+    editor_components: ["icon", "dialog-trigger", "footnote-reference"],
+    param: {},
+  },
+  {
+    name: "title",
+    label: "Title",
+    widget: "string",
+    required: false,
+    hint: "Shown as a tooltip when hovering over the image.",
+    param: {},
+  },
+];
+
+CMS.registerEditorComponent({
+  id: "image2",
+  label: "Image",
+  icon: "image",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
+  fields: imageFields,
+  pattern: imagePattern,
+  fromBlock: function (match) {
+    return {
+      alt: match[1] || "",
+      src: String(match[2] || ""),
+      title: String(match[3] || ""),
+    };
+  },
+  toBlock: function (data) {
+    var alt = data.alt || "";
+    var title = data.title ? ' "' + data.title + '"' : "";
+    return "![" + alt + "](" + (data.src || "") + title + ")";
+  },
+  toPreview: function () {
+    return "";
+  },
+});
+
 var highlightFields = [
   {
     name: "type",
@@ -165,7 +266,6 @@ var highlightFields = [
     options: [
       { label: "Important", value: "important" },
       { label: "Tip", value: "tip" },
-      { label: "Confusion", value: "confusion" },
       { label: "Inofficial", value: "inofficial" },
     ],
     param: { positional: true, required: true },
@@ -174,41 +274,73 @@ var highlightFields = [
     name: "body",
     label: "Content",
     widget: "markdown",
-    editor_components: ["button", "float-image", "highlight", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
+  },
+];
+
+registerDualBracketComponent("highlight", {
+  label: "Highlight",
+  icon: "stylus_highlighter",
+  summary: "{{type.@label}}",
+  fields: highlightFields,
+  fromBlock: function (match) {
+    return { type: match[1].trim(), body: match[2].trim() };
+  },
+  toBlockOptions: {
+    fields: highlightFields,
+    bodyMode: "required",
+    bodySeparator: "\n",
+  },
+});
+
+var confusionFields = [
+  {
+    name: "country",
+    label: "Country",
+    widget: "relation",
+    collection: "country",
+    search_fields: ["title"],
+    value_field: "{{slug}}",
+    display_fields: ["title"],
+    param: { positional: true, required: true },
+  },
+  {
+    name: "body",
+    label: "Content",
+    widget: "markdown",
+    editor_components: [
+      "button",
+      "float-image",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
   },
 ];
 
 CMS.registerEditorComponent({
-  id: "highlight",
-  label: "Highlight",
-  icon: "stylus_highlighter",
-  fields: highlightFields,
-  pattern: shortcodePattern("highlight", "%"),
+  id: "confusion",
+  label: "Risk of confusion",
+  icon: "question_exchange",
+  summary: "{{country.@title}}",
+  fields: confusionFields,
+  pattern: shortcodePattern("confusion", "<"),
   fromBlock: function (match) {
-    return { type: match[1].trim(), body: match[2].trim() };
+    return { country: match[1].trim(), body: match[2].trim() };
   },
-  toBlock: makeToBlock("highlight", {
-    fields: highlightFields,
-    bodyMode: "required",
-    bodySeparator: "\n",
-  }),
-  toPreview: function () {
-    return "";
-  },
-});
-
-CMS.registerEditorComponent({
-  id: "highlight-raw",
-  label: "Highlight",
-  icon: "stylus_highlighter",
-  fields: highlightFields,
-  pattern: shortcodePattern("highlight", "<"),
-  fromBlock: function (match) {
-    return { type: match[1].trim(), body: match[2].trim() };
-  },
-  toBlock: makeToBlock("highlight", {
+  toBlock: makeToBlock("confusion", {
     bracket: "<",
-    fields: highlightFields,
+    fields: confusionFields,
     bodyMode: "required",
     bodySeparator: "\n",
   }),
@@ -242,10 +374,13 @@ var expanderFields = [
     widget: "markdown",
     editor_components: [
       "button",
-      "float-image",
+      "float-image-raw",
       "highlight-raw",
       "icon",
-      "image",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
     ],
   },
 ];
@@ -254,6 +389,7 @@ CMS.registerEditorComponent({
   id: "expander",
   label: "Expander",
   icon: "arrow_drop_down_circle",
+  summary: "{{title}} — {{variant.@label}}",
   fields: expanderFields,
   pattern: shortcodePattern("expander"),
   fromBlock: function (match) {
@@ -328,6 +464,8 @@ CMS.registerEditorComponent({
   id: "fip-validity",
   label: "FIP Validity Badge",
   icon: "verified",
+  collapsed: true,
+  summary: "{{type.@label}} — {{status.@label}}",
   fields: fipValidityFields,
   pattern: selfClosingPattern("fip-validity"),
   fromBlock: function (match) {
@@ -393,28 +531,20 @@ var trainCategoryFields = [
     param: { bare: true, required: true },
   },
   {
-    name: "reservation_required",
-    label: "Reservation required",
+    name: "reservation",
+    label: "Reservation",
     widget: "select",
     options: [
-      { label: "No", value: "false" },
-      { label: "Yes", value: "true" },
-      { label: "Partially", value: "partially" },
+      { label: "None", value: "" },
+      { label: "Required", value: "required" },
+      { label: "Partially required", value: "partially-required" },
+      { label: "Possible", value: "possible" },
+      { label: "Partially possible", value: "partially-possible" },
+      { label: "Not possible", value: "not-possible" },
     ],
-    default: "false",
-    param: { bare: true, required: true },
-  },
-  {
-    name: "reservation_possible",
-    label: "Reservation possible",
-    widget: "select",
-    options: [
-      { label: "No", value: "false" },
-      { label: "Yes", value: "true" },
-      { label: "Partially", value: "partially" },
-    ],
-    default: "false",
-    param: { bare: true, required: true },
+    default: "",
+    required: false,
+    param: {},
   },
   {
     name: "route_overview_url",
@@ -436,10 +566,14 @@ var trainCategoryFields = [
     widget: "markdown",
     editor_components: [
       "button",
-      "float-image",
+      "float-image-raw",
       "highlight-raw",
       "icon",
-      "image",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "confusion",
+      "footnote-reference",
     ],
   },
 ];
@@ -448,6 +582,8 @@ CMS.registerEditorComponent({
   id: "train-category",
   label: "Train Category",
   icon: "train",
+  collapsed: true,
+  summary: "{{title}}",
   fields: trainCategoryFields,
   pattern: shortcodePattern("train-category"),
   fromBlock: function (match) {
@@ -457,8 +593,7 @@ CMS.registerEditorComponent({
       title: String(p.title || ""),
       type: String(p.type || "regional"),
       fip_accepted: String(p.fip_accepted ?? true),
-      reservation_required: String(p.reservation_required || "false"),
-      reservation_possible: String(p.reservation_possible || "false"),
+      reservation: String(p.reservation || ""),
       route_overview_url: String(p.route_overview_url || ""),
       additional_information_url: String(p.additional_information_url || ""),
       body: match[2].trim(),
@@ -490,14 +625,6 @@ var bookingFields = [
         return String(v || "").replace(/\/index$/, "");
       },
     },
-  },
-  {
-    name: "booking_data_link",
-    label: "Booking Platform Link",
-    widget: "cms-edit-link",
-    static: true,
-    href: "#/collections/booking",
-    label_template: "Manage Booking Platforms \u2192",
   },
   {
     name: "subtitle",
@@ -589,7 +716,15 @@ var bookingFields = [
     label: "Additional info",
     widget: "markdown",
     required: false,
-    editor_components: ["button", "float-image", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
   },
 ];
 
@@ -597,6 +732,8 @@ CMS.registerEditorComponent({
   id: "booking",
   label: "Booking",
   icon: "confirmation_number",
+  collapsed: true,
+  summary: "{{id.@title}}",
   fields: bookingFields,
   pattern: dualFormPattern("booking"),
   fromBlock: function (match) {
@@ -604,7 +741,6 @@ CMS.registerEditorComponent({
     var rawId = p.id ? String(p.id) : "";
     return {
       id: rawId,
-      booking_data_link: rawId,
       subtitle: String(p.subtitle || ""),
       classes_first: String(p["classes.first"] || ""),
       classes_second: String(p["classes.second"] || ""),
@@ -648,10 +784,14 @@ var bookingSectionFields = [
     widget: "markdown",
     editor_components: [
       "button",
-      "float-image",
+      "float-image-raw",
       "highlight-raw",
       "icon",
-      "image",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+      "columns",
     ],
   },
 ];
@@ -660,6 +800,7 @@ CMS.registerEditorComponent({
   id: "booking-section",
   label: "Booking Section",
   icon: "transit_ticket",
+  summary: "{{section.@label}}",
   fields: bookingSectionFields,
   pattern: shortcodePattern("booking-section"),
   fromBlock: function (match) {
@@ -672,7 +813,7 @@ CMS.registerEditorComponent({
   toBlock: makeToBlock("booking-section", {
     fields: bookingSectionFields,
     bodyMode: "required",
-    bodySeparator: "\n",
+    bodySeparator: "\n\n",
   }),
   toPreview: function () {
     return "";
@@ -698,6 +839,7 @@ CMS.registerEditorComponent({
   id: "button",
   label: "Button",
   icon: "highlight_mouse_cursor",
+  summary: "{{text}}",
   fields: buttonFields,
   pattern: selfClosingPattern("button"),
   fromBlock: function (match) {
@@ -744,7 +886,15 @@ var identifyOperatorFields = [
     label: "Additional info",
     widget: "markdown",
     required: false,
-    editor_components: ["button", "float-image", "highlight", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "highlight",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+    ],
   },
 ];
 
@@ -752,6 +902,7 @@ CMS.registerEditorComponent({
   id: "identify-operator",
   label: "Identify Operator",
   icon: "search",
+  summary: "{{sources.@title}}",
   fields: identifyOperatorFields,
   pattern: dualFormPattern("identify-operator"),
   fromBlock: function (match) {
@@ -782,7 +933,15 @@ var satelliteFields = [
     label: "Additional info",
     widget: "markdown",
     required: false,
-    editor_components: ["button", "float-image", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
   },
 ];
 
@@ -790,6 +949,7 @@ CMS.registerEditorComponent({
   id: "satellite",
   label: "Satellite Notice",
   icon: "satellite_alt",
+  summary: "{{body}}",
   fields: satelliteFields,
   pattern: dualFormPattern("satellite"),
   fromBlock: function (match) {
@@ -822,7 +982,15 @@ var dialogFields = [
     name: "body",
     label: "Content",
     widget: "markdown",
-    editor_components: ["button", "float-image", "highlight", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "highlight",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+    ],
   },
 ];
 
@@ -830,6 +998,8 @@ CMS.registerEditorComponent({
   id: "dialog",
   label: "Dialog",
   icon: "open_in_browser",
+  collapsed: true,
+  summary: "{{title}}",
   fields: dialogFields,
   pattern: shortcodePattern("dialog"),
   fromBlock: function (match) {
@@ -846,6 +1016,48 @@ CMS.registerEditorComponent({
     bodySeparator: "\n",
     multiline: true,
   }),
+  toPreview: function () {
+    return "";
+  },
+});
+
+// Matches `[text](dialog:dialogId)`, a link that opens the dialog with the
+// given ID (see the "Dialog" component) instead of navigating anywhere.
+var dialogTriggerPattern = /\[([^\]\n]*)\]\(dialog:([^)\s]+)\)/;
+
+var dialogTriggerFields = [
+  {
+    name: "text",
+    label: "Link text",
+    widget: "string",
+    required: true,
+  },
+  {
+    name: "dialog_id",
+    label: "Dialog ID (anchor)",
+    widget: "string",
+    required: true,
+    hint: 'Must match the "Dialog ID (anchor)" of a Dialog component on this page.',
+  },
+];
+
+CMS.registerEditorComponent({
+  id: "dialog-trigger",
+  label: "Dialog Trigger",
+  icon: "open_in_browser",
+  mode: "dialog",
+  summary: "{{text}}",
+  fields: dialogTriggerFields,
+  pattern: dialogTriggerPattern,
+  fromBlock: function (match) {
+    return {
+      text: String(match[1] || ""),
+      dialog_id: String(match[2] || ""),
+    };
+  },
+  toBlock: function (data) {
+    return "[" + (data.text || "") + "](dialog:" + (data.dialog_id || "") + ")";
+  },
   toPreview: function () {
     return "";
   },
@@ -890,16 +1102,24 @@ var floatImageFields = [
     label: "Surrounding text",
     widget: "markdown",
     required: false,
-    editor_components: ["button", "icon", "image"],
+    editor_components: [
+      "button",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
   },
 ];
 
-CMS.registerEditorComponent({
-  id: "float-image",
+registerDualBracketComponent("float-image", {
   label: "Float Image",
   icon: "format_image_left",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
   fields: floatImageFields,
-  pattern: shortcodePattern("float-image"),
   fromBlock: function (match) {
     var p = parseHugoParams(match[1]);
     return {
@@ -911,13 +1131,10 @@ CMS.registerEditorComponent({
       body: match[2].trim(),
     };
   },
-  toBlock: makeToBlock("float-image", {
+  toBlockOptions: {
     fields: floatImageFields,
     bodyMode: "optionalPaired",
     multiline: true,
-  }),
-  toPreview: function () {
-    return "";
   },
 });
 
@@ -931,6 +1148,44 @@ CMS.registerEditorComponent({
     return {};
   },
   toBlock: makeToBlock("wip", { bracket: "<", fields: [], bodyMode: "none" }),
+  toPreview: function () {
+    return "";
+  },
+});
+
+CMS.registerEditorComponent({
+  id: "border-points",
+  label: "Border Points",
+  icon: "share_location",
+  fields: [],
+  pattern: selfClosingPattern("border-points"),
+  fromBlock: function () {
+    return {};
+  },
+  toBlock: makeToBlock("border-points", {
+    bracket: "<",
+    fields: [],
+    bodyMode: "none",
+  }),
+  toPreview: function () {
+    return "";
+  },
+});
+
+CMS.registerEditorComponent({
+  id: "children-discount",
+  label: "Children Discount Notice",
+  icon: "child_care",
+  fields: [],
+  pattern: selfClosingPattern("children-discount"),
+  fromBlock: function () {
+    return {};
+  },
+  toBlock: makeToBlock("children-discount", {
+    bracket: "<",
+    fields: [],
+    bodyMode: "none",
+  }),
   toPreview: function () {
     return "";
   },
@@ -1009,7 +1264,16 @@ var updateFields = [
     name: "body",
     label: "Content",
     widget: "markdown",
-    editor_components: ["button", "float-image", "highlight", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "highlight",
+      "icon",
+      "image2",
+      "table",
+      "dialog-trigger",
+      "footnote-reference",
+    ],
   },
 ];
 
@@ -1017,6 +1281,7 @@ CMS.registerEditorComponent({
   id: "update",
   label: "Update",
   icon: "update",
+  summary: "{{date}}",
   fields: updateFields,
   pattern: shortcodePattern("update"),
   fromBlock: function (match) {
@@ -1044,7 +1309,15 @@ var columnFields = [
     name: "body",
     label: "Content",
     widget: "markdown",
-    editor_components: ["button", "float-image", "highlight", "icon", "image"],
+    editor_components: [
+      "button",
+      "float-image",
+      "highlight",
+      "icon",
+      "image2",
+      "table",
+      "footnote-reference",
+    ],
   },
 ];
 
@@ -1052,6 +1325,7 @@ CMS.registerEditorComponent({
   id: "column",
   label: "Column",
   icon: "vertical_split",
+  summary: "Column {{width}}",
   fields: columnFields,
   pattern: shortcodePattern("column"),
   fromBlock: function (match) {
@@ -1073,7 +1347,7 @@ var columnsFields = [
     name: "body",
     label: "Content",
     widget: "markdown",
-    editor_components: ["column", "icon"],
+    editor_components: ["column"],
   },
 ];
 
@@ -1105,22 +1379,8 @@ var fipValidityTableFields = [
       { label: "FIP Coupon", value: "fip-coupon" },
       { label: "FIP Reduced Ticket", value: "fip-reduced-ticket" },
     ],
+    hint: "Edit the FIP validity table in the separate FIP Validity Table tab.",
     param: { required: true },
-  },
-  {
-    name: "validity_data_link",
-    label: "FIP Validity Table",
-    widget: "cms-edit-link",
-    get_value: function () {
-      var match = window.location.hash.match(
-        /#\/collections\/application\/entries\/([^/]+)/,
-      );
-      return match ? match[1] : "";
-    },
-    href: "#/collections/fip-validity/entries/{value}/validity",
-    label_template:
-      "Edit the FIP Validity Table for \u201c{value}\u201d \u2192",
-    empty_hint: "Save this page first to link its FIP Validity Table.",
   },
 ];
 
@@ -1151,6 +1411,8 @@ CMS.registerEditorComponent({
   id: "footnote",
   label: "Footnote",
   icon: "inbox_text_asterisk",
+  collapsed: true,
+  summary: "[^{{id}}] {{name}}",
   fields: footnoteFields,
   pattern: /^\[\^([^\]]+)\]: \[([^\]]*)\]\(([^)]*)\)$/,
   fromBlock: function (match) {
@@ -1182,6 +1444,7 @@ CMS.registerEditorComponent({
   id: "fip-validity-table",
   label: "FIP Validity Table",
   icon: "table",
+  summary: "{{type.@label}}",
   fields: fipValidityTableFields,
   pattern: selfClosingPattern("fip-validity-table"),
   fromBlock: function (match) {

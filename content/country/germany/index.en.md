@@ -1,6 +1,5 @@
 ---
 title: Germany
-country: germany
 params:
   operators_without_fip:
     - Abellio Rail Mitteldeutschland GmbH
@@ -82,6 +81,21 @@ params:
     - WESTbahn – WB
     - WestfalenBahn – WFB
     - Württembergische Eisenbahn-Gesellschaft mbH – WEG
+  border_points:
+    - dk-de
+    - de-se
+    - de-pl
+    - cz-de
+    - at-de
+    - de-bsb
+    - de-ch
+    - de-fr
+    - de-lu
+    - be-de
+    - de-eurostar
+    - de-nl
+  border_points_footnotes:
+    - MS = Middle of the lake
 content_images:
   - image.webp
 ---
@@ -132,30 +146,13 @@ The "Allianz pro Schiene" annually awards the most beautiful stations in the cou
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                                             | Border Points                                                                                                                                                                                          |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Denmark](/country/denmark) ([DSB](/operator/dsb))                                  | Flensburg (Gr), Rostock Seehafen Fähre (Scandlines), Puttgarden (MS), Tønder (Gr)                                                                                                                      |
-| Sweden (SJ)                                                                         | Lübeck-Travemünde Hafen, Lübeck-Travemünde Skandinavienkai, Sassnitz (Gr)                                                                                                                              |
-| [Poland](/country/poland) ([PKP](/operator/pkp))                                    | Alhlbeck (Gr), Forst (Gr), Frankfurt (Oder) (Gr), Grambow (Gr), Gubin (Gr), Kostrzyn nad Odrą (Gr), Tantow (Gr), Zgorzelec (Gr)                                                                        |
-| [Czech Republic](/country/czechia) ([ČD](/operator/cd))                             | Bayerisch Eisenstein, Cheb (Gr), Furth im Wald (Gr), Kraslice (Gr), Potůčky (Gr), Rumburk (Gr), Schöna (Gr), Sebnitz (Gr), Selb-Plößberg (Gr), Vejprty (Gr), Vojtanov (Gr), Waidhaus (Gr), Zittau (Gr) |
-| [Austria](/country/austria) ([ÖBB](/operator/oebb))                                 | Kufstein, Lindau Reutin, Mittenwald (Gr), Passau Hbf, Salzburg Hbf, Simbach am Inn                                                                                                                     |
-| [BSB](/operator/bsb)                                                                | Friedrichshafen, Langenargen, Lindau, Konstanz, Radolfzell, Schaffhausen, Überlingen                                                                                                                   |
-| [Switzerland](/country/switzerland) ([SBB](/operator/sbb), BLS, [SP](/operator/sp)) | Basel Bad Bf, Konstanz, Schaffhausen, Waldshut                                                                                                                                                         |
-| [France](/country/france) ([SNCF](/operator/sncf))                                  | Apach (fr), Forbach (fr), Hanweiler (Gr), Kehl (Gr), Lauterbourg (Gr), Neuenburg (Baden) (Gr), Wissembourg (Gr)                                                                                        |
-| [Luxembourg](/country/luxembourg) ([CFL](/operator/cfl))                            | Igel (Gr)                                                                                                                                                                                              |
-| [Belgium](/country/belgium) ([SNCB](/operator/sncb))                                | Aachen Süd (Gr)                                                                                                                                                                                        |
-| [Eurostar](/operator/eurostar)                                                      | Aachen, Duisburg, Düsseldorf, Düsseldorf Airport, Essen, Cologne                                                                                                                                       |
-| [Netherlands](/country/netherlands) ([NS](/operator/ns))                            | Bad Bentheim (Gr), Emmerich (Gr), Gronau (Westf) (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr)                                                                                                      |
-
-MS = Middle of the lake
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Denmark
 
-From Denmark, the direct `ECE` Copenhagen – Hamburg can be used, which runs several times a day (every 2 hours in high season). Some services operate as `RJ` on the Copenhagen – Hamburg – Berlin – Prague route. These trains are always very busy, so it is advisable to book a reservation early. Alternatively, there are several `IC` trains daily from Fredericia to Flensburg.
+From Denmark, the direct `ECE` Copenhagen – Hamburg can be used, which runs several times a day (every 2 hours in high season). Some services operate as `RJ` on the Copenhagen – Hamburg – Berlin – Prague route. These trains are always very busy, so it is advisable to book a reservation early.
+
+Due to the phased implementation of ETCS on the Taulov – Padborg – Fredericia line, no trains other than the `ECE` and `RJ` services will operate between Padborg and Flensburg; these have been replaced by buses. The buses run at least every two hours, with hourly service during peak periods. In Flensburg, there are connecting services toward Hamburg and beyond.[^6]
 
 It is also possible to enter via Tønder by regional train. DSB operates the Danish section of the route under the name "DSB Vores Tog", meaning FIP can be used. For the German section, a standard ticket or the Deutschlandticket is required, as the trains there are operated by NEG. Alternatively, you can enter by ferry to Puttgarden or Warnemünde; however, FIP facilities are not valid in this case and the full fare must be paid.
 
@@ -179,9 +176,9 @@ The other border crossings are only served by regional trains. The easiest is Ba
 
 At Potůčky on the Karlovy Vary – Johanngeorgenstadt route, cross-border travel is possible with FIP Tickets from DB and ČD. The other border crossings are a bit more complicated.
 
-At Cheb, the cross-border trains of DB Regio can be used with FIP Coupons from both countries or a through FIP 50 Ticket; for the trains operated by Agilis (on the Czech side by ČD), a regular ticket must be purchased for the German section (the Deutschlandticket is also valid here from Schirnding).
+At Cheb, the cross-border trains of DB Regio can be used with FIP Coupons from both countries or a through FIP 50 Ticket; for the trains operated by Agilis (on the Czech side by ČD), a regular ticket must be purchased for the German section (a Deutschlandticket combined with the FIP Ticket for the Czech section is also sufficient).
 
-The same applies to the northern border crossing at Aš. It is similar at Furth im Wald, where the cross-border regional express, which is an EC in the Czech section, can be used with a FIP Ticket from ČD in the Czech section, but a regular ticket is required for the German section.
+The same applies to the northern border crossing at Aš. It is similar at Furth im Wald, where the cross-border regional express, which is an `EC` in the Czech section, can be used with a FIP Ticket from ČD in the Czech section, but a regular ticket or Deutschlandticket is required for the German section. With the timetable change in December 2026, the operator in the Czech section changes to Leo Express, after which the train can no longer be used with FIP benefits.
 
 At the border crossings Hrádek nad Nisou (route Liberec – Zittau), Varnsdorf (route Zittau – Seifhennersdorf), Vejprty (route Chomutov – Cranzahl, only served in summer on weekends and holidays), and Vojtanov (route Cheb – Zwickau), FIP is useless, as on both sides of the border the trains are operated by private railways that do not accept FIP.
 
@@ -276,18 +273,19 @@ We recommend speaking to the train staff. If in doubt, the ticket for the short 
 
 From Amsterdam, the cross-border `ICE` to Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to access the DB network. For cross-border journeys, FIP Tickets from NS and DB are required.
 
-There are also various regional trains, but only two on which FIP is valid:
+There are also various regional trains, but only three on which FIP is valid:
 
 - Enschede to Dortmund
-- Enschede to Münster
+- Enschede to Münster (Westf.)
+- Venlo to Hamm (Westf.)
 
 Here, DB Regio operates on the German section. With an additional ticket for the Dutch NS section or a through FIP 50 Ticket, you are covered.
 
-On the `RE` connections Venlo – Hamm and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
+On the `RE` connections Hengelo – Bielefeld and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
 
 ## Sources
 
-[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/gilt-das-deutschlandticket-auf-unseren-strecken/)
+[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/de/reiseinformationen/deutschlandticket-billette.html)
 
 [^2]: [DB Regio Terms of Carriage for Ausserfern Railway](https://assets.static-bahn.de/dam/jcr:c1a8a3da-1cdf-43a2-abea-21483a20b01b/2023_BB%20Au%C3%9Ferfernbahn_final.pdf)
 
@@ -296,3 +294,5 @@ On the `RE` connections Venlo – Hamm and Arnhem – Düsseldorf, the Deutschla
 [^4]: [DB Mobidig - Where my travel discount applies](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 [^5]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1480609147828441108/1480609147828441108)
+
+[^6]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

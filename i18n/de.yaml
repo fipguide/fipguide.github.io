@@ -16,6 +16,10 @@ booking:
   send-mail: E-Mail senden
   visit-additional-information-website: Weitere Informationen
   visit-booking-website: Zur Buchungsseite
+borderPoints:
+  country: Land
+  points: Grenzpunkte
+  title: Grenzpunkte
 childrenDiscount: >-
   Grundsätzlich wird der FIP Rabatt auf die Erwachsenentarife und nicht auf
   Kindertarife angewendet. Auf diesem Grund sollte geprüft werden, ob
@@ -166,6 +170,7 @@ gallery:
   previous: Vorheriges Bild
 highlight:
   confusion: Verwechslungsgefahr
+  country-link: Hier kannst du den Zugbetreiber identifizieren.
   important: Wichtige Information
   inofficial: Inoffizielle Information
   success: Erfolg
@@ -234,9 +239,6 @@ related:
   news: Verwandte News
   operators: Verwandte Betreiber
   operators-nearby: Angrenzende Betreiber
-related-countries: Verwandte Länder
-related-news: Verwandte News
-related-operators: Verwandte Betreiber
 reportError: Melde ein Fehler
 satellite:
   content: >-

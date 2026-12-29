@@ -1,12 +1,12 @@
 ---
 title: Eurostar
+shortName: Eurostar
 country:
   - belgium
   - germany
   - netherlands
   - united-kingdom
   - france
-operator: eurostar
 content_images:
   - image.webp
 aliases:
@@ -46,8 +46,7 @@ All trains require reservations, and a train-specific ticket must be purchased a
     title="Eurostar (Blue): London – Paris / Brussels / Amsterdam"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed train between Great Britain and Europe.
@@ -66,8 +65,7 @@ High-speed train between Great Britain and Europe.
     title="Eurostar (Red): Paris – Amsterdam / Brussels / Cologne / Dortmund"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed train between Belgium, Germany, France, and the Netherlands.
@@ -87,8 +85,7 @@ High-speed train between Belgium, Germany, France, and the Netherlands.
     title="Eurostar Snow: Amsterdam / Brussels – French Alps"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 High-speed train from Amsterdam and Brussels to the French Alps.
@@ -128,6 +125,13 @@ Checking in, rebooking, canceling, and upgrading tickets is possible via the Eur
 /%}}
 
 {{% booking id="internationalrail-email"
+    fip_50=nil
+    fip_75=nil
+/%}}
+
+{{% booking id="sncf-connect"
+    subtitle="Only for SNCF employees"
+    reservations=nil
     fip_50=nil
     fip_75=nil
 /%}}
@@ -254,6 +258,12 @@ If you arrive at a different London terminus and need to use the Underground to 
 FIP Tickets to London International CIV can likely only be purchased at ticket counters in stations in Great Britain.
 
 Without FIP discount, online booking is possible via [Trainsplit](https://trainsplit.com/). You must deselect the _Use Split Tickets_ option. Then, book a ticket from or to _London International (for Eurostar) (LNE)_. The fare must include _EURO_ in the name for connection protection. Otherwise, it is a regular ticket to London without connection protection. [^3]
+
+## Lounge access
+
+Eurostar Premier lounges are available in London, Paris, and Brussels. FIP tickets do not grant access to them.
+
+A 1st-class FIP ticket for Eurostar Plus does grant access to the [NS International – Regus Express Lounges in Amsterdam and Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge) on the day of travel.
 
 ## Sources
 

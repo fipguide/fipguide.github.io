@@ -1,12 +1,12 @@
 ---
 title: Eurostar
+shortName: Eurostar
 country:
   - belgium
   - germany
   - netherlands
   - united-kingdom
   - france
-operator: eurostar
 content_images:
   - image.webp
 aliases:
@@ -46,8 +46,7 @@ Tous les trains nécessitent une réservation obligatoire et un Billet FIP globa
     title="Eurostar (Bleu) : Londres – Paris / Bruxelles / Amsterdam"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse entre le Royaume-Uni et l’Europe.
@@ -66,8 +65,7 @@ Train à grande vitesse entre le Royaume-Uni et l’Europe.
     title="Eurostar (Rouge) : Paris – Amsterdam / Bruxelles / Cologne / Dortmund"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse entre Belgique, France, Pays-Bas et Allemagne.
@@ -87,8 +85,7 @@ Train à grande vitesse entre Belgique, France, Pays-Bas et Allemagne.
     title="Eurostar Snow : Amsterdam / Bruxelles – Alpes françaises"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Train à grande vitesse saisonnier vers les Alpes françaises.
@@ -128,6 +125,13 @@ Mais la gestion du billet (annulation, échange, rebooking) est possible via le 
 /%}}
 
 {{% booking id="internationalrail-email"
+    fip_50=nil
+    fip_75=nil
+/%}}
+
+{{% booking id="sncf-connect"
+    subtitle="Réservé aux agents de la SNCF"
+    reservations=nil
     fip_50=nil
     fip_75=nil
 /%}}
@@ -254,6 +258,12 @@ Si l’arrivée se fait dans une autre gare terminus de Londres et qu’il est n
 Les Billets FIP vers London International CIV ne peuvent probablement être achetés qu’au guichet dans les gares britanniques.
 
 Sans réduction FIP, la réservation en ligne est possible via [Trainsplit](https://trainsplit.com/). Il faut désactiver l’option _Use Split Tickets_, puis réserver un billet depuis ou vers _London International (for Eurostar) (LNE)_. Le tarif sélectionné doit impérativement contenir _EURO_ dans le nom pour garantir la correspondance. Sinon, il s’agit d’un billet classique sans garantie de correspondance. [^3]
+
+## Accès aux salons
+
+Les salons Eurostar Premier se trouvent à Londres, Paris et Bruxelles. Les billets FIP ne donnent pas accès à ces salons.
+
+Un billet FIP de 1re classe pour Eurostar Plus donne toutefois accès le jour du voyage aux [salons NS International – Regus Express d’Amsterdam et de Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
 
 ## Sources
 

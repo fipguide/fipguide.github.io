@@ -1,0 +1,39 @@
+{
+  "label": "Booking Platform",
+  "description": "Page skeleton based on the booking archetype.",
+  "content": {
+    "en": {
+      "title": "",
+      "description": "",
+      "params": {
+        "classes": {
+          "first": "X.XX€",
+          "second": "X.XX€"
+        }
+      },
+      "body": "{{% booking-section \"fip_50\" %}}\n\n## FIP 50 Tickets\n\n<!--\n    Explain the steps for booking FIP 50 Tickets with this booking platform.\n    Remove this booking section if it is not relevant.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_75\" %}}\n\n## FIP 75 Tickets\n\n<!--\n    Explain the steps for booking FIP 75 Tickets with this booking platform.\n    Remove this booking section if it is not relevant.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_global_fare\" %}}\n\n## FIP Global Fare\n\n<!--\n    Explain the steps for booking FIP Global Fares with this booking platform.\n    Remove this booking section if it is not relevant.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"reservations\" %}}\n\n## Reservations\n\n<!--\n    Explain the steps for booking reservations with this booking platform.\n    Remove this booking section if it is not relevant.\n-->\n\n{{% /booking-section %}}\n"
+    },
+    "de": {
+      "title": "",
+      "description": "",
+      "params": {
+        "classes": {
+          "first": "X.XX€",
+          "second": "X.XX€"
+        }
+      },
+      "body": "{{% booking-section \"fip_50\" %}}\n\n## FIP 50 Fahrkarten\n\n<!--\n    Erkläre hier die Buchungswege, um FIP 50 Tickets zu erwerben.\n    Entferne diesen Buchungsabschnitt, wenn er nicht relevant ist.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_75\" %}}\n\n## FIP 75 Fahrkarten\n\n<!--\n    Erkläre hier die Buchungswege, um FIP 75 Tickets zu erwerben.\n    Entferne diesen Buchungsabschnitt, wenn er nicht relevant ist.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_global_fare\" %}}\n\n## FIP Globalpreis\n\n<!--\n    Erkläre hier die Buchungswege, um FIP Globalpreise zu erwerben.\n    Entferne diesen Buchungsabschnitt, wenn er nicht relevant ist.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"reservations\" %}}\n\n## Reservierungen\n\n<!--\n    Erkläre hier die Buchungswege, um Reservierungen zu erwerben.\n    Entferne diesen Buchungsabschnitt, wenn er nicht relevant ist.\n-->\n\n{{% /booking-section %}}\n"
+    },
+    "fr": {
+      "title": "",
+      "description": "",
+      "params": {
+        "classes": {
+          "first": "X,XX€",
+          "second": "X,XX€"
+        }
+      },
+      "body": "{{% booking-section \"fip_50\" %}}\n\n## Billets FIP 50\n\n<!--\n    Expliquez les étapes pour réserver des Billets FIP 50 via cette plateforme de réservation.\n    Supprimez cette section de réservation si elle n’est pas pertinente.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_75\" %}}\n\n## Billets FIP 75\n\n<!--\n    Expliquez les étapes pour réserver des Billets FIP 75 via cette plateforme de réservation.\n    Supprimez cette section de réservation si elle n’est pas pertinente.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"fip_global_fare\" %}}\n\n## Tarif Global FIP\n\n<!--\n    Expliquez les étapes pour réserver des billets au Tarif Global FIP via cette plateforme de réservation.\n    Supprimez cette section de réservation si elle n’est pas pertinente.\n-->\n\n{{% /booking-section %}}\n\n{{% booking-section \"reservations\" %}}\n\n## Réservations\n\n<!--\n    Expliquez les étapes pour effectuer des réservations via cette plateforme de réservation.\n    Supprimez cette section de réservation si elle n’est pas pertinente.\n-->\n\n{{% /booking-section %}}\n"
+    }
+  }
+}

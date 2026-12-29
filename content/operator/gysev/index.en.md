@@ -1,9 +1,9 @@
 ---
 title: GySEV / Raaberbahn
+shortName: GySEV
 country:
   - austria
   - hungary
-operator: gysev
 content_images:
   - image.webp
 aliases:
@@ -45,15 +45,14 @@ The following lines can be used with the GySEV FIP Coupon in Austria in the spec
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 GySEV operates Scarbantia IC trains between Sopron and Budapest.
 
-{{< highlight confusion >}}
+{{< confusion hungary >}}
 In Hungary, InterCity trains are also operated by MÁV, the Hungarian state railway.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservations
 
@@ -66,15 +65,14 @@ Reservations are only mandatory between Győr and Budapest. For journeys between
     title="Regionalexpress (REX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Fast local train with fewer stops and modern rolling stock.
 
-{{< highlight confusion >}}
+{{< confusion hungary >}}
 Regionalexpress trains are sometimes also operated by ÖBB where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -83,15 +81,14 @@ Regionalexpress trains are sometimes also operated by ÖBB where GySEV FIP Ticke
     title="Regionalzug (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local train stopping at most stations.
 
-{{< highlight confusion >}}
+{{< confusion hungary >}}
 Regional trains are sometimes also operated by ÖBB where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -100,15 +97,14 @@ Regional trains are sometimes also operated by ÖBB where GySEV FIP Tickets are 
     title="Személyvonat (Sz)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Local train stopping at most stations.
 
-{{< highlight confusion >}}
+{{< confusion hungary >}}
 Személyvonat trains are sometimes also operated by [MÁV](/operator/mav#sz) where GySEV FIP Tickets are not accepted. If in doubt, check the operator via the provider's website or [bahn.de](https://int.bahn.de/en).
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -117,8 +113,7 @@ Személyvonat trains are sometimes also operated by [MÁV](/operator/mav#sz) whe
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP discounts are not valid on GySEV bus connections. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.

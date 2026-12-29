@@ -1,5 +1,6 @@
 ---
 title: SBB CFF FFS
+shortName: SBB
 country:
   - switzerland
 content_images:
@@ -34,8 +35,7 @@ FIP Coupons and FIP 50 Tickets are valid without restriction on SBB connections.
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 High-speed trains from Germany to Basel and sometimes further to Zurich, Bern, or Interlaken. Due to delays in Germany, these trains sometimes terminate unexpectedly in Basel and are replaced by substitute trains within Switzerland.
@@ -47,8 +47,7 @@ High-speed trains from Germany to Basel and sometimes further to Zurich, Bern, o
     title="Train à Grande Vitesse (TGV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 High-speed trains from France to Zurich via Basel.
@@ -64,8 +63,7 @@ Reservations are mandatory outside Switzerland and for cross-border journeys.
     title="Eurocity (EC) / Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 International trains to Germany and Italy.
@@ -84,8 +82,7 @@ A reservation and surcharge are required for the Italian section. It is cheaper 
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Fast national trains stopping only in major cities and transfer stations.
@@ -99,8 +96,7 @@ Some [Nightjet](#nj) services are operated using `IC` coaches. These coaches may
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Nightjet night trains of ÖBB and EuroNight night trains of ČD, MÁV, and HŽPP, operated by SBB in Switzerland. These run to Berlin, Dresden, Leipzig, Prague, Budapest, Ljubljana, and Zagreb, among others.
@@ -118,8 +114,7 @@ A reservation is required except in seat cars when operating as Intercity, Euroc
     title="Panorama Express (PE)"
     type="regional"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.sbb.ch/en/leisure-holidays/trains-boats/panoramic-journeys/gotthard-panorama-express.html"
 %}}
 
@@ -140,8 +135,7 @@ These trains are 1st class only. With a 2nd class coupon a 1st class upgrade is 
     title="InterRegio (IR) / RegionalExpress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 National trains stopping in larger cities.
@@ -153,11 +147,27 @@ National trains stopping in larger cities.
     title="Regio (R) / S-Bahn (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains stopping at all stations. In metropolitan areas also called S-Bahn.
+
+{{% /train-category %}}
+
+{{% train-category
+    id="lex"
+    title="Léman-Express (RL)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+    route_overview_url="https://www.lemanexpress.com/en/les-6-lignes-lex/"
+%}}
+
+In the Geneva area, cross-border regional trains operate under the name Léman Express, run by SBB and SNCF.
+
+In the SNCF timetable information, Léman Express connections are displayed as `LEX` + line number (L1, L2, etc.). In the SBB timetable information, the trains are sometimes displayed as `RL`, and occasionally as `TER`.
+
+Within France and within Switzerland, FIP discounts apply as usual. On cross-border journeys, FIP is only valid when travelling via the Annemasse border point. For cross-border journeys between La Plaine and Bellegarde (Gr), regular fare tickets must be purchased. [^4]<sup>, </sup>[^5]
 
 {{% /train-category %}}
 
@@ -166,8 +176,7 @@ Trains stopping at all stations. In metropolitan areas also called S-Bahn.
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP Tickets are not valid on SBB-operated bus lines. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
@@ -213,7 +222,11 @@ Through FIP 50 Tickets, continuous journeys on the `ECE` Frankfurt – Milan rou
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and Switzerland"
+%}}
+Through FIP 50 Tickets, continuous journeys on the `ECE` Frankfurt – Milan route can be booked up to Milan.
+{{% /booking %}}
 
 ### On the Train
 
@@ -281,6 +294,10 @@ The FIP Coupon is especially worthwhile for SBB CFF FFS, as you can travel a den
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782294-switzerland.html)
 
-[^2]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1448243039398264893)
+[^2]: [FIP Guide Community – Feedback](https://discord.com/channels/1250522473188032512/1448243039398264893)
 
 [^3]: [SBB – Tickets and travelcards for children and young people](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
+
+[^4]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
+
+[^5]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)

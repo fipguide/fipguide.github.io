@@ -5,7 +5,6 @@ country:
   - "country1"
   - "country2"
   - "country3"
-operator: "{{ .File.ContentBaseName }}"
 content_images:
   - "image.webp"
 ---
@@ -58,8 +57,7 @@ content_images:
   - `title`: Titel der Zugkategorie
   - `type`: `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` oder `ship`
   - `fip_accepted`: true, false, partially
-  - `reservation_required`: true, false, partially
-  - `reservation_possible`: true, false, partially (default false, kann weggelassen werden, wenn  reservation_required true ist)
+  - `reservation`: required, partially-required, possible, partially-possible, not-possible (oder kann weggelassen werden, wenn keine Reservierung zutrifft)
   - `route_overview_url`: Link zu einer Seite mit einer Übersicht der Routen dieser Kategorie (kann weggelassen werden, wenn nicht vorhanden)
   - `additional_information_url`: Link zu einer Seite mit zusätzlichen Informationen zu dieser Kategorie (kann weggelassen werden, wenn nicht vorhanden)
 -->
@@ -69,8 +67,7 @@ content_images:
     title="title"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://example.com"
     additional_information_url="https://example.com"
 %}}
@@ -79,9 +76,9 @@ content_images:
   Hier kann eine Beschreibung der Zugkategorie ergänzt werden.
 -->
 
-{{% highlight confusion %}}
-Dieses Highlight kann ergänzt werden, wenn es das Risiko gibt, dass die Zugkategorie mit einer anderen verwechselt wird.
-{{% /highlight %}}
+{{% confusion country %}}
+Dieses Snippet kann ergänzt werden, wenn es das Risiko gibt, dass die Zugkategorie mit einer anderen verwechselt wird. Als Parameter wird das Land in der englischen Abkürzung angegeben, in dem die Verwechslung auftreten kann, damit ein Link zum entsprechenden Abschnitt generiert wird, auf dem der Zugbetreiber identifiziert werden kann.
+{{% /confusion %}}
 
 {{% highlight important %}}
 Hier können weitere wichtige Informationen ergänzt werden.
@@ -185,6 +182,8 @@ Hier können weitere wichtige Informationen ergänzt werden.
 <!--
   Beschreibung der Besonderheit, wenn es auf bestimmten Routen z. B. Sonderregelungen gibt.
 -->
+
+## Loungezugang
 
 ## Empfehlungen
 

@@ -1,5 +1,6 @@
 ---
 title: SBB CFF FFS
+shortName: CFF
 country:
   - switzerland
 content_images:
@@ -34,8 +35,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sans restriction sur les tra
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains à grande vitesse en provenance d’Allemagne vers Bâle et parfois jusqu’à Zurich, Berne ou Interlaken. En raison de retards en Allemagne, ces trains terminent parfois leur trajet de façon imprévue à Bâle et sont remplacés par des trains de substitution en Suisse.
@@ -47,8 +47,7 @@ Trains à grande vitesse en provenance d’Allemagne vers Bâle et parfois jusqu
     title="Train à Grande Vitesse (TGV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains à grande vitesse en provenance de France vers Zurich via Bâle.
@@ -64,8 +63,7 @@ La réservation est obligatoire hors de Suisse et pour les trajets transfrontali
     title="Eurocity (EC) / Eurocity-Express (ECE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains internationaux vers l’Allemagne et l’Italie.
@@ -84,8 +82,7 @@ Une réservation et un supplément sont requis pour la section italienne. Il est
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains rapides nationaux ne s’arrêtant que dans les grandes villes et les gares de correspondance.
@@ -99,8 +96,7 @@ Certains services [Nightjet](#nj) sont exploités avec des voitures à sièges `
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Trains de nuit Nightjet de l’ÖBB et trains de nuit EuroNight de la ČD, MÁV et HŽPP, exploités par les CFF en Suisse. Ils desservent notamment Berlin, Dresde, Leipzig, Prague, Budapest, Ljubljana et Zagreb.
@@ -118,8 +114,7 @@ Une réservation est requise sauf dans les voitures à places assises lorsqu’i
     title="Panorama Express (PE)"
     type="regional"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.sbb.ch/fr/loisirs-vacances/trains-bateaux/voyages-panoramiques/gotthard-panorama-express.html"
 %}}
 
@@ -140,8 +135,7 @@ Les trains ne sont composés que des voitures 1ère classe. Avec un permis FIP e
     title="InterRegio (IR) / RegionalExpress (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Trains nationaux s’arrêtant dans les grandes villes.
@@ -153,11 +147,27 @@ Trains nationaux s’arrêtant dans les grandes villes.
     title="Regio (R) / S-Bahn (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains s’arrêtant à toutes les gares. Dans les agglomérations, ils sont aussi appelés S-Bahn.
+
+{{% /train-category %}}
+
+{{% train-category
+    id="lex"
+    title="Léman-Express (RL)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
+    route_overview_url="https://www.lemanexpress.com/les-7-lignes-lex/"
+%}}
+
+Dans la région genevoise, les trains régionaux transfrontaliers circulent sous le nom de Léman Express et sont exploités par les CFF et la SNCF.
+
+Sur le site de la SNCF, les correspondances Léman Express sont indiquées par « LEX » suivi du numéro de ligne (L1, L2, etc.). Sur le site des CFF, les trains sont parfois indiqués par « RL » et occasionnellement par « TER ».
+
+En France comme en Suisse, les réductions FIP s’appliquent comme d’habitude. Sur les trajets transfrontaliers, la FIP n’est valable que pour les trajets passant par le point frontière d’Annemasse. Pour les trajets transfrontaliers entre La Plaine et Bellegarde (Gr), il est nécessaire d’acheter des billets au tarif normal. [^4]<sup>, </sup>[^5]
 
 {{% /train-category %}}
 
@@ -166,8 +176,7 @@ Trains s’arrêtant à toutes les gares. Dans les agglomérations, ils sont aus
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP Tickets are not valid on SBB-operated bus lines. On rail replacement buses, FIP discounts apply when they replace a train on which FIP would have been valid.
@@ -213,7 +222,11 @@ Avec les Billets FIP 50, il est possible de réserver des trajets continus sur l
 
 {{% booking id="sbb-ticket-machine" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Suisse"
+%}}
+Avec les Billets FIP 50, il est possible de réserver des trajets continus sur la ligne `ECE` Francfort – Milan jusqu’à Milan.
+{{% /booking %}}
 
 ### À bord du train
 
@@ -290,3 +303,7 @@ Le Coupon FIP est particulièrement avantageux en Suisse : large réseau, peu de
 [^2]: [Communauté FIP Guide — Commentaires](https://discord.com/channels/1250522473188032512/1448243039398264893)
 
 [^3]: [SBB – Billets et abonnements pour les enfants et les jeunes](https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-children/tickets-travelcards.html)
+
+[^4]: [Rail Delivery Group – Léman Express](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html#Leman)
+
+[^5]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)

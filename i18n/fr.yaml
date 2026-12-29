@@ -16,6 +16,10 @@ booking:
   send-mail: Envoyer un e-mail
   visit-additional-information-website: Informations complémentaires
   visit-booking-website: Aller sur le site de réservation
+borderPoints:
+  country: Pays
+  points: Points frontières
+  title: Points frontières
 childrenDiscount: >-
   La Remise FIP s’applique en principe aux tarifs adultes et non aux tarifs
   enfants. Pour cette raison, il convient de vérifier si les tarifs publics sont
@@ -167,9 +171,9 @@ gallery:
   aria-label: Galerie d'images
   next: Image suivante
   previous: Image précédente
-general: Général
 highlight:
   confusion: Risque de confusion
+  country-link: Ici, vous pouvez identifier l’opérateur ferroviaire.
   important: Informations importantes
   inofficial: Informations non officielles
   success: Succès
@@ -259,6 +263,7 @@ support:
     Le Guide FIP est un projet Open Source. Les informations peuvent être
     modifiées directement via notre [dépôt
     GitHub](https://github.com/fipguide/fipguide.github.io).
+  title: Soutenez-nous
 taxation:
   add:
     admission: Ajouter un avantage imposable

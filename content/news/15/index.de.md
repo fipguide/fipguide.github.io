@@ -2,6 +2,10 @@
 date: 2026-10-04
 title: "DB Regio im Neckartal jetzt mit FIP nutzbar"
 description: DB Regio Stuttgart ist seit dem 01.08.2026 vollständig in DB Regio Baden-Württemberg integriert und Züge im Neckartal können daher mit FIP genutzt werden.
+country:
+  - germany
+operator:
+  - db
 content_images:
   - image.webp
 ---
@@ -21,4 +25,4 @@ Damit sind ab sofort folgende Linien mit FIP nutzbar:
 
 Weitere Informationen zum Netz Neckartal sind auf der [DB Regio Website](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal) zu finden.
 
-[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/db-regio-stuttgart)
+[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal)

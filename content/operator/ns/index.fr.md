@@ -1,8 +1,8 @@
 ---
 title: NS
+shortName: NS
 country:
   - netherlands
-operator: ns
 content_images:
   - image.webp
 aliases:
@@ -41,17 +41,16 @@ Un supplément est partiellement nécessaire pour les trains Eurocity Direct et 
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
     additional_information_url="https://www.nsinternational.com/en/trains/ice"
 %}}
 
 Trains à grande vitesse de la Deutsche Bahn, exploités aux Pays-Bas par NS. Ils circulent entre Amsterdam et l’Allemagne (Cologne / Francfort-sur-le-Main ou Hanovre / Berlin), mais peuvent également être utilisés à l’intérieur des Pays-Bas entre Amsterdam et Arnhem ou Hengelo avec un Coupon FIP sans supplément. Avec un Billet FIP 50, un supplément est toutefois requis.
 
 {{< highlight important >}}
-Lors de l’utilisation de Billets FIP 50 pour des trajets nationaux aux Pays-Bas, un [supplément ICE](https://www.ns.nl/en/tickets/ice-supplement) de 3 € par trajet doit être payé. Aucun supplément n’est requis avec un Coupon FIP.
+Lors de l’utilisation de Billets FIP 50 pour des trajets nationaux aux Pays-Bas, un [supplément ICE](https://www.ns.nl/en/tickets/ice-supplement) de 3,20 € par trajet doit être payé. Aucun supplément n’est requis avec un Coupon FIP.
 
-Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/ice-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,50 € s’appliquent pour un billet unique.
+Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/ice-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 {{< /highlight >}}
 
 #### Réservations
@@ -65,15 +64,19 @@ Une réservation est obligatoire pour les trajets transfrontaliers en haute sais
     title="Eurocity Direct (ECD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
 Train international avec supplément entre Lelystad, Amsterdam et Bruxelles, avec arrêts à Almere, Schiphol, Rotterdam et Anvers.
 
 {{< highlight important >}}
-Pour un trajet exclusivement national sur le tronçon entre Rotterdam et Schiphol, un [supplément](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html) de 3,20 € est requis pour les Billets FIP 50.
+{{< float-image
+    src="toeslag-supplement.webp"
+    alt="Distributeur de supplément à l’aéroport de Schiphol"
+    width="30%"
+    position="right" >}}
+Pour un trajet exclusivement national sur le tronçon entre Rotterdam et Schiphol, un [supplément](https://www.ns.nl/en/tickets/icd-supplement) de 3,20 € est requis pour les Billets FIP 50.
 
 Si le Billet FIP 50 comprend également un tronçon international (embarquement ou débarquement de l’`ECD` en dehors des Pays-Bas), aucun supplément n’est requis pour les Billets FIP 50, même si le tronçon Rotterdam - Schiphol est emprunté avec l’`ECD`.
 
@@ -88,9 +91,10 @@ Exemples de billets sans supplément requis :
 - Bruxelles - Rotterdam
 - Breda - Rotterdam
 
-Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,50 € s’appliquent pour un billet unique.
+Le supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Sur place, il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 
-Les détenteurs d’une carte OV-chipkaart peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) au guichet pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Les détenteurs d’un OV-pas, d’une carte de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+{{< /float-image >}}
 {{< /highlight >}}
 
 ![Réseau Eurocity (Direct)](eurocity-map.fr.svg)
@@ -102,8 +106,7 @@ Les détenteurs d’une carte OV-chipkaart peuvent acheter un supplément à tar
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
@@ -118,19 +121,24 @@ Train international entre Rotterdam et Bruxelles avec plusieurs arrêts intermé
     title="Intercity Direct (ICD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.ns.nl/en/travel-information/special-routes/intercity-direct.html"
 %}}
 
-Train rapide, partiellement avec supplément, entre Lelystad ou Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal et Breda.
+Train rapide, partiellement avec supplément, entre Groningen, Lelystad ou Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal et Breda.
 
 {{< highlight important >}}
-Pour les trajets sur le tronçon entre Rotterdam et Schiphol, un [supplément](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html) de 3,20 € est requis pour les Billets FIP 50.
+{{< float-image
+    src="toeslag-supplement.webp"
+    alt="Distributeur de supplément à l’aéroport de Schiphol"
+    width="30%"
+    position="right" >}}
+Pour les trajets sur le tronçon entre Rotterdam et Schiphol, un [supplément](https://www.ns.nl/en/tickets/icd-supplement) de 3,20 € est requis pour les Billets FIP 50.
 
-Ce supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Il peut être chargé sur une carte OV-chipkaart. Sans carte OV-chipkaart, des frais supplémentaires de 1,50 € s’appliquent pour un billet unique.
+Ce supplément peut être acheté [en ligne](https://www.ns.nl/en/tickets/icd-supplement), via l’application NS ou sur place au guichet ou au distributeur. Il peut être chargé sur un [OV-pas](https://www.ovpay.nl/en/ov-pas). Sans OV-pas, des frais supplémentaires de 1,60 € sont facturés au distributeur ou au guichet pour un billet unique.
 
-Les détenteurs d’une carte OV-chipkaart peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) au guichet pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Les détenteurs d’un OV-pas, d’une carte de débit ou de crédit [^7] peuvent acheter un supplément à tarif réduit de 1,92 € (40 % de réduction) aux distributeurs rouges portant la mention « Toeslag / Zuschlag » en gare (voir image à droite) pendant les [heures creuses](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+{{< /float-image >}}
 {{< /highlight >}}
 
 ![Réseau Intercity Direct, Spag85, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intercity_direct_network.jpg)](intercity-direct-map.webp)
@@ -142,8 +150,7 @@ Les détenteurs d’une carte OV-chipkaart peuvent acheter un supplément à tar
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Contrairement à d’autres pays, il ne s’agit pas de véritables trains longue distance, mais plutôt de trains régionaux rapides avec peu d’arrêts.
@@ -155,17 +162,17 @@ Contrairement à d’autres pays, il ne s’agit pas de véritables trains longu
     title="Sneltrein (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux avec plus d’arrêts que les Intercity, mais uniquement dans les gares principales.
 
-{{< highlight confusion >}}
+{{< confusion netherlands >}}
 Les trains de la catégorie Sneltrein / Regional-Express `RE`, notamment les liaisons Venlo – Hamm (Allemagne) et Arnhem – Düsseldorf (Allemagne), ainsi que d’autres liaisons RE, ne sont pas exploités par NS et ne sont pas accessibles avec FIP.
 
 Une exception s’applique au Train des Trois Pays (Liège-Guillemins – Maastricht – Heerlen – Aix-la-Chapelle) : entre Maastricht et Liège-Guillemins, le train est exploité pour le compte de la NS et de la SNCB, et les billets NS/SNCB incluant le FIP restent valables. Entre Maastricht et Aix-la-Chapelle (via Heerlen), le train est exploité par Arriva et le FIP n’est pas valable.
-{{< /highlight >}}
+{{< /confusion >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -173,8 +180,7 @@ Une exception s’applique au Train des Trois Pays (Liège-Guillemins – Maastr
     title="Sprinter"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux pour les courtes distances, avec arrêt dans toutes les gares du parcours.
@@ -186,17 +192,16 @@ Trains régionaux pour les courtes distances, avec arrêt dans toutes les gares 
     title="R-net NS Sprinter"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains régionaux avec le branding R-net rouge-gris sur la ligne d’Alphen aan den Rijn à Gouda.
 
-{{< highlight confusion >}}
+{{< confusion netherlands >}}
 R-net (Randstadnet) est un concept de transport dans la région métropolitaine de la Randstad, exploité par plusieurs opérateurs avec un branding uniforme rouge-gris des véhicules. Il comprend des trains, métros, tramways et bus. Avec le FIP, seule la liaison R-net d’Alphen aan den Rijn à Gouda, exploitée par NS, peut être utilisée. [^6] Toutes les autres liaisons R-net, en particulier la ligne Geldermalsen - Dordrecht (Qbuzz Stoptrein), ne peuvent pas être utilisées avec le FIP.
 
 Dans la recherche d’itinéraire de la NS, les liaisons sont indiquées comme `R-net NS Sprinter`. Ne pas confondre avec le `R-net Qbuzz Stoptrein`, qui ne peut pas être utilisé avec le FIP. Dans d’autres systèmes d’information, par exemple celui de la DB, la liaison peut éventuellement être indiquée seulement comme `RE` de l’opérateur « R-net ». Ici, une distinction avec le R-net Qbuzz Stoptrein n’est possible que sur la base de la ligne !
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -234,7 +239,15 @@ Les trajets nationaux ne peuvent malheureusement pas être achetés en ligne.
 
 {{% booking id="ns-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et les Pays-Bas"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et de la SNCF"
+    classes.first="6 CHF"
+    classes.second="6 CHF"
+/%}}
 
 ### À bord du train
 
@@ -252,7 +265,7 @@ Les Billets FIP 50 ne peuvent pas être achetés à bord. [^1]
 
 ### Abonnement gratuit « Kids Vrij »
 
-Alternativement, pour les enfants entre 4 et 11 ans inclus voyageant accompagnés d’un adulte, l’abonnement saisonnier gratuit [« Kids Vrij »](https://www.ns.nl/en/season-tickets/kids-vrij.html) peut être obtenu. Une OV chipkaart est nécessaire à cet effet (frais uniques de 7,50 €).
+Alternativement, pour les enfants entre 4 et 11 ans inclus voyageant accompagnés d’un adulte, l’abonnement saisonnier gratuit [« Kids Vrij »](https://www.ns.nl/en/season-tickets/kids-vrij.html) peut être obtenu. Un [OV-pas](https://www.ovpay.nl/en/ov-pas) est nécessaire à cet effet (frais uniques de 6 €).
 
 ## Conditions tarifaires spéciales
 
@@ -280,6 +293,10 @@ Cet opérateur fait partie de HOTNAT (Hop on the Next Available Train). [Plus d�
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+## Accès aux salons
+
+Les salons NS International – Regus Express se trouvent à Amsterdam Centraal et Rotterdam Centraal. L’accès FIP est possible avec un Coupon FIP ou un Billet FIP 50 valide de 1re classe pour un trajet international en ICE, EuroCity ou Eurocity Direct le jour du voyage. Consultez les [conditions d’accès aux salons NS International](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Recommandations
 
 {{% highlight tip %}}
@@ -294,8 +311,10 @@ NS se distingue par une grande fréquence et des connexions efficaces. Des retar
 
 [^3]: [NS Intercity Direct Supplement](https://www.ns.nl/en/tickets/icd-supplement)
 
-[^4]: [NS Tickets: Intercity Direct Supplement](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html)
+[^4]: [NS Tickets: Intercity Direct Supplement](https://www.ns.nl/en/tickets/icd-supplement)
 
 [^5]: [FIP Guide Community: NS Unlimited Pass](https://discord.com/channels/1250522473188032512/1433782574806728804/1470489435937312788)
 
 [^6]: [FIP Guide Community: R-net NS Sprinter](https://discord.com/channels/1250522473188032512/1518627741459677204/1519419404272668733)
+
+[^7]: [NS Website: Check in and out with your debit card](https://www.ns.nl/en/travel/check-in-check-out/debit-card)

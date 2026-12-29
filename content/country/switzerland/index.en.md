@@ -1,6 +1,5 @@
 ---
 title: Switzerland
-country: switzerland
 params:
   operators_without_fip:
     - European Sleeper
@@ -9,6 +8,14 @@ params:
     - Gondelbahn Grindelwald – Männlichen (GGM)
     - Seilbahn Mürren – Allmendhubel (SMA)
     - Luftseilbahn Stechelberg (Mürren – Schilthorn) (LSMS)
+  border_points:
+    - de-ch
+    - at-ch
+    - it-ch
+    - fr-ch
+  border_points_footnotes:
+    - "[>] = Direction (e.g. Locarno [> Domodossola] = Locarno is the border point towards
+      Domodossola)"
 content_images:
   - image.webp
 ---
@@ -33,19 +40,7 @@ Switzerland has one of the densest rail networks in the world. Despite challengi
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                             | Border Points                                                                                                                       |
-| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| [Germany](/country/germany) ([DB AG](/operator/db)) | Basel Bad Bf, Konstanz, Schaffhausen, Waldshut                                                                                      |
-| [Austria](/country/austria) ([ÖBB](/operator/oebb)) | Buchs (SG), St. Margrethen                                                                                                          |
-| [Italy](/country/italy) ([FS](/operator/fs))        | Chiasso, Domodossola, Iselle di Trasquera [> Domodossola], Locarno [> Domodossola], Lugano [> Porto Ceresio], Pino transito, Tirano |
-| [France](/country/france) ([SNCF](/operator/sncf))  | Basel SBB, Delle, Genève [> Bellegarde], Annemasse, Le Châtelard-Frontière (fr), Le Locle-Col-des-Roches, Pontarlier, Vallorbe      |
-
-\
-[>] = Direction (e.g. Locarno [> Domodossola] = Locarno is the border point towards Domodossola)
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Germany
 
@@ -97,12 +92,12 @@ From France, cross-border TGV trains operate to Zurich via Basel. Within Switzer
 
 There are also various cross-border regional train connections. In Basel, Basel SBB station is the border station, from which SNCF Coupons are valid for trains such as `TER` towards Strasbourg.
 
-In the Geneva area, cross-border regional trains operate under the name Léman Express, run by SBB and SNCF.
+In the Geneva area, cross-border regional trains operate under the name [Léman Express](/operator/sbb#lex), run by SBB and SNCF. On these trains, FIP is only valid to a limited extent on cross-border journeys, see [Léman Express](/operator/sbb#lex).
 
 `TER` trains from Lyon to Geneva can be used up to Geneva with an SNCF Coupon.[^2]
 
 ## Sources
 
-[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/gilt-das-deutschlandticket-auf-unseren-strecken/)
+[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/de/reiseinformationen/deutschlandticket-billette.html)
 
 [^2]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1441391294189408269/1453338148678664284)

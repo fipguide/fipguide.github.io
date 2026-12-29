@@ -1,8 +1,8 @@
 ---
 title: KŚ
+shortName: KŚ
 country:
   - poland
-operator: ks
 content_images:
   - image.webp
 aliases:
@@ -77,6 +77,7 @@ Les Billets FIP 50 ne peuvent être vendus que pour les connexions nationales.
 {{% booking id="ks-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne"
     reservations=nil
 /%}}
 

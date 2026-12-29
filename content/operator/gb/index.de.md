@@ -1,8 +1,8 @@
 ---
 title: National Rail
+shortName: National Rail
 country:
   - united-kingdom
-operator: gb
 content_images:
   - image.webp
 aliases:
@@ -38,8 +38,9 @@ In Großbritannien gibt es keine klassischen Zugkategorien. Stattdessen wird in 
     title="Avanti West Coast (VT)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    route_overview_url="https://www.avantiwestcoast.co.uk/-/media/brand-assets/avanti-route-maps/december-2025-route-map.jpg"
+    additional_information_url="https://www.avantiwestcoast.co.uk/"
 %}}
 
 Avanti West Coast bietet schnelle Fernverbindungen entlang der Westküste Großbritanniens, unter anderem zwischen London, Manchester und Glasgow.
@@ -53,8 +54,9 @@ In der ersten Klasse werden Snacks, Essen und (alkoholische) Getränke serviert.
     title="c2c (CC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.c2c-online.co.uk/app/uploads/2022/09/c2c_Route_OnlyMap.pdf"
+    additional_information_url="https://www.c2c-online.co.uk/"
 %}}
 
 c2c verbindet London Fenchurch Street mit Städten in South Essex und richtet sich vor allem an Pendler.
@@ -66,8 +68,9 @@ c2c verbindet London Fenchurch Street mit Städten in South Essex und richtet si
     title="Caledonian Sleeper (CS)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
+    route_overview_url="https://www.sleeper.scot/about/our-trains/"
+    additional_information_url="https://www.sleeper.scot/"
 %}}
 
 Der Caledonian Sleeper ist ein Nachtzug zwischen London und Schottland mit Schlaf-, Liege- und Sitzwagen. FIP Freifahrtscheine müssen nur für den Tag der Ankunft gültig sein.[^2]
@@ -79,8 +82,9 @@ Der Caledonian Sleeper ist ein Nachtzug zwischen London und Schottland mit Schla
     title="Chiltern Railways (CH)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.chilternrailways.co.uk/sites/default/files/Chiltern%20Railways%20Routemap%20Dec%202025.png"
+    additional_information_url="https://www.chilternrailways.co.uk/"
 %}}
 
 Chiltern Railways bietet regionale Verbindungen zwischen London Marylebone, Birmingham und Aylesbury.
@@ -92,8 +96,9 @@ Chiltern Railways bietet regionale Verbindungen zwischen London Marylebone, Birm
     title="CrossCountry (XC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    route_overview_url="https://www.crosscountrytrains.co.uk/sites/default/files/basic_page_docs/12058264_illustrated_route_map_q4_2023_a4_-1.pdf"
+    additional_information_url="https://www.crosscountrytrains.co.uk/"
 %}}
 
 CrossCountry bietet Fernverbindungen zwischen Nordost-, Mittel- und Südwestengland sowie Schottland und Wales. Die Züge verbinden unter anderem Städte wie Aberdeen, Birmingham, Bristol, Cardiff, Manchester und Penzance und bedienen zahlreiche Regionen abseits der klassischen Hauptlinien.
@@ -107,8 +112,9 @@ In der ersten Klasse werden teilweise Snacks, Essen und (alkoholische) Getränke
     title="East Midlands Railway (EM)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
+    route_overview_url="https://www.eastmidlandsrailway.co.uk/media/5946/download?inline&c=1784803647"
+    additional_information_url="https://www.eastmidlandsrailway.co.uk/"
 %}}
 
 East Midlands Railway verbindet London mit den East Midlands und Yorkshire im Regional- und Fernverkehr.
@@ -120,8 +126,9 @@ East Midlands Railway verbindet London mit den East Midlands und Yorkshire im Re
     title="Elizabeth Line (XR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://content.tfl.gov.uk/elizabeth-line-map.pdf"
+    additional_information_url="https://tfl.gov.uk/modes/elizabeth-line/&lang=en"
 %}}
 
 Die Elizabeth Line bietet durchgehende S-Bahn-Verbindungen von Ost- nach West-London und ergänzt das städtische Nahverkehrsnetz. Sie ist Teil von National Rail, kann mit FIP Vergünstigungen genutzt werden und bietet eine gute Möglichkeit, mit FIP durch London zu kommen. [^1]
@@ -139,8 +146,9 @@ Von den Stationen der Elizabeth Line verkehren teilweise auch Linien der London 
     title="Gatwick Express (GX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.gatwickexpress.com/travel-information/station-information/"
+    additional_information_url="https://www.gatwickexpress.com/"
 %}}
 
 Gatwick Express ist eine schnelle Direktverbindung zwischen London Victoria und dem Flughafen Gatwick.
@@ -152,8 +160,9 @@ Gatwick Express ist eine schnelle Direktverbindung zwischen London Victoria und 
     title="Grand Central (GC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    route_overview_url="https://www.grandcentralrail.com/popular-routes"
+    additional_information_url="https://www.grandcentralrail.com/"
 %}}
 
 Grand Central bietet Direktverbindungen zwischen London King’s Cross, Yorkshire und dem Nordosten Englands, darunter Städte wie Sunderland, Bradford und York.
@@ -167,8 +176,9 @@ In der ersten Klasse werden Snacks und Getränke serviert. [Mehr Informationen z
     title="Great Northern (GN)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.greatnorthernrail.com/travel-information/station-information/"
+    additional_information_url="https://www.greatnorthernrail.com/"
 %}}
 
 Great Northern bietet Pendlerverbindungen von London nach Hertfordshire, Cambridgeshire und darüber hinaus.
@@ -180,8 +190,9 @@ Great Northern bietet Pendlerverbindungen von London nach Hertfordshire, Cambrid
     title="Greater Anglia (LA)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.greateranglia.co.uk/media/42510/download?inline"
+    additional_information_url="https://www.greateranglia.co.uk/"
 %}}
 
 Greater Anglia fährt von London Liverpool Street in die östlichen Counties Englands und nach Norwich.
@@ -195,8 +206,9 @@ Auf der Hauptlinie zwischen Norwich und London können in der ersten Klasse an W
     title="Great Western Railway (GWR/GW)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=partially
+    reservation="partially-required"
+    route_overview_url="https://www.younggreatwesterners.com/routemap"
+    additional_information_url="https://www.gwr.com/"
 %}}
 
 Great Western Railway verbindet London Paddington mit dem Südwesten Englands, South Wales und Bristol im Fern- und Regionalverkehr.
@@ -218,13 +230,13 @@ Im Night Riviera Sleeper besteht Reservierungspflicht.
     title="Heathrow Express (HX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    additional_information_url="https://www.heathrowexpress.com/"
 %}}
 
 Heathrow Express bietet eine schnelle Nonstop-Verbindung zwischen London Paddington und dem Flughafen Heathrow in nur etwa 15 Minuten. FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets werden akzeptiert.
 
-In Heathrow können Tickets mit FIP Rabatt direkt an den Ticketschranken beim Personal gekauft werden. [Return-Tickets](#ticket--und-reservierungskauf) mit FIP Rabatt können dabei günstiger sein als zwei Einzelfahrten mit der [Elizabeth Line](#elizabeth-line). Die Preise betragen 50% (bzw. 75%)der Single oder Return-Preise, die auf der [Website des Heathrow Express](https://www.heathrowexpress.com/ticket-fares) veröffentlicht werden. [^4]
+In Heathrow können Tickets mit FIP Rabatt direkt an den Ticketschranken beim Personal gekauft werden. [Return-Tickets](#ticket--und-reservierungskauf) mit FIP Rabatt können dabei günstiger sein als zwei Einzelfahrten mit der [Elizabeth Line](#elizabeth-line). Die Preise betragen 50% (bzw. 75%) der Single oder Return-Preise, die auf der [Website des Heathrow Express](https://www.heathrowexpress.com/ticket-fares) veröffentlicht werden. [^4]
 
 {{% /train-category %}}
 
@@ -233,8 +245,9 @@ In Heathrow können Tickets mit FIP Rabatt direkt an den Ticketschranken beim Pe
     title="Hull Trains (HT)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    route_overview_url="https://www.hulltrains.co.uk/travel-information/route-map"
+    additional_information_url="https://www.hulltrains.co.uk/"
 %}}
 
 Hull Trains bietet Direktverbindungen zwischen London King’s Cross und wichtigen Städten in Yorkshire, darunter Hull, Doncaster und Selby.
@@ -246,8 +259,9 @@ Hull Trains bietet Direktverbindungen zwischen London King’s Cross und wichtig
     title="London North Eastern Railway (LNER/GR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    route_overview_url="https://assets.ctfassets.net/mxack5k9p2sw/1gXLQ3vbrY5zcWx7bsgQ3g/e07a7803190c2eee2e9937ffc9280126/LNER3329_Accessible_Travel_Policy_-_Traction_Type_Route_Map_2026.pdf"
+    additional_information_url="https://www.lner.co.uk/"
 %}}
 
 LNER betreibt Fernzüge entlang der Ostküste von London nach Edinburgh und York.
@@ -261,8 +275,9 @@ In der ersten Klasse werden Snacks, Essen und (alkoholische) Getränke serviert.
     title="London Overground (LO)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://content.tfl.gov.uk/london-overground-network-map.pdf"
+    additional_information_url="https://tfl.gov.uk/modes/london-overground/&lang=en"
 %}}
 
 London Overground ergänzt als eine Art S-Bahn das U-Bahn-Netz und bietet großräumige Nahverkehrsverbindungen in London. Alle Linien der London Overground sind Teil von National Rail und können mit FIP Vergünstigungen genutzt werden. [^1]
@@ -274,15 +289,15 @@ London Overground ergänzt als eine Art S-Bahn das U-Bahn-Netz und bietet großr
     title="Lumo (LD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
+    additional_information_url="https://www.lumo.co.uk/"
 %}}
 
 Lumo verkehrt auf zwei Strecken in Großbritannien:
 
 - Auf der East Coast Main Line zwischen London King's Cross, Newcastle und Edinburgh. FIP wird auf diesen East Coast Verbindungen akzeptiert.
 
-- Auf der West Coast Main Line nimmt First Lumo Stirling im Frühjahr 2026 neue Lumo West Coast Verbindungen ab London Euston über Milton Keynes, Crewe, Preston und Carlisle bis nach Stirling auf. FIP ist auf diesen West Coast Verbindungen gültig. [^7]
+- Auf der West Coast Main Line nimmt First Lumo Stirling im Frühjahr 2026 neue Lumo West Coast Verbindungen ab London Euston über Milton Keynes, Crewe, Preston und Carlisle bis nach Stirling auf. FIP ist auf diesen West Coast Verbindungen gültig. [^1]
 
 {{% /train-category %}}
 
@@ -291,8 +306,9 @@ Lumo verkehrt auf zwei Strecken in Großbritannien:
     title="Merseyrail (ME)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.merseyrail.org/journey-planning/plan-your-journey/network-map/"
+    additional_information_url="https://www.merseyrail.org/"
 %}}
 
 Merseyrail betreibt das Nahverkehrsnetz in Liverpool und der Merseyside-Region.
@@ -304,8 +320,9 @@ Merseyrail betreibt das Nahverkehrsnetz in Liverpool und der Merseyside-Region.
     title="Northern (NT)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.northernrailway.co.uk/sites/default/files/2026-05/Northern%20Network%20March%202026%20WEB%201.pdf"
+    additional_information_url="https://www.northernrailway.co.uk/"
 %}}
 
 Northern betreibt Regionalzüge in Nordengland, von Großstädten bis in ländliche Regionen.
@@ -317,8 +334,9 @@ Northern betreibt Regionalzüge in Nordengland, von Großstädten bis in ländli
     title="Island Line (Isle of Wight) (IL)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.southwesternrailway.com/destinations-and-offers/island-line"
+    additional_information_url="https://www.southwesternrailway.com/destinations-and-offers/island-line"
 %}}
 
 Die Island Line verkehrt auf der Isle of Wight und wird von South Western Railway betrieben.
@@ -330,8 +348,9 @@ Die Island Line verkehrt auf der Isle of Wight und wird von South Western Railwa
     title="ScotRail (SR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
+    route_overview_url="https://www.scotrail.co.uk/plan-your-journey/our-routes"
+    additional_information_url="https://www.scotrail.co.uk/"
 %}}
 
 ScotRail deckt das gesamte schottische Regionalnetz ab, inklusive der Highlands und der Westküste.
@@ -343,8 +362,9 @@ ScotRail deckt das gesamte schottische Regionalnetz ab, inklusive der Highlands 
     title="South Western Railway (SWR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.southwesternrailway.com/plan-my-journey/our-network"
+    additional_information_url="https://www.southwesternrailway.com/"
 %}}
 
 South Western Railway verbindet London Waterloo mit dem Südwesten Englands und betreibt zahlreiche Pendlerstrecken.
@@ -356,8 +376,9 @@ South Western Railway verbindet London Waterloo mit dem Südwesten Englands und 
     title="Southeastern Railway (SE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.southeasternrailway.co.uk/travel-information/plan-your-journey/explore-our-network"
+    additional_information_url="https://www.southeasternrailway.co.uk/"
 %}}
 
 Southeastern Railway bietet Pendler- und Regionalverkehr von London nach Kent und Südost-England.
@@ -369,8 +390,8 @@ Southeastern Railway bietet Pendler- und Regionalverkehr von London nach Kent un
     title="Southern (SN)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    additional_information_url="https://www.southernrailway.com/"
 %}}
 
 Southern betreibt Regional- und Pendlerzüge zwischen London, Sussex und Surrey.
@@ -382,8 +403,9 @@ Southern betreibt Regional- und Pendlerzüge zwischen London, Sussex und Surrey.
     title="Stansted Express (LE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://www.stanstedexpress.com/travel-information/route-map/"
+    additional_information_url="https://www.stanstedexpress.com/"
 %}}
 
 Stansted Express ist die schnelle Direktverbindung zwischen London Liverpool Street und dem Flughafen Stansted.
@@ -395,8 +417,8 @@ Stansted Express ist die schnelle Direktverbindung zwischen London Liverpool Str
     title="Thameslink (TL)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    additional_information_url="https://www.thameslinkrailway.com/"
 %}}
 
 Thameslink bietet durchgehende Nord-Süd-Verbindungen durch London und verbindet Städte wie Bedford, Luton, St Albans, London, Gatwick Airport, Brighton, Cambridge und Peterborough. Die Züge verkehren rund um die Uhr und bedienen wichtige Umsteigepunkte sowie mehrere Londoner Bahnhöfe, darunter St Pancras International, London Bridge und Blackfriars. Thameslink eignet sich besonders für Fahrten zu den Flughäfen Gatwick und Luton sowie für Verbindungen zwischen den nördlichen und südlichen Vororten Londons.
@@ -408,8 +430,9 @@ Thameslink bietet durchgehende Nord-Süd-Verbindungen durch London und verbindet
     title="TransPennine Express (TPE/TP)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=partially
+    reservation="partially-possible"
+    route_overview_url="https://www.tpexpress.co.uk/-/media/Travelling-with-us/Routes/Digital-Non-Geo-Route-Map-May-2025.jpg"
+    additional_information_url="https://www.tpexpress.co.uk/"
 %}}
 
 TransPennine Express verbindet Nordwest- und Nordostengland sowie Schottland über die Pennines.
@@ -423,8 +446,9 @@ In der ersten Klasse werden teilweise Snacks, Essen und (alkoholische) Getränke
     title="Transport for Wales (AW)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
+    route_overview_url="https://tfw.wales/sites/default/files/2026-12/TfW_Rail-Bus_network_map_ENGLISH-A3_WEB.pdf"
+    additional_information_url="https://tfw.wales/"
 %}}
 
 Transport for Wales betreibt Regional- und Fernzüge in Wales und den angrenzenden Grenzregionen zu England.
@@ -436,11 +460,16 @@ Transport for Wales betreibt Regional- und Fernzüge in Wales und den angrenzend
     title="West Midlands Trains / London Northwestern Railway / West Midlands Railway (LM)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 West Midlands Trains betreibt Nah- und Regionalverkehr unter zwei Marken: London Northwestern Railway bietet Verbindungen zwischen London und den West Midlands, während West Midlands Railway regionale Strecken innerhalb der West Midlands bedient.
+
+Bis 31.03.2027 wird auf den Zügen der London Northwestern Railway die Sitzplatzkategorie "Standard Plus" verprobt. Tickets der zweiten Klasse (Standard Class) können online oder beim Zugpersonal geupgraded werden. Fahrgäste mit einem Ticket der ersten Klasse (First Class) können diese Kategorie ebenfalls nutzen.[^11] Weitere Informationen sind auf der [Website der London Northwestern Railway](https://www.londonnorthwesternrailway.co.uk/travel-information/onboard-facilities/standard-plus) zu finden.
+
+Die Streckenkarte der London Northwestern Railway ist [hier](https://www.londonnorthwesternrailway.co.uk/media/45329/download?inline&c=1797521686) zu finden.
+
+Die Streckenkarte der West Midlands Railway ist [hier](https://www.westmidlandsrailway.co.uk/media/48853/download?inline) zu finden.
 
 {{% /train-category %}}
 
@@ -454,12 +483,17 @@ In Großbritannien wird in verschiedene Ticketkategorien unterschieden. Nicht au
   Diese Tickets sind günstiger als Anytime Tickets, können jedoch nur zu eingeschränkten Zeiten genutzt werden. Im Regelfall ist die morgendliche Hauptreisezeit ausgenommen, die genauen Einschränkungen können sich aber je nach Ticket unterscheiden und sind in den Ticketbedingungen angegeben. FIP 50 / FIP 75 Rabatt ist auf diese Tickets anwendbar. Es wird unterschieden zwischen Single (einfache Fahrt) und Return (Hin- und Rückfahrt). Ein Return Ticket ist dabei teilweise günstiger als zwei Single Tickets. Reiseunterbrechungen sind nicht möglich.
 - **Advance Tickets:** \
   Diese Tickets sind stark rabattiert, jedoch nur für den ausgewählten Zug gültig. Die Tickets können bis 10 Minuten vor Abfahrt des Zuges erworben werden. FIP 50 / FIP 75 Rabatt ist auf diese Tickets nicht anwendbar.
+
+{{% highlight tip %}}
+Beachte, dass diese „Advance Single“-Tickets für eine bestimmte Fahrt **manchmal** günstiger sein können als die verfügbaren FIP 50 / FIP 75 Tickets. Je weiter im Voraus du buchst, desto günstiger sind sie tendenziell. Es lohnt sich, im [National Rail Journey Planner](https://www.nationalrail.co.uk/) die für deine Fahrt verfügbaren regulären Tickets zu prüfen. Auf den Websites der verschiedenen Bahnunternehmen (siehe oben) findest du meist Informationen dazu, wie weit im Voraus Advance Tickets für ihre Verbindungen gekauft werden können.
+{{% /highlight %}}
+
 - **Rovers:** \
-  Rovers sind Tages- oder Mehrtagestickets, die für unbegrenzte Fahrten in einem bestimmten Gebiet gelten. FIP 50 / FIP 75 Rabatt ist auf einige Rovers anwendbar. Die [Website von National Rail](https://www.nationalrail.co.uk/ticket-types/promotions/?promotionType=ranger-rover) gibt einen Überblick über die verfügbaren Rovers. Ein FIP 50 / FIP 75 Rabatt wird jedoch nur auf Nachfrage gewährt.
+  Rovers sind Tages- oder Mehrtagestickets, die für unbegrenzte Fahrten in einem bestimmten Gebiet gelten. FIP 50 / FIP 75 Rabatt ist auf einige Rovers anwendbar. Die [Website von National Rail](https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/promotions/?promotionType=ranger-rover) gibt einen Überblick über die verfügbaren Rovers. Ein FIP 50 / FIP 75 Rabatt wird jedoch nur auf Nachfrage gewährt.
 
   [BR Fares](https://www.brfares.com/!roverhome) bietet eine Seite an, auf der man den Rover-Namen eingeben und "FIP Discount 50%" oder "FIP Discount 75%" als Ermäßigungsoption auswählen kann. Wenn ein Ergebnis angezeigt wird, ist der Rover mit FIP gültig, andernfalls nicht.
 
-  {{% expander "Liste der verfügbaren Rovers mit FIP Rabatt" info %}}
+{{% expander "Liste der verfügbaren Rovers mit FIP Rabatt" info %}}
 
 Dies ist eine inoffizielle Liste verfügbarer Rovers aus der Community (Stand 24. Januar 2026). [^3]
 
@@ -494,6 +528,10 @@ Sie kann als Orientierung genutzt werden, individuelle Angebote sollten jedoch �
 | THAMES ROVER 3 DAYS         | TR3        | I367 | 33.50  | X      |
 | THAMES ROVER 7 DAYS         | TR7        | I367 | 60.50  | X      |
 | Waterside Wander Ranger     | WRR        | I437 | 6.75   | X      |
+
+{{< highlight important >}}
+FOSW ROVER 8 IN 15 DAYS ist mit FIP 75 teurer.
+{{< /highlight >}}
 
 {{% /expander %}}
 
@@ -534,6 +572,11 @@ Auf einigen Routen verkehren Züge von unterschiedlichen Betreibern. Auf diesen 
 ### Vor Ort
 
 {{% booking id="national-rail-ticket-office" /%}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und SNCF möglich"
+    reservations=nil
+/%}}
 
 ### Im Zug
 
@@ -577,8 +620,7 @@ Die meisten Verkehrsangebote in London werden von Transport for London (TfL) bet
     title="London Busse, Docklands Light Railway (DLR), London Tram, London Cable Car und Fluss Themse Boote"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Folgende Verkehrsmittel akzeptieren kein FIP: [^1]
@@ -596,8 +638,7 @@ Folgende Verkehrsmittel akzeptieren kein FIP: [^1]
     title="London Underground"
     type="subway"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Die London Underground wird von TfL betrieben und akzeptiert keine FIP Vergünstigungen.
@@ -621,8 +662,6 @@ Reguläre Tickets für Kinder können günstiger sein als Tickets mit FIP-Rabatt
     title="Dartmouth Steam Railway and River Boat Company"
     type="regional"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://dartmouthrailriver.co.uk"
 %}}
 
@@ -635,8 +674,6 @@ Die Dartmouth Steam Railway and River Boat Company betreibt Fahrten mit Dampflok
     title="Ffestiniog and Welsh Highland Railway"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://festrail.co.uk"
 %}}
 
@@ -651,8 +688,6 @@ Der Rabatt beträgt 75% auf den regulären Fahrpreis für Erwachsene.
     title="Isle of Wight Steam Railway"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://iwsteamrailway.co.uk"
 %}}
 
@@ -667,8 +702,6 @@ Der Rabatt beträgt 50% auf den regulären Fahrpreis für Erwachsene.
     title="Kent and East Sussex Railway"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://kesr.org.uk"
 %}}
 
@@ -683,8 +716,6 @@ Der Rabatt beträgt 50% auf den regulären Fahrpreis für Erwachsene.
     title="Llanberis Lake Railway"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://lake-railway.co.uk"
 %}}
 
@@ -699,8 +730,6 @@ Der Rabatt beträgt 50% auf den regulären Fahrpreis für Erwachsene.
     title="National Tramway Museum (Crich Tramway Village)"
     type="tram"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://tramway.co.uk"
 %}}
 
@@ -715,8 +744,6 @@ Der Rabatt ermöglicht den Eintritt für 2 Personen zum Preis von 1.
     title="Talyllyn Railway Company"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=nil
     additional_information_url="https://talyllyn.co.uk"
 %}}
 
@@ -726,12 +753,16 @@ Der Rabatt beträgt 50% auf den regulären Fahrpreis für Erwachsene.
 
 {{% /train-category %}}
 
+## Loungezugang
+
+Lounges der 1. Klasse werden von [Avanti West Coast](https://www.avantiwestcoast.co.uk/classes-of-travel/first-class/first-class-lounges), [Great Western Railway (GWR)](https://www.gwr.com/travelling-with-us/first-class/lounges), [London North Eastern Railway (LNER)](https://www.lner.co.uk/first-class-travel/lounges) und [ScotRail](https://www.scotrail.co.uk/tickets/first-class) betrieben. Alle diese Lounges akzeptieren FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets der 1. Klasse.[^1]
+
 ## Empfehlungen
 
 In Großbritannien gibt es zwei verschiedene, große Eisenbahnmuseen. Der Hauptstandort befindet sich neben dem Bahnhof York. Ein zweiter Standort befindet sich neben dem Bahnhof Shildon und wird Locomotion genannt. Beide Museen sind kostenlos und bieten einen guten Einblick in die Geschichte der Eisenbahn in Großbritannien. Weitere Informationen auf der Website des [Eisenbahnmuseums in York](https://railwaymuseum.org.uk) und [Locomotion in Shildon](https://locomotion.org.uk).
 
 {{% highlight tip %}}
-Fernverkehrszüge in Großbritannien bieten in der 1. Klasse oftmals einen besonders guten Service, welcher Snacks, Speisen sowie (alkoholische) Getränke umfassen kann. Hervorzuheben sind insbesondere die Betreiber Avanti auf der West-Coast-Mainline sowie LNER auf der East-Coast-Mainline. An größeren Bahnhöfen gibt es zudem oftmals Lounges, die auch mit FIP Freifahrtschein und FIP 50 / FIP 75 Tickets der 1. Klasse zugänglich sind. Dort werden je nach Betreiber ebenfalls Snacks, Speisen sowie (alkoholische) Getränke serviert. Ein FIP Freifahrtschein der 1. Klasse lohnt sich daher in Großbritannien besonders.
+Fernverkehrszüge in Großbritannien bieten in der 1. Klasse oftmals einen besonders guten Service, welcher Snacks, Speisen sowie (alkoholische) Getränke umfassen kann. Hervorzuheben sind insbesondere die Betreiber Avanti auf der West-Coast-Mainline sowie LNER auf der East-Coast-Mainline. Ein FIP Freifahrtschein der 1. Klasse lohnt sich daher in Großbritannien besonders.
 {{% /highlight %}}
 
 Großbritannien kann auch mit Nachtzügen bereist werden:
@@ -753,10 +784,10 @@ Großbritannien kann auch mit Nachtzügen bereist werden:
 
 [^6]: [Greater Anglia - First Class](https://www.greateranglia.co.uk/first-class)
 
-[^7]: [Rail Delivery Group: Lumo West Coast services](https://www.raildeliverygroup.com/rst/stop-press/469782907-lumo-west-coast-services-reciprocal-travel-agreement.html)
-
 [^8]: [National Rail – Reisen mit Kindern](https://www.nationalrail.co.uk/on-the-train/train-travel-with-children/)
 
 [^9]: [Family & Friends Railcard](https://www.familyandfriends-railcard.co.uk/)
 
 [^10]: [National Rail – 16-17 Saver](https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/promotions/16-17-saver/)
+
+[^11]: [Rail Delivery Group – Standard Plus accommodation on London Northwestern Railway services](https://www.raildeliverygroup.com/rst/stop-press/469787456-standard-plus-accommodation-on-london-northwestern-railway-services.html)

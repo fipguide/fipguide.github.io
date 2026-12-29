@@ -5,7 +5,6 @@ country:
   - "country1"
   - "country2"
   - "country3"
-operator: "{{ .File.ContentBaseName }}"
 content_images:
   - "image.webp"
 ---
@@ -58,8 +57,7 @@ content_images:
   - `title` : Titre de la catégorie de train
   - `type` : `highspeed`, `regional`, `subway`, `bus`, `funicular`, `tram`, `sleeper` ou `ship`
   - `fip_accepted` : true, false, partially
-  - `reservation_required` : true, false, partially
-  - `reservation_possible` : true, false, partially (défaut false, peut être omis si reservation_required est true)
+  - `reservation` : required, partially-required, possible, partially-possible, not-possible (ou peut être omis si aucune réservation ne s’applique)
   - `route_overview_url` : Lien vers une page avec un aperçu des lignes de cette catégorie (peut être omis si non disponible)
   - `additional_information_url` : Lien vers une page avec des informations supplémentaires sur cette catégorie (peut être omis si non disponible)
 -->
@@ -69,8 +67,7 @@ content_images:
     title="titre"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://example.com"
     additional_information_url="https://example.com"
 %}}
@@ -79,9 +76,9 @@ content_images:
   Une description de la catégorie de train peut être ajoutée ici.
 -->
 
-{{% highlight confusion %}}
-Ce bloc peut être ajouté s’il y a un risque que la catégorie de train soit confondue avec une autre.
-{{% /highlight %}}
+{{% confusion country %}}
+Ce fragment peut être complété s'il existe un risque de confusion entre la catégorie de train et une autre. Le pays où cette confusion pourrait survenir est indiqué en tant que paramètre (sous forme d'abréviation anglaise) afin de générer un lien vers la section correspondante, où l'opérateur ferroviaire peut être identifié.
+{{% /confusion %}}
 
 {{% highlight important %}}
 D’autres informations importantes peuvent être ajoutées ici.
@@ -185,6 +182,8 @@ D’autres informations importantes peuvent être ajoutées ici.
 <!--
   Description de la condition spéciale, s’il existe des réglementations particulières sur certains trajets.
 -->
+
+## Accès aux salons
 
 ## Recommandations
 

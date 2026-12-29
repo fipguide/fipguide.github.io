@@ -1,9 +1,9 @@
 ---
 title: Renfe
+shortName: Renfe
 country:
   - spain
   - france
-operator: renfe
 content_images:
   - image.webp
 aliases:
@@ -40,8 +40,7 @@ Seuls les trains de banlieue (Cercanías) sont accessibles sans restriction avec
     title="AVE"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains longue distance à grande vitesse à voie normale et à écartement variable (jusqu’à 300 km/h). Les Coupons FIP ne sont pas acceptés.
@@ -63,8 +62,7 @@ Les AVE internationaux vers/depuis la France ont des tarifs FIP Global différen
     title="Avlo"
     type="highspeed"
     fip_accepted=false
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à bas prix (jusqu’à 300 km/h).
@@ -73,11 +71,10 @@ Trains à grande vitesse à bas prix (jusqu’à 300 km/h).
 
 {{% train-category
     id="euromed"
-    title="Euromed"
+    title="AVE Euromed"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse à écartement variable (Figueres {{< icon "arrow_range" >}} Alicante). Les Coupons FIP gratuits ne sont pas acceptés.
@@ -91,34 +88,14 @@ Trains à grande vitesse à écartement variable (Figueres {{< icon "arrow_range
 {{% /train-category %}}
 
 {{% train-category
-    id="alvia"
-    title="Alvia"
-    type="highspeed"
-    fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
-%}}
-
-Trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
-
-**Tarif Global FIP (indépendant de la distance) :**[^5]
-
-- Elige : 6,50 €
-- Elige Confort : 10 €
-- Prémium : 23,50 €
-
-{{% /train-category %}}
-
-{{% train-category
     id="ic"
-    title="Intercity (IC)"
+    title="Intercity"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
-Trains de voyageurs entre le régional et la grande vitesse (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
+Les services Intercity sont des trains à grande vitesse à écartement variable (jusqu’à 250 km/h). Les Coupons FIP gratuits ne sont pas acceptés.
 
 **Tarif Global FIP (indépendant de la distance) :**[^5]
 
@@ -133,8 +110,7 @@ Trains de voyageurs entre le régional et la grande vitesse (jusqu’à 250 km
     title="Celta: Porto – Vigo"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Le Celta est un train international entre Renfe et CP (Portugal) de Porto à Vigo. Les Coupons FIP gratuits ne sont pas acceptés.
@@ -150,8 +126,7 @@ Le Celta est un train international entre Renfe et CP (Portugal) de Porto à Vig
     title="Avant"
     type="highspeed"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Trains à grande vitesse, durée de trajet < 90 minutes. Les Coupons FIP gratuits ne sont pas acceptés.
@@ -162,20 +137,30 @@ Trains à grande vitesse, durée de trajet < 90 minutes. Les Coupons FIP gratuit
 
 {{% train-category
     id="md"
-    title="MD"
-    type="highspeed"
+    title="Regional"
+    type="regional"
     fip_accepted=partially
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
-Trains régionaux accélérés. Les Coupons FIP gratuits ne sont acceptés que sur les trains non soumis à réservation obligatoire de cette catégorie. Actuellement, cela ne concerne que la ligne Barcelone(-Girona-Figueres)-Port Bou.
+Les Coupons FIP gratuits ne sont acceptés que dans les trains régionaux sans réservation obligatoire.
 
 **Tarif Global FIP (indépendant de la distance) :** 4 € [^5]
 
 #### Réservations
 
-Les réservations sont obligatoires, sauf sur la ligne Barcelone(-Gérone-Figueres)-Port Bou[^1].
+Aucune réservation de siège n’est nécessaire sur les lignes suivantes :[^7]
+
+- Barcelona – Girona – Figueres – Port Bou[^1]
+- A Coruña – Vigo Guixar, y compris les trains au départ ou à destination de Santiago et Vilagarcía
+- A Coruña – Ferrol
+- Valencia – Alicante – Murcia – Cartagena
+- Cáceres – Valencia de Alcántara
+- Badajoz – Villanueva de la Serena (sur les trains Madrid – Puertollano – Badajoz)
+- Mérida – Zafra (sur les trains Madrid – Plasencia – Sevilla)
+- Burgos – Vitoria – Pamplona – Zaragoza
+- Valencia – Teruel – Zaragoza
+- Salamanca – Valladolid – Palencia
 
 {{% /train-category %}}
 
@@ -183,11 +168,10 @@ Les réservations sont obligatoires, sauf sur la ligne Barcelone(-Gérone-Figuer
 
 {{% train-category
     id="regional"
-    title="Cercanías / Rodalia / Aldiriak"
+    title="Cercanías"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Trains de banlieue, comparables à un RER/S-Bahn. Les Coupons FIP gratuits sont valables sans restriction.
@@ -217,6 +201,14 @@ Dans certains cas, les Cercanías ne sont accessibles que par des portiques. Sur
 
 ## Achat de billets et réservations
 
+{{% highlight important %}}
+Depuis le 13 décembre 2026, les guichets DB ne vendent plus de Billets FIP pour l’Espagne.
+
+Renfe met actuellement en place un nouveau système de billetterie. Cela a également des répercussions sur la réservation de Billets FIP auprès d’agences externes. Des restrictions de réservation sont actuellement signalées. Nous mettrons cette page à jour dès que nous disposerons d’informations concrètes.
+
+Vous pouvez suivre les prochaines mises à jour dans la [communauté FIP Guide](https://discord.com/channels/1250522473188032512/1566155261691830424/1566155261691830424).
+{{% /highlight %}}
+
 ### En ligne
 
 Les Billets FIP Global et FIP 50 ne peuvent pas être achetés en ligne.
@@ -226,17 +218,6 @@ Les Billets FIP Global et FIP 50 ne peuvent pas être achetés en ligne.
 Non disponible – il faut se rendre au guichet Renfe.
 
 ### En gare
-
-{{% booking id="db-ticket-office"
-    fip_global_fare=true
-    reservations=nil
-%}}
-
-#### Tarif Global FIP
-
-Dans les centres de services DB, il est possible d’acheter des billets pour les trains à réservation obligatoire. Il est important de sélectionner la classe « T » (pour Turista) ou « P » (pour Preferente). Si l’on choisit « 1re classe » ou « 2de classe », l’émission du billet échoue avec un message d’erreur. Il a également été signalé que la réservation en classe « P » échoue parfois ; dans ce cas, la réservation en classe « T » fonctionne généralement. Aucun frais de réservation n’est appliqué.
-![Billet AVE exemple de Malaga à Madrid en classe T](./images/ave_ticket.webp)
-{{% /booking %}}
 
 {{% booking id="renfe-ticket-office" /%}}
 
@@ -274,6 +255,10 @@ Les bénéfices FIP s’appliquent également au réseau à voie métrique de Re
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
+### Modifications & Annulations
+
+Les Billets au Tarif Global FIP ne sont pas échangeables. En cas d’annulation avant le départ, 85 % du prix du billet est remboursé.[^8]
+
 ## Recommandations
 
 Sur le site de Zugpost, il y a un [récit de voyage intéressant sur le réseau FEVE (uniquement en allemand)](https://zugpost.org/feve-schmalspurbahn/).
@@ -293,3 +278,7 @@ Renfe fonctionne souvent comme une compagnie aérienne : contrôle des bagages, 
 [^5]: [Tarifs FIP Renfe (PKP, avril 2026)](https://pkp.pl/images/fip/2026/Renfe%20dopaty%2001.04.2026.pdf)
 
 [^6]: [Renfe – Enfants](https://www.renfe.com/es/en/travel/prepare-your-trip/descuentos/ninos)
+
+[^7]: [Renfe : un voyage simplifié en Media Distancia et Regional grâce à un modèle plus flexible sans réservation préalable de siège](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/10/renfe-simplifica-viaje-md-regionales-sin-reserva-asiento)
+
+[^8]: [Rail Delivery Group – Global Fares for cross-border and high speed services](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782235-global-fares.html)

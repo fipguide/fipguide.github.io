@@ -2,7 +2,6 @@
 title: "ŽRSM"
 country:
   - "north-macedonia"
-operator: "zrsm"
 content_images:
   - image.webp
 ---
@@ -28,8 +27,7 @@ Les coupons FIP et les billets FIP 50 sont valables sur les services de la ŽRSM
     title="Train interrégional (IR)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     route_overview_url="https://mzt.mk/poagane-od-skopje/"
 %}}
 
@@ -53,8 +51,7 @@ Le plan de circulation actuel prévoit des services ferroviaires sur les lignes 
     title="Train régional (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     route_overview_url="https://mzt.mk/poagane-od-skopje/"
 %}}
 
@@ -78,7 +75,6 @@ Le plan de circulation actuel prévoit des services ferroviaires sur les lignes 
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_possible=nil
 %}}
 
 Les coupons FIP ne sont pas valables dans les bus exploités par la ŽRSM. Dans les bus de remplacement, les réductions FIP s’appliquent si ces bus remplacent un train pour lequel le billet FIP aurait été valable. [^1]
@@ -113,7 +109,7 @@ Autres réductions :
 - Les écoliers peuvent voyager gratuitement avec la ŽRSM tous les mercredis.[^3]
 
 {{% highlight tip %}}
-Pour les voyageurs traversant plusieurs pays des Balkans, le _Balkan Flexipass_ peut être intéressant. Il permet de voyager illimitément sur les réseaux ferroviaires de :
+Pour les voyageurs traversant plusieurs pays des Balkans, le _Balkan Flexipass_ peut être intéressant. Il permet de voyager de manière illimitée sur les réseaux ferroviaires de :
 
 - Bosnie-Herzégovine (ŽFBH, ŽRS),
 - Bulgarie (BDŽ),

@@ -1,10 +1,11 @@
 enableRobotsTXT: true
 enableGitInfo: true
+buildFuture: true
 ignoreLogs: ["warning-rendershortcodes-in-html"]
 
 security:
   funcs:
-    getenv: ["^HUGO_", "^CI$", "^FIPGUIDE_"]
+    getenv: ["^HUGO_", "^CI$"]
 
 defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: true
@@ -36,26 +37,7 @@ module:
     - source: "node_modules/@material-symbols/svg-700/rounded"
       target: "static/icons/material-symbols-rounded"
   hugoVersion:
-    min: "0.164.0"
-
-mediaTypes:
-  application/x-yaml:
-    suffixes: ["yml"]
-
-outputFormats:
-  CMSConfig:
-    mediaType: "application/x-yaml"
-    baseName: "config"
-    isPlainText: true
-    notAlternative: true
-
-related:
-  includeNewer: true
-  indices:
-    - name: country
-      weight: 100
-    - name: operator
-      weight: 100
+    min: "0.172.1"
 
 markup:
   tableOfContents:
@@ -80,6 +62,6 @@ cascade:
 
 params:
   gitHubUrl: "https://github.com/fipguide/fipguide.github.io"
-  taxationRemoteBaseURL: "https://fipguide.gitpages.tech.rz.db.de/taxation/"
+  taxationRemoteBaseURL: "https://fipguide.gitpages.tech.rz.db.de/taxation/v2.0.0/"
 
 taxonomies: {}

@@ -1,6 +1,5 @@
 ---
 title: Netherlands
-country: netherlands
 params:
   operators_without_fip:
     - Arriva Nederland
@@ -11,6 +10,10 @@ params:
     - Keolis Nederland
     - Qbuzz
     - VIAS Rail
+  border_points:
+    - de-nl
+    - be-nl
+    - nl-gb-stl
 content_images:
   - image.webp
 ---
@@ -37,28 +40,21 @@ A special feature in the Netherlands is that almost all larger stations have tic
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-
-| Country                                                                    | Border Points                                                                                     |
-| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Germany](/country/germany) ([DB](/operator/db))                           | Bad Bentheim (Gr), Emmerich (Gr), Gronau (Westf) (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr) |
-| [Belgium](/country/belgium) ([SNCB](/operator/sncb))                       | Roosendaal (fr), Visé                                                                             |
-| [United Kingdom](/country/united-kingdom) ([Stena Line BV](/operator/stl)) | Hoek van Holland                                                                                  |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Germany
 
-From Germany, the cross-border `ICE` from Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to enter the NS network. For cross-border journeys, an additional DB ticket is required.
+From Germany, the cross-border `ICE` from Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to enter the NS network.
 
-There are also various regional trains, but only two are valid with FIP:
+There are also various regional trains, but only three are valid with FIP:
 
 - Dortmund to Enschede
-- Münster to Enschede.
+- Münster (Westf.) to Enschede
+- Hamm (Westf.) to Venlo
 
 Here, DB Regio operates on the German section. With an additional ticket for the German section of DB, you are covered.
 
-On the `RE` routes Hamm - Venlo and Düsseldorf - Arnhem, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter the Netherlands.
+On the `RE` routes Bielefeld – Hengelo and Düsseldorf – Arnhem, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter the Netherlands.
 
 ### Belgium
 

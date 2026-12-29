@@ -1,9 +1,9 @@
 ---
 title: ÖBB
+shortName: ÖBB
 country:
   - austria
   - liechtenstein
-operator: oebb
 content_images:
   - image.webp
 aliases:
@@ -49,8 +49,7 @@ Kosten: \
     title="Railjet (RJ) / Railjet Xpress (RJX)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Nationale und internationale Schnellzüge der höchsten Kategorie der ÖBB. Die Züge verkehren regelmäßig zwischen den wichtigsten Städten Österreichs, aber auch nach Deutschland, Italien, Tschechien, Ungarn, in die Slowakei und Schweiz. Die Züge besitzen 3 Wagenklassen und ein Bistro. Railjets mit weniger Halten werden als Railjet Xpress vermarktet.
@@ -65,9 +64,9 @@ Im Railjet gibt es drei Reiseklassen:
 
 Für Railjets nach Italien ist ab der italienischen Grenze ein Zuschlag zu zahlen. Siehe [Tarifliche Besonderheiten](#verkehr-nach-italien).
 
-{{< highlight confusion >}}
+{{< confusion austria >}}
 `RJ` ist gleichzeitig auch die Abkürzung für RegioJet, dort gelten keinerlei FIP-Farscheine.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -76,15 +75,14 @@ Für Railjets nach Italien ist ab der italienischen Grenze ein Zuschlag zu zahle
     title="Intercity (IC) / Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Die meisten `IC` Züge auf den Hauptstrecken wurden nach und nach durch Railjets ersetzt. `IC` Züge verkehren weiterhin auf Nebenstrecken wie Graz – Linz, Graz – Salzburg, Graz – Innsbruck, Klagenfurt – Salzburg, Wien – Gmunden – Stainach-Irdning sowie ergänzend zu Railjets auf der Verbindung Wien–Lienz (Osttirol). Zudem gibt es `IC` Züge und `ICE` Züge auf einigen internationalen Strecken nach Deutschland in Zusammenarbeit mit der Deutschen Bahn, wobei der österreichische Abschnitt von der ÖBB betrieben wird.
 
-{{< highlight confusion >}}
+{{< confusion austria >}}
 Teilweise werden auch Regiojet Züge innerhalb von Österreich als `IC` gekennzeichnet, in diesen Züge sind FIP Tickets nicht gültig.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Reservierungen
 
@@ -97,8 +95,7 @@ Es besteht Reservierungspflicht teilweise in der Hauptsaison (Sommer) auf intern
     title="InterRegio (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Ab August 2025 wird der InterRegio `IR` als neue Fernverkehrszuggattung auf Nebenstrecken eingeführt und ersetzt größtenteils die bisherigen `IC`-Verbindungen. Beispiele hierfür sind Verbindungen wie Graz – Unzmarkt oder Graz – Linz. Ziel ist es, Orte mit dem Fernverkehr zu erschließen, die bislang nur wenige oder keine Direktverbindungen hatten. Die Züge verkehren im Zwei- oder Vierstundentakt.
@@ -110,8 +107,7 @@ Ab August 2025 wird der InterRegio `IR` als neue Fernverkehrszuggattung auf Nebe
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Internationale Züge in Nachbarländern von der ÖBB, die in Kooperation mit anderen Bahngesellschaften betrieben werden. Teilweise werden diese Verbindungen auch als `IC` gekennzeichnet.
@@ -125,8 +121,7 @@ Für Eurocitys nach Italien ist ab der italienischen Grenze ein Zuschlag zu zahl
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Nachtzüge der ÖBB in verschiedene europäische Länder. Die Züge bieten Schlaf- und Liegewagen sowie Sitzwagen an und werden im Ausland in Kooperation mit anderen Bahngesellschaften betrieben.
@@ -151,8 +146,7 @@ Für Nightjet Züge können Reservierungen/Aufpreise für Schlaf- und Liegewagen
     title="D-Zug (D)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 `D` Züge werden hauptsächlich als Entlastungszüge zu verkehrsstarken Zeiten (z. B. freitags und sonntags) eingesetzt, verfügen in der Regel nur über die 2. Klasse und bieten keinen besonderen Komfort, da sie mit älterem Wagenmaterial verkehren.
@@ -166,15 +160,14 @@ Für Nightjet Züge können Reservierungen/Aufpreise für Schlaf- und Liegewagen
     title="Regionalexpress (REX) / Cityjet Xpress (CJX)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Schneller Nahverkehrszug mit weniger Halten und modernem Wagenmaterial.
 
-{{< highlight confusion >}}
+{{< confusion austria >}}
 Regionalexpress-Züge werden teilweise auch von anderen privaten Bahngesellschaften betrieben bei denen FIP Fahrtkarten der ÖBB nicht anerkannt werden. Im Zweifelsfall kann der Beförderer über die jeweilige Anbieterwebsite oder über [bahn.de](https://www.bahn.de) geklärt werden.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -183,17 +176,16 @@ Regionalexpress-Züge werden teilweise auch von anderen privaten Bahngesellschaf
     title="Regionalzug (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Nahverkehrszug mit Halten an den meisten Stationen.
 
-{{< highlight confusion >}}
+{{< confusion austria >}}
 Regionalzüge werden teilweise auch von anderen privaten Bahngesellschaften betrieben bei denen FIP Fahrtkarten der ÖBB nicht anerkannt werden. Im Zweifelsfall kann der Beförderer über die jeweilige Anbieterwebsite oder über [bahn.de](https://www.bahn.de) geklärt werden.
 
 Die Bezeichnung `R` Regionalzug wird in der Fahrplanauskunft der ÖBB auch für rein touristische Verkehre verwendet, bei denen keine FIP Fahrkarten gültig sind. Diese sind mit Fußnoten mit dem Hinweis „Sondertarif“ gekennzeichnet.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -202,13 +194,12 @@ Die Bezeichnung `R` Regionalzug wird in der Fahrplanauskunft der ÖBB auch für 
     title="Schnellbahn (S)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Nahverkehrszug mindestens im Stundentakt mit Halt an allen Stationen. Vergleichbar mit einer S-Bahn.
 
-{{< highlight confusion >}}
+{{< confusion austria >}}
 Schnellbahnen werden teilweise auch von anderen privaten Bahngesellschaften betrieben, bei denen FIP Fahrtkarten der ÖBB nicht anerkannt werden. Im Zweifelsfall kann der Beförderer über die jeweilige Anbieterwebsite oder über [bahn.de](https://www.bahn.de) geklärt werden.
 
 Dazu gehören unter anderem:
@@ -217,7 +208,7 @@ Dazu gehören unter anderem:
 - S-Bahn Salzburg: S1 Salzburg – Lamprechtshausen, S11 Salzburg – Ostermiething (Salzburger Lokalbahn)
 - S-Bahn Steiermark: S11 Graz – Übelbach (Steiermarkbahn)
 - S6, S61 Graz – Wies-Eibiswald, S7 Graz – Köflach (Graz-Köflacher Eisenbahn)
-  {{< /highlight >}}
+  {{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -226,8 +217,7 @@ Dazu gehören unter anderem:
     title="ÖBB Postbus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP Fahrkarten sind im ÖBB Postbus nicht gültig. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
@@ -291,10 +281,16 @@ Die Reservierung von einzelnen Zügen ohne Umstieg ist über die ÖBB günstiger
 {{% booking id="oebb-ticket-machine" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Inkl. Nightjet Buchung"
+    subtitle="Grenzüberschreitende FIP 50 Tickets zwischen Deutschland und Österreich. Inkl. Nightjet Buchung"
 %}}
 Die Reservierung von einzelnen Zügen ohne Umstieg ist über die ÖBB günstiger.
 {{% /booking %}}
+
+{{% booking id="sbb-ticket-office"
+    classes.first="4 CHF"
+    classes.second="4 CHF"
+    subtitle="Buchung von FIP 50 Tickets nur für Mitarbeitende der SBB und ÖBB möglich"
+/%}}
 
 {{% booking id="sz-ticket-office"
     subtitle="Für grenzüberschreitende Züge zwischen Slowenien und Österreich"
@@ -392,6 +388,12 @@ Dieser Betreiber ist Teil des AJC (Agreement on Journey Continuation). [Weitere 
 ### Schienenersatzverkehr
 
 In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+
+## Loungezugang
+
+ÖBB betreibt Lounges an mehreren Bahnhöfen in Österreich. FIP Freifahrtscheine und FIP 50 Tickets werden für den Zutritt zu ÖBB Lounges nicht akzeptiert.
+
+Nightjet-Reisende mit einem FIP Freifahrtschein oder FIP 50 Ticket in Kombination mit einer Reservierung in der Schlafwagenklasse erhalten am Reisetag Zugang zu den [NS International – Regus Express Lounges in Amsterdam und Rotterdam](https://www.nsinternational.com/en/stations/nsinternational-lounge).
 
 ## Quellen
 

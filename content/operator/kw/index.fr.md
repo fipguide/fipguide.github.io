@@ -2,7 +2,6 @@
 title: KW
 country:
   - poland
-operator: kw
 content_images:
   - image.webp
 aliases:
@@ -73,6 +72,7 @@ Les Billets FIP 50 sont disponibles pour les trajets nationaux et internationaux
 {{% booking id="kw-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
+    subtitle="Billets FIP 50 transfrontaliers entre l’Allemagne et la Pologne"
     reservations=nil
 /%}}
 

@@ -1,13 +1,17 @@
 ---
 title: "ŽRS"
+shortName: ŽRS
 country:
   - "bosnia-and-herzegovina"
-operator: "žrs"
 content_images:
   - image.webp
 ---
 
 Die Željeznice Republike Srpske (ŽRS) ist das Eisenbahnverkehrsunternehmen der Förderation Republika Srpska in Bosnien und Herzegowina. Neben ihr existiert in dem Land auch noch die [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) der Förderation Bosnien und Herzegowina. Die ŽRS betreibt auf ihrem 418 km großen Schienennetz derzeit nur ein minimales Regionalzugangebot.
+
+{{% highlight important %}}
+Der Personenverkehr der ŽRS kann kurzfristig auf unbestimmte Zeit eingestellt werden.[^2] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
+{{% /highlight %}}
 
 ## Zusammenfassung
 
@@ -30,7 +34,7 @@ FIP Freifahrtscheine und FIP 50 / FIP 75 Tickets sind auf Verbindungen der ŽRS 
     title="Putnički (P)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
+    reservation="not-possible"
 %}}
 Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb der Entität sicherstellen.
 {{% /train-category %}}
@@ -40,6 +44,7 @@ Regionalzüge, die alle Zwischenhalten bedienen und ein Grundangebot innerhalb d
     title="Busse"
     type="bus"
     fip_accepted=false
+    reservation="not-possible"
 %}}
 Busse der ŽRS. FIP ist hier nicht gültig, außer es handelt sich um einen Schienenersatzverkehr.
 {{% /train-category %}}
@@ -88,3 +93,5 @@ Die ŽRS betreibt nur sehr wenige Züge innerhalb der Entität Republika Srpska.
 ## Quellen
 
 [^1]: [ŽRS Ermäßigungsübersicht](https://www.zrs-rs.com/putnicki-saobracaj/opsti-uslovi)
+
+[^2]: [Klix.ba: Einstellung des Personenverkehrs der ŽRS](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)

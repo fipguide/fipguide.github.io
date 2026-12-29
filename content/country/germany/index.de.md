@@ -1,6 +1,5 @@
 ---
 title: Deutschland
-country: germany
 params:
   operators_without_fip:
     - Abellio Rail Mitteldeutschland GmbH
@@ -82,6 +81,21 @@ params:
     - WESTbahn – WB
     - WestfalenBahn – WFB
     - Württembergische Eisenbahn-Gesellschaft mbH – WEG
+  border_points:
+    - dk-de
+    - de-se
+    - de-pl
+    - cz-de
+    - at-de
+    - de-bsb
+    - de-ch
+    - de-fr
+    - de-lu
+    - be-de
+    - de-eurostar
+    - de-nl
+  border_points_footnotes:
+    - MS = Mitte See
 content_images:
   - image.webp
 ---
@@ -113,7 +127,7 @@ Zu den bedeutendsten Fernverkehrsachsen zählen:
 Auch die Zugflotte wird derzeit verjüngt, wodurch im Fernverkehr überwiegend moderne Züge mit hochwertiger Ausstattung und Komfort zum Einsatz kommen. Im Regionalverkehr verkehrt eine Vielzahl an unterschiedlichen Fahrzeugtypen, welche auch eine sehr unterschiedliche Qualität aufweisen.
 
 Durch viele Baustellen, überlastete Strecken und Störungen ist die Pünktlichkeitsquote im Fernverkehr mit unter 65% recht gering. Im Regionalverkehr ist die Lage etwas besser, aber auch hier gibt es Herausforderungen.
-Zwischen den großen Städten des Landes gibt es stündliche Fern- und Nahverkehrsverbindungen, die sich durch durch parallele Abschnitte ergänzen und somit ein noch engerer Takt ergibt.
+Zwischen den großen Städten des Landes gibt es stündliche Fern- und Nahverkehrsverbindungen, die sich auf parallelen Streckenabschnitten ergänzen und so einen dichteren Takt ermöglichen.
 In Ballungsräumen wie Berlin, Hamburg oder München ist der Takt sehr dicht – oft im 10- bis 20-Minuten-Rhythmus. In ländlichen Regionen hingegen sind Verbindungen oft dünn und unregelmäßig.
 
 Durch die zentrale Lage gibt es viele Verbindungen in das europäische Ausland, sowohl am Tag als auch in der Nacht.
@@ -136,30 +150,13 @@ Die "Allianz pro Schiene" prämiert einmal jährlich die schönsten Bahnhöfe de
 Nur Grenzpunkte an der Landesgrenze zu anderen Ländern. Diese sollten aufgeführt sein als Land (Bahngesellschaft) und ihre Grenzpunkte.
 -->
 
-{{% expander "Grenzpunkte" border %}}
-
-| Land                                                                            | Grenzpunkte                                                                                                                                                                                            |
-| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Dänemark](/country/denmark) ([DSB](/operator/dsb))                             | Flensburg (Gr), Rostock Seehafen Fähre (Scandlines), Puttgarden (MS), Tønder (Gr)                                                                                                                      |
-| Schweden (SJ)                                                                   | Lübeck-Travemünde Hafen, Lübeck-Travemünde Skandinavienkai, Sassnitz (Gr)                                                                                                                              |
-| [Polen](/country/poland) ([PKP](/operator/pkp))                                 | Alhlbeck (Gr), Forst (Gr), Frankfurt (Oder) (Gr), Grambow (Gr), Gubin (Gr), Kostrzyn nad Odrą (Gr), Tantow (Gr), Zgorzelec (Gr)                                                                        |
-| [Tschechien](/country/czechia) ([ČD](/operator/cd))                             | Bayerisch Eisenstein, Cheb (Gr), Furth im Wald (Gr), Kraslice (Gr), Potůčky (Gr), Rumburk (Gr), Schöna (Gr), Sebnitz (Gr), Selb-Plößberg (Gr), Vejprty (Gr), Vojtanov (Gr), Waidhaus (Gr), Zittau (Gr) |
-| [Österreich](/country/austria) ([ÖBB](/operator/oebb))                          | Kufstein, Lindau Reutin, Mittenwald (Gr), Passau Hbf, Salzburg Hbf, Simbach am Inn                                                                                                                     |
-| [BSB](/operator/bsb)                                                            | Friedrichshafen, Langenargen, Lindau, Konstanz, Radolfzell, Schaffhausen, Überlingen                                                                                                                   |
-| [Schweiz](/country/switzerland) ([SBB](/operator/sbb), BLS, [SP](/operator/sp)) | Basel Bad Bf, Konstanz, Schaffhausen, Waldshut                                                                                                                                                         |
-| [Frankreich](/country/france) ([SNCF](/operator/sncf))                          | Apach (fr), Forbach (fr), Hanweiler (Gr), Kehl (Gr), Lauterbourg (Gr), Neuenburg (Baden) (Gr), Wissembourg (Gr)                                                                                        |
-| [Luxemburg](/country/luxembourg) ([CFL](/operator/cfl))                         | Igel (Gr)                                                                                                                                                                                              |
-| [Belgien](/country/belgium) ([SNCB](/operator/sncb))                            | Aachen Süd (Gr)                                                                                                                                                                                        |
-| [Eurostar](/operator/eurostar)                                                  | Aachen, Duisburg, Düsseldorf, Düsseldorf Airport, Essen, Köln                                                                                                                                          |
-| [Niederlande](/country/netherlands) ([NS](/operator/ns))                        | Bad Bentheim (Gr), Emmerich (Gr), Gronau (Westf) (Gr), Herzogenrath (Gr), Venlo (Gr), Weener (Gr)                                                                                                      |
-
-MS = Mitte See
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Dänemark
 
-Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert. Alternativ gibt es mehrfach täglich `IC` Züge von Fredericia bis Flensburg.
+Von Dänemark aus kann der durchgängige `ECE` Kopenhagen – Hamburg genutzt werden, der mehrfach täglich (in der Hauptsaison alle 2 Stunden) verkehrt. Teilweise verkehrt dieser als `RJ` auf der Strecke Kopenhagen – Hamburg – Berlin – Prag. Diese Züge sind immer sehr stark ausgelastet, daher ist eine frühzeitige Buchung einer Reservierung dafür empfehlenswert.
+
+Da auf der Strecke Taulov – Padborg – Fredericia schrittweise ETCS eingeführt wird, verkehren neben den `ECE` bzw. `RJ` keine weiteren Züge zwischen Padborg und Flensburg, sondern werden durch Busse ersetzt. Diese verkehren mindestens alle zwei Stunden, in verkehrsstarken Zeiten auch stündlich. In Flensburg besteht Anschluss Richtung Hamburg und darüber hinaus.[^6]
 
 Per Nahverkehr ist auch eine Einreise über Tønder möglich. Die DSB betreibt als "DSB Vores Tog" den dänischen Streckenabschnitt, auf welchem FIP genutzt werden kann. Für den deutschen Abschnitt wird ein normales Ticket oder alternativ das Deutschlandticket benötigt, da die Züge dort von der NEG betrieben werden. Zudem gibt es die Möglichkeit, per Fähre nach Puttgarden oder Warnemünde einzureisen; hierbei gelten jedoch keine Ermässigungen.
 
@@ -179,13 +176,13 @@ Aus Tschechien bestehen diverse Schienen-Grenzübergänge ins deutsche Netz, die
 
 Genauso sieht es auch im Nordabschnitt des Regionalzugs aus, der dort nochmal die Grenze bei Dolní Poustevna überquert (Strecke Decin – Bad Schandau – Sebnitz – Rumburk).
 
-Die anderen Grenzübergänge werden nur von Regionalzügen befahren. Am einfachsten ist hier Bayerisch Eisenstein, da dies nicht nur ein Grenzpunkt, sondern gleichzeitig der Grenzbahnhof ist. Im tschechien Abschnitt reicht hier also ein FIP-Ticket / Freifahrtschein der ČD, um weiter nach Deutschland zu fahren.
+Die anderen Grenzübergänge werden nur von Regionalzügen befahren. Am einfachsten ist hier Bayerisch Eisenstein, da dies nicht nur ein Grenzpunkt, sondern gleichzeitig der Grenzbahnhof ist. Im tschechischen Abschnitt reicht hier also ein FIP-Ticket / Freifahrtschein der ČD, um weiter nach Deutschland zu fahren.
 
 Bei Potůčky auf der Strecke Karlovy Vary – Johanngeorgenstadt kann mit FIP-Tickets der DB und ČD grenzüberschreitend gefahren werden. Die anderen Grenzübergänge sind etwas komplizierter.
 
-Bei Cheb können die grenzüberschreitenden Züge der DB Regio mit FIP-Freifahrtschein beider Länder oder durchgängigem FIP 50 Ticket genutzt werden, bei den ebenfalls verkehrenden Zügen von Agilis (auf tschechischer Seite durch ČD betrieben) muss dagegen für den deutschen Abschnitt ein normales Ticket gekauft werden (auch ein Deutschlandticket gilt hier ab Schirnding).
+Bei Cheb können die grenzüberschreitenden Züge der DB Regio mit FIP-Freifahrtschein beider Länder oder durchgängigem FIP 50 Ticket genutzt werden, bei den ebenfalls verkehrenden Zügen von Agilis (auf tschechischer Seite durch ČD betrieben) muss dagegen für den deutschen Abschnitt ein normales Ticket gekauft werden (ein Deutschlandticket in Kombination mit dem FIP-Ticket für den tschechischen Abschnitt reicht ebenfalls aus).
 
-Das gleiche gilt für den nördlichen Grenzübergang Aš. Ähnlich sieht es bei Furth im Wald aus, dort kann der grenzüberschreitende Regionalexpress, der in Tschechien ein EC ist, im tschechischen Abschnitt mit FIP-Ticket der ČD genutzt werden, im deutschen Abschnitt braucht es dagegen ein normales Ticket.
+Das gleiche gilt für den nördlichen Grenzübergang Aš. Ähnlich sieht es bei Furth im Wald aus, dort kann der grenzüberschreitende Regionalexpress, der in Tschechien ein `EC` ist, im tschechischen Abschnitt mit FIP-Ticket der ČD genutzt werden, im deutschen Abschnitt braucht es dagegen ein normales Ticket bzw. Deutschlandticket. Zum Fahrplanwechsel im Dezember 2026 ändert sich der Betreiber im tschechischen Abschnitt auf Leo Express, dann ist der Zug nicht mehr mit FIP-Vergünstigungen nutzbar.
 
 Bei den Grenzübergängen Hrádek nad Nisou (Strecke Liberec – Zittau), Varnsdorf (Strecke Zittau – Seifhennersdorf), Vejprty (Strecke Chomutov – Cranzahl, wird nur im Sommer an Wochenenden und Feiertagen bedient) und Vojtanov (Strecke Cheb – Zwickau) ist FIP derweil nutzlos, da auf beiden Seiten der Grenze die Züge von Privatbahnen, die kein FIP akzeptieren, betrieben werden.
 
@@ -280,18 +277,19 @@ Wir empfehlen, das Zugpersonal anzusprechen. Im Zweifel kann das Ticket für den
 
 Von Amsterdam aus kann der grenzüberschreitende `ICE` nach Frankfurt / Köln / Düsseldorf bzw. Berlin / Hannover genutzt werden, um ins Netz der DB zu kommen. Bei grenzüberschreitenden Fahrten werden FIP Tickets der NS und DB benötigt.
 
-Darüber hinaus gibt es diverse Regionalzüge, jedoch nur zwei, auf denen FIP gültig ist:
+Darüber hinaus gibt es diverse Regionalzüge, jedoch nur drei, auf denen FIP gültig ist:
 
 - Enschede nach Dortmund
-- Enschede nach Münster
+- Enschede nach Münster (Westf.)
+- Venlo nach Hamm (Westf.)
 
 Hier fährt die DB Regio auf dem deutschen Abschnitt. Mit einem zusätzlichen Ticket für den niederländischen Abschnitt der NS oder einem durchgehenden FIP 50 Ticket hat man hier ausgesorgt
 
-Auf den `RE` Verbindungen Venlo – Hamm und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
+Auf der `RE` Verbindungen Hengelo – Bielefeld und Arnhem – Düsseldorf gilt derweil das Deutschlandticket auf der kompletten Strecke. Wenn man im Besitz dieses Tickets ist, kann somit auch nach Deutschland eingereist werden.
 
 ## Quellen
 
-[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/gilt-das-deutschlandticket-auf-unseren-strecken/)
+[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/de/reiseinformationen/deutschlandticket-billette.html)
 
 [^2]: [DB Regio Beförderungsbestimmungen Außenfernbahn](https://assets.static-bahn.de/dam/jcr:c1a8a3da-1cdf-43a2-abea-21483a20b01b/2023_BB%20Au%C3%9Ferfernbahn_final.pdf)
 
@@ -300,3 +298,5 @@ Auf den `RE` Verbindungen Venlo – Hamm und Arnhem – Düsseldorf gilt derweil
 [^4]: [DB Mobidig - Wo gilt meine Fahrvergünstigung](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 [^5]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1480609147828441108/1480609147828441108)
+
+[^6]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

@@ -1,8 +1,8 @@
 ---
 title: NS
+shortName: NS
 country:
   - netherlands
-operator: ns
 content_images:
   - image.webp
 aliases:
@@ -41,17 +41,16 @@ Supplements must partly be paid for Eurocity Direct and Intercity Direct trains.
     title="Intercity-Express (ICE)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
     additional_information_url="https://www.nsinternational.com/en/trains/ice"
 %}}
 
 High-speed trains of Deutsche Bahn, operated by NS in the Netherlands. They run between Amsterdam and Germany (Cologne / Frankfurt am Main or Hanover / Berlin), but can also be used within the Netherlands between Amsterdam and Arnhem or Hengelo with an FIP Coupon without a supplement. However, with FIP 50 Tickets, a supplement is required.
 
 {{< highlight important >}}
-When using FIP 50 Tickets for domestic travel within the Netherlands, an [ICE supplement](https://www.ns.nl/en/tickets/ice-supplement) of € 3 per journey must be paid. No supplement is required with FIP Coupons.
+When using FIP 50 Tickets for domestic travel within the Netherlands, an [ICE supplement](https://www.ns.nl/en/tickets/ice-supplement) of € 3.20 per journey must be paid. No supplement is required with FIP Coupons.
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/ice-supplement), in the NS app, or at ticket machines/counters. On site, the supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.50 is charged for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/ice-supplement), in the NS app, or at ticket machines/counters. On site, the supplement can be loaded onto an [OV-pas](https://www.ovpay.nl/en/ov-pas). Without an OV-pas, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 {{< /highlight >}}
 
 #### Reservations
@@ -65,15 +64,19 @@ A reservation is required for cross-border journeys during high season.
     title="Eurocity Direct (ECD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
 International, supplement-required train between Lelystad, Amsterdam, and Brussels, stopping at Almere, Schiphol, Rotterdam, and Antwerp.
 
 {{< highlight important >}}
-For exclusively domestic journeys on the section between Rotterdam and Schiphol, a [supplement](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html) of € 3.20 must be paid for FIP 50 Tickets.
+{{< float-image
+    src="toeslag-supplement.webp"
+    alt="Supplement machine at Schiphol Airport"
+    width="30%"
+    position="right" >}}
+For exclusively domestic journeys on the section between Rotterdam and Schiphol, a [supplement](https://www.ns.nl/en/tickets/icd-supplement) of € 3.20 must be paid for FIP 50 Tickets.
 
 If the FIP 50 Ticket also includes an international section (when boarding or alighting the `ECD` outside the Netherlands), no supplement is required for FIP 50 Tickets, even when travelling the Rotterdam - Schiphol section on the `ECD`.
 
@@ -88,9 +91,10 @@ Example tickets without supplement required:
 - Brussels - Rotterdam
 - Breda - Rotterdam
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or at ticket machines/counters. The supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.50 is charged for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or on site at ticket machines/counters. On site, the supplement can be loaded onto an [OV-pas](https://www.ovpay.nl/en/ov-pas). Without an OV-pas, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 
-Holders of an OV-chipkaart can buy a discounted supplement for € 1.92 (40 % discount) at the supplement counter in the station during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Holders of an OV-pas, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+{{< /float-image >}}
 {{< /highlight >}}
 
 ![Eurocity (Direct) Network](eurocity-map.en.svg)
@@ -102,8 +106,7 @@ Holders of an OV-chipkaart can buy a discounted supplement for € 1.92 (40 % di
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.nsinternational.com/en/trains/eurocity"
 %}}
 
@@ -118,19 +121,24 @@ International train between Rotterdam and Brussels with several intermediate sto
     title="Intercity Direct (ICD)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.ns.nl/en/travel-information/special-routes/intercity-direct.html"
 %}}
 
-Partly supplement-required fast train between Lelystad or Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal, and Breda.
+Partly supplement-required fast train between Groningen, Lelystad or Amersfoort, Amsterdam Zuid, Schiphol Airport, Rotterdam Centraal, and Breda.
 
 {{< highlight important >}}
-For journeys on the section between Rotterdam and Schiphol, a [supplement](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html) of € 3.20 must be paid for FIP 50 Tickets.
+{{< float-image
+    src="toeslag-supplement.webp"
+    alt="Supplement machine at Schiphol Airport"
+    width="30%"
+    position="right" >}}
+For journeys on the section between Rotterdam and Schiphol, a [supplement](https://www.ns.nl/en/tickets/icd-supplement) of € 3.20 must be paid for FIP 50 Tickets.
 
-The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or at ticket machines/counters. The supplement can be loaded onto an OV-chipkaart. Without an OV-chipkaart, an additional fee of € 1.50 is charged for a single-use ticket.
+The supplement can be purchased [online](https://www.ns.nl/en/tickets/icd-supplement), in the NS app, or at ticket machines/counters. The supplement can be loaded onto an [OV-pas](https://www.ovpay.nl/en/ov-pas). Without an OV-pas, an additional fee of € 1.60 is charged at ticket machines/counters for a single-use ticket.
 
-Holders of an OV-chipkaart can buy a discounted supplement for € 1.92 (40 % discount) at the supplement counter in the station during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+Holders of an OV-pas, debit, or credit card [^7] can buy a discounted supplement for € 1.92 (40 % discount) at red supplement machines labelled "Toeslag / Zuschlag" in the station (see image on the right) during [off-peak times](https://www.ns.nl/en/travel-information/off-peak-hours.html). [^1] [^2] [^3] [^4]
+{{< /float-image >}}
 {{< /highlight >}}
 
 ![Intercity Direct Network, Spag85, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intercity_direct_network.jpg)](intercity-direct-map.webp)
@@ -142,8 +150,7 @@ Holders of an OV-chipkaart can buy a discounted supplement for € 1.92 (40 % di
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Unlike in other countries, these are not true long-distance trains, but rather fast regional trains with few stops.
@@ -155,17 +162,17 @@ Unlike in other countries, these are not true long-distance trains, but rather f
     title="Sneltrein (RE)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains with more stops than Intercity, but still only at important stations.
 
-{{< highlight confusion >}}
+{{< confusion netherlands >}}
 Trains of the Sneltrein / Regional-Express `RE` category, including the connections Venlo – Hamm (Germany) and Arnhem – Düsseldorf (Germany), as well as other RE connections, are not operated by NS and cannot be used with FIP.
 
 An exception applies to the Three-Country Train (Liège-Guillemins – Maastricht – Heerlen – Aachen): between Maastricht and Liège-Guillemins, the train is operated on behalf of NS and SNCB, and NS/SNCB tickets including FIP remain valid. Between Maastricht and Aachen (via Heerlen), the train is operated by Arriva and FIP is not valid.
-{{< /highlight >}}
+{{< /confusion >}}
+
 {{% /train-category %}}
 
 {{% train-category
@@ -173,8 +180,7 @@ An exception applies to the Three-Country Train (Liège-Guillemins – Maastrich
     title="Sprinter"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains for short connections, stopping at every station along the route.
@@ -186,17 +192,16 @@ Regional trains for short connections, stopping at every station along the route
     title="R-net NS Sprinter"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regional trains with red-grey R-net branding on the route from Alphen aan den Rijn to Gouda.
 
-{{< highlight confusion >}}
+{{< confusion netherlands >}}
 R-net (Randstadnet) is a transport concept in the Randstad metropolitan region, operated by several companies with uniform red-grey vehicle branding. It includes trains, metros, trams, and buses. Only the R-net connection from Alphen aan den Rijn to Gouda, operated by NS, can be used with FIP. [^6] All other R-net connections, in particular the Geldermalsen - Dordrecht line (Qbuzz Stoptrein), cannot be used with FIP.
 
 In the NS journey planner, the services are marked as `R-net NS Sprinter`. Not to be confused with the `R-net Qbuzz Stoptrein`, which may not be used with FIP. In other journey planners, such as DB, the service may only be shown as `RE` operated by "R-net". Here, a distinction from the R-net Qbuzz Stoptrein is only possible based on the line!
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -234,7 +239,15 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="ns-ticket-office" /%}}
 
-{{% booking id="db-ticket-office" /%}}
+{{% booking id="db-ticket-office"
+    subtitle="Cross-border FIP 50 Tickets between Germany and the Netherlands"
+/%}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Booking of FIP 50 Tickets only possible for SBB and SNCF employees"
+    classes.first="CHF 6"
+    classes.second="CHF 6"
+/%}}
 
 ### On the Train
 
@@ -252,7 +265,7 @@ FIP 50 Tickets cannot be purchased on the train. [^1]
 
 ### Free "Kids Vrij" Season Ticket
 
-Alternatively, for children between 4 and 11 years of age (inclusive) travelling accompanied by an adult, the free seasonal ticket ["Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) can be obtained. An OV chipkaart is required for this (one-time fee of € 7.50).
+Alternatively, for children between 4 and 11 years of age (inclusive) travelling accompanied by an adult, the free seasonal ticket ["Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) can be obtained. An [OV-pas](https://www.ovpay.nl/en/ov-pas) is required for this (one-time fee of € 6).
 
 ## Special Tariff Conditions
 
@@ -280,6 +293,10 @@ This operator is part of HOTNAT (Hop on the Next Available Train). [More informa
 
 This operator is part of AJC (Agreement on Journey Continuation). [More information in the FAQ.](/general/faq/#ajc)
 
+## Lounge access
+
+NS International – Regus Express Lounges are located at Amsterdam Central and Rotterdam Central. FIP access is available with a valid 1st-class FIP Coupon or FIP 50 Ticket for an international journey on ICE, EuroCity, or Eurocity Direct on the day of travel. See the [NS International lounge conditions](https://www.nsinternational.com/en/stations/nsinternational-lounge).
+
 ## Recommendations
 
 {{% highlight tip %}}
@@ -294,8 +311,10 @@ NS impresses with a dense schedule and good connections. Delays and cancellation
 
 [^3]: [NS Intercity Direct Supplement](https://www.ns.nl/en/tickets/icd-supplement)
 
-[^4]: [NS Tickets: Intercity Direct Supplement](https://www.ns.nl/en/season-tickets/other/intercity-direct-supplement.html)
+[^4]: [NS Tickets: Intercity Direct Supplement](https://www.ns.nl/en/tickets/icd-supplement)
 
 [^5]: [FIP Guide Community: NS Unlimited Pass](https://discord.com/channels/1250522473188032512/1433782574806728804/1470489435937312788)
 
 [^6]: [FIP Guide Community: R-net NS Sprinter](https://discord.com/channels/1250522473188032512/1518627741459677204/1519419404272668733)
+
+[^7]: [NS Website: Check in and out with your debit card](https://www.ns.nl/en/travel/check-in-check-out/debit-card)

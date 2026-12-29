@@ -1,6 +1,9 @@
 ---
-title: "Bosnia and Herzegovina"
-country: "bosnia-and-herzegovina"
+title: Bosnia and Herzegovina
+params:
+  border_points:
+    - ba-hr
+    - ba-rs
 content_images:
   - image.webp
 ---
@@ -8,6 +11,10 @@ content_images:
 ## FIP Information
 
 In Bosnia and Herzegovina, using FIP requires careful planning because there are very few trains per day. Apart from a few privately organised charter trains, only connections that can be used with FIP are available. Due to the country's political structure, these are split between [Željeznice Republike Srpske (ŽRS)](/operator/zrs), which operate rail traffic in the Republika Srpska Federation, and [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in the Federation of Bosnia and Herzegovina.
+
+{{% highlight important %}}
+Passenger rail services of the ŽRS may be suspended at short notice for an indefinite period.[^3] Please check the current situation in good time before travelling.
+{{% /highlight %}}
 
 While FIP discounted tickets are offered for both ŽRS and ŽFBH, FIP Coupons are only available for ŽRS.
 
@@ -25,13 +32,7 @@ The Sarajevo–Mostar route connects not only the two most popular cities in the
 
 ## Arrival and Border Points
 
-{{% expander "Border Points" border %}}
-| Country | Border Points |
-| --- | --- |
-| Croatia (HŽPP) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
-| [Serbia](/country/serbia) ([SV](/operator/sv)) | Zvornik |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Croatia
 
@@ -41,8 +42,14 @@ The other border crossings are not currently served. One option is to travel to 
 
 ### Serbia
 
-Štrpci station is currently the only station in Bosnia and Herzegovina with a cross-border connection to Serbia. The station in the far east of the country is part of the internal Serbian line from Belgrade to Prijepolje Teretna (partly continuing to Montenegro) and only briefly crosses Bosnian territory. Border controls are usually waived here. An FIP Coupon or FIP discounted ticket of Serbian [SV](/operator/sv) is required here, as the operator does not change for the short cross-border section. The station is not connected to the rest of the Bosnian rail network.
+Štrpci station, located in the far east of Bosnia and Herzegovina, is part of the internal Serbian line from Belgrade to Prijepolje Teretna (partly onwards to Montenegro) and only briefly crosses Bosnian territory. Border controls are usually waived here. An FIP Coupon or FIP discounted ticket from SV is sufficient here, as the operator does not change for the short cross-border section.
+
+As of the 2026/2027 timetable change, there is an additional service operating once daily between Zvornik Novi and Belgrade. Since the train traverses only a very short stretch of Bosnian territory, we assume that a FIP free-travel pass or a FIP-discounted ticket issued by the Serbian operator [SV](/operator/sv) is sufficient for travel on this route.
 
 ### Montenegro
 
 There is currently no direct rail connection between Montenegro and Bosnia and Herzegovina. A long-distance bus must be used instead.
+
+## Sources
+
+[^3]: [Klix.ba: Suspension of ŽRS passenger rail services](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)

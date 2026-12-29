@@ -1,8 +1,8 @@
 ---
 title: ČD
+shortName: ČD
 country:
   - czechia
-operator: cd
 content_images:
   - image.webp
 aliases:
@@ -42,8 +42,7 @@ Les réservations de sièges ne sont obligatoires que dans les trains SuperCity 
     title="SuperCity (SC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/supercity/pendolino/-27274/"
 %}}
 
@@ -68,8 +67,7 @@ Le prix de la réservation est variable (voir [trains avec réservation obligato
     title="Railjet (RJ)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/railjet/railjet/-27275/"
 %}}
 
@@ -83,9 +81,9 @@ Il existe généralement trois classes :
 
 Les trains disposent de matériel moderne de type ÖBB Railjet, mais avec une livrée bleue. Les vélos, poussettes et bagages encombrants sont acceptés. Restauration disponible au wagon-restaurant ou service à la place. En 1ère classe, une bouteille d’eau et un journal sont offerts ; en Business, une boisson de bienvenue et un bon de 50 CZK pour le restaurant (valable uniquement en Tchéquie). Un cinéma pour enfants est disponible.
 
-{{< highlight confusion >}}
+{{< confusion czechia >}}
 À ne pas confondre avec les trains RegioJet, parfois aussi notés `RJ`, qui n’acceptent pas les Billets FIP.
-{{< /highlight >}}
+{{< /confusion >}}
 
 #### Réservations
 
@@ -98,8 +96,7 @@ La réservation de siège est possible, et obligatoire en Business Class.
     title="Eurocity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
 
@@ -116,8 +113,7 @@ Les trains nécessitent un supplément sur certaines liaisons (voir [Liaisons co
     title="Intercity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/ec-ic/armpee/-27279/"
 %}}
 
@@ -138,8 +134,7 @@ Une réservation est obligatoire pour certains trains (voir [trains avec réserv
     title="Expres (Ex)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
 
@@ -152,8 +147,7 @@ Trains rapides en trafic intérieur et entre Prague et Žilina ou Košice. Ils d
     title="Rychlík (R)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/rychlik/interpanter/-27301/"
 %}}
 
@@ -170,8 +164,7 @@ Les trains nécessitent un supplément sur certaines liaisons (voir [Liaisons co
     title="Spěšný vlak (Sp)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
 
@@ -192,8 +185,7 @@ Les trains nécessitent un supplément sur certaines liaisons (voir [Liaisons co
     title="Osobní vlak (Os)"
     type="regional"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
     additional_information_url="https://www.cd.cz/en/nase-vlaky/regionalni-vlak-cd/regiopanter/-27532/"
 %}}
 
@@ -214,8 +206,7 @@ Les trains nécessitent un supplément sur certaines liaisons (voir [Liaisons co
     title="Nightjet (NJ) / EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
     route_overview_url="https://www.cd.cz/en/nase-vlaky/nocni-vlaky/-27543/"
 %}}
 
@@ -238,8 +229,7 @@ Dépend de la ligne, de l’occupation et de la catégorie.
     title="Bus"
     type="bus"
     fip_accepted=partially
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Les Coupons FIP ne sont pas valables dans les bus exploités par ČD. Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lorsqu’ils remplacent un train dans lequel le FIP aurait été valable.
@@ -725,9 +715,11 @@ Dans les bus de remplacement ferroviaire, les réductions FIP sont valables lors
 
 Cet opérateur fait partie de l’AJC (Agreement on Journey Continuation). [Plus d’informations dans la FAQ.](/general/faq/#ajc)
 
-## Recommandations
+## Accès aux salons
 
-Les salons ČD de Praha hl. n., Olomouc hl. n., Břeclav et Brno hl. n. peuvent être utilisés avec un Billet FIP 50 ou un Coupon FIP de première classe. Ils sont également accessibles avec un billet de seconde classe accompagné d’une réservation de siège. [^2]
+Les salons ČD de certaines gares acceptent les Coupons FIP et les Billets FIP 50 de 1re classe. Les billets FIP de 2e classe sont acceptés avec une réservation de siège. Consultez les [informations sur les salons ČD](https://www.cd.cz/en/dalsi-sluzby/sluzby-ve-stanici/-27959/) pour connaître les gares concernées.[^2]
+
+## Recommandations
 
 {{% highlight tip %}}
 České dráhy jouit d’une bonne réputation auprès des voyageurs pour sa fiabilité et son confort, avec un service de qualité. Le personnel est généralement très aimable et serviable. Les correspondances attendent souvent en cas de retard, sauf dans les grands nœuds comme Praha hl. n. L’utilisation de l’application ČD ("Můj vlak") est vivement recommandée pour accéder aux données en temps réel, compositions des trains et autres informations utiles.

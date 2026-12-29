@@ -1,8 +1,8 @@
 ---
 title: Trenitalia
+shortName: FS
 country:
   - italy
-operator: trenitalia
 content_images:
   - image.webp
 aliases:
@@ -40,21 +40,20 @@ Im Fernverkehr besteht eine Reservierungspflicht inkl. Aufschlägen.
     title="Frecciarossa (FR AV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Höchste italienische Zuggattung im Fernverkehr mit Hochgeschwindigkeitszügen. Zusätzlich wird der Frecciarossa 1000 als Zug mit besonders hoher Geschwindigkeit und Service im Fahrplan gekennzeichnet.
 
-{{< highlight confusion >}}
+{{< confusion italy >}}
 Züge des privaten Anbieters Italo werden auch als AV gekennzeichnet, können jedoch nicht mit FIP genutzt werden.
-{{< /highlight >}}
+{{< /confusion >}}
 
 Preise [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf)
 
 #### Reservierungen
 
-Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis heißt _CAMBIO SERVIZIO_ und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich.
+Die Züge sind bei Nutzung mit FIP Freifahrtschein aufpreispflichtig, der zu lösende Aufpreis heißt _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich, [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf).
 
 {{% /train-category %}}
 
@@ -63,21 +62,20 @@ Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis h
     title="Frecciargento (FA AV)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Hochgeschwindigkeitszüge mit Neigetechnik.
 
-{{< highlight confusion >}}
+{{< confusion italy >}}
 Züge des privaten Anbieters Italo werden auch als AV gekennzeichnet, können jedoch nicht mit FIP genutzt werden.
-{{< /highlight >}}
+{{< /confusion >}}
 
 Preise [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf)
 
 #### Reservierungen
 
-Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis heißt _CAMBIO SERVIZIO_ und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich.
+Die Züge sind bei Nutzung mit FIP Freifahrtschein aufpreispflichtig, der zu lösende Aufpreis heißt _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich, [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf).
 
 {{% /train-category %}}
 
@@ -86,8 +84,7 @@ Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis h
     title="Frecciabianca (FB)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Schnellzug abseits von Hochgeschwindigkeitsstrecken.
@@ -96,7 +93,7 @@ Preise [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf)
 
 #### Reservierungen
 
-Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis heißt _CAMBIO SERVIZIO_ und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich.
+Die Züge sind bei Nutzung mit FIP Freifahrtschein aufpreispflichtig, der zu lösende Aufpreis heißt _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich, [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf).
 
 {{% /train-category %}}
 
@@ -105,8 +102,7 @@ Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis h
     title="FrecciaLink (FL)"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Anschlussbusse für Hochgeschwindigkeitszüge.
@@ -120,15 +116,14 @@ Anschlussbusse für Hochgeschwindigkeitszüge.
     title="InterCity (IC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Schnellzug meist abseits von Hochgeschwindigkeitsstrecken.
 
 #### Reservierungen
 
-Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis heißt _CAMBIO SERVIZIO_ und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich.
+Die Züge sind bei Nutzung mit FIP Freifahrtschein aufpreispflichtig, der zu lösende Aufpreis heißt _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich, [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf).
 
 {{% /train-category %}}
 
@@ -137,15 +132,14 @@ Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis h
     title="InterCity Notte (ICN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Nationaler Nachtzug mit Schlaf-, Liege- und Sitzwagen.
 
 #### Reservierungen
 
-Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis heißt _CAMBIO SERVIZIO_ und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich. Für Liege- oder Schlafwagen kommt noch ein Aufschlag für die jeweilige Kategorie dazu.
+Die Züge sind bei Nutzung mit FIP Freifahrtschein aufpreispflichtig, der zu lösende Aufpreis heißt _Biglietti gratuiti FS_ (_CAMBIO SERVIZIO_) und ist nur vor Ort an Trenitalia Ticketschaltern erhältlich, [siehe Ticket- und Reservierungskauf](#ticket--und-reservierungskauf).
 
 {{% /train-category %}}
 
@@ -156,8 +150,7 @@ Die Züge sind bei Nutzung mit FIP aufpreispflichtig, der zu lösende Aufpreis h
     title="Eurocity (EC) / Railjet (RJ) / Railjet Xpress (RJX)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Internationale Schnellzüge nach Deutschland, Österreich und in die Schweiz.
@@ -180,8 +173,7 @@ Der Reservierungspreis enthält immer einen Aufschlag bei Nutzung mit FIP Freifa
     title="Nightjet (NJ) / Euronight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Internationale Nachtzüge nach Deutschland, Österreich und in die Schweiz.
@@ -198,6 +190,32 @@ Der variable Reservierungspreis enthält immer einen Aufschlag bei Nutzung mit F
 
 {{% /train-category %}}
 
+{{% train-category
+    id="ece"
+    title="Eurocity-Express (ECE)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
+%}}
+
+Internationale Schnellzüge der höchsten Kategorie auf der Strecke zwischen Frankfurt, Karlsruhe, Zürich und Mailand.
+Die Züge werden von der SBB in Kooperation mit der DB und Trenitalia betrieben.
+
+{{< highlight important >}}
+Innerhalb Italiens sind die Züge aufschlags- und reservierungspflichtig. Günstiger ist die Fahrt Richtung Schweiz mit Umstieg in Chiasso ([siehe Anreise Schweiz](/country/switzerland#italien "Anreise Schweiz")). Der Zuschlag kann am DB oder SBB Ticketschalter oder im Zug erworben werden.
+
+**Aufschlag/Reservierung:**
+
+- 1\. Klasse: 13 €
+- 2\. Klasse: 11 €
+  {{< /highlight >}}
+
+#### Reservierungen
+
+Reservierungspflicht innerhalb Italiens und bei grenzüberschreitenden Fahrten in die Schweiz.
+
+{{% /train-category %}}
+
 ### Nahverkehr
 
 {{% train-category
@@ -205,8 +223,7 @@ Der variable Reservierungspreis enthält immer einen Aufschlag bei Nutzung mit F
     title="Regionale Veloce (RV)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Schnelle Regionalzüge mit Halt an den wichtigsten Stationen.
@@ -222,8 +239,7 @@ Tickets für Regionalzüge sind teilweise zuggebunden. Weitere Informationen sie
     title="Regionale (R / REG)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regionalzüge mit Halt an den meisten Stationen.
@@ -239,15 +255,14 @@ Tickets für Regionalzüge sind teilweise zuggebunden. Weitere Informationen sie
     title="Metropolitano (M) / Servizio Ferroviario Metropolitano (sfm)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 S-Bahnsysteme im Großraum Neapel `M` und Großraum Turin `sfm`.
 
-{{< highlight confusion >}}
+{{< confusion italy >}}
 U-Bahnen sind teilweise auch mit `M` gekennzeichnet und können nicht mit FIP genutzt werden.
-{{< /highlight >}}
+{{< /confusion >}}
 
 {{% /train-category %}}
 
@@ -256,8 +271,7 @@ U-Bahnen sind teilweise auch mit `M` gekennzeichnet und können nicht mit FIP ge
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Busse sind von FIP-Rabatten ausgeschlossen. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
@@ -274,6 +288,19 @@ In Le Frecce Fernzügen gibt es teilweise abweichende Klassenkategorien. [^1]
 **Executive**: Luxusklasse mit privatem Abteil für 10 Personen und zusätzlichem Meetingraum. Nicht mit FIP buchbar.
 
 ## Ticket- und Reservierungskauf
+
+Bei der Nutzung von Fernverkehszügen mit FIP Freifahrtschein muss ein Aufschlag _Biglietti gratuiti FS_ (berechnet nach dem Tarif _CAMBIO SERVIZIO_) erworben werden.
+
+Bei FIP 50 Tickets setzt sich der Preis ebenfalls aus dem Zuschlag und 50 % Rabatt auf den Regionalzugtarif zusammen. _CAMBIO SERVIZIO_ berechnet sich bei der Trenitalia in der Regel an der Differenz zwischen dem Fern- und dem Regionalzugtarif. [^4]
+
+| Zugkategorie          | FIP 50                                   | FIP Freifahrtschein        | FIP Dienstreise            |
+| --------------------- | ---------------------------------------- | -------------------------- | -------------------------- |
+| `FR AV` Frecciarossa  | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio            | Diritto Ammissione (25 €)  |
+| `FA AV` Frecciargento | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio            | Diritto Ammissione (25 €)  |
+| `FB` Frecciabianca    | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio            | Diritto Ammissione (20 €)  |
+| `IC` InterCity        | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio            | Diritto Ammissione (3 €)   |
+| `ICN` InterCity Notte | 50 % Tariffa Regionale + Combio Servizio | Combio Servizio            | Combio Servizio Notte      |
+| Nahverkehr            | 50 % Tariffa Regionale                   | Kein Aufpreis erforderlich | Kein Aufpreis erforderlich |
 
 ### Online
 
@@ -305,23 +332,15 @@ Für den `ECE` Frankfurt – Mailand können durchgehende FIP 50 Tickets bis Mai
     subtitle="Für grenzüberschreitende Züge zwischen Slowenien und Italien" /%}}
 
 {{% booking id="db-ticket-office"
-    subtitle="Zusätzliche günstigere Optionen für grenzüberschreitende Züge zwischen der Schweiz und Italien"
+    subtitle="Nur ECE Züge von Mailand nach Deutschland bzw. EC Züge im Brennerverkehr zwischen Italien und Deutschland"
 %}}
-{{% highlight inofficial %}}
-Zur Zeit bekommen wir vermehrt das Feedback, dass die Buchung von FIP Tickets und Reservierungen an DB Ticketschaltern nicht möglich ist. Die Buchung ist nur über das alte Verkaufssystem möglich. Soweit möglich können Mitarbeitende im DB Reisezentrum auf dieses wechseln (siehe [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1498379195708084395)). Es ist nicht bekannt, ob die Einschränkungen vorübergehend oder dauerhaft sind. Bei Problemen während der Buchung, empfehlen wir den Kauf von FIP 50 Tickets und Reservierungen direkt an Trenitalia Ticketschaltern.
-{{% /highlight %}}
-Der Aufpreis bzw. Preis für die Reservierung für die grenzüberschreitenden `EC`/`ECE` Züge zwischen der Schweiz und Italien kostet im DB Reisezentrum nur 10 € (2. Klasse) bzw. 13 € (1. Klasse) und beinhaltet eine Sitzplatzreservierung (z. B. bis nach Frankfurt).
-
-{{% highlight inofficial %}}
-Nationale Fernverkehrstickets werden mit dem Aufschlag _DIRITTO AMMISSIONE_ ausgestellt. Dieser Aufschlag ist günstiger als der _CAMBIO SERVIZIO_ Aufschlag und offiziell nur für Dienstfahrten gültig, uns sind jedoch keine Probleme bei der Ticketkontrolle bekannt, wenn diese Tickets für Privatreisen verwendet werden.
-
-**Preise für _DIRITTO AMMISSIONE_:**
-
-Le Frecce (FR, FA, FB): 25 € (1./2. Klasse) \
-InterCity (IC): 3 € (1./2. Klasse) \
-InterCity Notte (ICN): 25 € (1./2. Klasse, Sitzwagen)
-{{% /highlight %}}
+Für den `ECE` Frankfurt – Mailand können durchgehende FIP 50 Tickets bis Mailand gebucht werden. Für die `EC` im Brennerverkehr zwischen München und Italien kann dies ebenfalls gemacht werden.
 {{% /booking %}}
+
+{{% booking id="sbb-ticket-office"
+    subtitle="Nur für SBB Mitarbeitende und nicht für alle Verbindungen verfügbar"
+    classes=nil
+/%}}
 
 ### Im Zug
 
@@ -392,44 +411,40 @@ Bei Regionalzügen wird in zuggebunden (_prenotabile_) und nicht zuggebunden (_n
 **Zuggebunden:** \
 Tickets für zuggebundene Züge gelten ausschließlich für den auf dem Ticket angegebenen Zug. Die zuggebundenen Züge sind erkennbar an:
 
-{{% float-image
+{{< float-image
     src="prenotabile_2.webp"
     alt="FS Prenotabile Ticket"
     width="60%"
-    position="right"
-%}}
+    position="right" >}}
 Der Bemerkung "prenotabile" in den Zuginformationen:
-{{% /float-image %}}
+{{< /float-image >}}
 
-{{% float-image
+{{< float-image
     src="prenotabile_1.webp"
     alt="FS Prenotabile Ticket"
     width="60%"
-    position="right"
-%}}
+    position="right" >}}
 Der Ticketbezeichnung "Prenotazione - Ordinaria":
-{{% /float-image %}}
+{{< /float-image >}}
 
 **Nicht Zuggebunden:** \
-Tickets, die für nicht zuggebundene Züge gekauft werden, sind in dem gebuchten Zug und und allen anderen nicht zuggebundenen Zügen auf der Strecke gültig, jedoch nicht in zugebundenen Zügen.
+Tickets, die für nicht zuggebundene Züge gekauft werden, sind in dem gebuchten Zug und allen anderen nicht zuggebundenen Zügen auf der Strecke gültig, jedoch nicht in zugebundenen Zügen.
 
-{{% float-image
+{{< float-image
     src="ordinaria_2.webp"
     alt="FS Ordinaria Ticket"
     width="60%"
-    position="right"
-%}}
+    position="right" >}}
 Der Bemerkung "non prenotabile" in den Zuginformationen:
-{{% /float-image %}}
+{{< /float-image >}}
 
-{{% float-image
+{{< float-image
     src="ordinaria_1.webp"
     alt="FS Ordinaria Ticket"
     width="60%"
-    position="right"
-%}}
+    position="right" >}}
 Der Ticketbezeichung "Ordinaria":
-{{% /float-image %}}
+{{< /float-image >}}
 
 {{% /expander %}}
 
@@ -462,3 +477,5 @@ Für Fahrten im Fernverkehr lohnt sich der FIP Freifahrtschein nur eingeschränk
 [^2]: [FIP Guide Community Feedback](https://discord.com/channels/1250522473188032512/1473286775702290556)
 
 [^3]: [Trenitalia – Kinderermäßigung](https://www.trenitalia.com/en/offers/children-s-discount.html)
+
+[^4]: [FIP Guide Community – Trenitalia Ticket Table](https://discord.com/channels/1250522473188032512/1503438273937412256/1514223273603235870)

@@ -1,8 +1,8 @@
 ---
 title: SV
+shortName: SV
 country:
   - serbia
-operator: sv
 content_images:
   - image.webp
 ---
@@ -29,9 +29,8 @@ FIP Freifahrtscheine und FIP 50 Tickets sind auf Verbindungen der SV gültig. Be
     title="Inter City (COKO)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
-    additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
+    reservation="required"
+    additional_information_url="https://srbijavoz.rs/vozna-sredstva/"
 %}}
 
 Unter dem Namen COKO bzw. SOKO ("Falke" auf Serbisch) betreibt die SV den Hochgeschwindigkeitsverkehr zwischen Belgrad und Subotica.
@@ -48,8 +47,7 @@ Auf der Strecke sind Reservierungen verpflichtend.
     title="Brzi Voz"
     type="highspeed"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Die Zugkategorie "Brzi Voz" entspricht klassischen Schnellzügen, sie verkehren bei der SV ausschließlich Richtung Montenegro.
@@ -75,15 +73,14 @@ Reservierungen können [via Telefon](#telefon) vorgenommen werden.
     title="Inter Regio Voz (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Schnellzüge mit Halten an den wichtigsten Bahnhöfen. Teilweise werden die Züge nur mit Wagen der 2. Klasse betrieben.
 
 #### Reservierungen
 
-Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://w3.srbvoz.rs/redvoznje/) vor der Reise zu prüfen.
+Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://webapi1.srbvoz.rs/RedvoznjeSV) vor der Reise zu prüfen.
 
 {{% /train-category %}}
 
@@ -92,15 +89,14 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="Regio Expres (REx)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Züge der Kategorie Regio Expres (REx) bieten wie die Züge der Kategorie `IR` nur Verkehrshalte in den wichtigsten Städten.
 
 #### Reservierungen
 
-Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://w3.srbvoz.rs/redvoznje/) vor der Reise zu prüfen.
+Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://webapi1.srbvoz.rs/RedvoznjeSV) vor der Reise zu prüfen.
 
 {{% /train-category %}}
 
@@ -109,15 +105,14 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="Regio Voz (Re)"
     type="regional"
     fip_accepted=true
-    reservation_required=partially
-    reservation_possible=true
+    reservation="partially-required"
 %}}
 
 Züge der Kategorie Regio Voz (Re) verbinden kleinere Ortschaften mit den Ballungszentren. Diese Züge halten an vielen Bahnhöfen und verkehren in der Regel mit älterem Fahrzeugmaterial. Teilweise werden die Züge nur mit Wagen der 2. Klasse betrieben.
 
 #### Reservierungen
 
-Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://w3.srbvoz.rs/redvoznje/) vor der Reise zu prüfen.
+Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindungen können diese optional erworben werden. Es empfiehlt sich, die [Verbindungsdetails](https://webapi1.srbvoz.rs/RedvoznjeSV) vor der Reise zu prüfen.
 
 {{% /train-category %}}
 
@@ -126,8 +121,7 @@ Auf einigen Verbindungen sind Reservierungen verpflichtend, auf anderen Verbindu
     title="BG:VOZ"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Als BG:VOZ betreibt die SV im Ballungsraum Belgrad zwei Linien ähnlich zu einer S-Bahn.
@@ -139,8 +133,6 @@ Als BG:VOZ betreibt die SV im Ballungsraum Belgrad zwei Linien ähnlich zu einer
     title="Bus"
     type="bus"
     fip_accepted=false
-    reservation_required=false
-    reservation_possible=nil
 %}}
 
 FIP Fahrkarten gelten nicht auf von der SV betriebenen Buslinien, es sei denn, diese stellen einen Schienenersatzverkehr dar.[^4]
@@ -199,7 +191,7 @@ FIP Fahrkarten gelten nicht auf von der SV betriebenen Buslinien, es sei denn, d
 
 ## Empfehlungen
 
-Die SV betreibt mehrere Museumsbahnen mit historischen Zugkompositionen. [Weitere Informationen sind hier zu finden.](https://srbijavoz.rs/posebne-ponude/)
+Die SV betreibt mehrere Museumsbahnen mit historischen Zugkompositionen. [Weitere Informationen sind hier zu finden.](https://srbijavoz.rs/ponude/plavi-voz/)
 
 Auf der Seite von Rail-Away findet sich ein [lesenswerter Reisebericht zum internationen Verkehr zwischen Serbien und Montenegro (auf englisch)](https://rail-away.com/2019/07/01/belgrade-to-bar/).
 

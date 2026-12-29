@@ -1,7 +1,7 @@
 ---
 title: SV Website
 params:
-  url: https://w3.srbvoz.rs/redvoznje/
+  url: https://webapi1.srbvoz.rs/RedvoznjeSV
 ---
 
 Auf der Website der SV sind alle Züge aufgeführt.

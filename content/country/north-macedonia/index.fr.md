@@ -1,13 +1,17 @@
 ---
 title: "Macédoine du Nord"
-country: "north-macedonia"
+params:
+  border_points:
+    - rs-mk
+    - gr-mk
+    - mk-xk
 content_images:
   - image.webp
 ---
 
 ## Informations FIP
 
-En Macédoine du Nord, le transport ferroviaire est assuré par la compagnie ferroviaire nationale Železnici na Republika Severna Makedonija (ŽRSM).
+En Macédoine du Nord, le transport ferroviaire est assuré par la compagnie ferroviaire nationale [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm).
 
 {{< identify-operator sources="zrsm-website" >}}
 {{< /identify-operator >}}
@@ -20,23 +24,28 @@ Il n’existe pas d’horaires réguliers, mais seulement des trains individuels
 
 ## Arrivée et points frontières
 
-{{% expander "Points frontières" border %}}
-
-| Pays                                                      | Points frontières                                       |
-| --------------------------------------------------------- | ------------------------------------------------------- |
-| [Serbie](/country/serbia) ([SV](/operator/sv))            | Tabanovci (fr) (Serbe : Табановце ; albanais : Tabanoc) |
-| [Grèce](/country/greece) ([Hellenic Train](/operator/ht)) | Gevgelija (fr) (Macédonien : Гевгелија)                 |
-
-{{% /expander %}}
+{{< border-points >}}
 
 ### Serbie
 
 À l’heure actuelle, aucun train de voyageurs ne circule entre la Macédoine du Nord et la Serbie.
 
+### Bulgarie
+
+Il n’existe actuellement aucune liaison ferroviaire entre la Bulgarie et la Macédoine du Nord, mais une telle liaison est prévue avec la construction de la ligne ferroviaire Kumanovo – Gjueševo.
+
 ### Grèce
 
 Il n’existe pas de service ferroviaire voyageurs régulier entre la Macédoine du Nord et la Grèce. La liaison historique entre Thessalonique et Gevgelija/Skopje n’est actuellement pas exploitée. Les points de passage frontaliers ne peuvent donc pas être traversés en train ; des bus longue distance via les routes des Balkans constituent une alternative.
 
+### Albanie
+
+Il n’existe actuellement aucune liaison ferroviaire entre l’Albanie et la Macédoine du Nord.
+
+### Kosovo
+
+La liaison entre Priština et Skopje a longtemps été assurée par Trainkos et la ŽRSM, mais elle est actuellement suspendue en raison de travaux sur la ligne. Les billets FIP ne sont valables que sur la section nord-macédonienne jusqu’au point frontière d’Elez Han ; un billet ordinaire est nécessaire pour la section située au Kosovo.
+
 ## Sources
 
-[^1]: [Wikipedia](https://fr.wikipedia.org/wiki/Transport_ferroviaire_en_Mac%C3%A9doine_du_Nord)
+[^1]: [Wikipedia](https://fr.wikipedia.org/wiki/Transports_en_Mac%C3%A9doine_du_Nord)
