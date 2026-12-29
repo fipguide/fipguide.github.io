@@ -357,6 +357,8 @@ function renderBorderInformation(
   borderPoints,
   warningDisabled,
 ) {
+  if (warningDisabled) return "";
+
   const cfg = window.routePlannerConfig;
   const names = [...new Set(borderPoints.map(({ name }) => name))];
   const label =
@@ -364,7 +366,7 @@ function renderBorderInformation(
   const borderPointHtml = names.length
     ? ` <span class="o-route-planner__border-point"><strong>${label}</strong> ${names.join(", ")}</span>`
     : "";
-  if (warningDisabled || !fromCode || !toCode || fromCode === toCode) {
+  if (!fromCode || !toCode || fromCode === toCode) {
     return borderPointHtml;
   }
 
@@ -657,20 +659,22 @@ async function search() {
         const fipStatus = getFipStatus(leg);
         const { fromCountry: fromCode, toCountry: toCode } = fipStatus.debug;
         const legGeometry = getLegGeometry(leg);
-        const borderPoints = matchLegBorderPoints(
-          {
-            ...legGeometry,
-            mode: leg.mode,
-            isRail: railModes.includes(leg.mode),
-            countryPair:
-              fromCode && toCode && fromCode !== toCode
-                ? [fromCode, toCode].sort().join("-")
-                : "",
-            operator: fipStatus.operatorSlug,
-            namedBorderPoint: fipStatus.borderPoint,
-          },
-          cfg.borderLocations,
-        );
+        const borderPoints = fipStatus.disableBorderWarning
+          ? []
+          : matchLegBorderPoints(
+              {
+                ...legGeometry,
+                mode: leg.mode,
+                isRail: railModes.includes(leg.mode),
+                countryPair:
+                  fromCode && toCode && fromCode !== toCode
+                    ? [fromCode, toCode].sort().join("-")
+                    : "",
+                operator: fipStatus.operatorSlug,
+                namedBorderPoint: fipStatus.borderPoint,
+              },
+              cfg.borderLocations,
+            );
         return {
           ...legGeometry,
           leg,
