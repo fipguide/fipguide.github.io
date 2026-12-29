@@ -10,7 +10,7 @@ content_images:
 Die Željeznice Republike Srpske (ŽRS) ist das Eisenbahnverkehrsunternehmen der Förderation Republika Srpska in Bosnien und Herzegowina. Neben ihr existiert in dem Land auch noch die [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) der Förderation Bosnien und Herzegowina. Die ŽRS betreibt auf ihrem 418 km großen Schienennetz derzeit nur ein minimales Regionalzugangebot.
 
 {{% highlight important %}}
-Der Personenverkehr der ŽRS ist kurzfristig auf unbestimmte Zeit eingestellt.[^2] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
+Der Personenverkehr der ŽRS kann kurzfristig auf unbestimmte Zeit eingestellt werden.[^2] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
 {{% /highlight %}}
 
 ## Zusammenfassung
