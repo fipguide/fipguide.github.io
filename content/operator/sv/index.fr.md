@@ -30,7 +30,7 @@ Les Coupons FIP et les Billets FIP 50 sont valables sur les relations de SV. Pou
     type="highspeed"
     fip_accepted=true
     reservation="required"
-    additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
+    additional_information_url="https://srbijavoz.rs/vozna-sredstva/"
 %}}
 
 Sous les noms COKO et SOKO (« faucon » en serbe), SV exploite les services à grande vitesse entre Belgrade et Subotica.
@@ -80,7 +80,7 @@ Trains rapides avec arrêts dans les gares les plus importantes. Certains trains
 
 #### Réservations
 
-Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://w3.srbvoz.rs/redvoznje/) avant le voyage.
+Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://webapi1.srbvoz.rs/RedvoznjeSV) avant le voyage.
 
 {{% /train-category %}}
 
@@ -96,7 +96,7 @@ Les trains de la catégorie Regio Expres (REx), comme les trains de la catégori
 
 #### Réservations
 
-Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://w3.srbvoz.rs/redvoznje/) avant le voyage.
+Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://webapi1.srbvoz.rs/RedvoznjeSV) avant le voyage.
 
 {{% /train-category %}}
 
@@ -112,7 +112,7 @@ Les trains de la catégorie Regio Voz (Re) relient les petites localités aux ce
 
 #### Réservations
 
-Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://w3.srbvoz.rs/redvoznje/) avant le voyage.
+Sur certaines relations, les réservations sont obligatoires ; sur d’autres relations, elles peuvent être achetées de manière facultative. Il est recommandé de vérifier les [détails de la liaison](https://webapi1.srbvoz.rs/RedvoznjeSV) avant le voyage.
 
 {{% /train-category %}}
 
@@ -199,7 +199,7 @@ Les billets FIP ne sont pas valables sur les lignes de bus exploitées par SV, s
 
 ## Recommandations
 
-SV exploite plusieurs chemins de fer musées avec des compositions historiques. [Vous trouverez plus d’informations ici.](https://srbijavoz.rs/posebne-ponude/)
+SV exploite plusieurs chemins de fer musées avec des compositions historiques. [Vous trouverez plus d’informations ici.](https://srbijavoz.rs/ponude/plavi-voz/)
 
 Sur le site Rail-Away se trouve un [récit de voyage intéressant sur le trafic international entre la Serbie et le Monténégro (en anglais)](https://rail-away.com/2019/07/01/belgrade-to-bar/).
 

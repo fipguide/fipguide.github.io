@@ -164,7 +164,7 @@ function makeToBlock(name, cfg) {
 
 function registerDualBracketComponent(name, cfg) {
   function register(id, bracket, fields) {
-    CMS.registerEditorComponent({
+    var component = {
       id: id,
       label: cfg.label,
       icon: cfg.icon,
@@ -178,7 +178,11 @@ function registerDualBracketComponent(name, cfg) {
       toPreview: function () {
         return "";
       },
-    });
+    };
+    if (cfg.collapsed !== undefined) component.collapsed = cfg.collapsed;
+    if (cfg.summary !== undefined) component.summary = cfg.summary;
+    if (cfg.thumbnail !== undefined) component.thumbnail = cfg.thumbnail;
+    CMS.registerEditorComponent(component);
   }
 
   var rawFields = cfg.fields.map(function (field) {
@@ -198,7 +202,7 @@ function registerDualBracketComponent(name, cfg) {
 }
 
 var imagePattern =
-  /!\[((?:[^\[\]]|\[[^\]]*\]\([^)]*\))*)\]\(([^) "]+)(?: "([^"]*)")?\)/;
+  /!\[((?:[^\[\]]|\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\])*)\]\(([^) "]+)(?: "([^"]*)")?\)/;
 
 var imageFields = [
   {
@@ -232,6 +236,9 @@ CMS.registerEditorComponent({
   id: "image2",
   label: "Image",
   icon: "image",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
   fields: imageFields,
   pattern: imagePattern,
   fromBlock: function (match) {
@@ -282,6 +289,7 @@ var highlightFields = [
 registerDualBracketComponent("highlight", {
   label: "Highlight",
   icon: "stylus_highlighter",
+  summary: "{{type.@label}}",
   fields: highlightFields,
   fromBlock: function (match) {
     return { type: match[1].trim(), body: match[2].trim() };
@@ -324,6 +332,7 @@ CMS.registerEditorComponent({
   id: "confusion",
   label: "Risk of confusion",
   icon: "question_exchange",
+  summary: "{{country.@title}}",
   fields: confusionFields,
   pattern: shortcodePattern("confusion", "<"),
   fromBlock: function (match) {
@@ -380,6 +389,7 @@ CMS.registerEditorComponent({
   id: "expander",
   label: "Expander",
   icon: "arrow_drop_down_circle",
+  summary: "{{title}} — {{variant.@label}}",
   fields: expanderFields,
   pattern: shortcodePattern("expander"),
   fromBlock: function (match) {
@@ -454,6 +464,8 @@ CMS.registerEditorComponent({
   id: "fip-validity",
   label: "FIP Validity Badge",
   icon: "verified",
+  collapsed: true,
+  summary: "{{type.@label}} — {{status.@label}}",
   fields: fipValidityFields,
   pattern: selfClosingPattern("fip-validity"),
   fromBlock: function (match) {
@@ -570,6 +582,8 @@ CMS.registerEditorComponent({
   id: "train-category",
   label: "Train Category",
   icon: "train",
+  collapsed: true,
+  summary: "{{title}}",
   fields: trainCategoryFields,
   pattern: shortcodePattern("train-category"),
   fromBlock: function (match) {
@@ -718,6 +732,8 @@ CMS.registerEditorComponent({
   id: "booking",
   label: "Booking",
   icon: "confirmation_number",
+  collapsed: true,
+  summary: "{{id.@title}}",
   fields: bookingFields,
   pattern: dualFormPattern("booking"),
   fromBlock: function (match) {
@@ -844,6 +860,7 @@ CMS.registerEditorComponent({
   id: "booking-section",
   label: "Booking Section",
   icon: "transit_ticket",
+  summary: "{{section.@label}}",
   fields: bookingSectionFields,
   pattern: shortcodePattern("booking-section"),
   fromBlock: function (match) {
@@ -882,6 +899,7 @@ CMS.registerEditorComponent({
   id: "button",
   label: "Button",
   icon: "highlight_mouse_cursor",
+  summary: "{{text}}",
   fields: buttonFields,
   pattern: selfClosingPattern("button"),
   fromBlock: function (match) {
@@ -944,6 +962,7 @@ CMS.registerEditorComponent({
   id: "identify-operator",
   label: "Identify Operator",
   icon: "search",
+  summary: "{{sources.@title}}",
   fields: identifyOperatorFields,
   pattern: dualFormPattern("identify-operator"),
   fromBlock: function (match) {
@@ -990,6 +1009,7 @@ CMS.registerEditorComponent({
   id: "satellite",
   label: "Satellite Notice",
   icon: "satellite_alt",
+  summary: "{{body}}",
   fields: satelliteFields,
   pattern: dualFormPattern("satellite"),
   fromBlock: function (match) {
@@ -1038,6 +1058,8 @@ CMS.registerEditorComponent({
   id: "dialog",
   label: "Dialog",
   icon: "open_in_browser",
+  collapsed: true,
+  summary: "{{title}}",
   fields: dialogFields,
   pattern: shortcodePattern("dialog"),
   fromBlock: function (match) {
@@ -1154,6 +1176,9 @@ var floatImageFields = [
 registerDualBracketComponent("float-image", {
   label: "Float Image",
   icon: "format_image_left",
+  collapsed: true,
+  summary: "{{alt}}",
+  thumbnail: "src",
   fields: floatImageFields,
   fromBlock: function (match) {
     var p = parseHugoParams(match[1]);
@@ -1316,6 +1341,7 @@ CMS.registerEditorComponent({
   id: "update",
   label: "Update",
   icon: "update",
+  summary: "{{date}}",
   fields: updateFields,
   pattern: shortcodePattern("update"),
   fromBlock: function (match) {
@@ -1359,6 +1385,7 @@ CMS.registerEditorComponent({
   id: "column",
   label: "Column",
   icon: "vertical_split",
+  summary: "Column {{width}}",
   fields: columnFields,
   pattern: shortcodePattern("column"),
   fromBlock: function (match) {
@@ -1412,22 +1439,8 @@ var fipValidityTableFields = [
       { label: "FIP Coupon", value: "fip-coupon" },
       { label: "FIP Reduced Ticket", value: "fip-reduced-ticket" },
     ],
+    hint: "Edit the FIP validity table in the separate FIP Validity Table tab.",
     param: { required: true },
-  },
-  {
-    name: "validity_data_link",
-    label: "FIP Validity Table",
-    widget: "cms-edit-link",
-    get_value: function () {
-      var match = window.location.hash.match(
-        /#\/collections\/application\/entries\/([^/]+)/,
-      );
-      return match ? match[1] : "";
-    },
-    href: "#/collections/fip-validity/entries/{value}/validity",
-    label_template:
-      "Edit the FIP Validity Table for \u201c{value}\u201d \u2192",
-    empty_hint: "Save this page first to link its FIP Validity Table.",
   },
 ];
 
@@ -1458,6 +1471,8 @@ CMS.registerEditorComponent({
   id: "footnote",
   label: "Footnote",
   icon: "inbox_text_asterisk",
+  collapsed: true,
+  summary: "[^{{id}}] {{name}}",
   fields: footnoteFields,
   pattern: /^\[\^([^\]]+)\]: \[([^\]]*)\]\(([^)]*)\)$/,
   fromBlock: function (match) {
@@ -1489,6 +1504,7 @@ CMS.registerEditorComponent({
   id: "fip-validity-table",
   label: "FIP Validity Table",
   icon: "table",
+  summary: "{{type.@label}}",
   fields: fipValidityTableFields,
   pattern: selfClosingPattern("fip-validity-table"),
   fromBlock: function (match) {

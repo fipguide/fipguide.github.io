@@ -48,4 +48,4 @@ La liaison entre Priština et Skopje a longtemps été assurée par Trainkos et 
 
 ## Sources
 
-[^1]: [Wikipedia](https://fr.wikipedia.org/wiki/Transport_ferroviaire_en_Mac%C3%A9doine_du_Nord)
+[^1]: [Wikipedia](https://fr.wikipedia.org/wiki/Transports_en_Mac%C3%A9doine_du_Nord)

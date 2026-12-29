@@ -150,7 +150,9 @@ The "Allianz pro Schiene" annually awards the most beautiful stations in the cou
 
 ### Denmark
 
-From Denmark, the direct `ECE` Copenhagen – Hamburg can be used, which runs several times a day (every 2 hours in high season). Some services operate as `RJ` on the Copenhagen – Hamburg – Berlin – Prague route. These trains are always very busy, so it is advisable to book a reservation early. Alternatively, there are several `IC` trains daily from Fredericia to Flensburg.
+From Denmark, the direct `ECE` Copenhagen – Hamburg can be used, which runs several times a day (every 2 hours in high season). Some services operate as `RJ` on the Copenhagen – Hamburg – Berlin – Prague route. These trains are always very busy, so it is advisable to book a reservation early.
+
+Due to the phased implementation of ETCS on the Taulov – Padborg – Fredericia line, no trains other than the `ECE` and `RJ` services will operate between Padborg and Flensburg; these have been replaced by buses. The buses run at least every two hours, with hourly service during peak periods. In Flensburg, there are connecting services toward Hamburg and beyond.[^6]
 
 It is also possible to enter via Tønder by regional train. DSB operates the Danish section of the route under the name "DSB Vores Tog", meaning FIP can be used. For the German section, a standard ticket or the Deutschlandticket is required, as the trains there are operated by NEG. Alternatively, you can enter by ferry to Puttgarden or Warnemünde; however, FIP facilities are not valid in this case and the full fare must be paid.
 
@@ -271,18 +273,19 @@ We recommend speaking to the train staff. If in doubt, the ticket for the short 
 
 From Amsterdam, the cross-border `ICE` to Frankfurt / Cologne / Düsseldorf or Berlin / Hanover can be used to access the DB network. For cross-border journeys, FIP Tickets from NS and DB are required.
 
-There are also various regional trains, but only two on which FIP is valid:
+There are also various regional trains, but only three on which FIP is valid:
 
 - Enschede to Dortmund
-- Enschede to Münster
+- Enschede to Münster (Westf.)
+- Venlo to Hamm (Westf.)
 
 Here, DB Regio operates on the German section. With an additional ticket for the Dutch NS section or a through FIP 50 Ticket, you are covered.
 
-On the `RE` connections Venlo – Hamm and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
+On the `RE` connections Hengelo – Bielefeld and Arnhem – Düsseldorf, the Deutschlandticket is valid for the entire route. If you have this ticket, you can also enter Germany this way.
 
 ## Sources
 
-[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/gilt-das-deutschlandticket-auf-unseren-strecken/)
+[^1]: [SBB Deutschlandticket](https://www.sbb-deutschland.de/de/reiseinformationen/deutschlandticket-billette.html)
 
 [^2]: [DB Regio Terms of Carriage for Ausserfern Railway](https://assets.static-bahn.de/dam/jcr:c1a8a3da-1cdf-43a2-abea-21483a20b01b/2023_BB%20Au%C3%9Ferfernbahn_final.pdf)
 
@@ -291,3 +294,5 @@ On the `RE` connections Venlo – Hamm and Arnhem – Düsseldorf, the Deutschla
 [^4]: [DB Mobidig - Where my travel discount applies](https://db-mobidig.deutschebahn.com/md-home/Navigation/Wo-gilt-meine-Fahrverguenstigung-9077792#9077818)
 
 [^5]: [FIP Guide Community - Feedback](https://discord.com/channels/1250522473188032512/1480609147828441108/1480609147828441108)
+
+[^6]: [NAH.SH – Ersatzverkehr zwischen Flensburg und Padborg](https://www.nah.sh/de/themen/neuigkeiten/ersatzverkehr-zwischen-flensburg-und-padborg-dk/)

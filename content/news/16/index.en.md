@@ -27,6 +27,10 @@ In the south, Ivkoni Express will run on the following lines:
 - Plovdiv–Asenovgrad
 - Stara Zagora–Simeonovgrad
 
-We assume that FIP concessions will no longer be valid on these routes on Ivkoni Express trains.
+FIP Discounts are not valid on Ivkoni Express trains.
 
-The timetables are available on the [Ivkoni Express website](https://ivkoni-express.com/en/timetables). The company notes that the details may still change before the start.
+The timetables are available on the [Ivkoni Express website](https://ivkoni-express.com/en/timetables). The company notes that the details may still change before the start.[^1]
+
+The BDŽ journey planner also shows which operators run which routes. See the [Bulgaria country page](/country/bulgaria#identify-operator) for more information.
+
+[^1]: [Rail Delivery Group: Ivkoni Express in Bulgaria](https://www.raildeliverygroup.com/rst/stop-press/469788756-ivkoni-express-in-bulgaria.html)

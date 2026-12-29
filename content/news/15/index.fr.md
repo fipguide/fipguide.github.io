@@ -25,4 +25,4 @@ Les lignes suivantes peuvent désormais être utilisées avec FIP :
 
 Pour plus d'informations sur le réseau Neckartal, consultez le [site web de DB Regio](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal).
 
-[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/db-regio-stuttgart)
+[^1]: [DB Regio Stuttgart GmbH](https://regional.bahn.de/regionen/baden-wuerttemberg/ueb/partner/netz-neckartal)

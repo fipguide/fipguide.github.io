@@ -3,7 +3,6 @@ title: Stena Line Limited Telefon
 description: Buchungsinformationen für die Buchung per Telefon bei Stena Line Limited
 params:
   fip_50: true
-  fip_global_fare: nil
   reservations: true
   type: phone
 ---

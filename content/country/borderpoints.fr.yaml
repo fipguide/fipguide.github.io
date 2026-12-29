@@ -496,6 +496,7 @@ de-nl:
     - Emmerich (Gr)
     - Gronau (Westf) (Gr)
     - Herzogenrath (Gr)
+    - Laarwald (Gr)
     - Venlo (Gr)
     - Weener (Gr)
 gr-mk:
@@ -838,6 +839,8 @@ lv-ee:
   b:
     country:
       label: Estonie
+    operators:
+      - label: Elron
   points:
     - Valga
 lv-ru:
@@ -849,6 +852,8 @@ lv-ru:
   b:
     country:
       label: Russie
+    operators:
+      - label: RZD
   points:
     - Frontière fermée
 lv-by:
@@ -860,6 +865,8 @@ lv-by:
   b:
     country:
       label: Biélorussie
+    operators:
+      - label: BC
   points:
     - Frontière fermée
 lv-lt:
@@ -885,6 +892,8 @@ lt-by:
   b:
     country:
       label: Biélorussie
+    operators:
+      - label: BC
   points:
     - Frontière fermée
 lt-pl:
@@ -909,6 +918,8 @@ lt-ru:
   b:
     country:
       label: Russie
+    operators:
+      - label: RZD
   points:
     - Pas de montée/descente en transit Russie-Biélorussie-Lituanie-Kaliningrad
 me-rs:

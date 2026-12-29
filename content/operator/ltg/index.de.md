@@ -115,7 +115,7 @@ In allen Zügen ist eine Fahrradmitnahme möglich. In Zügen mit Reservierungspf
 
 ## Loungezugang
 
-Die VIP-Lounge von LTG Link am Bahnhof Vilnius ist mit einem FIP Freifahrtschein oder einem FIP 50 Ticket der 1. Klasse bei Fahrten ab einer Stunde kostenlos zugänglich. FIP Tickets anderer Klassen beinhalten keinen kostenlosen Zugang. Weitere Informationen bietet die [Informationsseite von LTG Link zur Lounge](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+Die VIP-Lounge von LTG Link am Bahnhof Vilnius ist mit einem FIP Freifahrtschein oder einem FIP 50 Ticket der 1. Klasse bei Fahrten ab einer Stunde kostenlos zugänglich. FIP Tickets anderer Klassen beinhalten keinen kostenlosen Zugang. Weitere Informationen bietet die [Informationsseite von LTG Link zur Lounge](https://ltglink.lt/en/vip-lounge).
 
 ## Empfehlungen
 

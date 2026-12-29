@@ -1,15 +1,17 @@
-.o-cms-edit-link__info {
-  font-size: 0.85rem;
-  color: #6b7280;
-  margin: 0;
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/roboto/files/roboto-latin-400-normal.woff2")
+    format("woff2");
 }
 
-.o-cms-edit-link__info a {
-  color: #3a69c7;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.o-cms-edit-link__info a:hover {
-  text-decoration: underline;
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("@fontsource/roboto/files/roboto-latin-700-normal.woff2")
+    format("woff2");
 }

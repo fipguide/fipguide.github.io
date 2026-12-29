@@ -29,11 +29,13 @@
 
 
         <div class="o-identify-operator__item-content">
-          {{ with $page.Resources.Get "image.webp" }}
-            <div class="o-identify-operator__image-wrapper">
-              {{- partial "image" (dict "image" .) -}}
-            </div>
-          {{ end }}
+          {{- with $page.Params.image -}}
+            {{- with $page.Resources.GetMatch (strings.TrimPrefix "./" .) -}}
+              <div class="o-identify-operator__image-wrapper">
+                {{- partial "image" (dict "image" .) -}}
+              </div>
+            {{- end -}}
+          {{- end -}}
 
 
           <div class="o-identify-operator__text">

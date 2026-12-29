@@ -3,7 +3,7 @@ title: PKP Intercity Fahrkartenautomat
 description: Buchungsinformationen für die PKP Intercity Fahrkartenautomaten.
 params:
   fip_50: true
-  additional_info_link: https://www.intercity.pl/de/site/fur-fahrgast/informacje/bilety/nowe-biletomaty/informacje-ogolne-de.html
+  additional_info_link: https://www.intercity.pl/en/site/for-passengers/buy-a-ticket/use-tens-of-ticket-vending-machines-throughout-poland/informacje-ogolne-en.html
   type: onsite
 ---
 
