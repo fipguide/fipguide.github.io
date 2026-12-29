@@ -181,6 +181,8 @@ There is no distinction between peak and off-peak trains for Intercité de nuit.
 `TER` is SNCF's regional train, connecting various cities in France.
 Some lines from Paris require reservations, see [Reservation requirement in regional trains](#reservation-requirement-in-regional-trains).
 
+In Hauts-de-France, `TER` GV trains (Krono+ GV) run without reservations, and a GV supplement may apply with FIP Coupons, see [TER GV in Hauts-de-France (Krono+ GV)](#ter-gv-in-hauts-de-france-krono-gv).
+
 Access to the platform (at stations with platform barriers) and to the trains is possible up to two minutes before departure. The doors close two minutes before departure. The ticket should be kept ready, as staff may check it before boarding the train.[^7]
 
 {{< confusion france >}}

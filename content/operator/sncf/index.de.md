@@ -181,6 +181,8 @@ Es gibt keine Unterscheidung zwischen Hauptverkehrszeit (Peak) und außerhalb de
 Der `TER` ist ein Regionalzug, der verschiedene Städte in Frankreich verbindet.
 Auf einigen Linien von Paris aus gibt es eine Reservierungspflicht, siehe [Reservierungspflicht im Regionalverkehr](#reservierungspflicht-im-regionalverkehr).
 
+In den Hauts-de-France verkehren `TER` GV Züge (Krono+ GV) ohne Reservierung, bei denen mit FIP Freifahrtscheinen teilweise ein GV-Aufschlag fällig wird, siehe [TER GV in den Hauts-de-France (Krono+ GV)](#ter-gv-in-den-hauts-de-france-krono-gv).
+
 Der Zugang zum Bahnsteig (bei Stationen mit Bahnsteigschranken) sowie zu den Zügen ist bis zwei Minuten vor der Abfahrt möglich. Die Türen schließen zwei Minuten vor Abfahrt des Zuges. Das Ticket sollte bereitgehalten werden, da das Zugpersonal diese vor dem Einstieg in den Zug kontrollieren könnte.[^7]
 
 {{< confusion france >}}

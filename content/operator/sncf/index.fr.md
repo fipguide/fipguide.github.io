@@ -181,6 +181,8 @@ Il n’y a pas de distinction entre les trains en période de pointe (Peak) et h
 Le `TER` est le train régional reliant différentes villes françaises.
 Certaines lignes au départ de Paris sont à réservation obligatoire, voir [Réservation obligatoire en TER](#réservation-obligatoire-en-ter).
 
+Dans les Hauts-de-France, des trains `TER` GV (Krono+ GV) circulent sans réservation, avec un éventuel supplément GV pour les Coupons FIP, voir [TER GV dans les Hauts-de-France (Krono+ GV)](#ter-gv-dans-les-hauts-de-france-krono-gv).
+
 L’accès au quai (dans les gares avec barrières de quai) ainsi qu’aux trains est possible jusqu’à deux minutes avant le départ. Les portes se ferment deux minutes avant le départ. Le billet doit être prêt, car le personnel peut le contrôler avant l’embarquement.[^7]
 
 {{< confusion france >}}
