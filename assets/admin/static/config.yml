@@ -181,7 +181,7 @@ collection_groups:
         delete: false
         i18n: true
         sortable_fields:
-          fields: ["date", "title", "author"]
+          fields: ["date", "title"]
           default:
             field: "date"
             direction: "descending"
@@ -191,11 +191,6 @@ collection_groups:
             widget: "datetime"
             type: "date"
             i18n: sync
-          - label: "Author"
-            name: "author"
-            widget: "string"
-            i18n: sync
-            required: false
           - label: "Title"
             name: "title"
             widget: "string"
