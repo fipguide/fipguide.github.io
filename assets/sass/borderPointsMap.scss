@@ -5,9 +5,13 @@
     display: none;
   }
 
-  &__consent .a-button {
-    width: 100%;
-    justify-content: center;
+  &__consent {
+    border-radius: var(--border-radius-m);
+
+    .a-button {
+      width: 100%;
+      justify-content: center;
+    }
   }
 
   &__canvas {
