@@ -13,7 +13,7 @@ content_images:
 In Bosnia and Herzegovina, using FIP requires careful planning because there are very few trains per day. Apart from a few privately organised charter trains, only connections that can be used with FIP are available. Due to the country's political structure, these are split between [Željeznice Republike Srpske (ŽRS)](/operator/zrs), which operate rail traffic in the Republika Srpska Federation, and [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in the Federation of Bosnia and Herzegovina.
 
 {{% highlight important %}}
-Passenger rail services of the ŽRS may be suspended at short notice for an indefinite period.[^3] Please check the current situation in good time before travelling.
+Passenger rail services of the ŽRS may be suspended at short notice for an indefinite period.[^2] Please check the current situation in good time before travelling.
 {{% /highlight %}}
 
 While FIP discounted tickets are offered for both ŽRS and ŽFBH, FIP Coupons are only available for ŽRS.
@@ -38,7 +38,7 @@ The Sarajevo–Mostar route connects not only the two most popular cities in the
 
 From the Croatian station of Ploče, which is not connected to the rest of the Croatian rail network, a train runs at certain times of the year on certain days of the week to Sarajevo. To use it, you need either FIP Coupons of Croatian HŽPP and Bosnian ŽFBH, or a through FIP discounted ticket.
 
-The other border crossings are not currently served. One option is to travel to the Croatian station of Volinja and then, for example, take a taxi to the first Bosnian station of Dobrljin. Very few ŽRS trains run from there. Whether a sensible connection is possible must therefore be checked before travelling.
+The other border crossings are not currently served. One option is to travel to the Croatian station of Volinja and then, for example, take a taxi to the first Bosnian station of Dobrljin. Very few ŽRS trains run from there. Whether a sensible connection is possible must therefore be checked before travelling. Starting in February 2027, a cross-border connection from Volinja in Croatia to Bosnia and Herzegovina is planned to be reinstated[^1]. This would require either FIP free-travel passes issued by the Croatian operator HŽPP and the Bosnian operator ŽRS, or a through ticket purchased at an FIP-discounted rate. However, given current discussions by ŽRS regarding the complete suspension of its train services, it is highly questionable whether this new connection will actually materialize.[^2]
 
 ### Serbia
 
@@ -52,4 +52,6 @@ There is currently no direct rail connection between Montenegro and Bosnia and H
 
 ## Sources
 
-[^3]: [Klix.ba: Suspension of ŽRS passenger rail services](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)
+[^1]: [News from the ŽRS from the road plan 2027](https://zrs-rs.com/vijesti/novi-zel%D1%98eznicki-red-voznje-2026-27-stupa-na-snagu-13-decembra-6a484)
+
+[^2]: [Klix.ba: Suspension of ŽRS passenger rail services](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)

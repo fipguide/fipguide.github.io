@@ -13,7 +13,7 @@ content_images:
 In Bosnien und Herzegowina erfordert die Nutzung von FIP aufgrund der sehr wenigen Züge pro Tag eine gute Planung. Dafür gibt es bis auf einzelne privat organisierte Charterzüge nur Verbindungen, die mit FIP genutzt werden können. Aufgrund der politischen Struktur des Landes werden diese durch die Verkehrsunternehmen [Željeznice Republike Srpske (ŽRS)](/operator/zrs), die den Schienenverkehr in der Förderation Republika Srpska betreibt, sowie die [Željeznice Federacije Bosne i Hercegovine (ŽFBH)](/operator/zfbh) in der Förderation Bosnien und Herzegowina aufgeteilt.
 
 {{% highlight important %}}
-Der Personenverkehr der ŽRS kann kurzfristig auf unbestimmte Zeit eingestellt werden.[^3] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
+Der Personenverkehr der ŽRS kann kurzfristig auf unbestimmte Zeit eingestellt werden.[^2] Bitte informiere dich rechtzeitig vor Fahrtantritt über die aktuelle Situation.
 {{% /highlight %}}
 
 Während für ŽRS und ŽFBH FIP vergünstigte Tickets angeboten werden, sind FIP Freifahrtscheine nur für die ŽRS verfügbar.
@@ -54,8 +54,4 @@ Es gibt derzeit keine direkte Schienenverbindung zwischen Montenegro und Bosnien
 
 [^1]: [News der ŽRS zum Fahrplanwechsel 2027](https://zrs-rs.com/vijesti/novi-zel%D1%98eznicki-red-voznje-2026-27-stupa-na-snagu-13-decembra-6a484)
 
-[^2]: [News-Artikel zur geplanten Einstellung des Zugverkehrs bei der ŽRS](https://seenews.com/news/bosnias-serb-republic-to-scrap-passenger-rail-transport-report-1307484)
-
-## Quellen
-
-[^3]: [Klix.ba: Einstellung des Personenverkehrs der ŽRS](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)
+[^2]: [Klix.ba: Einstellung des Personenverkehrs der ŽRS](https://www.klix.ba/biznis/ekonomija/igor-dodik-ukida-se-putnicki-zeljeznicki-saobracaj-u-rs-u-nema-ekonomske-racunice/261224183)
