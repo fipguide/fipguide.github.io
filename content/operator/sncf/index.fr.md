@@ -520,7 +520,9 @@ Elles sont délivrées exclusivement aux guichets Transilien, et non aux distrib
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Transilien SNCF Voyageurs et l’autorité organisatrice Île-de-France Mobilités sont parvenues à un accord : la distribution et l’utilisation des billets papier ont pris fin. Les billets à tarif réduit (50 %) peuvent désormais être délivrés sur un pass _Navigo Easy_, y compris, le cas échéant, la _Contremarque de Passage_ pour les ayants droit du personnel SNCF. Le pass doit être acheté une seule fois pour 2 € et est réutilisable. Le billet à tarif réduit peut aussi être acheté dans l’application. Il n’est pas encore officiellement confirmé que cela s’applique aussi aux détenteurs FIP.
+Transilien ne délivre plus de billets papier. Les billets à tarif réduit (50 %) sont disponibles sur la carte _Navigo Easy_, réutilisable et achetée une seule fois pour 2 €. Ils peuvent aussi être achetés dans l’application.
+
+Il n’est pas encore officiellement confirmé que les Billets FIP et la _Contremarque de Passage_ pour les Coupons FIP soient également délivrés sur la _Navigo Easy_.
 
 Plus d’informations dans la [Communauté FIP Guide](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
