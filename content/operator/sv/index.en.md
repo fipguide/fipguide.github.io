@@ -37,7 +37,7 @@ FIP Coupons and FIP 50 Tickets are valid on SV services. For cross-border travel
     type="highspeed"
     fip_accepted=true
     reservation="required"
-    additional_information_url="https://srbijavoz.rs/brzi-vozovi/"
+    additional_information_url="https://srbijavoz.rs/vozna-sredstva/"
 %}}
 
 Under the names COKO and SOKO (“falcon” in Serbian), SV operates high-speed services between Belgrade and Subotica.
@@ -87,7 +87,7 @@ Express trains stopping at the most important stations. Some trains are operated
 
 #### Reservations
 
-On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://w3.srbvoz.rs/redvoznje/) before travelling.
+On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://webapi1.srbvoz.rs/RedvoznjeSV) before travelling.
 
 {{% /train-category %}}
 
@@ -103,7 +103,7 @@ Trains of the Regio Expres (REx) category, like those of the `IR` category, only
 
 #### Reservations
 
-On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://w3.srbvoz.rs/redvoznje/) before travelling.
+On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://webapi1.srbvoz.rs/RedvoznjeSV) before travelling.
 
 {{% /train-category %}}
 
@@ -119,7 +119,7 @@ Trains of the Regio Voz (Re) category connect smaller places with the metropolit
 
 #### Reservations
 
-On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://w3.srbvoz.rs/redvoznje/) before travelling.
+On some services, reservations are mandatory; on others, they can be purchased optionally. It is recommended to check the [journey details](https://webapi1.srbvoz.rs/RedvoznjeSV) before travelling.
 
 {{% /train-category %}}
 
@@ -201,7 +201,7 @@ FIP Tickets are not valid on bus lines operated by SV, unless they are rail repl
 
 ## Recommendations
 
-SV operates several heritage railways with historic train formations. [More information can be found here.](https://srbijavoz.rs/posebne-ponude/)
+SV operates several heritage railways with historic train formations. [More information can be found here.](https://srbijavoz.rs/ponude/plavi-voz/)
 
 On the Rail-Away website, there is a [worthwhile trip report about international traffic between Serbia and Montenegro (in English)](https://rail-away.com/2019/07/01/belgrade-to-bar/).
 

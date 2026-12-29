@@ -11,6 +11,7 @@ params:
     - Pinzgauer Lokalbahn
     - RegioJet
     - Salzburger Lokalbahn
+    - Silverstar Railways
     - Steiermärkische Landesbahnen
     - WESTbahn
     - Wiener Lokalbahn (Badner Bahn)

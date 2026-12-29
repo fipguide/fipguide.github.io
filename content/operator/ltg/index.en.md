@@ -125,7 +125,7 @@ Bicycles can be taken on all trains. This also applies to bicycles on trains wit
 
 ## Lounge access
 
-LTG Link’s VIP Lounge at Vilnius station is free with a 1st-class FIP Coupon or 1st-class FIP 50 Ticket for journeys of at least one hour. FIP tickets in other classes do not include free access. See the [LTG Link lounge information](https://ltglink.lt/en/important-notices/vilniaus-gelezinkelio-stotyje-keleiviu-patogumui-irengta-vip-sale).
+LTG Link’s VIP Lounge at Vilnius station is free with a 1st-class FIP Coupon or 1st-class FIP 50 Ticket for journeys of at least one hour. FIP tickets in other classes do not include free access. See the [LTG Link lounge information](https://ltglink.lt/en/vip-lounge).
 
 ## Recommendations
 
