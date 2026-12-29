@@ -1,6 +1,5 @@
 {{ define "main" }}
   {{- $borderData := partial "border-points/data" . -}}
-  {{- $borderPoints := dict -}}
   {{- $borderLocations := slice -}}
   {{- $borderParties := slice -}}
   {{- $borderCountryCodes := dict -}}
@@ -33,25 +32,16 @@
         {{- $operators = $operators | append . -}}
       {{- end -}}
     {{- end -}}
-    {{- $points := index $borderPoints $key | default slice -}}
     {{- range .points -}}
       {{- with partial "border-points/location" . -}}
         {{- $hasLocation = true -}}
         {{- $borderLocations = $borderLocations | append (merge . (dict "countryPair" $key "operators" $operators "row" $row)) -}}
       {{- end -}}
-      {{- $name := . -}}
-      {{- if reflect.IsMap . -}}
-        {{- $name = .name -}}
-      {{- end -}}
-      {{- $points = $points | append $name -}}
     {{- end -}}
     {{- if $hasLocation -}}
       {{- $sideA := partial "border-points/side-label" (dict "side" .a "page" $) -}}
       {{- $sideB := partial "border-points/side-label" (dict "side" .b "page" $) -}}
       {{- $borderParties = $borderParties | append (dict "sides" (slice $sideA $sideB)) -}}
-    {{- end -}}
-    {{- if $key -}}
-      {{- $borderPoints = merge $borderPoints (dict $key (uniq $points)) -}}
     {{- end -}}
   {{- end -}}
   {{- with resources.Get "vendor/leaflet/leaflet.css" }}
@@ -205,7 +195,6 @@
       lang: "{{ .Language.Lang }}",
       baseUrl: "{{ T "routePlanner.operatorBaseUrl" }}",
       gitHubUrl: "{{ .Site.Params.gitHubUrl }}",
-      borderPoints: {{ $borderPoints | jsonify | safeJS }},
       borderLocations: {{ $borderLocations | jsonify | safeJS }},
       countryCodeMap: JSON.parse('{{ $map := dict }}{{ range where (where site.Pages "Type" "country") "IsPage" true }}{{ $slug := .File.ContentBaseName }}{{ $name := .Title }}{{ with .Params.iso_code }}{{ $map = merge $map (dict . (dict "slug" $slug "name" $name)) }}{{ end }}{{ end }}{{ $map | jsonify }}'),
       labels: {
@@ -232,7 +221,8 @@
         openGitHubIssue: "{{ T "routePlanner.openGitHubIssue" }}",
         close: "{{ T "dialog.close" }}",
         internationalJourney: "{{ T "routePlanner.internationalJourney" }}",
-        borderPoint: "{{ T "routePlanner.borderPoint" }}"
+        borderPoint: "{{ T "routePlanner.borderPoint" }}",
+        borderPoints: "{{ T "routePlanner.borderPoints" }}"
       }
     };
   </script>

@@ -266,6 +266,7 @@ reportError: Fehler melden
 routePlanner:
   arrival: Ankunft
   borderPoint: 'Grenzpunkt:'
+  borderPoints: 'Grenzpunkte:'
   copyToClipboard: In die Zwischenablage kopieren
   debugHint: >-
     Die Information ist nicht korrekt oder es fehlen Informationen? Bitte melde

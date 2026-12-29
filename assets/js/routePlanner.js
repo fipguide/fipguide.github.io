@@ -6,6 +6,10 @@ import {
 } from "@motis-project/motis-client";
 import { bindDialog, bindDialogTrigger } from "./dialog.js";
 import { showSnackbar } from "./anchorlinks.js";
+import {
+  getLegGeometry,
+  matchLegBorderPoints,
+} from "./routePlannerGeometry.js";
 
 const countryCache = new Map();
 
@@ -347,9 +351,22 @@ function formatDuration(seconds) {
 
 let fipDebugCounter = 0;
 
-function renderInternationalWarning(fromCode, toCode, borderPoint, disabled) {
+function renderBorderInformation(
+  fromCode,
+  toCode,
+  borderPoints,
+  warningDisabled,
+) {
   const cfg = window.routePlannerConfig;
-  if (disabled || !fromCode || !toCode || fromCode === toCode) return "";
+  const names = [...new Set(borderPoints.map(({ name }) => name))];
+  const label =
+    names.length > 1 ? cfg.labels.borderPoints : cfg.labels.borderPoint;
+  const borderPointHtml = names.length
+    ? ` <span class="o-route-planner__border-point"><strong>${label}</strong> ${names.join(", ")}</span>`
+    : "";
+  if (warningDisabled || !fromCode || !toCode || fromCode === toCode) {
+    return borderPointHtml;
+  }
 
   const countries = [...new Set([fromCode, toCode])]
     .map((code) => {
@@ -359,13 +376,7 @@ function renderInternationalWarning(fromCode, toCode, borderPoint, disabled) {
     })
     .filter(Boolean);
 
-  if (countries.length === 0) return "";
-  const borderPoints =
-    borderPoint ||
-    cfg.borderPoints[[fromCode, toCode].sort().join("-")]?.join(", ");
-  const borderPointHtml = borderPoints
-    ? ` <span class="o-route-planner__border-point"><strong>${cfg.labels.borderPoint}</strong> ${borderPoints}</span>`
-    : "";
+  if (countries.length === 0) return borderPointHtml;
   return `<div class="o-route-planner__international-warning">${cfg.labels.internationalJourney} ${countries.join(", ")}${borderPointHtml}</div>`;
 }
 
@@ -459,7 +470,7 @@ function bindDebugActions(dialog) {
   }
 }
 
-function renderLeg({ leg, fipStatus }) {
+function renderLeg({ leg, fipStatus, borderPoints }) {
   const cfg = window.routePlannerConfig;
 
   if (leg.mode === "WALK" || leg.mode === "FOOT") {
@@ -489,10 +500,10 @@ function renderLeg({ leg, fipStatus }) {
     ? ` <span class="o-route-planner__platform">${cfg.labels.platform} ${leg.to.platformCode}</span>`
     : "";
 
-  const warning = renderInternationalWarning(
+  const borderInformation = renderBorderInformation(
     fipStatus.debug.fromCountry,
     fipStatus.debug.toCountry,
-    fipStatus.borderPoint,
+    borderPoints,
     fipStatus.disableBorderWarning,
   );
 
@@ -511,7 +522,7 @@ function renderLeg({ leg, fipStatus }) {
           <span class="o-route-planner__leg-duration">${formatDuration(leg.duration)}</span>
           <span>${arrTime} ${leg.to?.name || ""}${toPlatform}</span>
         </div>
-        ${warning}
+        ${borderInformation}
         ${fipStatus.message ? `<div class="o-route-planner__international-warning">${fipStatus.message}</div>` : ""}
         <div class="o-route-planner__leg-fip">
           ${renderFipBadge(fipStatus)}
@@ -633,16 +644,26 @@ async function search() {
       (itinerary.legs || []).map((leg) => {
         const fipStatus = getFipStatus(leg);
         const { fromCountry: fromCode, toCountry: toCode } = fipStatus.debug;
+        const legGeometry = getLegGeometry(leg);
+        const borderPoints = matchLegBorderPoints(
+          {
+            ...legGeometry,
+            mode: leg.mode,
+            isRail: railModes.includes(leg.mode),
+            countryPair:
+              fromCode && toCode && fromCode !== toCode
+                ? [fromCode, toCode].sort().join("-")
+                : "",
+            operator: fipStatus.operatorSlug,
+            namedBorderPoint: fipStatus.borderPoint,
+          },
+          cfg.borderLocations,
+        );
         return {
+          ...legGeometry,
           leg,
           fipStatus,
-          isRail: railModes.includes(leg.mode),
-          countryPair:
-            fromCode && toCode && fromCode !== toCode
-              ? [fromCode, toCode].sort().join("-")
-              : "",
-          operator: fipStatus.operatorSlug,
-          namedBorderPoint: fipStatus.borderPoint,
+          borderPoints,
         };
       }),
     );
