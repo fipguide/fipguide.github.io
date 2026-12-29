@@ -1,6 +1,7 @@
 ---
 title: Bosnien und Herzegowina
 params:
+  openstreetmap_relation: 2528142
   border_points:
     - ba-hr
     - ba-rs

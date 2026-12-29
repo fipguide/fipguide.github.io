@@ -1,0 +1,114 @@
+{{- $points := slice -}}
+{{- range $row, $entry := .rows -}}
+  {{- range $entry.points -}}
+    {{- if reflect.IsMap . -}}
+      {{- $point := . -}}
+      {{- with $point.location -}}
+        {{- $geo := try (transform.Unmarshal .) -}}
+        {{- with $geo.Value -}}
+          {{- if and (reflect.IsMap .) (eq .type "Point") (reflect.IsSlice .coordinates) (eq (len .coordinates) 2) -}}
+            {{- $points = $points | append (dict "name" $point.name "type" ($point.type | default "station") "coordinates" .coordinates "row" $row) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $points -}}
+  {{- $outlineURL := "" -}}
+  {{- with $.relation -}}
+    {{- $file := printf "%s-%v.geojson" $.country . -}}
+    {{- with resources.Get (printf "border-points/generated/%s" $file) -}}
+      {{- $resource := . | resources.Copy (printf "border-points/%s" $file) | fingerprint -}}
+      {{- $outlineURL = $resource.RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with resources.Get "vendor/leaflet/leaflet.css" -}}
+    <link
+      rel="stylesheet"
+      href="{{ (. | minify | fingerprint).RelPermalink }}"
+    />
+  {{- end }}
+  <div
+    class="o-border-points-map"
+    data-border-points-map
+    data-points="{{ . | jsonify }}"
+    data-outline="{{ $outlineURL }}"
+    data-zoom-in-label="{{ T "borderPoints.zoomIn" }}"
+    data-zoom-out-label="{{ T "borderPoints.zoomOut" }}"
+  >
+    {{- range $.rows }}
+      <template data-map-parties>
+        <div class="o-border-points-map__popup-parties">
+          {{- range $index, $side := complement (slice "") (uniq (slice .ownLabel .label)) }}
+            {{- if $index }}
+              <div>{{ partial "icon" "swap_vert" }}</div>
+            {{- end }}
+            <div>{{ $side | safeHTML }}</div>
+          {{- end }}
+        </div>
+      </template>
+    {{- end }}
+    <div class="o-card o-border-points-map__consent" data-map-consent hidden>
+      <p id="{{ $.id }}-notice">{{ T "borderPoints.mapPrivacy" }}</p>
+      <button
+        type="button"
+        class="a-button"
+        data-map-toggle
+        aria-controls="{{ $.id }}"
+        aria-expanded="false"
+        aria-describedby="{{ $.id }}-notice"
+      >
+        {{ T "borderPoints.loadMap" }}
+      </button>
+    </div>
+    <div id="{{ $.id }}" data-map-panel hidden>
+      <div
+        class="o-border-points-map__canvas"
+        data-map-canvas
+        role="region"
+        aria-label="{{ T "borderPoints.mapTitle" }}"
+      ></div>
+      <ul
+        class="o-border-points-map__legend"
+        aria-label="{{ T "borderPoints.mapLegend" }}"
+      >
+        {{- if $outlineURL }}
+          <li
+            class="o-border-points-map__key o-border-points-map__key--outline"
+          >
+            {{ T "borderPoints.countryOutline" }}
+          </li>
+        {{- end }}
+        {{- range slice (dict "type" "border" "label" "borderPoints.crossing") (dict "type" "station" "label" "borderPoints.station") (dict "type" "ferry" "label" "borderPoints.ferry") }}
+          {{- if where $points "type" .type }}
+            <li
+              class="o-border-points-map__key o-border-points-map__key--{{ .type }}"
+            >
+              {{ T .label }}
+            </li>
+          {{- end }}
+        {{- end }}
+      </ul>
+      <p role="status" data-map-error hidden>{{ T "borderPoints.mapError" }}</p>
+      <template data-map-privacy-control>
+        {{- $here := T "borderPoints.disableHere" | htmlEscape -}}
+        {{- $disable := printf "<button type=\"button\" aria-label=\"%s (%s)\">%s</button>" $here (T "borderPoints.hideMap" | htmlEscape) $here -}}
+        <div class="o-border-points-map__privacy">
+          {{ T "borderPoints.mapPrivacyControl" (dict "Disable" $disable) | safeHTML }}
+        </div>
+      </template>
+      <template data-map-attribution>
+        <a href="https://www.openstreetmap.org/copyright"
+          >© OpenStreetMap contributors</a
+        >
+        · <a href="https://www.openrailwaymap.org/">OpenRailwayMap</a> (<a
+          href="https://creativecommons.org/licenses/by-sa/2.0/"
+          >CC BY-SA 2.0</a
+        >)
+      </template>
+    </div>
+  </div>
+  {{- partial "head/js" (dict "file" "js/borderPointsMap.js") -}}
+{{- end -}}

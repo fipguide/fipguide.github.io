@@ -1,6 +1,7 @@
 ---
 title: Lettland
 params:
+  openstreetmap_relation: 72594
   operators_without_fip:
     - Latvijas dzelzceļš (LDz)
     - AS Pasažieru vilciens (Vivi)

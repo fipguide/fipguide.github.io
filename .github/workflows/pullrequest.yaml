@@ -54,6 +54,8 @@ jobs:
             hugo-resources-pr-${{ github.event.pull_request.number }}-
             hugo-resources-main-
           path: resources/
+      - name: Build country outlines
+        run: npm run build:border-points
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache

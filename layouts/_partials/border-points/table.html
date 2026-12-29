@@ -1,8 +1,6 @@
-{{- $country := .country -}}
 {{- $page := .page -}}
-{{- $rows := partial "./rows" . -}}
 
-{{- with $rows -}}
+{{- with .rows -}}
   <table>
     <thead>
       <tr>
@@ -14,7 +12,12 @@
       {{- range . }}
         <tr>
           <td>{{ .label | safeHTML }}</td>
-          <td>{{ delimit .points ", " }}</td>
+          <td>
+            {{- range $index, $point := .points -}}
+              {{- if $index }}{{ ", " }}{{ end -}}
+              {{- $point.name -}}
+            {{- end -}}
+          </td>
         </tr>
       {{- end }}
     </tbody>

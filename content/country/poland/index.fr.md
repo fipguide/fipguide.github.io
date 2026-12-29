@@ -1,6 +1,7 @@
 ---
 title: Pologne
 params:
+  openstreetmap_relation: 49715
   operators_without_fip:
     - Arriva
     - Leo Express

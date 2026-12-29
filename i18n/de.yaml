@@ -18,8 +18,29 @@ booking:
   visit-booking-website: Zur Buchungsseite
 borderPoints:
   country: Land
+  countryOutline: Landesgrenze (vereinfacht)
+  crossing: Grenztarifpunkt
+  disableHere: hier
+  ferry: Fährterminal
+  hideMap: Karte deaktivieren
+  loadMap: OpenRailwayMap laden
+  mapError: Einige Kartendaten konnten nicht geladen werden.
+  mapLegend: Kartenlegende
+  mapPrivacy: >-
+    Zusätzlich zur Auflistung der Grenzpunkte bieten wir eine interaktive Karte
+    an. Beim Laden der Karte wird deine IP-Adresse an OpenRailwayMap und
+    OpenStreetMap übertragen. Deine Auswahl wird in diesem Browser gespeichert.
+    Du kannst die Karte jederzeit deaktivieren.
+  mapPrivacyControl: >-
+    Durch das Laden der Karte wird deine IP-Adresse an OpenRailwayMap und
+    OpenStreetMap übertragen. Du kannst die Karte {{ .Disable }} deaktivieren
+    (opt-out).
+  mapTitle: Karte der Grenzpunkte
   points: Grenzpunkte
+  station: Grenzbahnhof
   title: Grenzpunkte
+  zoomIn: Vergrössern
+  zoomOut: Verkleinern
 childrenDiscount: >-
   Grundsätzlich wird der FIP Rabatt auf die Erwachsenentarife und nicht auf
   Kindertarife angewendet. Auf diesem Grund sollte geprüft werden, ob

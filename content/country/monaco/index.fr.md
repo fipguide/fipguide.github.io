@@ -1,5 +1,7 @@
 ---
 title: Monaco
+params:
+  openstreetmap_relation: 1124039
 content_images:
   - image.webp
 ---

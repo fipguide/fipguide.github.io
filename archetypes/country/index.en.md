@@ -1,6 +1,7 @@
 ---
 title: "{{ .File.ContentBaseName | title }}" # Change the name to the English country name
 params:
+  openstreetmap_relation: # Search for the country at https://www.openstreetmap.org/, open the administrative boundary for the area to show, and copy the number after /relation/ in the URL (e.g. 52411 for Belgium).
   operators_without_fip:
     -  # List operators without FIP here
   border_points:

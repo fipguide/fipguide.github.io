@@ -1,6 +1,7 @@
 ---
 title: Serbie
 params:
+  openstreetmap_relation: 1741311
   operators_without_fip:
     - Optima Express
   border_points:

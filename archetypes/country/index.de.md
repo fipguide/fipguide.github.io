@@ -1,6 +1,7 @@
 ---
 title: "{{ .File.ContentBaseName | title }}" # Ändere den Name auf den deutschen Ländernamen
 params:
+  openstreetmap_relation: # Suche das Land auf https://www.openstreetmap.org/, öffne die administrative Grenze für das gewünschte Gebiet und kopiere die Nummer nach /relation/ in der URL (z. B. 52411 für Belgien).
   operators_without_fip:
     -  # Liste Betreiber, die kein FIP akzeptieren
   border_points:

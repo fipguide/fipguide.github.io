@@ -1,6 +1,10 @@
+{{- $context := dict "country" .Page.File.ContentBaseName "page" .Page -}}
+{{- $rows := partial "border-points/rows" $context -}}
+{{- $table := partial "border-points/table" (dict "page" .Page "rows" $rows) -}}
+{{- $map := partial "border-points/map" (dict "country" $context.country "relation" .Page.Params.openstreetmap_relation "rows" $rows "id" (printf "border-points-map-%d" .Ordinal)) -}}
 {{- partial "expander" (dict
   "Title" (T "borderPoints.title")
   "Icon" "share_location"
-  "Content" (partial "border-points/table" (dict "country" .Page.File.ContentBaseName "page" .Page) | safeHTML)
+  "Content" (printf "%s%s" $table $map | safeHTML)
   )
 -}}

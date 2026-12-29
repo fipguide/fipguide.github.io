@@ -1,6 +1,7 @@
 ---
 title: Slovenia
 params:
+  openstreetmap_relation: 218657
   operators_without_fip:
     - Optima Express
   border_points:
