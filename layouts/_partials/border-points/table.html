@@ -1,5 +1,3 @@
-{{- $page := .page -}}
-
 {{- with .rows -}}
   <table>
     <thead>
@@ -15,20 +13,20 @@
           <td>
             {{- range $index, $point := .points -}}
               {{- if $index }}{{ ", " }}{{ end -}}
-              {{- $point.name -}}
+              {{- with $point.direction -}}
+                {{- $content := printf "%s %s %s" ($point.name | htmlEscape) (partial "border-points/direction-icon" .) (.name | htmlEscape) -}}
+                {{- partial "tooltip" (dict
+                  "Text" (T "borderPoints.directionHint" (dict "Name" $point.name "Destination" .name))
+                  "Content" ($content | safeHTML)
+                  )
+                -}}
+              {{- else -}}
+                {{- $point.name -}}
+              {{- end -}}
             {{- end -}}
           </td>
         </tr>
       {{- end }}
     </tbody>
   </table>
-
-  {{- with $page.Params.border_points_footnotes -}}
-    <p class="o-border-points__footnotes">
-      {{- range $index, $footnote := . -}}
-        {{- if $index }}<br />{{ end -}}
-        {{ $footnote }}
-      {{- end -}}
-    </p>
-  {{- end -}}
 {{- end -}}

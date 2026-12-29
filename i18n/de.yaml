@@ -20,6 +20,8 @@ borderPoints:
   country: Land
   countryOutline: Landesgrenze (vereinfacht)
   crossing: Grenztarifpunkt
+  direction: In Richtung
+  directionHint: '{{ .Name }} ist der Grenzpunkt bei Reisen in Richtung {{ .Destination }}'
   disableHere: hier
   ferry: Fährterminal
   hideMap: Karte deaktivieren

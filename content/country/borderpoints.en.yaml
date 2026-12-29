@@ -380,10 +380,16 @@ cz-pl:
     - name: Český Těšín (Gr)
       type: border
       location: '{"type":"Point","coordinates":[18.618734,49.752105]}'
-    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy) [>Mikulovice]"
+    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy)"
+      direction:
+        type: B2A
+        name: Mikulovice
       type: border
       location: '{"type":"Point","coordinates":[17.352993,50.307582]}'
-    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy) [>Jindřichov ve Slezsku]"
+    - name: "Głuchołlazy (Gr) (Czech: Hlucholazy)"
+      direction:
+        type: B2A
+        name: Jindřichov ve Slezsku
       type: border
       location: '{"type":"Point","coordinates":[17.504463,50.27471]}'
     - name: Harrachov (Gr)
@@ -492,7 +498,10 @@ dk-se:
     operators:
       - label: SJ
   points:
-    - name: Helsingborg [>Helsingør]
+    - name: Helsingborg
+      direction:
+        type: B2A
+        name: Helsingør
       type: ferry
       location: '{"type":"Point","coordinates":[12.69595,56.04247]}'
 dk-de:
@@ -510,7 +519,7 @@ dk-de:
     - name: Flensburg (Gr)
       type: border
       location: '{"type":"Point","coordinates":[9.363035,54.815312]}'
-    - name: Puttgarden (MS) (via Rødby Faerge)
+    - name: Puttgarden (MS / Middle of the lake) (via Rødby Faerge)
       type: border
       location: '{"type":"Point","coordinates":[11.281,54.577]}'
     - name: Tønder (Gr)
@@ -788,13 +797,22 @@ gr-it:
     operators:
       - id: attica
   points:
-    - name: Patras (Πάτρα) [>Ancona, >Bari]
+    - name: Patras (Πάτρα)
+      direction:
+        type: A2B
+        name: Ancona, Bari
       type: ferry
       location: '{"type":"Point","coordinates":[21.71529,38.22668]}'
-    - name: Ancona [>Igoumenitsa, >Patras]
+    - name: Ancona
+      direction:
+        type: B2A
+        name: Igoumenitsa, Patras
       type: ferry
       location: '{"type":"Point","coordinates":[13.50241,43.62178]}'
-    - name: Bari [>Igoumenitsa, >Patras]
+    - name: Bari
+      direction:
+        type: B2A
+        name: Igoumenitsa, Patras
       type: ferry
       location: '{"type":"Point","coordinates":[16.8669,41.13303]}'
 hu-sk-mav:
@@ -963,16 +981,28 @@ ie-gb-sll:
     operators:
       - id: sll
   points:
-    - name: Dublin Bay [>Holyhead]
+    - name: Dublin Bay
+      direction:
+        type: A2B
+        name: Holyhead
       type: ferry
       location: '{"type":"Point","coordinates":[-6.196624,53.349866]}'
-    - name: Holyhead [>Dublin Bay]
+    - name: Holyhead
+      direction:
+        type: B2A
+        name: Dublin Bay
       type: ferry
       location: '{"type":"Point","coordinates":[-4.63124,53.30765]}'
-    - name: Rosslare [>Fishguard]
+    - name: Rosslare
+      direction:
+        type: A2B
+        name: Fishguard
       type: ferry
       location: '{"type":"Point","coordinates":[-6.336032,52.251668]}'
-    - name: Fishguard [>Rosslare]
+    - name: Fishguard
+      direction:
+        type: B2A
+        name: Rosslare
       type: ferry
       location: '{"type":"Point","coordinates":[-4.98676,52.00952]}'
 it-si:
@@ -1037,25 +1067,43 @@ it-ch:
     - name: Domodossola
       type: station
       location: '{"type":"Point","coordinates":[8.296666,46.115453]}'
-    - name: Domodossola [> Locarno]
+    - name: Domodossola
+      direction:
+        type: A2B
+        name: Locarno
       type: station
       location: '{"type":"Point","coordinates":[8.296666,46.115453]}'
-    - name: Iselle di Trasquera [> Domodossola]
+    - name: Iselle di Trasquera
+      direction:
+        type: B2A
+        name: Domodossola
       type: station
       location: '{"type":"Point","coordinates":[8.206998,46.207242]}'
-    - name: Iselle transito [> Brig]
+    - name: Iselle transito
+      direction:
+        type: A2B
+        name: Brig
       type: border
       location: '{"type":"Point","coordinates":[8.09753,46.272289]}'
-    - name: Locarno [> Domodossola]
+    - name: Locarno
+      direction:
+        type: B2A
+        name: Domodossola
       type: station
       location: '{"type":"Point","coordinates":[8.80098,46.17267]}'
-    - name: Lugano [> Porto Ceresio]
+    - name: Lugano
+      direction:
+        type: B2A
+        name: Porto Ceresio
       type: station
       location: '{"type":"Point","coordinates":[8.946873,46.005506]}'
     - name: Pino transito
       type: border
       location: '{"type":"Point","coordinates":[8.756731,46.103709]}'
-    - name: Porto Ceresio [> Lugano]
+    - name: Porto Ceresio
+      direction:
+        type: A2B
+        name: Lugano
       type: station
       location: '{"type":"Point","coordinates":[8.9005,45.9038]}'
     - name: Tirano
@@ -1084,7 +1132,10 @@ fr-ch:
     - name: Delle (fr)
       type: border
       location: '{"type":"Point","coordinates":[7.012875,47.502829]}'
-    - name: Genève [> Bellegarde]
+    - name: Genève
+      direction:
+        type: B2A
+        name: Bellegarde
       type: station
       location: '{"type":"Point","coordinates":[6.142428,46.210208]}'
     - name: Le Châtelard-Frontière (fr)
@@ -1184,10 +1235,16 @@ nl-gb-stl:
     operators:
       - id: stl
   points:
-    - name: Hoek van Holland [>Harwich P.Q.]
+    - name: Hoek van Holland
+      direction:
+        type: A2B
+        name: Harwich P.Q.
       type: ferry
       location: '{"type":"Point","coordinates":[4.12753,51.97684]}'
-    - name: Harwich P.Q. [>Hoek van Holland]
+    - name: Harwich P.Q.
+      direction:
+        type: B2A
+        name: Hoek van Holland
       type: ferry
       location: '{"type":"Point","coordinates":[1.252731,51.946494]}'
 gb-gb-sll:
@@ -1202,16 +1259,28 @@ gb-gb-sll:
     operators:
       - id: sll
   points:
-    - name: Cairnryan [>Belfast]
+    - name: Cairnryan
+      direction:
+        type: A2B
+        name: Belfast
       type: ferry
       location: '{"type":"Point","coordinates":[-5.032169,54.981261]}'
-    - name: Liverpool [>Belfast]
+    - name: Liverpool
+      direction:
+        type: A2B
+        name: Belfast
       type: ferry
       location: '{"type":"Point","coordinates":[-3.016542,53.40318]}'
-    - name: Belfast [>Liverpool]
+    - name: Belfast
+      direction:
+        type: B2A
+        name: Liverpool
       type: ferry
       location: '{"type":"Point","coordinates":[-5.892759,54.630042]}'
-    - name: Belfast [>Cairnryan]
+    - name: Belfast
+      direction:
+        type: B2A
+        name: Cairnryan
       type: ferry
       location: '{"type":"Point","coordinates":[-5.88295,54.63615]}'
 lv-ee:
@@ -1584,6 +1653,9 @@ pt-es:
     - name: Valencia de Alcántara (fr)
       type: border
       location: '{"type":"Point","coordinates":[-7.297012,39.459888]}'
-    - name: V. Real de Sto António Guardiana [> Ayamonte]
+    - name: V. Real de Sto António Guardiana
+      direction:
+        type: A2B
+        name: Ayamonte
       type: ferry
       location: '{"type":"Point","coordinates":[-7.41316,37.19508]}'

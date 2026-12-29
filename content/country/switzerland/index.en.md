@@ -14,8 +14,6 @@ params:
     - at-ch
     - it-ch
     - fr-ch
-  border_points_footnotes:
-    - "[>] = Direction (e.g. Locarno [> Domodossola] = Locarno is the border point towards Domodossola)"
 content_images:
   - image.webp
 ---

@@ -1,14 +1,28 @@
 {{- $points := slice -}}
+{{- $partyTemplates := slice -}}
+{{- $partyTemplateIndexes := dict -}}
 {{- range $row, $entry := .rows -}}
   {{- range $entry.points -}}
-    {{- if reflect.IsMap . -}}
-      {{- $point := . -}}
-      {{- with $point.location -}}
-        {{- $geo := try (transform.Unmarshal .) -}}
-        {{- with $geo.Value -}}
-          {{- if and (reflect.IsMap .) (eq .type "Point") (reflect.IsSlice .coordinates) (eq (len .coordinates) 2) -}}
-            {{- $points = $points | append (dict "name" $point.name "type" ($point.type | default "station") "coordinates" .coordinates "row" $row) -}}
+    {{- $point := . -}}
+    {{- with $point.location -}}
+      {{- $geo := try (transform.Unmarshal .) -}}
+      {{- with $geo.Value -}}
+        {{- if and (reflect.IsMap .) (eq .type "Point") (reflect.IsSlice .coordinates) (eq (len .coordinates) 2) -}}
+          {{- $direction := "" -}}
+          {{- $hint := "" -}}
+          {{- $arrow := "" -}}
+          {{- with $point.direction -}}
+            {{- $direction = .name -}}
+            {{- $hint = T "borderPoints.directionHint" (dict "Name" $point.name "Destination" .name) -}}
+            {{- $towardsSideB := eq .type "A2B" -}}
+            {{- $arrow = cond (eq $towardsSideB (eq $entry.own "a")) "arrow_downward" "arrow_upward" -}}
           {{- end -}}
+          {{- $key := printf "%d:%s" $row $arrow -}}
+          {{- if not (isset $partyTemplateIndexes $key) -}}
+            {{- $partyTemplateIndexes = merge $partyTemplateIndexes (dict $key (len $partyTemplates)) -}}
+            {{- $partyTemplates = $partyTemplates | append (dict "row" $row "icon" ($arrow | default "swap_vert")) -}}
+          {{- end -}}
+          {{- $points = $points | append (dict "name" $point.name "direction" $direction "hint" $hint "type" ($point.type | default "station") "coordinates" .coordinates "partyTemplate" (index $partyTemplateIndexes $key)) -}}
         {{- end -}}
       {{- end -}}
     {{- end -}}
@@ -38,17 +52,23 @@
     data-zoom-in-label="{{ T "borderPoints.zoomIn" }}"
     data-zoom-out-label="{{ T "borderPoints.zoomOut" }}"
   >
-    {{- range $.rows }}
-      <template data-map-parties>
-        <div class="o-border-points-map__popup-parties">
-          {{- range $index, $side := complement (slice "") (uniq (slice .ownLabel .label)) }}
-            {{- if $index }}
-              <div>{{ partial "icon" "swap_vert" }}</div>
+    <template data-map-direction-icon>
+      {{ partial "border-points/direction-icon" . }}
+    </template>
+    {{- range $partyTemplates }}
+      {{- $icon := .icon }}
+      {{- with index $.rows .row }}
+        <template data-map-parties>
+          <div class="o-border-points-map__popup-parties">
+            {{- range $index, $side := complement (slice "") (uniq (slice .ownLabel .label)) }}
+              {{- if $index }}
+                <div>{{ partial "icon" $icon }}</div>
+              {{- end }}
+              <div>{{ $side | safeHTML }}</div>
             {{- end }}
-            <div>{{ $side | safeHTML }}</div>
-          {{- end }}
-        </div>
-      </template>
+          </div>
+        </template>
+      {{- end }}
     {{- end }}
     <div class="o-card o-border-points-map__consent" data-map-consent hidden>
       <p id="{{ $.id }}-notice">{{ T "borderPoints.mapPrivacy" }}</p>

@@ -10,15 +10,21 @@
  *
  * Terminology:
  * - Point: a border point with a name, a type (station, border crossing or
- *   ferry) and coordinates, belonging to one table row.
+ *   ferry) and coordinates, belonging to one table row. A point can have a
+ *   direction, i.e. a destination it is used for.
  * - Location: all points with the same type and coordinates. Each location gets
  *   one marker.
- * - Entry: a point name within a location, shown as one section of the popup.
+ * - Entry: a point name with its optional direction within a location, shown as
+ *   one section of the popup.
+ * - Direction: the destination a point is used for, shown after the name with
+ *   an arrow icon and a tooltip.
  * - Row: a row of the border points table, i.e. one border between the current
- *   country and a neighboring one. Points reference it by index.
- * - Parties: the two sides of a border, each a country with its operators. They
- *   are rendered on the server as one `data-map-parties` template per row and
- *   cloned into the popup.
+ *   country and a neighboring one.
+ * - Parties: the two sides of a border, each a country with its operators.
+ * - Party template: the parties of a row, with an arrow between them (down: own
+ *   country to the other country, up: the other way, swap: no direction). The
+ *   server renders one `data-map-parties` template per row and arrow, and
+ *   points reference it by index in `partyTemplate`.
  */
 
 import {
@@ -84,8 +90,8 @@ window.addEventListener("storage", (event) => {
 
 /**
  * Groups the border points by type and coordinates, so that points sharing a
- * location result in a single marker. Each location maps the point names to
- * the indexes of the table rows (parties) they belong to.
+ * location result in a single marker. Each location maps its entries (name and
+ * direction) to the indexes of their party templates.
  * @param {Array<object>} points
  * @returns {Map<string, object>}
  */
@@ -97,31 +103,65 @@ function groupByLocation(points) {
       locations.set(key, { ...point, entries: new Map() });
     }
     const entries = locations.get(key).entries;
-    if (!entries.has(point.name)) entries.set(point.name, new Set());
-    entries.get(point.name).add(point.row);
+    const entryKey = `${point.name}\u0000${point.direction}`;
+    if (!entries.has(entryKey)) {
+      entries.set(entryKey, {
+        name: point.name,
+        direction: point.direction,
+        hint: point.hint,
+        templateIndexes: new Set(),
+      });
+    }
+    entries.get(entryKey).templateIndexes.add(point.partyTemplate);
   }
   return locations;
 }
 
 /**
- * Builds the popup content of a location: one entry per point name, each with
- * the parties of its rows cloned from the server-rendered templates.
- * @param {object} location
- * @param {NodeListOf<HTMLTemplateElement>} parties
+ * Builds the title of a popup entry. An entry with a direction shows the
+ * destination after an arrow icon and explains the direction in a tooltip.
+ * @param {{ name: string, direction: string, hint: string }} entry
+ * @param {HTMLTemplateElement} directionIcon
  * @returns {HTMLElement}
  */
-function createPopupContent(location, parties) {
+function createEntryTitle(entry, directionIcon) {
+  const title = document.createElement("strong");
+  if (!entry.direction) {
+    title.textContent = entry.name;
+    return title;
+  }
+
+  title.className = "a-tooltip";
+  title.setAttribute("data-tooltip", "");
+  title.title = entry.hint;
+  title.tabIndex = 0;
+  title.append(
+    `${entry.name} `,
+    directionIcon.content.cloneNode(true),
+    ` ${entry.direction}`,
+  );
+  return title;
+}
+
+/**
+ * Builds the popup content of a location: one entry per point name and
+ * direction, each with the parties cloned from the server-rendered party
+ * templates.
+ * @param {object} location
+ * @param {NodeListOf<HTMLTemplateElement>} partyTemplates
+ * @param {HTMLTemplateElement} directionIcon
+ * @returns {HTMLElement}
+ */
+function createPopupContent(location, partyTemplates, directionIcon) {
   const content = document.createElement("div");
-  for (const [name, rows] of location.entries) {
-    const entry = document.createElement("div");
-    entry.className = "o-border-points-map__popup-entry";
-    const title = document.createElement("strong");
-    title.textContent = name;
-    entry.append(title);
-    for (const row of rows) {
-      entry.append(parties[row].content.cloneNode(true));
+  for (const entry of location.entries.values()) {
+    const section = document.createElement("div");
+    section.className = "o-border-points-map__popup-entry";
+    section.append(createEntryTitle(entry, directionIcon));
+    for (const index of entry.templateIndexes) {
+      section.append(partyTemplates[index].content.cloneNode(true));
     }
-    content.append(entry);
+    content.append(section);
   }
   return content;
 }
@@ -130,21 +170,26 @@ function createPopupContent(location, parties) {
  * Adds one marker with a popup per location.
  * @param {import("leaflet").Map} leafletMap
  * @param {Map<string, object>} locations
- * @param {NodeListOf<HTMLTemplateElement>} parties
+ * @param {NodeListOf<HTMLTemplateElement>} partyTemplates
+ * @param {HTMLTemplateElement} directionIcon
  * @returns {import("leaflet").FeatureGroup} The group containing all markers.
  */
-function addMarkers(leafletMap, locations, parties) {
+function addMarkers(leafletMap, locations, partyTemplates, directionIcon) {
   const markers = featureGroup().addTo(leafletMap);
   for (const location of locations.values()) {
     const [longitude, latitude] = location.coordinates;
     marker([latitude, longitude], {
-      title: [...location.entries.keys()].join(" / "),
+      title: [...location.entries.values()]
+        .map(({ name, direction }) =>
+          direction ? `${name} → ${direction}` : name,
+        )
+        .join(" / "),
       icon: divIcon({
         className: `o-border-points-map__marker o-border-points-map__marker--${location.type}`,
         iconSize: [14, 14],
       }),
     })
-      .bindPopup(createPopupContent(location, parties))
+      .bindPopup(createPopupContent(location, partyTemplates, directionIcon))
       .addTo(markers);
   }
   return markers;
@@ -231,7 +276,8 @@ function initBorderPointsMap(root) {
   const error = root.querySelector("[data-map-error]");
   const privacyTemplate = root.querySelector("[data-map-privacy-control]");
   const attribution = root.querySelector("[data-map-attribution]");
-  const parties = root.querySelectorAll("[data-map-parties]");
+  const partyTemplates = root.querySelectorAll("[data-map-parties]");
+  const directionIcon = root.querySelector("[data-map-direction-icon]");
   const locations = groupByLocation(JSON.parse(root.dataset.points));
   let activeMap;
   let outlineRequest;
@@ -266,7 +312,12 @@ function initBorderPointsMap(root) {
       error.hidden = false;
     });
 
-    const bounds = addMarkers(activeMap, locations, parties).getBounds();
+    const bounds = addMarkers(
+      activeMap,
+      locations,
+      partyTemplates,
+      directionIcon,
+    ).getBounds();
 
     if (root.dataset.outline) {
       outlineRequest = new AbortController();

@@ -315,12 +315,6 @@ collection_groups:
                   after `/relation/` in its URL. For example, enter `52411` for
                   [Belgium](https://www.openstreetmap.org/relation/52411).
                   This ID is used for the outline on the border points map.
-              - label: "Border Points Footnotes"
-                name: "border_points_footnotes"
-                widget: "list"
-                required: false
-                i18n: true
-                hint: "Optional footnotes shown below the border point table."
           - label: "Content Images"
             name: "content_images"
             widget: "image"
@@ -803,6 +797,25 @@ collection_groups:
                         name: "name"
                         widget: "string"
                         i18n: true
+                      - label: "Direction"
+                        name: "direction"
+                        widget: "object"
+                        i18n: true
+                        required: false
+                        summary: "{{fields.type}} {{fields.name}}"
+                        hint: "Optional. Shown as an arrow and the destination after the name, e.g. “Domodossola → Locarno”, and as a one-way arrow on the map. Leave empty for both directions."
+                        fields:
+                          - label: "Direction"
+                            name: "type"
+                            widget: "select"
+                            i18n: sync
+                            options:
+                              - { label: "Side A to Side B", value: "A2B" }
+                              - { label: "Side B to Side A", value: "B2A" }
+                          - label: "Destination"
+                            name: "name"
+                            widget: "string"
+                            i18n: true
                       - label: "Type"
                         name: "type"
                         widget: "select"

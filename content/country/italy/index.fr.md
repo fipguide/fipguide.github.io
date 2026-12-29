@@ -17,8 +17,6 @@ params:
     - gr-it
     - fr-it
     - it-ch
-  border_points_footnotes:
-    - "[>] = Vers (par exemple, Domodossola [> Locarno] = Domodossola est le point frontière vers Locarno)"
 content_images:
   - image.webp
 ---

@@ -6,8 +6,6 @@ params:
     -  # Liste Betreiber, die kein FIP akzeptieren
   border_points:
     -  # Grenzpunkt-IDs im Uhrzeigersinn, startend im Norden des Landes, wie in `content/country/borderpoints.de.yaml` definiert
-  border_points_footnotes:
-    -  # Optionale Fußnoten unter der Grenzpunkt-Tabelle
 content_images:
   - "image.webp"
 ---

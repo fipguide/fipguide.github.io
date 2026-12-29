@@ -20,6 +20,10 @@ borderPoints:
   country: Country
   countryOutline: Country outline (generalised)
   crossing: Border tariff point
+  direction: In the direction of
+  directionHint: >-
+    {{ .Name }} is the border point when travelling in the direction of {{
+    .Destination }}
   disableHere: here
   ferry: Ferry terminal
   hideMap: Disable map

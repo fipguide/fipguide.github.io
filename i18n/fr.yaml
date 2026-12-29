@@ -20,6 +20,10 @@ borderPoints:
   country: Pays
   countryOutline: Frontière nationale (simplifiée)
   crossing: Point tarifaire frontière
+  direction: En direction de
+  directionHint: >-
+    {{ .Name }} est le point frontière pour un voyage en direction de {{
+    .Destination }}
   disableHere: ici
   ferry: Terminal de ferry
   hideMap: Désactiver la carte

@@ -1,0 +1,46 @@
+.a-tooltip {
+  background-image: radial-gradient(
+    circle at 50% 50%,
+    currentColor 0.6px,
+    transparent 0.9px
+  );
+  background-repeat: repeat-x;
+  background-size: 0.3rem 0.3rem;
+  background-position: 0 100%;
+  cursor: help;
+}
+
+.a-tooltip__bubble {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(28rem, calc(100vw - 1.6rem));
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--border-radius-s);
+  background-color: var(--color-body);
+  color: var(--bg-default);
+  box-shadow: var(--box-shadow);
+  font-size: 1.4rem;
+  hyphens: manual;
+  pointer-events: none;
+  animation: a-tooltip-in 0.12s ease-out;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+
+  @media print {
+    display: none;
+  }
+}
+
+@keyframes a-tooltip-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.3rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

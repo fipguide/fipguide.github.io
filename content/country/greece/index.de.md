@@ -10,8 +10,6 @@ params:
     - bg-gr
     - gr-tr
     - gr-it
-  border_points_footnotes:
-    - "[>] = In Richtung (z. B. Patras [> Ancona] = Patras ist der Grenzpunkt in Richtung Ancona)"
 content_images:
   - image.webp
 ---

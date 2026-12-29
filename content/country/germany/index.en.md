@@ -95,8 +95,6 @@ params:
     - be-de
     - de-eurostar
     - de-nl
-  border_points_footnotes:
-    - MS = Middle of the lake
 content_images:
   - image.webp
 ---
