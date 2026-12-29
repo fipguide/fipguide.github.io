@@ -1,6 +1,7 @@
-const INTERVAL_MS = 4000;
+const INTERVAL_MS = 5500;
 const TRANSITION_MS = 250;
 const RESIZE_MS = 350;
+const FADE_MS = 1000;
 const IMAGE_SIZES = "(max-width: 768px) 100vw, 1000px";
 
 function shuffle(items) {
@@ -41,6 +42,7 @@ function initStartpageDestinations() {
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const slideCache = new Map();
+  const leavingTimers = new Map();
 
   let queue = [];
   let current = null;
@@ -93,16 +95,28 @@ function initStartpageDestinations() {
     return entry;
   }
 
+  function retireSlide(img) {
+    if (!img) return;
+    img.classList.remove("is-active");
+    img.classList.add("is-leaving");
+    leavingTimers.set(
+      img,
+      setTimeout(() => img.classList.remove("is-leaving"), FADE_MS),
+    );
+  }
+
   function activateSlide(destination, currentToken) {
     const entry = loadSlide(destination);
     if (!entry) return;
 
     entry.ready.then(() => {
       if (currentToken !== token) return;
-      if (activeSlide && activeSlide !== entry.img) {
-        activeSlide.classList.remove("is-active");
-      }
+      if (activeSlide === entry.img) return;
+      retireSlide(activeSlide);
+      clearTimeout(leavingTimers.get(entry.img));
+      entry.img.classList.remove("is-leaving");
       entry.img.classList.add("is-active");
+      slides.parentElement.classList.add("has-slide");
       activeSlide = entry.img;
     });
   }
@@ -119,20 +133,18 @@ function initStartpageDestinations() {
   }
 
   function animateResize(before, after) {
-    if (before.width === after.width && before.height === after.height) {
-      return Promise.resolve();
-    }
-    link.style.overflow = "hidden";
+    const sameWidth = before.width === after.width;
+    const sameLines = Math.abs(before.height - after.height) <= 2;
+    if (sameWidth || !sameLines) return Promise.resolve();
+
+    link.classList.add("is-resizing");
     return link
       .animate(
-        [
-          { width: `${before.width}px`, height: `${before.height}px` },
-          { width: `${after.width}px`, height: `${after.height}px` },
-        ],
+        [{ width: `${before.width}px` }, { width: `${after.width}px` }],
         { duration: RESIZE_MS, easing: "ease-in-out" },
       )
       .finished.finally(() => {
-        link.style.overflow = "";
+        link.classList.remove("is-resizing");
       });
   }
 
