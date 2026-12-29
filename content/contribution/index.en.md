@@ -55,6 +55,10 @@ Alternatively, the page to be edited can also be opened via the FIP Guide and th
 {{% /column %}}
 {{% /columns %}}
 
+{{% highlight important %}}
+Changes to multiple pages can be reviewed and published together in a Change Set. See the instructions in the [Change Sets](#change-sets) section.
+{{% /highlight %}}
+
 ### Edit Page
 
 In the editing view, the corresponding page can be updated. The FIP Guide is available in different languages. You can change the language using a selection option.
@@ -101,6 +105,12 @@ If you have saved your work on a page and want to continue, or if you want an ov
 - **Review:** Changes that are being reviewed by the FIP Guide team.
 
 Once all comments have been resolved, the FIP Guide team will publish the changes independently. After publication, the change disappears from the workflow view.
+
+### Change Sets
+
+A Change Set groups related edits to multiple pages and files so the FIP Guide team can review them together. Start one before editing: in the _Workflow_ menu, select _New Change Set_ and give it a name. All changes you save while the set is active are included; changes saved before starting it are not.
+
+After your first save, the set appears in _Workflow_ and you can return to it later. Select _Review_ to see its contents. Keep the status as _Draft_ while you are working. When everything is ready, change the status to _In Review_ on the review screen. This opens one pull request containing all the changes. The FIP Guide team reviews and publishes the contribution. Select _Leave_ to return to your usual branch.
 
 ## Translations
 

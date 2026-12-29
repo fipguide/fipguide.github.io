@@ -55,6 +55,10 @@ Alternativ kann auch über den FIP Guide die zu bearbeitende Seite geöffnet wer
 {{% /column %}}
 {{% /columns %}}
 
+{{% highlight important %}}
+Änderungen an mehreren Seiten können gemeinsam in einem Change Set überprüft und veröffentlicht werden. Beachte dazu die Hinweise in der Sektion [Change Sets](#change-sets).
+{{% /highlight %}}
+
 ### Seite bearbeiten
 
 In der Bearbeitungsansicht kann die entsprechende Seite aktualisiert werden. Der FIP Guide ist in verschiedenen Sprachen verfügbar. Über eine Auswahlmöglichkeit kannst du die Sprache ändern.
@@ -101,6 +105,12 @@ Wenn du deine Arbeit an einer Seite gespeichert hast und fortsetzen willst oder 
 - **Review:** Änderungen, die vom FIP Guide Team überprüft werden.
 
 Sobald alle Kommentare geklärt werden konnten, wir das FIP Guide Team die Änderungen selbstständig veröffentlichen. Nach der Veröffentlichung verschwindet die Änderung aus der Workflow-Sicht.
+
+### Change Sets
+
+In einem Change Set kannst du zusammengehörige Änderungen an mehreren Seiten und Dateien bündeln, damit das FIP Guide Team sie gemeinsam überprüfen und veröffentlichen kann. Starte das Change Set vor der Bearbeitung: Wähle dazu im Menü _Workflow_ die Option _New Change Set_ und gib einen Namen ein. Alle Änderungen, die du speicherst, während das Change Set aktiv ist, werden darin aufgenommen. Änderungen, die du vor dem Start gespeichert hast, gehören nicht dazu.
+
+Nach dem ersten Speichern wird das Change Set im Menü _Workflow_ angezeigt und du kannst später dorthin zurückkehren. Lasse den Status während der Bearbeitung auf _Draft_. Wenn alles bereit ist, setze den Status auf der Review-Seite auf _In Review_. Dadurch wird eine einzelne Änderungsanfrage mit allen Änderungen erstellt. Das FIP Guide Team überprüft und veröffentlicht den Beitrag. Mit _Leave_ kehrst du zum üblichen Bearbeitungsmodus zurück.
 
 ## Übersetzungen
 

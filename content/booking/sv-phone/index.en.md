@@ -2,8 +2,6 @@
 title: Srbija Voz Telephone
 description: Booking information for booking by telephone with Srbija Voz
 params:
-  fip_50: nil
-  fip_global_fare: nil
   reservations: true
   type: phone
 ---
