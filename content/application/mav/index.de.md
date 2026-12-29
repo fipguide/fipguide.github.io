@@ -1,5 +1,5 @@
 ---
-title: "MÁV-START"
+title: MÁV-START
 ---
 
 ## FIP Freifahrtschein

@@ -1,14 +1,18 @@
 function parseHugoParams(str) {
   var result = {};
-  var re = /([\w.]+)=(?:"([^"]*)"|(\S+))/g;
+  var re = /([\w.]+)=(?:"((?:\\.|[^"\\])*)"|(\S+))/g;
   var m;
   while ((m = re.exec(str)) !== null) {
-    var val = m[2] !== undefined ? m[2] : m[3];
+    var val = m[2] !== undefined ? m[2].replace(/\\(["\\])/g, "$1") : m[3];
     if (val === "true") val = true;
     else if (val === "false") val = false;
     result[m[1]] = val;
   }
   return result;
+}
+
+function quoteParam(value) {
+  return '"' + String(value).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
 }
 
 function shortcodePattern(name, bracket) {
@@ -56,13 +60,17 @@ function renderParamList(fields, data) {
     if (!spec) return;
     var value = data[field.name];
     if (spec.transform) value = spec.transform(value, data);
+    if (Array.isArray(value)) {
+      out.push.apply(out, value);
+      return;
+    }
     if (!spec.required && !value) return;
     if (spec.positional) {
-      out.push(spec.quote ? '"' + value + '"' : String(value));
+      out.push(spec.quote ? quoteParam(value) : String(value));
       return;
     }
     var paramName = spec.name || field.name;
-    out.push(paramName + "=" + (spec.bare ? String(value) : '"' + value + '"'));
+    out.push(paramName + "=" + (spec.bare ? String(value) : quoteParam(value)));
   });
   return out;
 }
@@ -634,18 +642,56 @@ var bookingFields = [
     param: {},
   },
   {
-    name: "classes_first",
-    label: "1st class reservation costs (overwrite)",
-    widget: "string",
+    name: "classes",
+    label: "Reservation Costs (override)",
+    widget: "object",
+    typeKey: "mode",
+    default: { mode: "default" },
     required: false,
-    param: { name: "classes.first" },
-  },
-  {
-    name: "classes_second",
-    label: "2nd class reservation costs (overwrite)",
-    widget: "string",
-    required: false,
-    param: { name: "classes.second" },
+    hint: "Default uses the selected booking platform’s costs. Custom overrides them. Hide suppresses them.",
+    types: [
+      {
+        name: "default",
+        label: "Default",
+        fields: [],
+      },
+      {
+        name: "custom",
+        label: "Custom",
+        fields: [
+          {
+            name: "first",
+            label: "1st class reservation costs (overwrite)",
+            widget: "string",
+            required: false,
+          },
+          {
+            name: "second",
+            label: "2nd class reservation costs (overwrite)",
+            widget: "string",
+            required: false,
+          },
+        ],
+      },
+      {
+        name: "hide",
+        label: "Hide",
+        fields: [],
+      },
+    ],
+    param: {
+      transform: function (value) {
+        if (!value) return [];
+        if (value.mode === "default") return [];
+        if (value.mode === "hide") return ["classes=nil"];
+        var params = [];
+        if (value.first)
+          params.push("classes.first=" + quoteParam(value.first));
+        if (value.second)
+          params.push("classes.second=" + quoteParam(value.second));
+        return params;
+      },
+    },
   },
   {
     name: "fip_50",
@@ -739,11 +785,19 @@ CMS.registerEditorComponent({
   fromBlock: function (match) {
     var p = parseHugoParams(match[1]);
     var rawId = p.id ? String(p.id) : "";
+    var hasClassOverrides = p["classes.first"] || p["classes.second"];
+    var classes = {
+      mode:
+        p.classes === "nil" ? "hide" : hasClassOverrides ? "custom" : "default",
+    };
+    if (classes.mode === "custom") {
+      classes.first = String(p["classes.first"] || "");
+      classes.second = String(p["classes.second"] || "");
+    }
     return {
       id: rawId,
       subtitle: String(p.subtitle || ""),
-      classes_first: String(p["classes.first"] || ""),
-      classes_second: String(p["classes.second"] || ""),
+      classes: classes,
       fip_50: String(p.fip_50 ?? ""),
       fip_75: String(p.fip_75 ?? ""),
       fip_global_fare: String(p.fip_global_fare ?? ""),

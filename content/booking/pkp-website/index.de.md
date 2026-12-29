@@ -2,14 +2,14 @@
 title: PKP Intercity Website / App
 description: Buchungsinformationen für die PKP Intercity Website und App.
 params:
-  fip_50: true
-  reservations: true
+  type: online
   classes:
     first: 3 PLN
     second: 3 PLN
+  fip_50: true
+  reservations: true
   booking_link: https://ebilet.intercity.pl/
   additional_info_link: https://www.intercity.pl/en/site/for-passengers/buy-a-ticket/where-to-buy-the-ticket/przejazdy-z-fip-en.html
-  type: online
 ---
 
 PKP Intercity bietet auch eine [App](https://www.intercity.pl/en/site/for-passengers/buy-a-ticket/ic-mobile-navigator.html) an, über welche FIP 50 Tickets gebucht werden können.
@@ -23,6 +23,7 @@ PKP Intercity verkauft online Fahrkarten mit FIP 50 Rabatt. Dazu muss während d
 Tickets mit FIP 50 Rabatt können nur für Verbindungen der PKP Intercity innerhalb Polens verkauft werden.
 
 ![PKP FIP 50 Buchen](pkp_fip_50.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -38,4 +39,5 @@ Anschließend muss die Anmeldung oder Registrierung für ein PKP Intercity Benut
 Bei Reisen mit einem FIP Freifahrtschein, muss dieser im Kundenkonto hinterlegt werden unter Angabe der Freifahrtscheinnummer und Gültigkeitszeitraum, damit die Reservierung erworben werden kann:
 
 ![PKP Freifahrt Hinterlegen](pkp_reservation_ticket.webp)
+
 {{% /booking-section %}}

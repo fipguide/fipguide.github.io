@@ -2,11 +2,11 @@
 title: Renfe Ticketschalter
 description: Buchungsinformationen für die Renfe Ticketschalter.
 params:
+  type: onsite
   fip_50: true
   fip_global_fare: true
-  additional_info_link: https://www.renfe.com/es/en/travel/informacion-util/where-to-buy
-  type: onsite
   fee: 5,5 %
+  additional_info_link: https://www.renfe.com/es/en/travel/informacion-util/where-to-buy
 aliases:
   - renfe_ticket_office
 ---
@@ -17,6 +17,7 @@ aliases:
 
 In den Verkaufsstellen der Renfe können alle reservierungspflichtigen Tickets zum Globalpreis gebucht werden. \
 Es fällt eine zusätzliche Gebühr in Höhe von 5,5 % des Fahrkartenpreises an.
+
 {{% /booking-section %}}
 
 {{% booking-section "fip_50" %}}
@@ -24,6 +25,7 @@ Es fällt eine zusätzliche Gebühr in Höhe von 5,5 % des Fahrkartenpreises an.
 ## FIP 50 Fahrkarten
 
 In den Verkaufsstellen der Renfe können alle Tickets ohne Reservierung (FIP 50) gebucht werden.
+
 {{% /booking-section %}}
 
 {{% highlight tip %}}

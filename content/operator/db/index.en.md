@@ -132,7 +132,7 @@ Trains to Italy require a surcharge and reservation from the Italian border. It 
 
 - 1st class: € 13
 - 2nd class: € 11
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Reservations
 
@@ -320,8 +320,8 @@ FIP 50 Tickets are considered _Flexpreis_ tickets and can therefore be cancelled
 
 {{% booking id="sncf-connect"
     subtitle="Only for SNCF employees and only for cross-border TGV connections"
-    reservations=false
     fip_75=nil
+    reservations=false
 /%}}
 
 ### Telephone

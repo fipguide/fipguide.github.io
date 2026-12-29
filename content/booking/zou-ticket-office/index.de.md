@@ -2,6 +2,7 @@
 title: ZOU! Ticketschalter
 description: Buchungsinformationen für die ZOU ! Ticketschalter.
 params:
+  type: onsite
   classes:
     first: 2 € / 16 €
     second: 2 € / 11 €
@@ -9,7 +10,6 @@ params:
   fip_75: true
   reservations: true
   additional_info_link: https://zou.maregionsud.fr/de/verkaufsstellen
-  type: onsite
 ---
 
 ZOU! ist die Marke des Tarifverbunds in der PACA‑Region (Provence‑Alpes‑Côte d’Azur) in Südost‑Frankreich. An ZOU! Ticketschaltern ist der Kauf von FIP rabattierten Fahrkarten und Reservierungen möglich.[^1] Die Konditionen sollten hierbei jenen der SNCF Ticketschalter entsprechen.

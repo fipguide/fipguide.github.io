@@ -2,6 +2,7 @@
 title: SNCF Ticketschalter
 description: Buchungsinformationen für die SNCF Ticketschalter.
 params:
+  type: onsite
   classes:
     first: 2 € / 16 €
     second: 2 € / 11 €
@@ -9,7 +10,6 @@ params:
   fip_75: true
   reservations: true
   additional_info_link: https://www.garesetconnexions.sncf/de/bahnhoefe-services
-  type: onsite
 ---
 
 Ticketschalter der SNCF werden SNCF Connect Shops genannt und befinden sich an allen größeren Bahnhöfen in Frankreich. Dort können Fahrkarten für inländische und internationale Reisen gekauft werden. Die Ticketschalter haben oftmals eingeschränkte Öffungszeiten, die vor einem Besuch überprüft werden sollten. Für Reisen innerhalb Frankreichs können auch Upgrades von der 2. Klasse in die 1. Klasse gekauft werden. Dabei muss die Differenz gezahlt werden.
@@ -26,7 +26,8 @@ Wenn das Personal am Ticketschalter unsicher ist, welchen Tarifcode es verwenden
 - Aktive Mitarbeitende und deren Angehörige (außer GB National Rail), Personen im Ruhestand — CF54 : Upgrade mit FIP 50 Ticket auf die 1. Klasse + obligatorische Reservierung in Zügen.
 - Aktive Mitarbeitende und deren Angehörige (nur GB National Rail) — CF77 : FIP 75 Ticket (75% Rabatt) + obligatorische Reservierung in Zügen.
 - Aktive Mitarbeitende und deren Angehörige (nur GB National Rail) — CF78 : Upgrade mit FIP 75 Ticket auf die 1. Klasse + obligatorische Reservierung in Zügen.
-  {{% /booking-section %}}
+
+{{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
 
@@ -38,6 +39,7 @@ Wenn das Personal am Ticketschalter unsicher ist, welchen Tarifcode es verwenden
 
 - FIP Freifahrtschein — CF70: Nur Reservierungskauf.
 - FIP Freifahrtschein — CF71: Upgrade der FIP Freifahrtschein-Reservierung auf die 1. Klasse.
-  {{% /booking-section %}}
+
+{{% /booking-section %}}
 
 [^1]: [Rail Delivery Group](https://www.raildeliverygroup.com/rst/europe-and-fip/countries/469782262-france.html)

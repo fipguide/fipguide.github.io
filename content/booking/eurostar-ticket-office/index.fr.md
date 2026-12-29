@@ -2,8 +2,8 @@
 title: Guichet Eurostar
 description: Informations sur la réservation aux guichets Eurostar.
 params:
-  fip_global_fare: true
   type: onsite
+  fip_global_fare: true
 ---
 
 ## Tarif Global FIP

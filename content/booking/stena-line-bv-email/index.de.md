@@ -2,13 +2,13 @@
 title: Stena Line BV E-Mail
 description: Buchungsinformationen für die Buchung per E-Mail bei Stena Line BV
 params:
+  type: email
   fip_50: true
   reservations: true
-  type: email
   email_templates:
     fip_50:
-      to: "contact.nl@stenaline.com"
-      subject: "FIP 50 Ticket booking request"
+      to: contact.nl@stenaline.com
+      subject: FIP 50 Ticket booking request
       body: |-
         Hello,
 
@@ -41,8 +41,8 @@ params:
 
         [Dein Name]
     reservations:
-      to: "contact.nl@stenaline.com"
-      subject: "Reservation booking request"
+      to: contact.nl@stenaline.com
+      subject: Reservation booking request
       body: |-
         Hello,
 
@@ -71,7 +71,6 @@ params:
         Kind regards,
 
         [Dein Name]
-
 aliases:
   - stena-line-email
 ---
@@ -99,6 +98,7 @@ Die Bezahlung über pay per link ist nur am selben Tag möglich, an dem die ents
 ## FIP 50 Fahrkarten
 
 FIP 50 Tickets können gebucht werden.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -110,4 +110,5 @@ Kabinenreservierungen sind erhältlich und bei Übernachtfahrten obligatorisch.
 {{< highlight important >}}
 Für Reservierungen ist außerdem die Nummer des Stena Line BV FIP Freifahrtscheins erforderlich, der bei der Fahrt genutzt werden soll. Eine Buchung ist daher erst möglich, sobald der FIP Freifahrtschein vorliegt.
 {{< /highlight >}}
+
 {{% /booking-section %}}

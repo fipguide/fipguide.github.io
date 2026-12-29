@@ -402,7 +402,6 @@ de-bsb:
     operators:
       - id: db
   b:
-    country:
     operators:
       - id: bsb
   points:
@@ -470,7 +469,6 @@ de-eurostar:
     operators:
       - id: db
   b:
-    country:
     operators:
       - id: eurostar
   points:
@@ -783,7 +781,6 @@ fr-eurostar:
     operators:
       - id: sncf
   b:
-    country:
     operators:
       - id: eurostar
   points:

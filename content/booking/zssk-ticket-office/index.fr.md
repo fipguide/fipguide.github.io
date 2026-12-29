@@ -2,13 +2,13 @@
 title: Guichet ZSSK
 description: Informations de réservation aux guichets ZSSK.
 params:
+  type: onsite
   classes:
     first: 2 €
     second: 1 €
   fip_50: true
   reservations: true
   additional_info_link: https://www.zssk.sk/en/sales-points-and-reservations/
-  type: onsite
 aliases:
   - zssk_ticket_office
 ---
@@ -20,6 +20,7 @@ En Slovaquie, il existe un large réseau de guichets, même dans les petites gar
 ## Billets FIP 50
 
 Les Billets FIP 50 pour les trajets intérieurs peuvent être achetés aux guichets de la ZSSK.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -27,4 +28,5 @@ Les Billets FIP 50 pour les trajets intérieurs peuvent être achetés aux guich
 ## Réservations
 
 Les réservations peuvent être effectuées pour toutes les liaisons nationales aux guichets de la ZSSK.
+
 {{% /booking-section %}}

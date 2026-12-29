@@ -2,10 +2,10 @@
 title: Ffestiniog Travel Téléphone
 description: Informations de réservation pour la hotline de Ffestiniog Travel.
 params:
-  fee: 12 % p/p (min. 5 £, max. 60 £)
+  type: phone
   fip_50: true
   fip_global_fare: true
-  type: phone
+  fee: 12 % p/p (min. 5 £, max. 60 £)
 ---
 
 Ffestiniog Travel a un accès direct aux systèmes de réservation de nombreux opérateurs ferroviaires et peut proposer des billets pour de nombreux trains en Europe.[^1]
@@ -23,6 +23,7 @@ Pour réserver des billets par téléphone, vous devez d’abord envoyer une pho
 ## Tarif Global FIP
 
 Des billets au Tarif Global FIP pour Eurostar peuvent être achetés via la hotline de Ffestiniog Travel.
+
 {{% /booking-section %}}
 
 {{% satellite /%}}

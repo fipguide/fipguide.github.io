@@ -1,10 +1,10 @@
 ---
-title: "Guichet ŽRS"
-description: "Informations de réservation pour les guichets ŽRS."
+title: Guichet ŽRS
+description: Informations de réservation pour les guichets ŽRS.
 params:
+  type: onsite
   fip_50: true
-  additional_info_link: "https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude"
-  type: "onsite"
+  additional_info_link: https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude
 ---
 
 Les guichets de la ŽRS ne se trouvent que dans les gares les plus importantes.
@@ -18,6 +18,7 @@ Au guichet ŽRS, les billets FIP 50 peuvent être achetés pour des voyages en t
 {{< highlight inofficial >}}
 Il est probable que les guichets qui vendent des billets Interrail proposent également des billets FIP. Ces guichets sont listés sur le [site de la ŽRS](https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude).
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ Il est probable que les guichets qui vendent des billets Interrail proposent ég
 ## Réservations
 
 Nous ne savons pas actuellement si des réservations sont proposées.
+
 {{% /booking-section %}}

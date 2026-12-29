@@ -1,5 +1,5 @@
 ---
-title: "SNCF Voyageurs"
+title: SNCF Voyageurs
 ---
 
 ## Validity Period of the FIP Card

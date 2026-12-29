@@ -14,8 +14,7 @@ params:
     - it-ch
     - fr-ch
   border_points_footnotes:
-    - "[>] = In Richtung (z. B. Locarno [> Domodossola] = Locarno ist der Grenzpunkt
-      in Richtung Domodossola)"
+    - "[>] = In Richtung (z. B. Locarno [> Domodossola] = Locarno ist der Grenzpunkt in Richtung Domodossola)"
 content_images:
   - image.webp
 ---

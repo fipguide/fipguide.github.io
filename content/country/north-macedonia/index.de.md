@@ -1,5 +1,5 @@
 ---
-title: "Nordmazedonien"
+title: Nordmazedonien
 params:
   border_points:
     - rs-mk
@@ -13,8 +13,7 @@ content_images:
 
 In Nordmazedonien wird der Schienenverkehr von der staatlichen Eisenbahngesellschaft [Železnici na Republika Severna Makedonija (ŽRSM)](/operator/zrsm) betrieben.
 
-{{< identify-operator sources="zrsm-website" >}}
-{{< /identify-operator >}}
+{{< identify-operator sources="zrsm-website" />}}
 
 ## Wissenswertes
 

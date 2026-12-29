@@ -1,5 +1,5 @@
 ---
-title: "NS"
+title: NS
 ---
 
 ## FIP Freifahrtschein
