@@ -7,9 +7,9 @@ content_images:
   - image.webp
 ---
 
-Hrvatske željeznice (HŽ) ist die staatliche Eisenbahngesellschaft Kroatiens und der Hauptbetreiber des Personenverkehrs im gesamten nationalen Netz. Sie betreibt den Großteil des Regional- und Fernverkehrs in Kroatien und verbindet die die wichtigsten Städte des Landes wie Zagreb, Split, Rijeka und Osijek miteinander.
+Hrvatske Željeznice Putnički Prijevoz (HŽPP) ist die staatliche Eisenbahngesellschaft Kroatiens und der Hauptbetreiber des Personenverkehrs im gesamten nationalen Netz. Sie betreibt den Großteil des Regional- und Fernverkehrs in Kroatien und verbindet die die wichtigsten Städte des Landes wie Zagreb, Split, Rijeka und Osijek miteinander.
 
-HŽ stellt außerdem in Kooperation mit den Partnerbahnen die internationalen Verbindungen von Kroatien in andere europäische Länder sicher, insbesondere nach Slowenien, Österreich, Ungarn und Deutschland.
+HŽPP stellt außerdem in Kooperation mit den Partnerbahnen die internationalen Verbindungen von Kroatien in andere europäische Länder sicher, insbesondere nach Slowenien, Österreich, Ungarn und Deutschland.
 
 ## Zusammenfassung
 
@@ -125,7 +125,7 @@ Regionalzüge, die an allen Bahnhöfen halten. Sie stellen die lokalen und regio
     reservation_possible=false
 %}}
 
-FIP Vergünstigungen sind nicht gültig auf Busverbindungen der HŽ. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
+FIP Vergünstigungen sind nicht gültig auf Busverbindungen der HŽPP. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
 
 {{< highlight inofficial >}}
 Der Bus zwischen Rijeka und Lupoglav ist nach eigener Erfahrung auch mit FIP-Ermäßigungen nutzbar, obwohl hier eigentlich aufgrund nicht vorhandener Bahnstrecke kein Zug ersetzt wird.
@@ -163,7 +163,7 @@ Nationale FIP Tickets können nur im Zug erworben werden, wenn der Einstieg an e
 | {{< icon "child_care" >}} 6-11 Jahre | 50 % Ermäßigung[^1] |
 | {{< icon "person" >}} ab 12 Jahre    | Regulärer Preis[^1] |
 
-HŽ bietet weitere Ermäßigungen für Senioren, Gruppen oder punktuelle Aktionen.
+HŽPP bietet weitere Ermäßigungen für Senioren, Gruppen oder punktuelle Aktionen.
 
 ## Tarifliche Besonderheiten
 
@@ -182,7 +182,7 @@ Das Gepäck darf nicht mehr als 30 kg wiegen. Für Gepäck, das nicht über oder
 ## Empfehlungen
 
 {{% highlight tip %}}
-Die HŽ ist quasi der einzige Betreiber im Schienenverkehr in Kroatien. Dadurch ist FIP hier sehr gut nutzbar. Jedoch werden längst nicht mehr alle Strecken befahren und die Anzahl der Züge auf den verbliebenen Routen oft sehr überschaubar. Eine genaue Planung ist daher unbedingt zu empfehlen. Besonders die Verbindungen von und in die Hauptstadt Zagreb sind oft noch ganz gut. Empfehlenswert sind sicherlich auch die wenigen grenzüberschreitenden Verbindungen nach Slowenien, Ungarn und Bosnien und Herzegowina.
+Die HŽPP ist quasi der einzige Betreiber im Schienenverkehr in Kroatien. Dadurch ist FIP hier sehr gut nutzbar. Jedoch werden längst nicht mehr alle Strecken befahren und die Anzahl der Züge auf den verbliebenen Routen oft sehr überschaubar. Eine genaue Planung ist daher unbedingt zu empfehlen. Besonders die Verbindungen von und in die Hauptstadt Zagreb sind oft noch ganz gut. Empfehlenswert sind sicherlich auch die wenigen grenzüberschreitenden Verbindungen nach Slowenien, Ungarn und Bosnien und Herzegowina.
 {{% /highlight %}}
 
 ## Quellen

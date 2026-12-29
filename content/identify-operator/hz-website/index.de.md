@@ -1,7 +1,7 @@
 ---
-title: Hrvatske željeznice (HŽ) Website
+title: Hrvatske željeznice (HŽPP) Website
 params:
   url: https://www.hzpp.hr/en
 ---
 
-Alle von den Hrvatske željeznice (HŽ) betriebenen Zugverbindungen sind in der Verbindungsauskunft enthalten.
+Alle von den Hrvatske željeznice (HŽPP) betriebenen Zugverbindungen sind in der Verbindungsauskunft enthalten.

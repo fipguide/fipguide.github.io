@@ -34,7 +34,7 @@ L'infrastructure est en cours de modernisation partielle, tandis qu'il existe to
 | Ukraine (UZ)                                                  | Záhony (Gr)                                                                          |
 | [Roumanie](/country/romania) ([CFR](/operator/cfr))           | Biharkeresztes (fr), Curtici (Gr), Nyirábrány (Gr), Salonta (Gr)                     |
 | [Serbie](/country/serbia) ([SV](/operator/sv))                | Röszke (Gr), Subotica (Gr)                                                           |
-| Croatie (HŽ)                                                  | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
+| Croatie (HŽPP)                                                | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
 | [Slovénie](/country/slovenia) ([SŽ](/operator/sz))            | Hodos (Gr)                                                                           |
 | [Autriche](/country/austria) ([ÖBB](/operator/oebb))          | Hegyshalom (Gr), Sopron                                                              |
 | [Autriche](/country/austria) ([GySEV](/operator/gysev))       | Pamhagen (Gr), Szentgotthárd, Sopron                                                 |
@@ -59,7 +59,7 @@ Budapest peut être atteinte de Belgrade avec deux changements (Subotica et Szeg
 
 La Hongrie est accessible en train de Croatie via les passages frontaliers de Gyékényes et Letenye. Ces trains relient en particulier Zagreb à Budapest et représentent une connexion importante entre les deux pays.
 
-Pour l'utilisation avec FIP sur ces itinéraires, soit un billet FIP à tarif réduit, soit des Coupons FIP de MÁV et HŽ sont requis. Pour les trains internationaux, en particulier les connexions InterCity et EuroCity, une réservation est généralement requise.
+Pour l'utilisation avec FIP sur ces itinéraires, soit un billet FIP à tarif réduit, soit des Coupons FIP de MÁV et HŽPP sont requis. Pour les trains internationaux, en particulier les connexions InterCity et EuroCity, une réservation est généralement requise.
 
 ### Slovénie
 

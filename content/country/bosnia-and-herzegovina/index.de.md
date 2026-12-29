@@ -28,16 +28,16 @@ Die Strecke zwischen Sarajevo und Mostar verbindet nicht nur die zwei touristisc
 {{% expander "Grenzpunkte" border %}}
 | Land | Grenzpunkte |
 | --- | --- |
-| [Kroatien](/country/croatia) ([HŽ](/operator/hzpp)) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
+| [Kroatien](/country/croatia) ([HŽPP](/operator/hzpp)) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
 | [Serbien](/country/serbia) ([SV](/operator/sv)) | Zvornik |
 
 {{% /expander %}}
 
 ### Kroatien
 
-Von dem kroatischen Bahnhof Ploče, der nicht mit dem restlichen kroatischen Schienennetz verbunden ist, fährt zu bestimmten Zeiten im Jahr an einzelnen Tagen in der Woche ein Zug nach Sarajevo. Um diesen nutzen zu können, braucht es entweder FIP Freifahrtscheine der kroatischen HŽ sowie der bosnischen ŽFBH oder ein durchgehendes FIP rabattiertes Ticket.
+Von dem kroatischen Bahnhof Ploče, der nicht mit dem restlichen kroatischen Schienennetz verbunden ist, fährt zu bestimmten Zeiten im Jahr an einzelnen Tagen in der Woche ein Zug nach Sarajevo. Um diesen nutzen zu können, braucht es entweder FIP Freifahrtscheine der kroatischen HŽPP sowie der bosnischen ŽFBH oder ein durchgehendes FIP rabattiertes Ticket.
 
-Die weiteren Grenzübergänge werden aktuell nicht befahren. Eine Möglichkeit ist es bis zum kroatischen Bahnhof Volinja und dann z. B. per Taxi zum ersten bosnischen Bahnhof Dobrljin zu fahren. Ab dort verkehren sehr wenige Züge der ŽRS. Ob hier ein sinnvoller Anschluss möglich ist, ist daher vor der Fahrt zu prüfen. Ab Februar 2027 soll es auch wieder eine grenzüberschreitende Verbindung vom kroatischen Volinja nach Bosnien und Herzeogowina geben[^1]. Hierfür wären entweder FIP Freifahrtscheine der kroatischen HŽ sowie der bosnischen ŽRS oder ein durchgehendes FIP rabattiertes Ticket nötig. Aufgrund von aktuellen Überlegungen der ŽRS den Zugverkehr komplett einzustellen ist jedoch sehr fraglich, ob diese neue Verbindung zustande kommt.[^2]
+Die weiteren Grenzübergänge werden aktuell nicht befahren. Eine Möglichkeit ist es bis zum kroatischen Bahnhof Volinja und dann z. B. per Taxi zum ersten bosnischen Bahnhof Dobrljin zu fahren. Ab dort verkehren sehr wenige Züge der ŽRS. Ob hier ein sinnvoller Anschluss möglich ist, ist daher vor der Fahrt zu prüfen. Ab Februar 2027 soll es auch wieder eine grenzüberschreitende Verbindung vom kroatischen Volinja nach Bosnien und Herzeogowina geben[^1]. Hierfür wären entweder FIP Freifahrtscheine der kroatischen HŽPP sowie der bosnischen ŽRS oder ein durchgehendes FIP rabattiertes Ticket nötig. Aufgrund von aktuellen Überlegungen der ŽRS den Zugverkehr komplett einzustellen ist jedoch sehr fraglich, ob diese neue Verbindung zustande kommt.[^2]
 
 ### Serbien
 

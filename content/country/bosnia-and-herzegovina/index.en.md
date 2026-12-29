@@ -28,14 +28,14 @@ The Sarajevo–Mostar route connects not only the two most popular cities in the
 {{% expander "Border Points" border %}}
 | Country | Border Points |
 | --- | --- |
-| Croatia (HŽ) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
+| Croatia (HŽPP) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
 | [Serbia](/country/serbia) ([SV](/operator/sv)) | Zvornik |
 
 {{% /expander %}}
 
 ### Croatia
 
-From the Croatian station of Ploče, which is not connected to the rest of the Croatian rail network, a train runs at certain times of the year on certain days of the week to Sarajevo. To use it, you need either FIP Coupons of Croatian HŽ and Bosnian ŽFBH, or a through FIP discounted ticket.
+From the Croatian station of Ploče, which is not connected to the rest of the Croatian rail network, a train runs at certain times of the year on certain days of the week to Sarajevo. To use it, you need either FIP Coupons of Croatian HŽPP and Bosnian ŽFBH, or a through FIP discounted ticket.
 
 The other border crossings are not currently served. One option is to travel to the Croatian station of Volinja and then, for example, take a taxi to the first Bosnian station of Dobrljin. Very few ŽRS trains run from there. Whether a sensible connection is possible must therefore be checked before travelling.
 

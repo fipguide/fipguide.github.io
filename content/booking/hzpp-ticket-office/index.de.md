@@ -15,7 +15,7 @@ params:
 
 ## FIP 50 Fahrkarten
 
-FIP 50 Tickets können an den HŽ Ticketschaltern in Kroatien gekauft werden.
+FIP 50 Tickets können an den HŽPP Ticketschaltern in Kroatien gekauft werden.
 
 {{% /booking-section %}}
 
@@ -23,7 +23,7 @@ FIP 50 Tickets können an den HŽ Ticketschaltern in Kroatien gekauft werden.
 
 ## FIP Globalpreis
 
-Tickets zum FIP Globalpreis können an den HŽ Ticketschaltern für internationale Verbindungen gekauft werden.
+Tickets zum FIP Globalpreis können an den HŽPP Ticketschaltern für internationale Verbindungen gekauft werden.
 
 {{% /booking-section %}}
 

@@ -36,7 +36,7 @@ The trains in Serbia are mostly older and less modern, away from the main routes
 | [North Macedonia](/country/north-macedonia) ([ŽRSM](/operator/zrsm))                                      | Tabanovci (fr) (Serbian: Табановце; Albanian: Tabanoc) |
 | [Montenegro](/country/montenegro) ([ŽPCG](/operator/zpcg))                                                | Bijelo Polje (Gr)                                      |
 | [Bosnia and Herzegovina](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Zvornik                                                |
-| Croatia (HŽ)                                                                                              | Erdut (Gr) (Serbian: Ердут), Šid (Gr) (Serbian: Шид)   |
+| Croatia (HŽPP)                                                                                            | Erdut (Gr) (Serbian: Ердут), Šid (Gr) (Serbian: Шид)   |
 
 {{% /expander %}}
 

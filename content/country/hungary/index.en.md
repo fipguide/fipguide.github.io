@@ -34,7 +34,7 @@ The infrastructure is being partially modernized, while there are still routes w
 | Ukraine (UZ)                                                 | Záhony (Gr)                                                                          |
 | [Romania](/country/romania) ([CFR](/operator/cfr))           | Biharkeresztes (fr), Curtici (Gr), Nyirábrány (Gr), Salonta (Gr)                     |
 | [Serbia](/country/serbia) ([SV](/operator/sv))               | Röszke (Gr), Subotica (Gr)                                                           |
-| Croatia (HŽ)                                                 | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
+| Croatia (HŽPP)                                               | Koprivnica (Gr), Kotoriba (Gr), Magyarbóly (Gr)                                      |
 | [Slovenia](/country/slovenia) ([SŽ](/operator/sz))           | Hodos (Gr)                                                                           |
 | [Austria](/country/austria) ([ÖBB](/operator/oebb))          | Hegyshalom (Gr), Sopron                                                              |
 | [Austria](/country/austria) ([GySEV](/operator/gysev))       | Pamhagen (Gr), Szentgotthárd, Sopron                                                 |
@@ -59,7 +59,7 @@ Budapest can be reached from Belgrade with two changes (Subotica and Szeged). Th
 
 Hungary is accessible by train from Croatia via the Gyékényes and Letenye border crossings. These trains connect in particular Zagreb with Budapest and represent an important connection between the two countries.
 
-For use with FIP on these routes, either a FIP discount ticket or FIP Coupons from MÁV and HŽ are required. For international trains, in particular InterCity and EuroCity connections, a reservation is usually required.
+For use with FIP on these routes, either a FIP discount ticket or FIP Coupons from MÁV and HŽPP are required. For international trains, in particular InterCity and EuroCity connections, a reservation is usually required.
 
 ### Slovenia
 
