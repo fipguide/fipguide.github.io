@@ -1,6 +1,6 @@
 ---
-title: Hrvatske željeznice Website
-description: Buchungsinformationen für die Hrvatske željeznice Website.
+title: Hrvatske Željeznice Putnički Prijevoz Website
+description: Buchungsinformationen für die Hrvatske Željeznice Putnički Prijevoz Website.
 params:
   classes:
     first: 1,06 €

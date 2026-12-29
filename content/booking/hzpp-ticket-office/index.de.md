@@ -1,6 +1,6 @@
 ---
-title: Hrvatske željeznice Ticketschalter
-description: Buchungsinformationen für die Hrvatske željeznice Ticketschalter.
+title: Hrvatske Željeznice Putnički Prijevoz Ticketschalter
+description: Buchungsinformationen für die Hrvatske Željeznice Putnički Prijevoz Ticketschalter.
 params:
   classes:
     first: 1,06 €

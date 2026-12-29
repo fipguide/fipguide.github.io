@@ -7,9 +7,9 @@ content_images:
   - image.webp
 ---
 
-Hrvatske Željeznice Putnički Prijevoz (HŽPP) ist die staatliche Eisenbahngesellschaft Kroatiens und der Hauptbetreiber des Personenverkehrs im gesamten nationalen Netz. Sie betreibt den Großteil des Regional- und Fernverkehrs in Kroatien und verbindet die die wichtigsten Städte des Landes wie Zagreb, Split, Rijeka und Osijek miteinander.
+Hrvatske Željeznice Putnički Prijevoz Putnički Prijevoz (HŽPP) ist die staatliche Eisenbahngesellschaft Kroatiens und der Hauptbetreiber des Personenverkehrs im gesamten nationalen Netz. Sie betreibt den Großteil des Regional- und Fernverkehrs in Kroatien und verbindet die wichtigsten Städte des Landes wie Zagreb, Split, Rijeka und Osijek miteinander.
 
-HŽPP stellt außerdem in Kooperation mit den Partnerbahnen die internationalen Verbindungen von Kroatien in andere europäische Länder sicher, insbesondere nach Slowenien, Österreich, Ungarn und Deutschland.
+HŽPP stellt außerdem in Kooperation mit Partnerbahnen die internationalen Verbindungen von Kroatien in andere europäische Länder sicher, insbesondere nach Slowenien, Österreich, Ungarn und Deutschland.
 
 ## Zusammenfassung
 
@@ -25,12 +25,11 @@ HŽPP stellt außerdem in Kooperation mit den Partnerbahnen die internationalen 
 ## Zugkategorien und Reservierungen
 
 {{% train-category
-id="intercity"
-title="Intercity (IC)"
-type="highspeed"
-fip_accepted=true
-reservation_required=true
-reservation_possible=true
+    id="intercity"
+    title="InterCity (IC)"
+    type="highspeed"
+    fip_accepted=true
+    reservation="required"
 %}}
 
 Die InterCity Züge verbinden die wichtigsten kroatischen Städte wie Zagreb, Split, Rijeka und Osijek. Sie stellen die nationalen Langstreckenfahrten mit einer begrenzten Anzahl an Halten sicher.
@@ -46,8 +45,7 @@ Auf den InterCity Zügen ist eine Reservierung verpflichtend. Die Tickets könne
     title="EuroCity (EC)"
     type="highspeed"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=true
+    reservation="possible"
 %}}
 
 Vergleichsweise schnelle internationale Fernzüge, die Kroatien mit Slowenien, Österreich oder Deutschland verbinden.
@@ -63,8 +61,7 @@ Es besteht keine Reservierungspflicht.
     title="EuroNight (EN)"
     type="sleeper"
     fip_accepted=true
-    reservation_required=true
-    reservation_possible=true
+    reservation="required"
 %}}
 
 Internationale Nachtzüge nach Slowenien, Österreich und Deutschland sowie saisonal auch in andere Länder. Die Züge bieten Schlaf- und Liegewagen sowie Sitzwagen an und werden im Ausland in Kooperation mit anderen Bahngesellschaften betrieben.
@@ -82,8 +79,6 @@ Für EuroNight-Züge können Reservierungen/Aufpreise für Schlaf- und Liegewage
     title="Brzi (B)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=unknown
 %}}
 
 Schnellere Regionalzüge, die innerhalb des Landes und teilweise auch grenzüberschreitend (z. B. nach Bosnien und Herzegowina) verkehren.
@@ -95,8 +90,7 @@ Schnellere Regionalzüge, die innerhalb des Landes und teilweise auch grenzüber
     title="Ubrzani (UB)"
     type="regional"
     fip_accepted=true
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 Regionalzüge, die nicht an allen Bahnhöfen halten, aber langsamer als die Brzi sind.
@@ -104,12 +98,11 @@ Regionalzüge, die nicht an allen Bahnhöfen halten, aber langsamer als die Brzi
 {{% /train-category %}}
 
 {{% train-category
-id="p"
-title="Putnički (P)"
-type="regional"
-fip_accepted=true
-reservation_required=false
-reservation_possible=false
+    id="p"
+    title="Putnički (P)"
+    type="regional"
+    fip_accepted=true
+    reservation="not-possible"
 %}}
 
 Regionalzüge, die an allen Bahnhöfen halten. Sie stellen die lokalen und regionalen Verbindungen im ganzen Land sicher.
@@ -121,8 +114,7 @@ Regionalzüge, die an allen Bahnhöfen halten. Sie stellen die lokalen und regio
     title="Bus"
     type="bus"
     fip_accepted=partially
-    reservation_required=false
-    reservation_possible=false
+    reservation="not-possible"
 %}}
 
 FIP Vergünstigungen sind nicht gültig auf Busverbindungen der HŽPP. In Bussen des Schienenersatzverkehrs gelten FIP Vergünstigungen, wenn sie einen Zug ersetzen, in dem FIP gültig gewesen wäre.
@@ -182,7 +174,7 @@ Das Gepäck darf nicht mehr als 30 kg wiegen. Für Gepäck, das nicht über oder
 ## Empfehlungen
 
 {{% highlight tip %}}
-Die HŽPP ist quasi der einzige Betreiber im Schienenverkehr in Kroatien. Dadurch ist FIP hier sehr gut nutzbar. Jedoch werden längst nicht mehr alle Strecken befahren und die Anzahl der Züge auf den verbliebenen Routen oft sehr überschaubar. Eine genaue Planung ist daher unbedingt zu empfehlen. Besonders die Verbindungen von und in die Hauptstadt Zagreb sind oft noch ganz gut. Empfehlenswert sind sicherlich auch die wenigen grenzüberschreitenden Verbindungen nach Slowenien, Ungarn und Bosnien und Herzegowina.
+Die HŽPP ist quasi der einzige Betreiber im Schienenverkehr in Kroatien. Dadurch ist FIP hier sehr gut nutzbar. Jedoch werden längst nicht mehr alle Strecken befahren und die Anzahl der Züge auf den verbliebenen Routen ist oft sehr überschaubar. Eine genaue Planung ist daher unbedingt zu empfehlen. Besonders die Verbindungen von und in die Hauptstadt Zagreb sind oft noch ganz gut. Empfehlenswert sind sicherlich auch die wenigen grenzüberschreitenden Verbindungen nach Slowenien, Ungarn und Bosnien und Herzegowina.
 {{% /highlight %}}
 
 ## Quellen

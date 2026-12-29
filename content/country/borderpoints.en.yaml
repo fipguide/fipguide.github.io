@@ -187,9 +187,9 @@ ba-hr:
       - id: zrs
   b:
     country:
-      label: Croatia
+      id: croatia
     operators:
-      - label: HŽ
+      - id: hzpp
   points:
     - Brčko (Gr)
     - Martin Brod (Gr)
@@ -622,9 +622,9 @@ hu-hr:
       - id: mav
   b:
     country:
-      label: Croatia
+      id: croatia
     operators:
-      - label: HŽ
+      - id: hzpp
   points:
     - Koprivnica (Gr)
     - Kotoriba (Gr)
@@ -1081,9 +1081,9 @@ rs-hr:
       - id: sv
   b:
     country:
-      label: Croatia
+      id: croatia
     operators:
-      - label: HŽ
+      - id: hzpp
   points:
     - "Erdut (Gr) (Serbian: Ердут)"
     - "Šid (Gr) (Serbian: Шид)"
@@ -1095,9 +1095,9 @@ si-hr:
       - id: sz
   b:
     country:
-      label: Croatia
+      id: croatia
     operators:
-      - label: HŽ
+      - id: hzpp
   points:
     - Buzet (Gr)
     - Čakovec (Gr)

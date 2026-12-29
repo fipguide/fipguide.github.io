@@ -1,6 +1,6 @@
 ---
-title: Guichet Hrvatske željeznice
-description: Informations de réservation pour les guichets Hrvatske željeznice.
+title: Guichet Hrvatske Željeznice Putnički Prijevoz
+description: Informations de réservation pour les guichets Hrvatske Željeznice Putnički Prijevoz.
 params:
   classes:
     first: 1,06 €
