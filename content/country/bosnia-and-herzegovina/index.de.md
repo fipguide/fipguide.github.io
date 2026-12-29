@@ -28,7 +28,7 @@ Die Strecke zwischen Sarajevo und Mostar verbindet nicht nur die zwei touristisc
 {{% expander "Grenzpunkte" border %}}
 | Land | Grenzpunkte |
 | --- | --- |
-| [Kroatien](/country/croatia) ([HŽ](/operator/hz)) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
+| [Kroatien](/country/croatia) ([HŽ](/operator/hzpp)) | Brčko (Gr), Martin Brod (Gr), Metković (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
 | [Serbien](/country/serbia) ([SV](/operator/sv)) | Zvornik |
 
 {{% /expander %}}
@@ -50,4 +50,5 @@ Es gibt derzeit keine direkte Schienenverbindung zwischen Montenegro und Bosnien
 ## Quellen
 
 [^1]: [News der ŽRS zum Fahrplanwechsel 2027](https://zrs-rs.com/vijesti/novi-zel%D1%98eznicki-red-voznje-2026-27-stupa-na-snagu-13-decembra-6a484)
+
 [^2]: [News-Artikel zur geplanten Einstellung des Zugverkehrs bei der ŽRS](https://seenews.com/news/bosnias-serb-republic-to-scrap-passenger-rail-transport-report-1307484)

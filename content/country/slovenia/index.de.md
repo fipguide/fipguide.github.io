@@ -28,12 +28,12 @@ Die schönste Bahnstrecke des Landes ist die Wocheinerbahn von Jesenice nach Nov
 
 {{% expander "Grenzpunkte" border %}}
 
-| Land                                                   | Grenzpunkte                                                                                                          |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| [Italien](/country/italy) ([FS](/operator/fs))         | Nova Gorica (fr), Villa-Opicina (fr) (Sloweenisch: Opčine, Triestisch: Opcina)                                       |
-| [Kroatien](/country/croatia) ([HŽ](/operator/hz))                                          | Buzet (Gr), Čakovec (Gr), Dobova (Gr), Kumrovec (Gr), Metlika (Gr), Mursko Središće (Gr), Rogatec (Gr), Šapjane (Gr) |
-| [Österreich](/country/austria) ([ÖBB](/operator/oebb)) | Bleiburg (Gr) (Slowenisch: Pliberk), Jesenice (Gr) (Deutsch: Assling), Spielfeld (Gr) (Slowenisch: Špilje)           |
-| [Ungarn](/country/hungary) ([MÁV](/operator/mav), [GySEV](/operator/gysev))                 | Hodoš (Gr) (auch Őrihodos genannt)                                                                                   |
+| Land                                                                        | Grenzpunkte                                                                                                          |
+| --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| [Italien](/country/italy) ([FS](/operator/fs))                              | Nova Gorica (fr), Villa-Opicina (fr) (Sloweenisch: Opčine, Triestisch: Opcina)                                       |
+| [Kroatien](/country/croatia) ([HŽ](/operator/hzpp))                         | Buzet (Gr), Čakovec (Gr), Dobova (Gr), Kumrovec (Gr), Metlika (Gr), Mursko Središće (Gr), Rogatec (Gr), Šapjane (Gr) |
+| [Österreich](/country/austria) ([ÖBB](/operator/oebb))                      | Bleiburg (Gr) (Slowenisch: Pliberk), Jesenice (Gr) (Deutsch: Assling), Spielfeld (Gr) (Slowenisch: Špilje)           |
+| [Ungarn](/country/hungary) ([MÁV](/operator/mav), [GySEV](/operator/gysev)) | Hodoš (Gr) (auch Őrihodos genannt)                                                                                   |
 
 {{% /expander %}}
 

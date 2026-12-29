@@ -36,7 +36,7 @@ Die Züge in Serbien sind abseits der Hauptstrecken meist eher älter und wenige
 | [Nordmazedonien](/country/north-macedonia) ([ŽRSM](/operator/zrsm))                                        | Tabanovci (fr) (Serbisch: Табановце; Albanisch: Tabanoc) |
 | [Montenegro](/country/montenegro) ([ŽPCG](/operator/zpcg))                                                 | Bijelo Polje (Gr)                                        |
 | [Bosnien und Herzegowina](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Zvornik                                                  |
-| [Kroatien](/country/croatia) ([HŽ](/operator/hz))                                                                                              | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид)   |
+| [Kroatien](/country/croatia) ([HŽ](/operator/hzpp))                                                        | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид)   |
 
 {{% /expander %}}
 

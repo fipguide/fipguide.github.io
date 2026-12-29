@@ -1,15 +1,17 @@
 ---
-draft: false
-title: "Kroatien"
-country: "croatia"
+title: Kroatien
+country: croatia
 params:
   operators_without_fip:
     - Optima Express
+content_images:
+  - image.webp
+  - image2.webp
 ---
 
 ## FIP Nutzung
 
-In Kroatien wird FIP bei der staatlichen Eisenbahngesellschaft [Hrvatske željeznice (HŽ)](/operator/hz) akzeptiert. FIP 50 Tickets, die eine Ermäßigung von 50 % auf den Regelpreis bieten, können an den HŽ Ticketschaltern oder direkt im Zug gekauft werden, wenn im Bahnhof kein Schalter verfügbar ist. Reservierungen sind für InterCity (IC) Züge sowie für die internationalen EuroCity (EC) und EuroNight (EN) Züge verpflichtend. Auf einigen internationalen Zügen und auf Nachtzügen fallen Zuschläge an. Für internationale Fahrten wird empfohlen, sich an die Schalter der größeren Bahnhöfe zu wenden, an denen auch bestimmte Sondertarife wie City-Star oder Ljubljana Special angeboten werden.
+In Kroatien wird FIP bei der staatlichen Eisenbahngesellschaft [Hrvatske željeznice (HŽ)](/operator/hzpp) akzeptiert. FIP 50 Tickets, die eine Ermäßigung von 50 % auf den Regelpreis bieten, können an den HŽ Ticketschaltern oder direkt im Zug gekauft werden, wenn im Bahnhof kein Schalter verfügbar ist. Reservierungen sind für InterCity (IC) Züge sowie für die internationalen EuroCity (EC) und EuroNight (EN) Züge verpflichtend. Auf einigen internationalen Zügen und auf Nachtzügen fallen Zuschläge an. Für internationale Fahrten wird empfohlen, sich an die Schalter der größeren Bahnhöfe zu wenden, an denen auch bestimmte Sondertarife wie City-Star oder Ljubljana Special angeboten werden.
 
 {{< identify-operator sources="hz-website,db-website,vagonweb" />}}
 
@@ -25,12 +27,13 @@ Zu den interessantesten Strecken zählen die Linien, die Zagreb mit Split und Za
 
 {{% expander "Grenzpunkte" border %}}
 
-| Land                | Grenzpunkte        |
-| ------------------- | ------------------ |
-| [Slowenien](/country/slovenia) ([SŽ](/operator/sz))      | Buzet (Gr), Čakovec (Gr), Dobova (Gr, Kumrovec (Gr), Metlika (Gr), Mursko Središće (Gr), Rogatec (Gr), Šapjane (Gr)  |
-| [Ungarn](/country/hungary) ([MÁV](/operator/mav))        | Koprivnica (Gr), Kotoriba (Gr) (Ungarisch: Kotor), Magyarbóly (Gr) |
-| [Serbien](/country/serbia) ([SV](/operator/sv)) | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид) |
-| [Bosnien und Herzegowina](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Brčko (Gr), Martin Brod (Gr), Metkovic (Gr), Slavonski Šamac (Gr), Volinja (Gr) |
+| Land                                                                                                       | Grenzpunkte                                                                                                         |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [Slowenien](/country/slovenia) ([SŽ](/operator/sz))                                                        | Buzet (Gr), Čakovec (Gr), Dobova (Gr, Kumrovec (Gr), Metlika (Gr), Mursko Središće (Gr), Rogatec (Gr), Šapjane (Gr) |
+| [Ungarn](/country/hungary) ([MÁV](/operator/mav))                                                          | Koprivnica (Gr), Kotoriba (Gr) (Ungarisch: Kotor), Magyarbóly (Gr)                                                  |
+| [Serbien](/country/serbia) ([SV](/operator/sv))                                                            | Erdut (Gr) (Serbisch: Ердут), Šid (Gr) (Serbisch: Шид)                                                              |
+| [Bosnien und Herzegowina](/country/bosnia-and-herzegovina) ([ŽFBH](/operator/zfbh) / [ŽRS](/operator/zrs)) | Brčko (Gr), Martin Brod (Gr), Metkovic (Gr), Slavonski Šamac (Gr), Volinja (Gr)                                     |
+
 {{% /expander %}}
 
 ### Slowenien
@@ -68,4 +71,5 @@ FIP ist auf dem in die Jahre gekommenen kroatischen Schienennetz gut nutzbar, da
 ## Quellen
 
 [^1]: [News der ŽRS zum Fahrplanwechsel 2027](https://zrs-rs.com/vijesti/novi-zel%D1%98eznicki-red-voznje-2026-27-stupa-na-snagu-13-decembra-6a484)
+
 [^2]: [News-Artikel zur geplanten Einstellung des Zugverkehrs bei der ŽRS](https://seenews.com/news/bosnias-serb-republic-to-scrap-passenger-rail-transport-report-1307484)
