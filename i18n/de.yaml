@@ -264,6 +264,7 @@ related:
   operators-nearby: Angrenzende Betreiber
 reportError: Fehler melden
 routePlanner:
+  activate: Routenplaner aktivieren
   arrival: Ankunft
   borderPoint: 'Grenzpunkt:'
   borderPoints: 'Grenzpunkte:'
@@ -283,6 +284,9 @@ routePlanner:
     Routenergebnis. Die Routenauskunft basiert auf der [Transitous
     API](https://transitous.org/). Bitte prüfe die Informationen vor einer Fahrt
     unbedingt auf den entsprechenden Betreiberseiten im FIP Guide.
+  experimentalAcknowledgement: >-
+    Ich verstehe, dass der Routenplaner experimentell ist und falsche Ergebnisse
+    anzeigen kann. Ich werde die Ergebnisse vor der Fahrt manuell prüfen.
   fipAccepted: FIP wahrscheinlich akzeptiert (vorher prüfen!)
   fipNotAccepted: FIP nicht akzeptiert
   fipPartial: FIP teilweise akzeptiert
@@ -304,7 +308,12 @@ routePlanner:
   swap: Abfahrts- und Ankunftsort tauschen
   to: Nach
   toPlaceholder: z. B. Wien Hbf
-  transfer: Umstieg(e)
+  transfer: Umstieg
+  transfers: Umstiege
+  transitousConsent: >-
+    Ich stimme zu, dass meine Suchangaben und meine IP-Adresse für
+    Bahnhofsvorschläge und die Verbindungssuche an Transitous übermittelt
+    werden.
   viewInFipGuide: Im FIP Guide ansehen
   walk: Fußweg
 satellite:

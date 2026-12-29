@@ -532,7 +532,6 @@ function renderLeg({ leg, fipStatus, borderPoints }) {
 }
 
 function renderItinerary(itinerary, legs, index) {
-  const cfg = window.routePlannerConfig;
   const scheduledStart = itinerary.legs?.[0]?.scheduledStartTime;
   const scheduledEnd =
     itinerary.legs?.[itinerary.legs.length - 1]?.scheduledEndTime;
@@ -563,8 +562,20 @@ function renderItinerary(itinerary, legs, index) {
     <span class="o-route-planner__itinerary-summary">
       <span class="o-route-planner__itinerary-times">${depTime} – ${arrTime}</span>
       <span class="o-route-planner__itinerary-duration">${duration}</span>
-      ${transfers > 0 ? `<span class="o-route-planner__itinerary-transfers">${transfers} ${cfg.labels.transfer}</span>` : ""}
     </span>`;
+  if (transfers > 0) {
+    const tagTemplate = document.getElementById(
+      "route-planner-transfer-tag-template",
+    );
+    const tag = tagTemplate.content.firstElementChild.cloneNode(true);
+    const tagText = tag.querySelector(".a-tag__text");
+    const label =
+      transfers === 1
+        ? tagTemplate.dataset.singular
+        : tagText.textContent.trim();
+    tagText.textContent = `${transfers} ${label}`;
+    details.querySelector(".o-route-planner__itinerary-summary").append(tag);
+  }
   const content = details.querySelector(".o-expander__content");
   content.classList.add("o-route-planner__itinerary-content");
   content.innerHTML = `<div class="o-route-planner__itinerary-legs">${legsHtml}</div>`;
@@ -702,8 +713,7 @@ async function search() {
   }
 }
 
-function setupAutocomplete(inputId, suggestionsId, onSelect) {
-  const input = document.getElementById(inputId);
+function setupAutocomplete(input, suggestionsId, onSelect) {
   const suggestions = document.getElementById(suggestionsId);
   let debounce = null;
   let activeIndex = -1;
@@ -816,26 +826,19 @@ function setDefaultTime() {
 }
 
 function initRoutePlanner() {
-  if (!document.getElementById("route-planner-search")) return;
+  const fromInput = document.getElementById("route-planner-from");
+  const toInput = document.getElementById("route-planner-to");
 
   setDefaultTime();
   loadData();
 
-  setupAutocomplete(
-    "route-planner-from",
-    "route-planner-from-suggestions",
-    (match) => {
-      fromPlace = match;
-    },
-  );
+  setupAutocomplete(fromInput, "route-planner-from-suggestions", (match) => {
+    fromPlace = match;
+  });
 
-  setupAutocomplete(
-    "route-planner-to",
-    "route-planner-to-suggestions",
-    (match) => {
-      toPlace = match;
-    },
-  );
+  setupAutocomplete(toInput, "route-planner-to-suggestions", (match) => {
+    toPlace = match;
+  });
 
   document
     .getElementById("route-planner-search")
@@ -844,15 +847,45 @@ function initRoutePlanner() {
   document
     .getElementById("route-planner-swap")
     .addEventListener("click", () => {
-      const fromInput = document.getElementById("route-planner-from");
-      const toInput = document.getElementById("route-planner-to");
       [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
       [fromPlace, toPlace] = [toPlace, fromPlace];
     });
+
+  fromInput.focus();
+}
+
+function setupActivation() {
+  const activation = document.getElementById("route-planner-activation");
+  if (!activation) return;
+
+  const activateButton = document.getElementById("route-planner-activate");
+  const transitousConsent = document.getElementById(
+    "route-planner-transitous-consent",
+  );
+  const experimentalAcknowledgement = document.getElementById(
+    "route-planner-experimental-acknowledgement",
+  );
+
+  function updateActivateButton() {
+    activateButton.disabled =
+      !transitousConsent.checked || !experimentalAcknowledgement.checked;
+  }
+
+  transitousConsent.addEventListener("change", updateActivateButton);
+  experimentalAcknowledgement.addEventListener("change", updateActivateButton);
+  updateActivateButton();
+
+  activateButton.addEventListener("click", () => {
+    if (activateButton.disabled || activation.hidden) return;
+
+    activation.hidden = true;
+    document.getElementById("route-planner-fields").hidden = false;
+    initRoutePlanner();
+  });
 }
 
 if (document.readyState !== "loading") {
-  initRoutePlanner();
+  setupActivation();
 } else {
-  document.addEventListener("DOMContentLoaded", initRoutePlanner);
+  document.addEventListener("DOMContentLoaded", setupActivation);
 }

@@ -266,6 +266,7 @@ related:
   operators-nearby: Opérateurs voisins
 reportError: Signaler une erreur
 routePlanner:
+  activate: Activer le planificateur d’itinéraire
   arrival: Arrivée
   borderPoint: 'Point frontière :'
   borderPoints: 'Points frontières :'
@@ -286,6 +287,10 @@ routePlanner:
     d'itinéraire sont basées sur l'[API Transitous](https://transitous.org/).
     Veuillez vérifier les informations sur les pages des opérateurs
     correspondants dans le FIP Guide avant de voyager.
+  experimentalAcknowledgement: >-
+    Je comprends que le planificateur d’itinéraire est expérimental et peut
+    afficher des résultats incorrects. Je vérifierai les résultats manuellement
+    avant de voyager.
   fipAccepted: FIP accepté
   fipNotAccepted: FIP non accepté
   fipPartial: FIP partiellement accepté
@@ -309,7 +314,11 @@ routePlanner:
   swap: Échanger l'origine et la destination
   to: Vers
   toPlaceholder: ex. Vienne Hbf
-  transfer: correspondance(s)
+  transfer: correspondance
+  transfers: correspondances
+  transitousConsent: >-
+    J’accepte que mes données de recherche et mon adresse IP soient transmises à
+    Transitous pour les suggestions de gares et la recherche d’itinéraires.
   viewInFipGuide: Voir dans le FIP Guide
   walk: À pied
 satellite:

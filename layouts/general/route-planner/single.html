@@ -66,7 +66,39 @@
 
 
         <div class="o-route-planner__form m-form">
-          <div class="o-route-planner__fields">
+          <div id="route-planner-activation">
+            <div class="o-route-planner__acknowledgements">
+              <label class="o-route-planner__acknowledgement">
+                <input
+                  type="checkbox"
+                  id="route-planner-transitous-consent"
+                  autocomplete="off"
+                />
+                <span>{{ T "routePlanner.transitousConsent" }}</span>
+              </label>
+
+              <label class="o-route-planner__acknowledgement">
+                <input
+                  type="checkbox"
+                  id="route-planner-experimental-acknowledgement"
+                  autocomplete="off"
+                />
+                <span>{{ T "routePlanner.experimentalAcknowledgement" }}</span>
+              </label>
+            </div>
+
+            <button
+              type="button"
+              class="a-button"
+              id="route-planner-activate"
+              aria-controls="route-planner-fields"
+              disabled
+            >
+              {{ T "routePlanner.activate" }}
+            </button>
+          </div>
+
+          <div class="o-route-planner__fields" id="route-planner-fields" hidden>
             <div class="o-route-planner__field-group">
               <label for="route-planner-from"
                 >{{ T "routePlanner.from" }}</label
@@ -168,6 +200,13 @@
     {{ partial "expander" (dict "Icon" "route" "Title" "" "Content" "") }}
   </template>
 
+  <template
+    id="route-planner-transfer-tag-template"
+    data-singular="{{ T "routePlanner.transfer" }}"
+  >
+    {{ partial "tag" (dict "Type" "info" "Text" "routePlanner.transfers") }}
+  </template>
+
   {{- $mapScript := resources.Get "js/routePlannerMap.js" | js.Build (dict "format" "esm" "minify" hugo.IsProduction) | fingerprint }}
   <template
     id="route-planner-map-template"
@@ -211,7 +250,6 @@
         reservationPartiallyRequired: "{{ T "routePlanner.reservationPartiallyRequired" }}",
         operatorNotInFipGuide: "{{ T "routePlanner.operatorNotInFipGuide" }}",
         viewInFipGuide: "{{ T "routePlanner.viewInFipGuide" }}",
-        transfer: "{{ T "routePlanner.transfer" }}",
         departure: "{{ T "routePlanner.departure" }}",
         arrival: "{{ T "routePlanner.arrival" }}",
         duration: "{{ T "routePlanner.duration" }}",

@@ -255,6 +255,7 @@ related:
   operators-nearby: Neighboring Operators
 reportError: Report an error
 routePlanner:
+  activate: Activate route planner
   arrival: Arrival
   borderPoint: 'Border Point:'
   borderPoints: 'Border Points:'
@@ -274,6 +275,9 @@ routePlanner:
     information is based on the [Transitous API](https://transitous.org/).
     Please make sure to verify the information on the respective operator pages
     in the FIP Guide before traveling.
+  experimentalAcknowledgement: >-
+    I understand that the route planner is experimental and may show incorrect
+    results. I will verify the results manually before traveling.
   fipAccepted: FIP accepted
   fipNotAccepted: FIP not accepted
   fipPartial: FIP partially accepted
@@ -295,7 +299,11 @@ routePlanner:
   swap: Swap origin and destination
   to: To
   toPlaceholder: e.g. Vienna Hbf
-  transfer: transfer(s)
+  transfer: transfer
+  transfers: transfers
+  transitousConsent: >-
+    I agree to send my search information and IP address to Transitous for
+    station suggestions and route searches.
   viewInFipGuide: View in FIP Guide
   walk: Walk
 satellite:

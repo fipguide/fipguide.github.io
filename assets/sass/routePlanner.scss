@@ -6,6 +6,23 @@
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     gap: 1rem;
     max-width: 640px;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  &__acknowledgements {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 640px;
+    margin-bottom: 1rem;
+  }
+
+  label.o-route-planner__acknowledgement {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.5rem;
   }
 
   &__field-group {
@@ -198,14 +215,6 @@
     [data-theme="dark"] & {
       color: #aaa;
     }
-  }
-
-  &__itinerary-transfers {
-    font-size: 1.5rem;
-    background: var(--bg-default);
-    border-radius: 999px;
-    padding: 0.1rem 0.5rem;
-    border: 1px solid var(--border-visible);
   }
 
   &__itinerary-legs {
