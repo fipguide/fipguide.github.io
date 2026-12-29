@@ -13,6 +13,9 @@ params:
     - "[>] = In Richtung (z. B. Patras [> Ancona] = Patras ist der Grenzpunkt in Richtung Ancona)"
 content_images:
   - image.webp
+updates:
+  - message: "Griechenland hinzugefügt."
+    date: 2026-03-22
 ---
 
 ## FIP Nutzung

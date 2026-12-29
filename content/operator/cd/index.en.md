@@ -8,6 +8,31 @@ content_images:
 aliases:
   - /booking/cd-ticket-office
   - /booking/cd-website
+updates:
+  - message: "Clarified ČD Lounge access: 1st-class FIP Coupons and FIP 50 Tickets are accepted; 2nd-class FIP tickets require a seat reservation."
+    date: 2026-12-01
+  - message: "Added age limits and rules for children."
+    date: 2026-09-19
+  - message: "Added HOTNAT and AJC."
+    date: 2026-07-13
+  - message: "Added a direct RJ service between Copenhagen and Prague."
+    date: 2026-07-07
+  - message: "Updated ČD maps."
+    date: 2026-06-13
+  - message: "Added DB FIP Hotline."
+    date: 2026-06-13
+  - message: "Clarified FIP validity on buses and rail replacement services."
+    date: 2026-05-04
+  - message: "Added information about Metro RET."
+    date: 2026-04-09
+  - message: "Updated ČD FIP validity."
+    date: 2026-03-10
+  - message: "Clarified mandatory reservations for SC and selected IC trains and the commercial surcharge."
+    date: 2025-11-20
+  - message: "Added lounge access information."
+    date: 2025-10-10
+  - message: "ČD added."
+    date: 2025-09-20
 ---
 
 České dráhy (ČD) is the state railway company of the [Czech Republic](/country/czechia "Czech Republic") and operates a large part of passenger services on the Czech rail network.

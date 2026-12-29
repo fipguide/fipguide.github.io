@@ -1,6 +1,9 @@
 ---
 title: What happens if I miss my connecting train?
 weight: 17
+updates:
+  - message: "Added a one-day extension of FIP Coupon validity when a missed connection or train cancellation prevents completing the journey in time."
+    date: 2026-12-05
 ---
 
 It can happen that you miss your connecting train.
