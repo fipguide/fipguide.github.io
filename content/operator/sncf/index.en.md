@@ -521,7 +521,9 @@ They are issued exclusively at Transilien ticket counters and not at machines or
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Even after the abolition of paper tickets on the `RER` network planned for December 2026, _Contremarques de Passage_ are expected to remain available at Transilien ticket counters for the time being. These tickets are rather unusual and are rarely issued by staff. However, staff are instructed to issue them for the use of `RER` lines.
+Since December 2026, Transilien no longer issues paper tickets. Ticket barriers that accepted paper tickets have been removed. For SNCF staff, reduced-rate tickets (50 %) are issued on the _Navigo Easy_ card. The card is reusable and only has to be purchased once ([more information from Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/supports/passe-navigo-easy)). The reduced-rate tickets can then also be bought in the app.
+
+It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also available on the _Navigo Easy_ card.
 
 More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

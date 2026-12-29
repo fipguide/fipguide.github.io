@@ -520,7 +520,9 @@ Elles sont délivrées exclusivement aux guichets Transilien, et non aux distrib
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Même après la suppression des billets papier sur le réseau `RER` prévue pour décembre 2026, les _Contremarques de Passage_ devraient rester disponibles pour le moment aux guichets Transilien. Ces billets sont plutôt inhabituels et sont rarement délivrés par le personnel. Cependant, les agents ont pour consigne de les délivrer pour l’utilisation des lignes `RER`.
+Depuis décembre 2026, Transilien ne délivre plus de billets papier. Les portiques qui acceptaient les billets papier ont été supprimés. Pour le personnel SNCF, les billets à tarif réduit (50 %) sont délivrés sur la carte _Navigo Easy_. La carte est réutilisable et ne doit être achetée qu’une seule fois ([plus d’informations auprès d’Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/titres-et-tarifs/supports/passe-navigo-easy)). Les billets à tarif réduit peuvent ensuite aussi être achetés dans l’application.
+
+Il n’est pas encore officiellement confirmé que les Billets FIP et la _Contremarque de Passage_ pour les Coupons FIP soient également disponibles sur la carte _Navigo Easy_.
 
 Plus d’informations dans la [Communauté FIP Guide](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}
