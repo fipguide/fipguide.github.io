@@ -372,6 +372,28 @@ For these trains, reservations can be purchased on-site at the [SNCF Nomad ticke
 - Line 1: Paris – Épernay – Châlons – Strasbourg
 - Line 4: Paris – Troyes – Chaumont – Mulhouse
 
+### TER GV in Hauts-de-France (Krono+ GV)
+
+`TER` GV trains (Krono+ GV) run in Hauts-de-France and partly use high-speed lines. There are no reservations and seating is unreserved.[^12]
+
+- With FIP 50 / FIP 75 Tickets, the GV supplement is included in the ticket price.
+- With FIP Coupons, a GV supplement of € 3 must be paid on the high-speed sections.
+
+**High-speed sections (GV supplement with FIP Coupon):**
+
+- Lille – Dunkerque
+- Lille – Calais-Fréthun
+- Lille – Arras
+
+This applies to `TER` GV trains numbered in the 7200 and 7500 series. It does not apply to `TGV` numbered in the 5000 or 9000 series, which are pure `TGV` and not `TER`.
+
+**Classic lines (no GV supplement):**
+
+- `TER` GV: Calais-Fréthun – Boulogne – Étaples – Rang-du-Fliers, Arras – Amiens
+- `TGV` AUT (2nd class only): Arras – Douai – Valenciennes, Arras – Lens – Béthune – Hazebrouck – Dunkerque, Lille – Tourcoing
+
+More information about the trains can be found on the [TER Hauts-de-France website](https://www.ter.sncf.com/hauts-de-france/tarifs-et-cartes/billets/High%20Speed%20Option).
+
 ### International TGV inOui / ICE trains
 
 {{% train-category
@@ -568,3 +590,5 @@ SNCF is not the easiest railway company for FIP, as reservations are often requi
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
 
 [^11]: [FIP Guide Community – SNCF Région Nord area of validity](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
+
+[^12]: [FIP Guide Community – TER GV Hauts-de-France](https://discord.com/channels/1250522473188032512/1559227409180524564/1580166829823893505)

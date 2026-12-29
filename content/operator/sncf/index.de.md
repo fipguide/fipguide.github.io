@@ -372,6 +372,28 @@ Für diese Züge können Reservierungen vor Ort an den [SNCF Nomad Ticketautomat
 - Line 1: Paris – Épernay – Châlons – Strasbourg
 - Line 4: Paris – Troyes – Chaumont – Mulhouse
 
+### TER GV in den Hauts-de-France (Krono+ GV)
+
+In den Hauts-de-France verkehren `TER` GV Züge (Krono+ GV), die teilweise Hochgeschwindigkeitsstrecken nutzen. Es gibt keine Reservierung, die Sitzplatzwahl ist frei.[^12]
+
+- Mit FIP 50 / FIP 75 Tickets ist der GV-Aufschlag im Ticketpreis enthalten.
+- Mit FIP Freifahrtscheinen muss auf den Hochgeschwindigkeitsabschnitten ein GV-Aufschlag von 3 € gezahlt werden.
+
+**Hochgeschwindigkeitsabschnitte (GV-Aufschlag mit FIP Freifahrtschein):**
+
+- Lille – Dunkerque
+- Lille – Calais-Fréthun
+- Lille – Arras
+
+Das gilt für `TER` GV Züge der Nummernkreise 7200 und 7500. Für `TGV` der Nummernkreise 5000 oder 9000 gilt das nicht. Das sind reine `TGV` und keine `TER`.
+
+**Klassische Strecken (kein GV-Aufschlag):**
+
+- `TER` GV: Calais-Fréthun – Boulogne – Étaples – Rang-du-Fliers, Arras – Amiens
+- `TGV` AUT (nur 2. Klasse): Arras – Douai – Valenciennes, Arras – Lens – Béthune – Hazebrouck – Dunkerque, Lille – Tourcoing
+
+Weitere Informationen zu den Zügen auf der [TER Hauts-de-France Website](https://www.ter.sncf.com/hauts-de-france/tarifs-et-cartes/billets/High%20Speed%20Option).
+
 ### Grenzüberschreitende TGV inOui / ICE Züge
 
 {{% train-category
@@ -568,3 +590,5 @@ Die SNCF ist nicht die einfachste Bahngesellschaft, was FIP betrifft, da in viel
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
 
 [^11]: [FIP Guide Community - Geltungsbereich Région Nord](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
+
+[^12]: [FIP Guide Community – TER GV Hauts-de-France](https://discord.com/channels/1250522473188032512/1559227409180524564/1580166829823893505)
