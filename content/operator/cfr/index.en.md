@@ -160,8 +160,8 @@ A reservation is required for some trains, indicated by an _R_.
 {{% booking id="cfr-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Only seats for individual trains to/from Hungary and the Vienna – Bucharest night train"
+    fip_50=false
 %}}
 At DB Ticket Offices, seat reservations for individual trains to/from Hungary and for the Vienna – Bucharest night train can be purchased.
 {{% /booking %}}

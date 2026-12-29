@@ -2,10 +2,10 @@
 title: NS Telephone
 description: Booking information for the NS hotline.
 params:
+  type: phone
   fip_50: true
   reservations: true
   additional_info_link: https://www.nsinternational.com/en/where-to-buy/telephone-nsinternational-service-center
-  type: phone
 ---
 
 NS offers a booking hotline for tickets and reservations:
@@ -23,6 +23,7 @@ The hotline is available on Monday through Friday from 7 a.m. to 7 p.m, and Satu
 ## FIP 50 Tickets
 
 FIP 50 Tickets can be purchased for the Netherlands and other countries.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -30,4 +31,5 @@ FIP 50 Tickets can be purchased for the Netherlands and other countries.
 ## Reservations
 
 Reservations can be purchased for the Netherlands and other countries such as Belgium, Germany, and France.
+
 {{% /booking-section %}}

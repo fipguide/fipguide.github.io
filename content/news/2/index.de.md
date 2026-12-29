@@ -1,8 +1,7 @@
 ---
 date: 2025-02-16
 title: Grenzüberschreitende FIP Tickets der SNCB
-description: Die SNCB bietet nun grenzüberschreitende FIP-Tickets online an. So
-  lassen sich internationale Fahrten mit Ermäßigung bequem buchen.
+description: Die SNCB bietet nun grenzüberschreitende FIP-Tickets online an. So lassen sich internationale Fahrten mit Ermäßigung bequem buchen.
 country:
   - belgium
   - netherlands

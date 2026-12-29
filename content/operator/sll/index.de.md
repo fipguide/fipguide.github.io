@@ -135,7 +135,7 @@ Stena Line und Irish Ferries bieten Tickets an, die eine kombinierte Zug- und FÃ
 
 - [Informationen bei Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informationen bei Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}
 
 ## Quellen
 

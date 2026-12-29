@@ -131,9 +131,9 @@ Mais la gestion du billet (annulation, échange, rebooking) est possible via le 
 
 {{% booking id="sncf-connect"
     subtitle="Réservé aux agents de la SNCF"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Par téléphone
@@ -169,7 +169,6 @@ La réservation de Billets FIP vers ou depuis Londres (Eurostar Bleu) n’est pa
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### Tarif Global FIP
 
 Lors de la réservation, les cartes FIP de tous les voyageurs doivent être présentées.
@@ -180,7 +179,6 @@ Lors de la réservation, les cartes FIP de tous les voyageurs doivent être pré
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### Tarif Global FIP
 
 Lors de la réservation, les cartes FIP de tous les voyageurs doivent être présentées.

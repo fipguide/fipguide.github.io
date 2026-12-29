@@ -1,8 +1,8 @@
 ---
 title: Hotline DB FIP (employés DB)
-description: Informations de réservation pour les Billets FIP pour les employés
-  DB à destination des pays voisins de l’Allemagne par téléphone.
+description: Informations de réservation pour les Billets FIP pour les employés DB à destination des pays voisins de l’Allemagne par téléphone.
 params:
+  type: phone
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -10,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.db-reisemarkt.de/reisemarkt/bahnangebote/wissenswertes/ansprechpartner_db_ermaessigung-8140844
   additional_info_link: https://int.bahn.de/fr/offres/reservation-de-places-assises
-  type: phone
 ---
 
 {{% booking-section "fip_50" %}}
@@ -34,6 +33,7 @@ Les Billets FIP 50 peuvent être achetés pour les pays suivants :
 - Belgique
 - France
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -41,4 +41,5 @@ Les Billets FIP 50 peuvent être achetés pour les pays suivants :
 ## Réservations
 
 Le tarif de réservation est calculé par trajet. Cela signifie que pour une correspondance avec plusieurs trains, une seule réservation suffit.
+
 {{% /booking-section %}}

@@ -2,9 +2,9 @@
 title: Attica Telefon
 description: Buchungsinformationen für die Attica Hotline.
 params:
+  type: phone
   fip_50: true
   reservations: false
-  type: phone
 ---
 
 Attica bietet eine Buchungshotline, über die FIP 50 Fahrkarten erworben werden können. FIP muss ausdrücklich erwähnt werden.

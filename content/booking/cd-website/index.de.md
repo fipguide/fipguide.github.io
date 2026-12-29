@@ -2,6 +2,7 @@
 title: ČD Website
 description: Buchungsinformationen für die České dráhy Website.
 params:
+  type: website
   classes:
     first: 35 CZK
     second: 35 CZK
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.cd.cz/en/
   additional_info_link: https://www.cd.cz/en/typy-jizdenek/rezervace-mista/-28327/
-  type: website
 ---
 
 FIP 50 Tickets können **nicht** über die ČD-App gekauft werden, da die in der App angebotenen 50%-Rabatte nicht aus FIP-Kontingenten stammen.
@@ -23,4 +23,5 @@ Die České dráhy verkauft auf ihrer Website Reservierungen für Tschechien und
 Um nur eine Reservierung zu buchen, muss über die Reiseauskunft eine Verbindung auf der gewünschten Relation gesucht werden. Anschließend kann die Option _Reservation only_ ausgewählt werden.
 
 ![CD Reservierung buchen](cd_reservation.webp)
+
 {{% /booking-section %}}

@@ -208,7 +208,7 @@ En Italie, ces trains sont soumis à réservation et à supplément. Il est moin
 
 - 1ʳᵉ classe : 13 €
 - 2ᵉ classe : 11 €
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Réservations
 

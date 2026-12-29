@@ -126,9 +126,9 @@ En raison des frais de réservation, il peut être avantageux d’acheter un bil
 {{% booking id="cfl-ticket-office" /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et de la SNCF"
     classes.first="6 CHF"
     classes.second="6 CHF"
-    subtitle="Réservation de Billets FIP 50 réservée aux agents de la CFF et de la SNCF"
 /%}}
 
 ### À bord du train

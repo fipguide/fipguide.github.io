@@ -46,7 +46,7 @@ Cependant, seule la mention **Vy Group AS** est imprimée sur la Carte FIP et su
     reservation="required"
 %}}
 
-Trains grandes lignes sur les lignes principales du pays avec café. Certains trains circulent comme trains de nuit avec voitures assises, couchettes et voitures-lits. Dans le planificateur de voyage sur [Entur](https://entur.no/), les trains de nuit sont indiqués par un croissant de lune {{% icon "bedtime" %}}.
+Trains grandes lignes sur les lignes principales du pays avec café. Certains trains circulent comme trains de nuit avec voitures assises, couchettes et voitures-lits. Dans le planificateur de voyage sur [Entur](https://entur.no/), les trains de nuit sont indiqués par un croissant de lune {{< icon "bedtime" >}}.
 
 #### Lignes régulières
 

@@ -2,8 +2,8 @@
 title: Eurostar Ticket Office
 description: Booking information for the Eurostar ticket offices.
 params:
-  fip_global_fare: true
   type: onsite
+  fip_global_fare: true
 ---
 
 ## FIP Global Fare

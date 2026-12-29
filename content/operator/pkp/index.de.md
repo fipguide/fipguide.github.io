@@ -262,8 +262,8 @@ Alternativ kann auch direkt über die [Website von Polregio](https://bilety.polr
 /%}}
 
 {{% booking id="sbb-ticket-office"
-    classes=nil
     subtitle="Buchung nur eingeschränkt auf ausgewählten Verbindungen möglich"
+    classes=nil
 /%}}
 
 ### Im Zug

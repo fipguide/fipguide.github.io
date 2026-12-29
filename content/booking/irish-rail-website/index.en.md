@@ -2,6 +2,7 @@
 title: Irish Rail Website
 description: Booking information for the Irish Rail website.
 params:
+  type: website
   classes:
     first: "-"
     second: 0 € / 2.50 €
@@ -9,7 +10,6 @@ params:
   fip_75: false
   reservations: true
   booking_link: https://www.irishrail.ie/en-ie/
-  type: website
 ---
 
 {{% booking-section "reservations" %}}
@@ -37,4 +37,5 @@ Reservations for 1st class FIP Coupons cannot be booked online via Irish Rail.
 {{< highlight tip >}}
 In Ireland, the names of passengers are generally displayed on the reservation indicators in the trains. If this is not desired, the booking can indicate that the ticket number should be displayed instead.
 {{< /highlight >}}
+
 {{% /booking-section %}}

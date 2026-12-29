@@ -1,10 +1,10 @@
 ---
-title: "ŽRS Ticket Office"
-description: "Booking information for the ŽRS ticket offices."
+title: ŽRS Ticket Office
+description: Booking information for the ŽRS ticket offices.
 params:
+  type: onsite
   fip_50: true
-  additional_info_link: "https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude"
-  type: "onsite"
+  additional_info_link: https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude
 ---
 
 Ticket offices of the ŽRS are only found at the most important stations.
@@ -18,6 +18,7 @@ At the ŽRS ticket office, FIP 50 tickets can be purchased for journeys on train
 {{< highlight inofficial >}}
 It is reasonable to assume that the ticket offices selling Interrail tickets also offer FIP tickets. These offices are listed on the [ŽRS website](https://www.zrs-rs.com/putnicki-saobracaj/specijalne-ponude).
 {{< /highlight >}}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ It is reasonable to assume that the ticket offices selling Interrail tickets als
 ## Reservations
 
 We do not currently know whether reservations are offered.
+
 {{% /booking-section %}}

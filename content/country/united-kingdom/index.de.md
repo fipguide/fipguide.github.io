@@ -16,8 +16,7 @@ params:
     - London Trams (ehemals Croydon Tramlink)
     - Transport for Greater Manchester
     - Tyne and Wear Metro
-    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der Isle of
-      Wight)
+    - Wightlink ferry (Portsmouth Harbour nach Ryde Pier Head station auf der Isle of Wight)
   border_points:
     - nl-gb-stl
     - gb-eurostar
@@ -77,7 +76,7 @@ Stena Line Limited und Irish Ferries bieten Tickets an, die eine kombinierte Zug
 
 - [Informationen bei Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informationen bei Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}
 
 Ab Dublin verkehrt außerdem der Enterprise-Zug nach Belfast in Nordirland, der mit FIP vergünstigt genutzt werden kann. Zur Nutzung dieses Zuges ist ein FIP Freifahrtschein für Irland ([CIE](/operator/cie)) und Nordirland ([NIR](/operator/nir)) oder ein durchgängiges FIP 50 Ticket erforderlich.
 
@@ -92,4 +91,4 @@ Stena Line Limited und Irish Ferries bieten Tickets an, die eine kombinierte Zug
 
 - [Informationen bei Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informationen bei Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}

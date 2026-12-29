@@ -2,11 +2,11 @@
 title: Renfe Ticket Office
 description: Booking information for the Renfe ticket offices.
 params:
+  type: onsite
   fip_50: true
   fip_global_fare: true
-  additional_info_link: https://www.renfe.com/es/en/travel/informacion-util/where-to-buy
-  type: onsite
   fee: 5.5 %
+  additional_info_link: https://www.renfe.com/es/en/travel/informacion-util/where-to-buy
 aliases:
   - renfe_ticket_office
 ---
@@ -17,6 +17,7 @@ aliases:
 
 At Renfe ticket offices, all reservation-required tickets at the FIP Global Fare can be booked. \
 An additional charge of 5.5 % of the ticket price applies.
+
 {{% /booking-section %}}
 
 {{% booking-section "fip_50" %}}
@@ -24,6 +25,7 @@ An additional charge of 5.5 % of the ticket price applies.
 ## FIP 50 Tickets
 
 At Renfe ticket offices, all non-reservation tickets (FIP 50) can be booked.
+
 {{% /booking-section %}}
 
 {{% highlight tip %}}

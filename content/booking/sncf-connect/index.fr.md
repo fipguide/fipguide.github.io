@@ -2,15 +2,15 @@
 title: Site Web SNCF Connect
 description: Informations de réservation pour le site web SNCF Connect.
 params:
+  type: website
   classes:
     first: 2 € / 16 €
     second: 2 € / 11 €
   fip_50: false
-  fip_75: false
   fip_global_fare: true
+  fip_75: false
   reservations: true
   booking_link: https://www.sncf-connect.com/fr-fr
-  type: website
 ---
 
 Les agents de la SNCF peuvent acheter en ligne, via SNCF Connect, des réservations et des Tarifs Globaux pour certaines liaisons.

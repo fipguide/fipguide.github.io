@@ -247,15 +247,11 @@ Nationale Verbindungen können online leider nicht erworben werden.
 
 {{% booking id="db-website-fip-db"
     subtitle="Grenzüberschreitende FIP 50 Tickets für TGV/ICE und Regionalzüge zwischen Deutschland und Frankreich, mit Ticketanteil nur für den französischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
 {{% booking id="db-website-fip-international"
     subtitle="Grenzüberschreitende FIP 50 Tickets für Regionalzüge zwischen Deutschland und Frankreich für die gesamte Strecke (keine Gültigkeit im Ausstellungsland des FIP Ausweises)"
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -274,8 +270,6 @@ Nationale Verbindungen können online leider nicht erworben werden.
 
 {{% booking id="db-phone-fip-db"
     subtitle="Grenzüberschreitende FIP 50 Tickets für TGV/ICE und Regionalzüge zwischen Deutschland und Frankreich, mit Ticketanteil nur für den französischen Abschnitt. Nur für Mitarbeitende der Deutschen Bahn."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -321,8 +315,6 @@ Nationale Verbindungen können online leider nicht erworben werden.
 
 {{% booking id="db-ticket-office"
     subtitle="Für grenzüberschreitende TGV/ICE-Züge zwischen Deutschland und Frankreich"
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 %}}
 Im DB Reisezentrum können grenzüberschreitende FIP 50 Tickets für grenzüberschreitende `TGV`/`ICE` Züge zwischen Deutschland und Frankreich gekauft werden.

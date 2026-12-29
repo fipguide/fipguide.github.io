@@ -131,9 +131,9 @@ Checking in, rebooking, canceling, and upgrading tickets is possible via the Eur
 
 {{% booking id="sncf-connect"
     subtitle="Only for SNCF employees"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Telephone
@@ -169,7 +169,6 @@ Booking FIP Tickets to or from London (Eurostar Blue) is not possible via the ho
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Global Fare
 
 When booking, the FIP Cards of all travelers must be presented.
@@ -180,7 +179,6 @@ When booking, the FIP Cards of all travelers must be presented.
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Global Fare
 
 When booking, the FIP Cards of all travelers must be presented.

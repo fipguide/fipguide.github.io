@@ -2,11 +2,11 @@
 title: Guichet Renfe
 description: Informations de réservation aux guichets de la Renfe.
 params:
+  type: onsite
   fip_50: true
   fip_global_fare: true
-  additional_info_link: https://www.renfe.com/es/fr/voyager/informacion-util/donde-comprar
-  type: onsite
   fee: 5,5 %
+  additional_info_link: https://www.renfe.com/es/fr/voyager/informacion-util/donde-comprar
 aliases:
   - renfe_ticket_office
 ---
@@ -17,6 +17,7 @@ aliases:
 
 Aux guichets de la Renfe, tous les billets nécessitant une réservation au Tarif Global FIP peuvent y être achetés. \
 Des frais supplémentaires s'élevant à 5,5 % du prix du billet sont facturés.
+
 {{% /booking-section %}}
 
 {{% booking-section "fip_50" %}}
@@ -24,6 +25,7 @@ Des frais supplémentaires s'élevant à 5,5 % du prix du billet sont facturés.
 ## Billets FIP 50
 
 Aux guichets de la Renfe, tous les billets sans réservation (FIP 50) peuvent y être achetés.
+
 {{% /booking-section %}}
 
 {{% highlight tip %}}

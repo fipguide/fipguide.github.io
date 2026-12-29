@@ -181,8 +181,8 @@ Buses are excluded from FIP discounts. On rail replacement buses, FIP discounts 
 {{% booking id="zssk-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Excluding IC & SC"
+    fip_50=false
 /%}}
 
 ### On the Train

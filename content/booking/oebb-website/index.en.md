@@ -2,6 +2,7 @@
 title: ÖBB Website
 description: Booking information for the ÖBB website.
 params:
+  type: website
   classes:
     first: 3 €
     second: 3 €
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://shop.oebbtickets.at/en/ticket
   additional_info_link: https://www.oebb.at/en/reiseplanung-services/vor-ihrer-reise/reservierung-sitzplatz
-  type: website
 aliases:
   - obb-website
   - obb_website
@@ -31,4 +31,5 @@ On the ÖBB website, to book a reservation, select the option: \
 ("Seat reservation only - I already have a ticket").
 
 ![Book ÖBB reservation](oebb_reservation.webp)
+
 {{% /booking-section %}}

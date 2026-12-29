@@ -160,8 +160,8 @@ Eine Reservierung ist für einige Züge erforderlich, diese sind mit _R_ gekennz
 {{% booking id="cfr-ticket-office" /%}}
 
 {{% booking id="db-ticket-office"
-    fip_50=false
     subtitle="Nur Sitzplätze für einzelne Züge von/nach Ungarn und den Nachtzug Wien – Bukarest"
+    fip_50=false
 %}}
 Im DB Reisezentrum können Sitzplatzreservierungen für einzelne Züge von/nach Ungarn sowie für den Nachtzug Wien – Bukarest erworben werden.
 {{% /booking %}}
