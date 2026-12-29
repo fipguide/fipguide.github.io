@@ -59,13 +59,13 @@ Im Inlandsverkehr ist die Sitzplatzreservierung verpflichtend, im internationale
     reservation="required"
 %}}
 
-Nationale Schnellzüge mit Reisezugwagen der zweiten Klasse, teilweise auch mit Wagen der ersten Klasse und der Premiumklasse 1+. Teilweise werden [Restaurant-Wagen](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/utasellato-dining-cars) und/oder [Bistro-Wagen](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/utasellato-bistro-cars) mitgeführt.
+Nationale Schnellzüge mit Reisezugwagen der zweiten Klasse, teilweise auch mit Wagen der ersten Klasse sowie der Premiumklasse 1+. Teilweise werden [Restaurant-Wagen](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/utasellato-dining-cars) und/oder [Bistro-Wagen](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/utasellato-bistro-cars) mitgeführt.
 
 {{< confusion hungary >}}
 `IC` Züge in Ungarn werden teilweise auch von [GySEV](/operator/gysev#ic) betrieben.
 {{< /confusion >}}
 
-Es gibt teilweise bis zu drei Wagenklassen:
+Es gibt bis zu drei Wagenklassen:
 
 - **2. Klasse**: Standardkategorie in den meisten nationalen Verbindungen, nutzbar mit FIP-Berechtigung der zweiten Klasse.
 - **1. Klasse**: Gehobene Kategorie in manchen Verbindungen, nutzbar mit FIP-Berechtigung der ersten Klasse.
@@ -75,7 +75,7 @@ Es gibt teilweise bis zu drei Wagenklassen:
 
 Eine Reservierung ist verpflichtend.
 
-Einige IC-Züge sind Hybridzüge, die aus einem reservierungspflichtigen IC-Teil und einem Nahverkehrsteil (meist Gattung `Sz`) ohne Reservierungspflicht bestehen. In der Fahrplanauskunft werden dann häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen werden von den Zugbegleitern teils beanstandet. Diese Besonderheiten sind auch in den [PDF-Kursbuchtabellen der MÁV](https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/2025-2026-evi-belfoldi-vasuti-menetrend) verzeichnet.
+Einige IC-Züge sind Hybridzüge, die aus einem reservierungspflichtigen IC-Teil und einem Nahverkehrsteil (meist Gattung `Sz`) ohne Reservierungspflicht bestehen. In der Fahrplanauskunft werden dann häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen können von den Zugbegleitern beanstandet werden. Diese Besonderheiten sind auch in den [PDF-Kursbuchtabellen der MÁV](https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/2025-2026-evi-belfoldi-vasuti-menetrend) verzeichnet.
 
 {{% /train-category %}}
 
@@ -87,7 +87,7 @@ Einige IC-Züge sind Hybridzüge, die aus einem reservierungspflichtigen IC-Teil
     reservation="partially-required"
 %}}
 
-EuroCity sind internationale Schnellzüge auf den Routen zwischen Budapest und Bratislava, Prag, Berlin oder Warschau. Die meisten Züge bestehen aus Wagen der Tschechischen Bahn, während der Zug von/nach Berlin aus ungarischen Wagen und der Zug von/nach Warschau aus polnischen Wagen gebildet wird.
+EuroCity sind internationale Schnellzüge auf den Routen zwischen Budapest und Bratislava, Prag oder Warschau. Die Züge bestehen je nach Zug aus Wagen der Österreichischen, Slowakischen, Tschechischen oder Ungarischen Bahn.
 Teilweise wird ein [Restaurant-Wagen](https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/utasellato-dining-cars) mitgeführt.
 
 #### Reservierungen
@@ -118,10 +118,10 @@ Reservierungen sind verpflichtend.
     title="InterRegio (IR)"
     type="highspeed"
     fip_accepted=true
-    reservation="not-possible"
+    reservation="possible"
 %}}
 
-InterRegio-Verbindungen sind Schnellzüge im Inlandsverkehr und bilden den Grundtakt außerhalb der internationalen Korridore. Meistens wird nur eine zweite Klasse angeboten.
+InterRegio-Verbindungen sind Schnellzüge im Inlandsverkehr und bilden den Grundtakt außerhalb der internationalen Korridore. Meistens wird nur eine zweite Klasse angeboten, eine Reservierung ist möglich.
 
 {{% /train-category %}}
 
@@ -133,7 +133,7 @@ InterRegio-Verbindungen sind Schnellzüge im Inlandsverkehr und bilden den Grund
     reservation="required"
 %}}
 
-Schnellzüge, die meist nur an Wochenenden und in den Ferien fahren. Es kommen verschiedene Wagentypen zum Einsatz und die meisten Züge haben eine 2. und 1. Klasse.
+Schnellzüge, die meist nur an Wochenenden und in den Ferien fahren. Es kommen verschiedene Wagentypen zum Einsatz, die meisten Züge haben eine 2. und 1. Klasse.
 
 In Verbindungsauskunftsystemen außerhalb der MÁV werden die Züge ggf. mit einer anderen Zugkategorie angegeben.
 
@@ -170,7 +170,7 @@ In Verbindungsauskunftsystemen außerhalb der MÁV werden die Züge ggf. als `IC
 
 Klassische Regionalzüge, die an allen Unterwegsbahnhöfen halten.
 
-Einige `Sz`-Wagen sind Teil von Hybridzügen, die gemeinsam mit einem reservierungspflichtigen IC-Teil verkehren. Im `Sz`-Teil besteht keine Reservierungspflicht. In der Fahrplanauskunft werden häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen werden von den Zugbegleitern teils beanstandet. Weitere Informationen finden sich im Abschnitt [InterCity](#ic).
+Einige `Sz`-Wagen sind Teil von Hybridzügen, die gemeinsam mit einem reservierungspflichtigen IC-Teil verkehren. Im `Sz`-Teil besteht keine Reservierungspflicht. In der Fahrplanauskunft werden häufig zwei Verbindungen mit identischen Zeiten, aber unterschiedlichen Preisen angezeigt: die IC-Variante (mit inkludierter Platzreservierung) und die reservierungsfreie Variante. Es muss darauf geachtet werden, in den richtigen Zugteil einzusteigen. Reisende im falschen Wagen können von den Zugbegleitern beanstandet werden. Weitere Informationen finden sich im Abschnitt [InterCity](#ic).
 
 {{< confusion hungary >}}
 `SZ` Züge in Ungarn werden teilweise auch von [GySEV](/operator/gysev#sz) betrieben.
@@ -331,9 +331,9 @@ Auf internationen Reisen dürfen Kinder unter 10 Jahren nicht ohne Begleitung ei
 ### 1. Klasse und 1+ Klasse
 
 Seit der Fahrkartenreform 2024 gibt es die 1. Klasse in Ungarn nur noch in Zügen mit Reservierungspflicht. Der Zuschlag von der 2. in die 1. Klasse hat einen Festpreis von 1.000 HUF.
-Eine Sitzplatzreservierung kostet in der 2. Klasse 990 HUF und in der 1. Klasse 1.990 HUG, außer man ist im Besitu eines FIP-Ausweises für die 1. Klasse. In dem Fall kostet die Reservierung in der 1. Klasse 990 HUF.
+Eine Sitzplatzreservierung kostet in der 2. Klasse bis zu 990 HUF und in der 1. Klasse 1.990 HUF, außer man ist im Besitz eines FIP-Ausweises für die 1. Klasse. In dem Fall kostet die Reservierung in der 1. Klasse 990 HUF.
 
-Reservierungen für die 1+ Klasse kosten 3.990 HUF und können unabhängig davon, ob man im Besitz eines FIP-Ausweises für die 2. oder 1. Klasse, gebucht werden. Die Reservierung beinhaltet bereits den Klassenzuschlag, sodass sie auch in Verbindung mit einem FIP Freifahrtschein oder FIP 50 Ticket für die 2. Klasse erworben werden kann.
+Reservierungen für die 1+ Klasse kosten 2.990 HUF und können unabhängig davon, ob man im Besitz eines FIP-Ausweises für die 2. oder 1. Klasse, gebucht werden. Die Reservierung beinhaltet bereits den Klassenzuschlag, sodass sie auch in Verbindung mit einem FIP Freifahrtschein oder FIP 50 Ticket für die 2. Klasse erworben werden kann.
 
 ### Keine Reservierungspflicht zwischen Budapest-Keleti und Budapest-Kelenföld
 
