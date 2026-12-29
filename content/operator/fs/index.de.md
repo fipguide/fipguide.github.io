@@ -233,7 +233,7 @@ Innerhalb Italiens sind die Züge aufschlags- und reservierungspflichtig. Günst
 
 - 1\. Klasse: 13 €
 - 2\. Klasse: 11 €
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Reservierungen
 
@@ -354,7 +354,8 @@ Für den `ECE` Frankfurt – Mailand können durchgehende FIP 50 Tickets bis Mai
 {{% booking id="fs-ticket-office" /%}}
 
 {{% booking id="sz-ticket-office"
-    subtitle="Für grenzüberschreitende Züge zwischen Slowenien und Italien" /%}}
+    subtitle="Für grenzüberschreitende Züge zwischen Slowenien und Italien"
+/%}}
 
 {{% booking id="db-ticket-office"
     subtitle="Nur ECE Züge von Mailand nach Deutschland bzw. EC Züge im Brennerverkehr zwischen Italien und Deutschland"

@@ -233,7 +233,7 @@ Within Italy, these trains require a surcharge and reservation. It is cheaper to
 
 - 1st class: € 13
 - 2nd class: € 11
-  {{< /highlight >}}
+{{< /highlight >}}
 
 #### Reservations
 

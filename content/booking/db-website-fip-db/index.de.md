@@ -1,8 +1,8 @@
 ---
 title: DB Website FIP (DB Mitarbeitende)
-description: Buchungsinformationen für FIP Fahrscheine für DB Mitarbeitende für
-  deutsche Nachbarländer
+description: Buchungsinformationen für FIP Fahrscheine für DB Mitarbeitende für deutsche Nachbarländer
 params:
+  type: website
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -10,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.db-reisemarkt.de/reisemarkt/bahnangebote/ausland/FIP-Angebot-13034692
   additional_info_link: https://www.bahn.de/angebot/zusatzticket/sitzplatzreservierung
-  type: website
 aliases:
   - db_website_fip_db
 ---
@@ -38,6 +37,7 @@ FIP 50 Fahrkarten können für die folgenden Länder erworben werden:
 - Belgien
 - Frankreich
 {.o-section--columns-3}
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -49,6 +49,7 @@ Der Reservierungspreis wird pro Reise berechnet. So muss bei Verbindungen mit Um
 Über die Website der Deutschen Bahn können Sitzplatzreservierungen erworben werden. Dazu muss die Option "Nur Sitzplatz buchen" in der Suche ausgewählt werden.
 
 ![DB Reservierung buchen](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

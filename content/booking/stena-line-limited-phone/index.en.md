@@ -2,9 +2,9 @@
 title: Stena Line Limited Telephone
 description: Booking information for booking by telephone with Stena Line Limited
 params:
+  type: phone
   fip_50: true
   reservations: true
-  type: phone
 ---
 
 An individual offer can be requested and booked by telephone: [+44 3432 081801](tel:+443432081801)
@@ -23,7 +23,7 @@ FIP 50 Tickets can be booked.
 
 Cabin reservations are optionally available.
 
-{{% highlight warning %}}
+{{% highlight important %}}
 For reservations, the number of the Stena Line BV FIP Coupon to be used for the journey is also required. Booking is therefore only possible once the FIP Coupon is available.
 {{% /highlight %}}
 

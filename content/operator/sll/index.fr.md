@@ -146,7 +146,7 @@ Stena Line et Irish Ferries proposent des billets permettant un voyage combiné 
 
 - [Informations chez Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informations chez Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}
 
 ## Sources
 

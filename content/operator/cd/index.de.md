@@ -347,7 +347,6 @@ Betroffene Verbindungen im Detail:
     id="commercial-supplement-long-distance"
     title="ČD kommerzielle Verbindungen 2026 – Fernzüge"
 %}}
-
 | Zugnummer   | Zugname           | Von                    | Nach                 |
 | ----------- | ----------------- | ---------------------- | -------------------- |
 | EC 112      | Silesia           | Ostrava hl.n.          | Praha hl.n.          |
@@ -518,7 +517,6 @@ Die Liste wird auch von der ČD bereitgestellt: [ČD kommerzielle Zuge 2026 (Sei
     id="commercial-supplement-short-distance"
     title="ČD kommerzielle Verbindungen 2026 – Regionalzüge"
 %}}
-
 | Linie   | Region                               | Strecke  | Streckenabschnitt und Züge                                                                                                                                                                                                                                                                         |
 | ------- | ------------------------------------ | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | P2      | Středočeský (Mittelböhmen)           | 170      | Beroun – Kařez (nur in `Os`)                                                                                                                                                                                                                                                                       |
@@ -544,7 +542,6 @@ Bedeutungen der Streckennummern sind im [ČD Streckennetz](https://www.spravazel
     id="commercial-supplement-border-crossings"
     title="ČD kommerzielle Verbindungen 2026 – Grenzübergänge"
 %}}
-
 | Typ | Zugnummer(n)               | Streckenabschnitt          |
 | --- | -------------------------- | -------------------------- |
 | Os  | 20980 – 20990              | Vojtanov – Vojtanov Gr.    |
@@ -595,7 +592,6 @@ FIP Vergünstigungen sind in Regionalzügen in Süd-Mähren (Brno) nicht gültig
     id="no-fip-south-moravia"
     title="ČD Verbindungen ohne FIP 2026 – Süd-Mähren (Brno)"
 %}}
-
 | Linie | Strecke  | Streckenabschnitt und Züge                                                           |
 | ----- | -------- | ------------------------------------------------------------------------------------ |
 | S3    | 250, 251 | Křižanov – Brno hl. n. – Hustopeče u Brna; Hrušovany u Brna – Židlochovice — in `Os` |
@@ -623,7 +619,6 @@ FIP Vergünstigungen sind in Regionalzügen der Linien P1 West und P2 im Raum Pi
     id="no-fip-pilsen"
     title="ČD Verbindungen ohne FIP 2026 – Pilsen (Plzeňský kraj)"
 %}}
-
 ### Linie P2
 
 | Typ | Zug  | Von          | Abfahrt | Nach         | Ankunft |

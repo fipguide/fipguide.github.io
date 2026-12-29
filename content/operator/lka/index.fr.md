@@ -87,7 +87,6 @@ Nous ne disposons actuellement d’aucune information sur la validité des Bille
 {{% booking id="koleo-website"
     reservations=true
 %}}
-
 #### Réservations
 
 Les réservations pour les trains `ŁS` peuvent être réservées gratuitement directement lors de l’achat d’un billet.

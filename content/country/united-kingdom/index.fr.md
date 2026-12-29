@@ -85,7 +85,7 @@ Stena Line Limited et Irish Ferries proposent des billets permettant un voyage c
 
 - [Informations chez Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informations chez Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}
 
 Depuis Dublin, le train Enterprise relie également Belfast en Irlande du Nord, accessible à tarif réduit avec le FIP. Pour utiliser ce train, il faut un Coupon FIP pour l’Irlande (CIE) et l’Irlande du Nord (NIR) ou un billet FIP 50 valable sur tout le trajet.
 
@@ -100,4 +100,4 @@ Stena Line Limited et Irish Ferries proposent des billets permettant un voyage c
 
 - [Informations chez Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Informations chez Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}

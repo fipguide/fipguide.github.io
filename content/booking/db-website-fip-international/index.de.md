@@ -2,6 +2,7 @@
 title: DB Website FIP (International)
 description: Buchungsinformationen für FIP Fahrscheine mit Teilabschnitt in Deutschland.
 params:
+  type: website
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.bahn.de/buchung/start?KL=2&ET=FIP_SONSTIGE
   additional_info_link: https://www.bahn.de/angebot/zusatzticket/sitzplatzreservierung
-  type: website
 aliases:
   - db_website_fip_international
 ---
@@ -45,6 +45,7 @@ FIP 50 Fahrkarten können für die folgenden Länder erworben werden, solange ei
 {.o-section--columns-3}
 
 ![Ticketauswahl](ticket-selection.webp)
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -56,6 +57,7 @@ Der Reservierungspreis wird pro Reise berechnet. So muss bei Verbindungen mit Um
 Über die Website der Deutschen Bahn können Sitzplatzreservierungen erworben werden. Dazu muss die Option "Nur Sitzplatz buchen" in der Suche ausgewählt werden.
 
 ![DB Reservierung buchen](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

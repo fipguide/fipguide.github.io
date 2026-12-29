@@ -347,7 +347,6 @@ Liaisons concernées en détail :
     id="commercial-supplement-long-distance"
     title="Liaisons commerciales ČD 2026 – trains longue distance"
 %}}
-
 | Numéro de train | Nom du train      | De                     | À                    |
 | --------------- | ----------------- | ---------------------- | -------------------- |
 | EC 112          | Silesia           | Ostrava hl.n.          | Praha hl.n.          |
@@ -518,7 +517,6 @@ La liste est également fournie par ČD : [Trains commerciaux ČD 2026 (page 13)
     id="commercial-supplement-short-distance"
     title="Liaisons commerciales ČD 2026 – trains régionaux"
 %}}
-
 | Ligne   | Région                            | Itinéraire | Tronçon et trains                                                                                                                                                                                                                                                                                                                                                          |
 | ------- | --------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | P2      | Středočeský (Bohême centrale)     | 170        | Beroun – Kařez (uniquement en `Os`)                                                                                                                                                                                                                                                                                                                                        |
@@ -544,7 +542,6 @@ La signification des numéros d’itinéraire est disponible sur le [réseau fer
     id="commercial-supplement-border-crossings"
     title="Liaisons commerciales ČD 2026 – passages frontaliers"
 %}}
-
 | Type | Numéro(s) de train         | Tronçon                    |
 | ---- | -------------------------- | -------------------------- |
 | Os   | 20980 – 20990              | Vojtanov – Vojtanov Gr.    |
@@ -595,7 +592,6 @@ Les avantages FIP ne sont pas valables dans les trains régionaux en Moravie du 
     id="no-fip-south-moravia"
     title="Services ČD sans FIP 2026 – Moravie du Sud (Brno)"
 %}}
-
 | Ligne | Itinéraire | Tronçon et trains                                                                    |
 | ----- | ---------- | ------------------------------------------------------------------------------------ |
 | S3    | 250, 251   | Křižanov – Brno hl. n. – Hustopeče u Brna; Hrušovany u Brna – Židlochovice — en `Os` |
@@ -623,7 +619,6 @@ Les avantages FIP ne sont pas valables dans les trains régionaux des lignes P1 
     id="no-fip-pilsen"
     title="Services ČD sans FIP 2026 – Pilsen (Plzeňský kraj)"
 %}}
-
 ### Ligne P2
 
 | Type | Train | De           | Départ | À            | Arrivée |

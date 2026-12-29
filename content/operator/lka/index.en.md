@@ -87,7 +87,6 @@ We currently have no information about the validity of FIP tickets on buses oper
 {{% booking id="koleo-website"
     reservations=true
 %}}
-
 #### Reservations
 
 Reservations for `ŁS` trains can be booked free of charge directly when purchasing a ticket.

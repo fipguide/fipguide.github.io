@@ -1,20 +1,19 @@
 ---
 title: Ffestiniog Travel e-mail
-description: Informations de réservation pour la réservation par e-mail auprès
-  de Ffestiniog Travel.
+description: Informations de réservation pour la réservation par e-mail auprès de Ffestiniog Travel.
 params:
-  fee: 12 % p/p (min. 5 £, max. 60 £)
+  type: email
   fip_50: true
   fip_global_fare: true
-  type: email
+  fee: 12 % p/p (min. 5 £, max. 60 £)
   email_templates:
-    fip_global_fare:
-      to: "rail@ffestiniogtravel.co.uk"
-      subject: "FIP Global Fare booking request"
+    fip_50:
+      to: rail@ffestiniogtravel.co.uk
+      subject: FIP 50 Ticket booking request
       body: |-
         Hello,
 
-        I would like to request an offer for a FIP Global Fare ticket.
+        I would like to request an offer for a FIP 50 Ticket.
 
         Travel date: [Date du voyage]
         Preferred departure time: [Heure de départ souhaitée]
@@ -38,13 +37,13 @@ params:
         Kind regards,
 
         [Votre nom]
-    fip_50:
-      to: "rail@ffestiniogtravel.co.uk"
-      subject: "FIP 50 Ticket booking request"
+    fip_global_fare:
+      to: rail@ffestiniogtravel.co.uk
+      subject: FIP Global Fare booking request
       body: |-
         Hello,
 
-        I would like to request an offer for a FIP 50 Ticket.
+        I would like to request an offer for a FIP Global Fare ticket.
 
         Travel date: [Date du voyage]
         Preferred departure time: [Heure de départ souhaitée]
@@ -84,6 +83,7 @@ Sur demande, le personnel établit l’offre adaptée au voyage :
 ## Tarif Global FIP
 
 Des billets Eurostar peuvent être achetés via Ffestiniog Travel.
+
 {{% /booking-section %}}
 
 [^1]: [Feedback: FIP reduced Ticket booking](https://github.com/fipguide/fipguide.github.io/issues/710)

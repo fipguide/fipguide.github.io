@@ -1,8 +1,8 @@
 ---
-title: "ŽFBH"
+title: ŽFBH
 shortName: ŽFBH
 country:
-  - "bosnia-and-herzegovina"
+  - bosnia-and-herzegovina
 content_images:
   - image.webp
 updates:
@@ -42,6 +42,7 @@ National and international fast trains to Croatia, which run comparatively quick
 #### Reservations
 
 At present, we do not know whether reservations are offered and whether they are compulsory. As tickets are sold only by staff at counters, there is no risk of accidentally travelling without a reservation.
+
 {{% /train-category %}}
 
 {{% train-category
@@ -51,7 +52,9 @@ At present, we do not know whether reservations are offered and whether they are
     fip_accepted=true
     reservation="not-possible"
 %}}
+
 Regional trains that cover short distances around the capital Sarajevo with all intermediate stops.
+
 {{% /train-category %}}
 
 ## Ticket and Reservation Purchase

@@ -298,15 +298,11 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="db-website-fip-db"
     subtitle="Cross-border FIP 50 Tickets for TGV/ICE and regional trains between Germany and France, with ticket valid only for the French section. Only for Deutsche Bahn employees."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
 {{% booking id="db-website-fip-international"
     subtitle="Cross-border FIP 50 Tickets for regional trains between Germany and France for the entire route (not valid in the country of issue of the FIP Card)."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -325,8 +321,6 @@ Domestic journeys unfortunately cannot be purchased online.
 
 {{% booking id="db-phone-fip-db"
     subtitle="Cross-border FIP 50 Tickets for TGV/ICE and regional trains between Germany and France, with ticket valid only for the French section. Only for Deutsche Bahn employees."
-    classes.first="nil"
-    classes.second="nil"
     reservations=false
 /%}}
 
@@ -365,15 +359,13 @@ Domestic journeys unfortunately cannot be purchased online.
 /%}}
 
 {{% booking id="sbb-ticket-office"
+    subtitle="Booking only possible for SBB and SNCF employees"
     classes.first="€ 2 / € 16"
     classes.second="€ 2 / € 11"
-    subtitle="Booking only possible for SBB and SNCF employees"
 /%}}
 
 {{% booking id="db-ticket-office"
     subtitle="For cross-border TGV/ICE trains between Germany and France"
-    classes.first="nil"
-    classes.second="nil"
     reservations=nil
 %}}
 At DB Reisezentrum, cross-border FIP 50 Tickets for TGV/ICE trains between Germany and France can be purchased.
@@ -568,11 +560,12 @@ FIP discounts do not apply on trams in Greater Paris.[^3]
 Discounted FIP tickets for `RER` and Transilien trains can only be purchased at Transilien ticket counters. When using these services with an SNCF FIP Coupon, a free _Contremarque de Passage_ (temporary access card) must be collected at the Transilien ticket counter for each journey. Usually, only a few are issued at a time.
 
 They are issued exclusively at Transilien ticket counters and not at machines or at ticket counters operated by other operators.
-
 {{% /float-image %}}
 
 {{% highlight tip %}}
-Even after the abolition of paper tickets on the `RER` network planned for December 2026, _Contremarques de Passage_ are expected to remain available at Transilien ticket counters for the time being. These tickets are rather unusual and are rarely issued by staff. However, staff are instructed to issue them for the use of `RER` lines.
+Since December 2026, Transilien no longer issues paper tickets. Ticket barriers that accepted paper tickets have been removed. For SNCF staff, reduced-rate tickets (50 %) are issued on the _Navigo Easy_ card. The card is reusable and only has to be purchased once ([more information from Île-de-France Mobilités](https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/supports/passe-navigo-easy)). The reduced-rate tickets can then also be bought in the app.
+
+It has not yet been officially confirmed whether FIP tickets and the _Contremarque de Passage_ for FIP Coupons are also available on the _Navigo Easy_ card.
 
 More information in the [FIP Guide Community](https://discord.com/channels/1250522473188032512/1574356292934303764)
 {{% /highlight %}}

@@ -1,9 +1,6 @@
 ---
 title: Informations générales
-description: Informations générales sur le FIP, la Carte FIP (Carte
-  Internationale de Réduction pour le Personnel Ferroviaire) ainsi que
-  l’utilisation des avantages de voyage internationaux tels que les Billets FIP
-  50 et les Coupons FIP (permis FIP).
+description: Informations générales sur le FIP, la Carte FIP (Carte Internationale de Réduction pour le Personnel Ferroviaire) ainsi que l’utilisation des avantages de voyage internationaux tels que les Billets FIP 50 et les Coupons FIP (permis FIP).
 toc: true
 aliases:
   - /generalinformation/
@@ -49,7 +46,7 @@ Ci-dessous, nous expliquons les bases générales du FIP. Cependant, des informa
 
 - [Aperçu des Transporteurs Ferroviaires](/operator "Aperçu des Transporteurs Ferroviaires")
 - [Aperçu des Pays](/country "Aperçu des Pays")
-  {{% /highlight %}}
+{{% /highlight %}}
 
 Les réductions FIP s’appliquent souvent uniquement au transport ferroviaire et non aux bus, métros ou tramways. Cependant, il peut y avoir des exceptions, qui sont décrites sur les [pages des opérateurs](/operator) concernés. Dans le cas des bus de remplacement ferroviaire, les réductions FIP s’appliquent si le service de remplacement remplace un train où le FIP aurait été valable.
 

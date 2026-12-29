@@ -2,6 +2,7 @@
 title: DB Website
 description: Buchungsinformationen für die Deutsche Bahn Website.
 params:
+  type: website
   classes:
     first: 6,90 €
     second: 5,50 €
@@ -9,7 +10,6 @@ params:
   reservations: true
   booking_link: https://www.bahn.de/
   additional_info_link: https://www.bahn.de/angebot/zusatzticket/sitzplatzreservierung
-  type: website
 aliases:
   - db_website
 ---
@@ -23,6 +23,7 @@ Der Reservierungspreis wird pro Reise berechnet. So muss bei Verbindungen mit Um
 Über die Website der Deutschen Bahn können Sitzplatzreservierungen erworben werden. Dazu muss die Option "Nur Sitzplatz buchen" in der Suche ausgewählt werden.
 
 ![DB Reservierung buchen](db_reservation.webp)
+
 {{% /booking-section %}}
 
 {{% highlight "important" %}}

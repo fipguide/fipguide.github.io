@@ -48,4 +48,4 @@ Stena Line Limited and Irish Ferries offer tickets that allow combined train and
 
 - [Information at Stena Line (Rail & Sail)](https://www.stenaline.co.uk/rail-and-sail)
 - [Information at Irish Ferries (Sail & Rail)](https://www.irishferries.com/uk-en/special-offer-pages/ferry-rail)
-  {{% /highlight %}}
+{{% /highlight %}}

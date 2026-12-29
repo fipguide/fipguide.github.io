@@ -89,7 +89,7 @@ Hochgeschwindigkeitszüge der Deutschen Bahn, die in den Niederlanden von der NS
 {{< highlight important >}}
 Bei der Nutzung von FIP 50 Tickets im niederländischen Binnenverkehr muss ein [ICE Aufschlag](https://www.ns.nl/en/tickets/ice-supplement) in Höhe von 3,20 € pro Fahrt gezahlt werden. Bei Nutzung der FIP Freifahrt ist der Zuschlag nicht erforderlich.
 
-Der Aufschlag kann [Online](https://www.ns.nl/en/tickets/ice-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Vor Ort kann der Aufschlag auf eine OV-Chipkarte geladen werden. Am Automaten bzw. Schalter wird ohne OV-Chipkarte eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
+Der Aufschlag kann [Online](https://www.ns.nl/en/tickets/ice-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Vor Ort kann der Aufschlag auf den [OV-pas](https://www.ovpay.nl/en/ov-pas) geladen werden. Am Automaten bzw. Schalter wird ohne OV-pas eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
 {{< /highlight >}}
 
 #### Reservierungen
@@ -130,9 +130,9 @@ Beispieltickets ohne Zuschlagspflicht:
 - Brüssel - Rotterdam
 - Breda - Rotterdam
 
-Der Aufschlag kann [Online](https://www.ns.nl/en/tickets/icd-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Vor Ort kann der Aufschlag auf eine OV-Chipkarte geladen werden. Am Automaten bzw. Schalter wird ohne OV-Chipkarte eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
+Der Aufschlag kann [Online](https://www.ns.nl/en/tickets/icd-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Vor Ort kann der Aufschlag auf den [OV-pas](https://www.ovpay.nl/en/ov-pas) geladen werden. Am Automaten bzw. Schalter wird ohne OV-pas eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
 
-Inhaber einer OV-Chipkarte, Debit- oder Kreditkarte [^7] können an roten Zuschlagsautomaten mit der Beschriftung "Toeslag / Zuschlag" im Bahnhof (siehe Bild rechts) zu [Off-Peak Zeiten](https://www.ns.nl/en/travel-information/off-peak-hours.html) einen vergünstigten Zuschlag für 1,92 € (40 % Rabatt) erwerben. [^1] [^2] [^3] [^4]
+Inhaber eines OV-pas, Debit- oder Kreditkarte [^7] können an roten Zuschlagsautomaten mit der Beschriftung "Toeslag / Zuschlag" im Bahnhof (siehe Bild rechts) zu [Off-Peak Zeiten](https://www.ns.nl/en/travel-information/off-peak-hours.html) einen vergünstigten Zuschlag für 1,92 € (40 % Rabatt) erwerben. [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -174,9 +174,9 @@ Teilweise zuschlagspflichtiger Schnellzug zwischen Groningen, Lelystad oder Amer
     position="right" >}}
 Bei Fahrten auf dem Abschnitt zwischen Rotterdam und Schiphol ist für FIP 50 Tickets ein [Zuschlag](https://www.ns.nl/en/tickets/icd-supplement) in Höhe von 3,20 € zu entrichten.
 
-Dieser kann [Online](https://www.ns.nl/en/tickets/icd-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Dort kann der Aufschlag auf eine OV-Chipkarte geladen werden. Am Automaten bzw. Schalter wird ohne OV-Chipkarte eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
+Dieser kann [Online](https://www.ns.nl/en/tickets/icd-supplement) bzw. in der NS-App oder vor Ort am Automaten bzw. Schalter gekauft werden. Dort kann der Aufschlag auf den [OV-pas](https://www.ovpay.nl/en/ov-pas) geladen werden. Am Automaten bzw. Schalter wird ohne OV-pas eine zusätzliche Gebühr von 1,60 € für ein Einmalticket erhoben.
 
-Inhaber einer OV-Chipkarte, Debit- oder Kreditkarte [^7] können an roten Zuschlagsautomaten mit der Beschriftung "Toeslag / Zuschlag" im Bahnhof (siehe Bild rechts) zu [Off-Peak Zeiten](https://www.ns.nl/en/travel-information/off-peak-hours.html) einen vergünstigten Zuschlag für 1,92 € (40 % Rabatt) erwerben. [^1] [^2] [^3] [^4]
+Inhaber eines OV-pas, Debit- oder Kreditkarte [^7] können an roten Zuschlagsautomaten mit der Beschriftung "Toeslag / Zuschlag" im Bahnhof (siehe Bild rechts) zu [Off-Peak Zeiten](https://www.ns.nl/en/travel-information/off-peak-hours.html) einen vergünstigten Zuschlag für 1,92 € (40 % Rabatt) erwerben. [^1] [^2] [^3] [^4]
 {{< /float-image >}}
 {{< /highlight >}}
 
@@ -304,7 +304,7 @@ FIP 50 Tickets können nicht im Zug gekauft werden. [^1]
 
 ### Kostenfreie Zeitkarte „Kids Vrij"
 
-Alternativ kann für Kinder zwischen 4 und einschließlich 11 Jahre, die in Begleitung eines Erwachsenen reisen, die kostenlose Zeitkarte [„Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) erworben werden. Dafür wird eine OV-chipkaart benötigt (einmalig 7,50 €).
+Alternativ kann für Kinder zwischen 4 und einschließlich 11 Jahre, die in Begleitung eines Erwachsenen reisen, die kostenlose Zeitkarte [„Kids Vrij"](https://www.ns.nl/en/season-tickets/kids-vrij.html) erworben werden. Dafür wird ein [OV-pas](https://www.ovpay.nl/en/ov-pas) benötigt (einmalig 6 €).
 
 ## Tarifliche Besonderheiten
 

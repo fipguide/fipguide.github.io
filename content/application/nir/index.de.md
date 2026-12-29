@@ -1,5 +1,5 @@
 ---
-title: "NIR"
+title: NIR
 ---
 
 ## FIP Freifahrtschein

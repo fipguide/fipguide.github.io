@@ -87,7 +87,6 @@ Alle Züge der ŁKA, die nicht auf der Sprinterstrecke zwischen Łódz und Warsc
 {{% booking id="koleo-website"
     reservations=true
 %}}
-
 #### Reservierungen
 
 Reservierungen für die `ŁS` Züge können beim Ticketkauf direkt kostenfrei mit gebucht werden.

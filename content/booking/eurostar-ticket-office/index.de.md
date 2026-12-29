@@ -2,8 +2,8 @@
 title: Eurostar Ticketschalter
 description: Buchungsinformationen für die Eurostar Ticketschalter.
 params:
-  fip_global_fare: true
   type: onsite
+  fip_global_fare: true
 ---
 
 ## FIP Globalpreis

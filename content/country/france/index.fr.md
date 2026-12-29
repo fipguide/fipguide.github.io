@@ -3,8 +3,7 @@ title: France
 params:
   operators_without_fip:
     - CFC (Chemins de fer de la Corse / Chemins de fer corses)
-    - ’[Frecciarossa (Trenitalia)](/operator/fs/#trains-frecciarossa-internationaux-vers-paris
-      "Frecciarossa (Trenitalia)")’
+    - ’[Frecciarossa (Trenitalia)](/operator/fs/#trains-frecciarossa-internationaux-vers-paris "Frecciarossa (Trenitalia)")’
     - Getlink (Eurotunnel LeShuttle)
     - GoVolta
     - ’[OUIGO](/operator/sncf#Fernverkehr "OUIGO")’

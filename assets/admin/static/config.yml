@@ -203,7 +203,7 @@ collection_groups:
         delete: false
         i18n: true
         sortable_fields:
-          fields: ["date", "title", "author"]
+          fields: ["date", "title"]
           default:
             field: "date"
             direction: "descending"
@@ -214,11 +214,6 @@ collection_groups:
             type: "date"
             i18n: sync
           - *updates_field
-          - label: "Author"
-            name: "author"
-            widget: "string"
-            i18n: sync
-            required: false
           - label: "Title"
             name: "title"
             widget: "string"
@@ -468,15 +463,30 @@ collection_groups:
             widget: "string"
             required: false
             i18n: true
-          - label: "Aliases"
-            name: "aliases"
-            widget: "hidden"
-            i18n: sync
           - name: params
             label: "Parameters"
             widget: object
             i18n: true
             fields:
+              - label: "Type"
+                name: type
+                widget: select
+                options:
+                  - label: "Website"
+                    value: "website"
+                  - label: "Online (Website & App)"
+                    value: "online"
+                  - label: "On-Site"
+                    value: "onsite"
+                  - label: "Telephone"
+                    value: "phone"
+                  - label: "Email"
+                    value: "email"
+                  - label: "Social Media"
+                    value: "socialmedia"
+                  - label: "Ticket Machine"
+                    value: "machine"
+                i18n: sync
               - name: classes
                 label: "Reservation costs"
                 widget: object
@@ -534,6 +544,12 @@ collection_groups:
                     value: false
                 required: false
                 i18n: sync
+              - label: "Fee"
+                name: fee
+                widget: string
+                required: false
+                i18n: sync
+                hint: 'Fee for booking, e.g. "€ 5" or "5 %".'
               - label: "Booking Link"
                 name: booking_link
                 widget: string
@@ -543,31 +559,6 @@ collection_groups:
                 name: additional_info_link
                 widget: string
                 required: false
-                i18n: sync
-              - label: "Fee"
-                name: fee
-                widget: string
-                required: false
-                i18n: sync
-                hint: 'Fee for booking, e.g. "€ 5" or "5 %".'
-              - label: "Type"
-                name: type
-                widget: select
-                options:
-                  - label: "Website"
-                    value: "website"
-                  - label: "Online (Website & App)"
-                    value: "online"
-                  - label: "On-Site"
-                    value: "onsite"
-                  - label: "Telephone"
-                    value: "phone"
-                  - label: "Email"
-                    value: "email"
-                  - label: "Social Media"
-                    value: "socialmedia"
-                  - label: "Ticket Machine"
-                    value: "machine"
                 i18n: sync
               - label: "Email Templates"
                 name: email_templates
@@ -675,6 +666,10 @@ collection_groups:
                         widget: text
                         required: false
                         i18n: true
+          - label: "Aliases"
+            name: "aliases"
+            widget: "hidden"
+            i18n: sync
           - label: "Body"
             name: "body"
             widget: "markdown"
@@ -1016,6 +1011,10 @@ collection_groups:
                 widget: "string"
                 required: false
                 i18n: true
+              - label: "Table of Contents"
+                name: "toc"
+                widget: "hidden"
+                i18n: sync
               - label: "Aliases"
                 name: "aliases"
                 widget: "hidden"
@@ -1057,6 +1056,10 @@ collection_groups:
                 widget: "string"
                 required: false
                 i18n: true
+              - label: "Pagefind Ignore"
+                name: "pagefind_ignore"
+                widget: "hidden"
+                i18n: sync
               - label: "Aliases"
                 name: "aliases"
                 widget: "hidden"

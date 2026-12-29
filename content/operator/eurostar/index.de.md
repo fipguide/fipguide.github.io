@@ -180,9 +180,9 @@ Das Einchecken, Umbuchen, Stornieren und Upgraden von Tickets ist über die Euro
 
 {{% booking id="sncf-connect"
     subtitle="Nur für SNCF Mitarbeitende"
-    reservations=nil
     fip_50=nil
     fip_75=nil
+    reservations=nil
 /%}}
 
 ### Telefon
@@ -218,7 +218,6 @@ Die Buchung von FIP Tickets von/nach London (Eurostar Blue) ist über die Hotlin
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Globalpreis
 
 Bei der Buchung muss der FIP Ausweis aller Reisenden vorgezeigt werden.
@@ -229,7 +228,6 @@ Bei der Buchung muss der FIP Ausweis aller Reisenden vorgezeigt werden.
     fip_global_fare=true
     reservations=nil
 %}}
-
 #### FIP Globalpreis
 
 Bei der Buchung muss der FIP Ausweis aller Reisenden vorgezeigt werden.

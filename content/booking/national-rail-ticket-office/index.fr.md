@@ -2,6 +2,7 @@
 title: Guichet National Rail
 description: Informations de réservation pour les guichets National Rail.
 params:
+  type: onsite
   classes:
     first: gratuit
     second: gratuit
@@ -9,7 +10,6 @@ params:
   fip_75: true
   reservations: true
   additional_info_link: https://www.nationalrail.co.uk/stations/
-  type: onsite
 ---
 
 Les guichets au Royaume-Uni sont généralement exploités par la compagnie ferroviaire du site. Cependant, les différents opérateurs vendent également des billets et des réservations pour les trains d’autres compagnies ferroviaires du pays.
@@ -18,6 +18,7 @@ Les guichets au Royaume-Uni sont généralement exploités par la compagnie ferr
 ## Billets FIP 50
 
 Les billets avec réduction FIP 50 sont vendus aux guichets. La Carte FIP doit être présentée.
+
 {{% /booking-section %}}
 
 {{% booking-section "reservations" %}}
@@ -25,4 +26,5 @@ Les billets avec réduction FIP 50 sont vendus aux guichets. La Carte FIP doit �
 ## Réservations
 
 Des réservations de places gratuites peuvent être effectuées au guichet. En général, il suffit de mentionner un Coupon FIP. Un billet n’est généralement pas nécessaire.
+
 {{% /booking-section %}}

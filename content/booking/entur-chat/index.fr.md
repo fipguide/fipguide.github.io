@@ -2,10 +2,10 @@
 title: Entur Chat
 description: Informations de réservation pour le chat Entur.
 params:
+  type: socialmedia
   fip_50: true
   reservations: true
   booking_link: https://om.entur.no/kontakt-oss
-  type: socialmedia
 ---
 
 Les Billets FIP 50 et les réservations peuvent être réservés via le chat en ligne.

@@ -1,9 +1,6 @@
 ---
 title: Übergreifende Infos
-description: Übergreifende Informationen zu FIP, FIP Ausweis (Internationale
-  Ermäßigungskarte für Eisenbahnpersonal) sowie der Nutzung Internationaler
-  Fahrvergünstigungen wie FIP 50 und FIP Freifahrtscheinen
-  (Auslandsfreifahrten).
+description: Übergreifende Informationen zu FIP, FIP Ausweis (Internationale Ermäßigungskarte für Eisenbahnpersonal) sowie der Nutzung Internationaler Fahrvergünstigungen wie FIP 50 und FIP Freifahrtscheinen (Auslandsfreifahrten).
 toc: true
 aliases:
   - /generalinformation/
@@ -49,7 +46,7 @@ Im Folgenden erklären wir die allgemeinen FIP Grundlagen. Abweichende Informati
 
 - [Übersicht der Bahngesellschaften](/operator "Übersicht Bahngesellschaften")
 - [Übersicht der Länder](/country "Übersicht Länder")
-  {{% /highlight %}}
+{{% /highlight %}}
 
 FIP Vergünstigungen gelten häufig nur für im Eisenbahnverkehr und nicht für Busse, U-Bahnen oder Straßenbahnen. Hierbei kann es jedoch Ausnahmen geben, die auf den jeweiligen [Betreiberseiten](/operator) beschrieben sind. Im Fall von Schienenersatzverkehrsbussen gelten FIP Vergünstigungen, wenn der Schienenersatzverkehr einen Zug ersetzt, in dem FIP gültig gewesen wäre.
 
