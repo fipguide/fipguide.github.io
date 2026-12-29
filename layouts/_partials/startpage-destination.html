@@ -1,0 +1,93 @@
+{{- $lang := site.Language.Lang -}}
+{{- $defaultPreposition := T "startpage.destination-preposition" -}}
+{{- $countries := site.GetPage "country" -}}
+<div class="o-startpage__destination" data-startpage-destination>
+  <a
+    class="o-startpage__destination-link"
+    href="{{ $countries.RelPermalink }}"
+    data-startpage-destination-link
+  >
+    <span class="o-startpage__destination-prefix">
+      {{- T "startpage.destination-prefix" -}}
+    </span>
+    <span class="o-startpage__destination-word">
+      <span
+        class="o-startpage__destination-text"
+        data-startpage-destination-text
+      >
+        {{- T "startpage.destination-default" -}}
+      </span>
+      <img
+        class="a-flag o-startpage__destination-flag"
+        src=""
+        alt=""
+        data-decorative="true"
+        hidden
+        data-startpage-destination-flag
+      />
+    </span>
+    <span class="o-startpage__destination-suffix">
+      {{- T "startpage.destination-suffix" -}}
+    </span>
+    {{ partial "icon" "arrow_forward" }}
+  </a>
+
+  <div class="o-startpage__destination-controls" hidden>
+    <button
+      type="button"
+      class="o-startpage__destination-button"
+      data-startpage-destination-toggle
+      data-label-pause="{{ T "startpage.destination-pause" }}"
+      data-label-play="{{ T "startpage.destination-play" }}"
+      data-state="playing"
+      aria-label="{{ T "startpage.destination-pause" }}"
+    >
+      <span
+        class="o-startpage__destination-icon o-startpage__destination-icon--pause"
+      >
+        {{ partial "icon" "pause" }}
+      </span>
+      <span
+        class="o-startpage__destination-icon o-startpage__destination-icon--play"
+      >
+        {{ partial "icon" "play_arrow" }}
+      </span>
+    </button>
+    <button
+      type="button"
+      class="o-startpage__destination-button"
+      data-startpage-destination-next
+      aria-label="{{ T "startpage.destination-next" }}"
+    >
+      {{ partial "icon" "skip_next" }}
+    </button>
+  </div>
+
+  <ul hidden data-startpage-destination-list>
+    {{ range $countries.Pages }}
+      {{- $slug := .File.ContentBaseName -}}
+      {{- $phrase := printf "%s %s" $defaultPreposition .Title -}}
+      {{- with index hugo.Data.destinationPhrases $slug -}}
+        {{- with index . $lang }}{{ $phrase = . }}{{ end -}}
+      {{- end -}}
+      {{- $content := partial "helper/contentImage" . -}}
+      {{- $flag := resources.Get (printf "images/flags/%s.webp" $slug) -}}
+      <li>
+        <a
+          href="{{ .RelPermalink }}"
+          data-phrase="{{ $phrase }}"
+          {{- with $flag }}
+            data-flag="{{ .RelPermalink }}"
+          {{- end }}
+          {{- if eq $content.contentImageType "image" }}
+            {{- $image := $content.image }}
+            data-image="{{ $image.RelPermalink }}"
+            data-srcset="{{ delimit (partial "image-compression" $image) ", " }}"
+          {{- end }}
+        >
+          {{ .Title }}
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</div>

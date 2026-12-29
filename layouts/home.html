@@ -3,11 +3,15 @@
     <section class="o-startpage__hero">
       <div class="o-startpage__intro">
         <div class="o-startpage__copy">
-          {{ .Content }}
+          <div class="o-startpage__text">
+            {{ .Content }}
+          </div>
+          {{ partial "startpage-destination" . }}
         </div>
         <div class="o-startpage__image">
           {{ $image := resources.Get "images/startpage.webp" }}
           {{ partial "image" (dict "image" $image "eager" true "fetchpriority" "high") }}
+          <div class="o-startpage__slides" aria-hidden="true"></div>
         </div>
       </div>
       <div class="o-startpage__search">

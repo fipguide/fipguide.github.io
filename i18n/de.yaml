@@ -251,6 +251,13 @@ search:
   open-aria-label: Suchbereich öffnen
 skipToContent: Zum Inhalt springen
 startpage:
+  destination-default: nach Europa
+  destination-next: Nächstes Land
+  destination-pause: Automatischen Länderwechsel pausieren
+  destination-play: Automatischen Länderwechsel starten
+  destination-prefix: Mit FIP
+  destination-preposition: nach
+  destination-suffix: reisen
   explore: Guide entdecken
 support:
   text: >

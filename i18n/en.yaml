@@ -245,6 +245,13 @@ search:
   open-aria-label: Open search area
 skipToContent: Skip to content
 startpage:
+  destination-default: to Europe
+  destination-next: Next country
+  destination-pause: Pause automatic country change
+  destination-play: Start automatic country change
+  destination-prefix: Travel
+  destination-preposition: to
+  destination-suffix: with FIP
   explore: Explore the guide
 support:
   text: >-
