@@ -19,13 +19,17 @@
           data-search-open-aria-label="{{ T "search.open-aria-label" }}"
         ></pagefind-modal-trigger>
       </div>
+      <div class="o-startpage__subtitle">
+        {{ range findRE `(?s)<p>.*?</p>` .Content }}
+          {{ . | safeHTML }}
+        {{ end }}
+      </div>
     </section>
 
     <nav
       class="o-startpage__destinations"
-      aria-labelledby="startpage-explore-title"
+      aria-label="{{ T "startpage.explore" }}"
     >
-      <h2 id="startpage-explore-title">{{ T "startpage.explore" }}</h2>
       <div class="o-startpage__shortcut-wrapper">
         {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "general/generalinformation") "icon" "info") }}
         {{ partial "shortcut-tile" (dict "page" (.Site.GetPage "country") "icon" "public") }}
