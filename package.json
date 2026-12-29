@@ -19,7 +19,7 @@
   "description": "",
   "dependencies": {
     "@fontsource/roboto": "^5.3.1",
-    "@fontsource/sansita": "^5.3.1",
+    "@fontsource/sansita": "^6.0.0",
     "@material-symbols/svg-700": "^0.51.0",
     "@panzoom/panzoom": "^4.6.2",
     "@sveltia/cms": "^5.26.1",
