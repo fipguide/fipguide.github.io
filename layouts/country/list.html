@@ -24,15 +24,15 @@
         </div>
         {{ $countries := resources.Get "content-not-available-yet.json" | transform.Unmarshal }}
         {{ with $countries }}
-        <div>
-          {{ $lang := $.Site.Language.Lang | upper }}
-          <p>{{ T "interactiveMap.legend.pending" }}:</p>
-          <ul class="o-list__list">
-            {{ range . }}
-              <li>{{ index . $lang }}</li>
-            {{ end }}
-          </ul>
-        </div>
+          <div>
+            {{ $lang := $.Site.Language.Lang | upper }}
+            <p>{{ T "interactiveMap.legend.pending" }}:</p>
+            <ul class="o-list__list">
+              {{ range . }}
+                <li>{{ index . $lang }}</li>
+              {{ end }}
+            </ul>
+          </div>
         {{ end }}
         <!-- Only show Countries/Operators without FIP to avoid displaying this page to users who would like to find an operator page -->
         <div data-pagefind-body>
