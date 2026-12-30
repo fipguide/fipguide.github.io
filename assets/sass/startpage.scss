@@ -120,6 +120,15 @@ main.o-startpage {
   inset: 0;
 }
 
+.o-startpage__placeholder {
+  position: absolute;
+  inset: -2rem;
+  z-index: 0;
+  background-position: center;
+  background-size: cover;
+  filter: blur(2rem);
+}
+
 @keyframes startpage-zoom {
   from {
     transform: scale(1.07);

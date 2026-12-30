@@ -2,7 +2,6 @@ const INTERVAL_MS = 5500;
 const TRANSITION_MS = 250;
 const RESIZE_MS = 350;
 const FADE_MS = 1000;
-const IMAGE_SIZES = "(max-width: 768px) 100vw, 1000px";
 
 function shuffle(items) {
   const result = [...items];
@@ -11,6 +10,15 @@ function shuffle(items) {
     [result[i], result[j]] = [result[j], result[i]];
   }
   return result;
+}
+
+function isConstrainedConnection() {
+  const connection = navigator.connection;
+  if (!connection) return false;
+  return (
+    connection.saveData === true ||
+    ["slow-2g", "2g"].includes(connection.effectiveType)
+  );
 }
 
 function initStartpageDestinations() {
@@ -36,12 +44,14 @@ function initStartpageDestinations() {
     flag: anchor.dataset.flag,
     image: anchor.dataset.image,
     srcset: anchor.dataset.srcset,
+    initial: "initial" in anchor.dataset,
   }));
 
   if (destinations.length === 0) return;
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const slideCache = new Map();
+  const imageSizes = slides.dataset.sizes;
   const leavingTimers = new Map();
 
   let queue = [];
@@ -52,6 +62,7 @@ function initStartpageDestinations() {
   let userPaused = reducedMotion.matches;
   let hovering = false;
   let focused = false;
+  const constrained = isConstrainedConnection();
 
   function peek() {
     if (queue.length === 0) {
@@ -70,6 +81,21 @@ function initStartpageDestinations() {
     return destination;
   }
 
+  function whenLoaded(img) {
+    if (img.complete) return Promise.resolve();
+    return new Promise((resolve) => {
+      img.addEventListener("load", resolve, { once: true });
+      img.addEventListener("error", resolve, { once: true });
+    });
+  }
+
+  function adoptInitialSlide(destination) {
+    const img = slides.querySelector("[data-startpage-initial-slide]");
+    if (!img || !destination?.initial) return;
+    slideCache.set(destination, { img, ready: whenLoaded(img) });
+    activeSlide = img;
+  }
+
   function loadSlide(destination) {
     if (!destination.image) return null;
     if (slideCache.has(destination)) return slideCache.get(destination);
@@ -78,16 +104,13 @@ function initStartpageDestinations() {
     img.className = "o-startpage__slide";
     img.alt = "";
     img.decoding = "async";
-    img.sizes = IMAGE_SIZES;
+    img.sizes = imageSizes;
     img.srcset = destination.srcset;
     img.src = destination.image;
 
     const entry = {
       img,
-      ready: new Promise((resolve) => {
-        img.addEventListener("load", resolve, { once: true });
-        img.addEventListener("error", resolve, { once: true });
-      }),
+      ready: whenLoaded(img),
     };
 
     slides.append(img);
@@ -107,9 +130,9 @@ function initStartpageDestinations() {
 
   function activateSlide(destination, currentToken) {
     const entry = loadSlide(destination);
-    if (!entry) return;
+    if (!entry) return Promise.resolve();
 
-    entry.ready.then(() => {
+    return entry.ready.then(() => {
       if (currentToken !== token) return;
       if (activeSlide === entry.img) return;
       retireSlide(activeSlide);
@@ -150,7 +173,7 @@ function initStartpageDestinations() {
   async function show(destination, animate) {
     const currentToken = ++token;
     current = destination;
-    activateSlide(destination, currentToken);
+    const slideReady = activateSlide(destination, currentToken);
 
     if (animate && !reducedMotion.matches) {
       await word.animate(
@@ -178,11 +201,12 @@ function initStartpageDestinations() {
       applyText(destination);
     }
 
+    await slideReady;
     if (currentToken === token) loadSlide(peek());
   }
 
   function isPaused() {
-    return userPaused || hovering || focused || document.hidden;
+    return constrained || userPaused || hovering || focused || document.hidden;
   }
 
   function schedule() {
@@ -236,9 +260,20 @@ function initStartpageDestinations() {
   });
   document.addEventListener("visibilitychange", schedule);
 
+  const initial = destinations.find((destination) => destination.initial);
+  adoptInitialSlide(initial);
+
+  if (constrained) {
+    const only = initial ?? destinations[0];
+    current = only;
+    applyText(only);
+    activateSlide(only, token);
+    return;
+  }
+
   controls.hidden = false;
   updateToggle();
-  show(take(), false).then(schedule);
+  show(initial ?? take(), false).then(schedule);
 }
 
 initStartpageDestinations();

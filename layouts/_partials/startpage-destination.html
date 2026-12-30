@@ -1,6 +1,7 @@
 {{- $lang := site.Language.Lang -}}
 {{- $defaultPreposition := T "startpage.destination-preposition" -}}
 {{- $countries := site.GetPage "country" -}}
+{{- $initial := partial "helper/startpageInitial" . -}}
 <div class="o-startpage__destination" data-startpage-destination>
   <a
     class="o-startpage__destination-link"
@@ -65,12 +66,13 @@
 
   <ul hidden data-startpage-destination-list>
     {{ range $countries.Pages }}
+      {{- $page := . -}}
       {{- $slug := .File.ContentBaseName -}}
       {{- $phrase := printf "%s %s" $defaultPreposition .Title -}}
       {{- with index hugo.Data.destinationPhrases $slug -}}
         {{- with index . $lang }}{{ $phrase = . }}{{ end -}}
       {{- end -}}
-      {{- $content := partial "helper/contentImage" . -}}
+      {{- $slide := partial "helper/startpageSlide" . -}}
       {{- $flag := resources.Get (printf "images/flags/%s.webp" $slug) -}}
       <li>
         <a
@@ -79,10 +81,13 @@
           {{- with $flag }}
             data-flag="{{ .RelPermalink }}"
           {{- end }}
-          {{- if eq $content.contentImageType "image" }}
-            {{- $image := $content.image }}
-            data-image="{{ $image.RelPermalink }}"
-            data-srcset="{{ delimit (partial "image-compression" $image) ", " }}"
+          {{- with $slide.image }}
+            data-image="{{ .RelPermalink }}" data-srcset="{{ $slide.srcset }}"
+          {{- end }}
+          {{- with $initial }}
+            {{- if eq .RelPermalink $page.RelPermalink }}
+              data-initial
+            {{- end }}
           {{- end }}
         >
           {{ .Title }}

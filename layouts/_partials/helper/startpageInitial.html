@@ -1,0 +1,11 @@
+{{- $candidates := slice -}}
+{{- range (site.GetPage "country").Pages -}}
+  {{- if eq (partial "helper/contentImage" .).contentImageType "image" -}}
+    {{- $candidates = $candidates | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $initial := "" -}}
+{{- if $candidates -}}
+  {{- $initial = index $candidates (mod now.YearDay (len $candidates)) -}}
+{{- end -}}
+{{- return $initial -}}

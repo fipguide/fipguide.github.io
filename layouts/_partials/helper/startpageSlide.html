@@ -1,0 +1,10 @@
+{{- $result := dict -}}
+{{- $content := partial "helper/contentImage" . -}}
+{{- if eq $content.contentImageType "image" -}}
+  {{- $image := $content.image -}}
+  {{- if gt $image.Width 2200 -}}
+    {{- $image = $image.Resize "2200x" -}}
+  {{- end -}}
+  {{- $result = dict "image" $image "srcset" (delimit (partial "image-compression" $image) ", ") -}}
+{{- end -}}
+{{- return $result -}}

@@ -1,7 +1,33 @@
 {{ define "main" }}
   <section class="o-startpage__hero">
+    {{ $initial := partial "helper/startpageInitial" . }}
+    {{ $sizes := "max(100vw, calc(min(max(560px, calc(100vh - 60px)), 960px) * 1.9))" }}
     <div class="o-startpage__image">
-      <div class="o-startpage__slides" aria-hidden="true"></div>
+      <div
+        class="o-startpage__slides"
+        aria-hidden="true"
+        data-sizes="{{ $sizes }}"
+      >
+        {{ with $initial }}
+          {{ $slide := partial "helper/startpageSlide" . }}
+          {{ $placeholder := $slide.image.Resize "32x webp q30" }}
+          <div
+            class="o-startpage__placeholder"
+            style="background-image: url('data:{{ $placeholder.MediaType.Type }};base64,{{ $placeholder.Content | base64Encode }}')"
+          ></div>
+          <img
+            class="o-startpage__slide is-active"
+            src="{{ $slide.image.RelPermalink }}"
+            srcset="{{ $slide.srcset }}"
+            sizes="{{ $sizes }}"
+            alt=""
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+            data-startpage-initial-slide
+          />
+        {{ end }}
+      </div>
     </div>
     <div class="o-container o-startpage__hero-inner">
       <div class="o-startpage__copy">
