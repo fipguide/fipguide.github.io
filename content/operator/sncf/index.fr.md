@@ -181,6 +181,8 @@ Il n’y a pas de distinction entre les trains en période de pointe (Peak) et h
 Le `TER` est le train régional reliant différentes villes françaises.
 Certaines lignes au départ de Paris sont à réservation obligatoire, voir [Réservation obligatoire en TER](#réservation-obligatoire-en-ter).
 
+Dans les Hauts-de-France, des trains `TER` GV (Krono+ GV) circulent sans réservation, avec un éventuel supplément GV pour les Coupons FIP, voir [TER GV dans les Hauts-de-France (Krono+ GV)](#ter-gv-dans-les-hauts-de-france-krono-gv).
+
 L’accès au quai (dans les gares avec barrières de quai) ainsi qu’aux trains est possible jusqu’à deux minutes avant le départ. Les portes se ferment deux minutes avant le départ. Le billet doit être prêt, car le personnel peut le contrôler avant l’embarquement.[^7]
 
 {{< confusion france >}}
@@ -378,6 +380,28 @@ Pour ces trains, des réservations peuvent être effectuées sur place aux [auto
 - Ligne 1 : Paris – Épernay – Châlons – Strasbourg
 - Ligne 4 : Paris – Troyes – Chaumont – Mulhouse
 
+### TER GV dans les Hauts-de-France (Krono+ GV)
+
+Des trains `TER` GV (Krono+ GV) circulent dans les Hauts-de-France et empruntent en partie des lignes à grande vitesse. Il n’y a pas de réservation et les places ne sont pas attribuées.[^12]
+
+- Avec les Billets FIP 50 / FIP 75, le supplément GV est inclus dans le prix du billet.
+- Avec les Coupons FIP, un supplément GV de 3 € doit être payé sur les tronçons à grande vitesse.
+
+**Tronçons à grande vitesse (supplément GV avec un Coupon FIP) :**
+
+- Lille – Dunkerque
+- Lille – Calais-Fréthun
+- Lille – Arras
+
+Cela s’applique aux trains `TER` GV numérotés dans les séries 7200 et 7500. Cela ne s’applique pas aux `TGV` numérotés dans les séries 5000 ou 9000, qui sont uniquement des `TGV` et non des `TER`.
+
+**Lignes classiques (pas de supplément GV) :**
+
+- `TER` GV : Calais-Fréthun – Boulogne – Étaples – Rang-du-Fliers, Arras – Amiens
+- `TGV` AUT (2ᵉ classe uniquement) : Arras – Douai – Valenciennes, Arras – Lens – Béthune – Hazebrouck – Dunkerque, Lille – Tourcoing
+
+Plus d’informations sur les trains sur le [site TER Hauts-de-France](https://www.ter.sncf.com/hauts-de-france/tarifs-et-cartes/billets/High%20Speed%20Option).
+
 ### Trains TGV inOui / ICE internationaux
 
 {{% train-category
@@ -573,3 +597,5 @@ La SNCF n’est pas la compagnie la plus simple pour FIP, car il faut souvent ac
 [^10]: [FIP Guide Community – Léman Express](https://discord.com/channels/1250522473188032512/1441391294189408269/1452707469909561406)
 
 [^11]: [Communauté FIP Guide – Périmètre de validité de la Région Nord SNCF](https://discord.com/channels/1250522473188032512/1476595712270663712/1477259763883573248)
+
+[^12]: [Communauté FIP Guide – TER GV Hauts-de-France](https://discord.com/channels/1250522473188032512/1559227409180524564/1580166829823893505)
