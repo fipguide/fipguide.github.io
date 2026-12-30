@@ -231,6 +231,6 @@ Die DSB bietet einen zuverlässigen und komfortablen Service. Die 1. Klasse lohn
 
 [^2]: [DSB 1'](https://www.dsb.dk/en/all-tickets/dsb1-addon)
 
-[^3]: [DSB – Dänemark mit dem Zug erkunden](https://www.dsb.dk/en/explore-denmark-by-train/)
+[^3]: [DSB – Zwei Kinder kostenlos mitnehmen](https://www.dsb.dk/en/offers-and-discounts/bring-two-children-for-free)
 
 [^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)
