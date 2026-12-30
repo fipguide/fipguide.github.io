@@ -1,10 +1,25 @@
 {{- with .Content -}}
-  {{ .
+  {{- $currencies := "€|£|CHF|DKK|CZK|PLN|HUF|RON|MKD|SEK|NOK|BAM|RSD|TRY|BGN|ISK|EUR|GBP" -}}
+  {{- $units := "km|cm|min|kg|Uhr|h|m|%" -}}
+  {{- $content := . -}}
+  {{- $content = $content
     | replaceRE "<br>" "<br aria-hidden=\"true\">"
-    | replaceRE "z. B. " "z.&nbsp;B.&nbsp;"
+    | replaceRE "z\\. B\\. " "z.&nbsp;B.&nbsp;"
+    | replaceRE "p\\. ex\\. " "p.&nbsp;ex.&nbsp;"
     | replaceRE "FIP 50" "FIP&nbsp;50"
-    | replaceRE "([0-9]+) (€|DKK|CHF|CZK|£|PLN|HUF|RON|MKD)" "${1}&nbsp;${2}"
-    | replaceRE "(€|DKK|CHF|CZK|£|PLN|HUF|RON|MKD) ([0-9]+)" "${1}&nbsp;${2}"
-    | safeHTML
-  }}
+    | replaceRE (printf "([0-9]+) (%s)" $currencies) "${1}&nbsp;${2}"
+    | replaceRE (printf "(%s) ([0-9]+)" $currencies) "${1}&nbsp;${2}"
+    | replaceRE (printf "([0-9]) (%s)" $units) "${1}&nbsp;${2}"
+  -}}
+  {{- if eq site.Language.Lang "fr" -}}
+    {{- $content = $content
+      | replaceRE (printf "([0-9])&nbsp;(%s)" $units) "${1}&#8239;${2}"
+      | replaceRE (printf "([0-9])&nbsp;(%s)" $currencies) "${1}&#8239;${2}"
+      | replaceRE "([0-9]) ([0-9]{3})([^0-9])" "${1}&#8239;${2}${3}"
+      | replaceRE " ([;?!»])" "&#8239;${1}"
+      | replaceRE " :" "&nbsp;:"
+      | replaceRE "« " "«&#8239;"
+    -}}
+  {{- end -}}
+  {{ $content | safeHTML }}
 {{- end -}}
