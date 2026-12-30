@@ -231,6 +231,6 @@ DSB offers reliable and comfortable service. The 1st class is particularly worth
 
 [^2]: [DSB 1'](https://www.dsb.dk/en/all-tickets/dsb1-addon)
 
-[^3]: [DSB – Explore Denmark by Train](https://www.dsb.dk/en/explore-denmark-by-train/)
+[^3]: [DSB – Bring two children for free](https://www.dsb.dk/en/offers-and-discounts/bring-two-children-for-free)
 
 [^4]: [DSB Vores Tog](https://www.dsb.dk/om-dsb/presse/nyheder/gocollectives-tog-bliver-til-vores-tog--og-far-ny-direktor)
