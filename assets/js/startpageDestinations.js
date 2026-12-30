@@ -157,16 +157,31 @@ function initStartpageDestinations() {
   function animateResize(before, after) {
     const sameWidth = before.width === after.width;
     const sameLines = Math.abs(before.height - after.height) <= 2;
-    if (sameWidth || !sameLines) return Promise.resolve();
+    if (sameWidth && sameLines) return Promise.resolve();
 
-    link.classList.add("is-resizing");
+    if (sameLines) {
+      link.classList.add("is-resizing");
+      return link
+        .animate(
+          [{ width: `${before.width}px` }, { width: `${after.width}px` }],
+          { duration: RESIZE_MS, easing: "ease-in-out" },
+        )
+        .finished.finally(() => {
+          link.classList.remove("is-resizing");
+        });
+    }
+
+    link.classList.add("is-resizing-height");
     return link
       .animate(
-        [{ width: `${before.width}px` }, { width: `${after.width}px` }],
+        [
+          { width: `${before.width}px`, height: `${before.height}px` },
+          { width: `${after.width}px`, height: `${after.height}px` },
+        ],
         { duration: RESIZE_MS, easing: "ease-in-out" },
       )
       .finished.finally(() => {
-        link.classList.remove("is-resizing");
+        link.classList.remove("is-resizing-height");
       });
   }
 

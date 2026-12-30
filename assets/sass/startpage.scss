@@ -224,6 +224,10 @@ main.o-startpage {
     }
   }
 
+  &.is-resizing-height {
+    overflow: hidden;
+  }
+
   &:hover,
   &:focus-visible {
     background-color: rgba(255, 255, 255, 0.22);
@@ -683,16 +687,23 @@ main.o-startpage {
 
   .o-startpage__copy {
     max-width: none;
-    padding-block: 3.2rem;
+    padding-block: 3.2rem 1.2rem;
   }
 
   .o-startpage__destination {
+    flex-direction: column;
+    align-items: flex-start;
     margin-top: auto;
     padding-top: 2.4rem;
   }
 
+  .o-startpage__destination-controls {
+    order: -1;
+  }
+
   .o-startpage__text h1 {
     font-size: clamp(4.4rem, 9vw, 6.2rem);
+    text-align: center;
   }
 
   .o-startpage__text p {
