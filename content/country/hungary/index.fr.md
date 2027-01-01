@@ -54,7 +54,7 @@ Budapest peut être atteinte de Belgrade avec deux changements (Subotica et Szeg
 
 La Hongrie est accessible en train de Croatie via les passages frontaliers de Gyékényes et Letenye. Ces trains relient en particulier Zagreb à Budapest et représentent une connexion importante entre les deux pays.
 
-Pour l'utilisation avec FIP sur ces itinéraires, soit un billet FIP à tarif réduit, soit des Coupons FIP de MÁV et HŽ sont requis. Pour les trains internationaux, en particulier les connexions InterCity et EuroCity, une réservation est généralement requise.
+Pour l'utilisation avec FIP sur ces itinéraires, soit un billet FIP à tarif réduit, soit des Coupons FIP de MÁV et HŽPP sont requis. Pour les trains internationaux, en particulier les connexions InterCity et EuroCity, une réservation est généralement requise.
 
 ### Slovénie
 

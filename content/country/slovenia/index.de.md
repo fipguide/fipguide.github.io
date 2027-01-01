@@ -46,7 +46,7 @@ Die Buchung von FIP Tickets für den grenzüberschreitenden Abschnitt zwischen S
 
 Von Kroatien aus existieren zwar diverse Strecken nach Slowenien, nicht alle werden jedoch regelmäßig befahren. Die wichtigste Verbindung führt von Zagreb aus über den Grenzübergang Dobova – meist mit dem Ziel Ljubljana oder sogar darüber hinaus, z. B. nach Österreich. Hier verkehren über den Tag verteilt eine höhere einstellige Zahl an Zügen pro Richtung. Darunter ist auch ein Nachtzug, der von Kroatien über Slowenien weiter nach Westeuropa fährt.
 
-Auch von Rijeka aus gibt es einzelne Verbindungen in Richtung Ljubljana. Die anderen Grenzübergänge haben aktuell deutlich weniger Bedeutung. Hier muss besonders gut geplant werden, wenn z. B. von Pula nach Ljubljana gefahren werden soll. Auf allen Verbindungen gilt, dass für grenzüberschreitende Fahrten FIP Freifahrtscheine der SŽ und kroatischen HŽ oder ein durchgängiges FIP ermäßigtes Ticket vorhanden sein muss.
+Auch von Rijeka aus gibt es einzelne Verbindungen in Richtung Ljubljana. Die anderen Grenzübergänge haben aktuell deutlich weniger Bedeutung. Hier muss besonders gut geplant werden, wenn z. B. von Pula nach Ljubljana gefahren werden soll. Auf allen Verbindungen gilt, dass für grenzüberschreitende Fahrten FIP Freifahrtscheine der SŽ und kroatischen HŽPP oder ein durchgängiges FIP ermäßigtes Ticket vorhanden sein muss.
 
 ### Österreich
 

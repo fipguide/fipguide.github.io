@@ -69,4 +69,4 @@ Depuis le changement d'horaires 2026/2027, une liaison supplémentaire est assur
 
 ### Croatie
 
-Il n’y a actuellement pas de trains de voyageurs entre la Serbie et la Croatie. Toutefois, une nouvelle liaison entre Bihać et Zagreb, avec correspondance à la gare frontalière de Volinja, a été annoncée par la [ŽRS](/operator/zrs) pour février 2027.
+Actuellement, seul le train privé « Optima Express » circule de manière saisonnière, une fois par semaine, en franchissant la frontière entre la Serbie et la Croatie. Il n'est possible ni de monter ni de descendre du train, que ce soit en Croatie ou en Serbie. Toutefois, une nouvelle liaison entre Bihać et Zagreb, avec correspondance à la gare frontalière de Volinja, a été annoncée par la [ŽRS](/operator/zrs) pour février 2027.

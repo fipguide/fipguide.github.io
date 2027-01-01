@@ -46,7 +46,7 @@ La réservation de Billets FIP pour la section transfrontalière entre la Slové
 
 Plusieurs itinéraires existent de la Croatie vers la Slovénie, mais ils ne sont pas tous desservis régulièrement. La liaison la plus importante part de Zagreb via le passage frontalier de Dobova, généralement à destination de Ljubljana ou au-delà, par exemple vers l’Autriche. Il y a quelques trains par jour dans chaque sens, dont un train de nuit qui continue de Croatie vers l’Europe de l’Ouest.
 
-Il existe également certains services depuis Rijeka vers Ljubljana. Les autres passages frontaliers sont actuellement beaucoup moins importants. Un voyage de Pula à Ljubljana nécessite donc une planification rigoureuse. Sur toutes les liaisons transfrontalières, des Coupons FIP de SŽ et de HŽ croates ou un billet FIP réduit continu doivent être disponibles.
+Il existe également certains services depuis Rijeka vers Ljubljana. Les autres passages frontaliers sont actuellement beaucoup moins importants. Un voyage de Pula à Ljubljana nécessite donc une planification rigoureuse. Sur toutes les liaisons transfrontalières, des Coupons FIP de SŽ et de HŽPP croates ou un billet FIP réduit continu doivent être disponibles.
 
 ### Autriche
 

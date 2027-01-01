@@ -46,7 +46,7 @@ Booking FIP Tickets for the cross-border section between Slovenia and Italy is n
 
 Several routes from Croatia to Slovenia exist, but not all are served regularly. The most important connection runs from Zagreb via the Dobova border crossing, usually to Ljubljana or beyond, for example to Austria. There are a few trains per day in each direction, including a night train that continues from Croatia to western Europe.
 
-There are also some services from Rijeka toward Ljubljana. The other border crossings are currently much less important. Travel from Pula to Ljubljana therefore requires careful planning. On all cross-border connections, FIP Coupons from SŽ and Croatian HŽ, or a through reduced FIP ticket, must be available.
+There are also some services from Rijeka toward Ljubljana. The other border crossings are currently much less important. Travel from Pula to Ljubljana therefore requires careful planning. On all cross-border connections, FIP Coupons from SŽ and Croatian HŽPP, or a through reduced FIP ticket, must be available.
 
 ### Austria
 

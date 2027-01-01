@@ -45,7 +45,7 @@ Zurzeit verkehren keine Personenzüge zwischen Serbien und Rumänien.
 
 ### Bulgarien
 
-Aktuell verkehrt nur der private Optima Express einmal wöchentlich über die Grenze zwischen Serbien und Bulgarien. Ein Ein- und Ausstieg ist weder in Bulgarien noch in Serbien möglich.
+Aktuell verkehrt nur der private Optima Express saisonal einmal wöchentlich über die Grenze zwischen Serbien und Bulgarien. Ein Ein- und Ausstieg ist weder in Bulgarien noch in Serbien möglich.
 
 ### Nordmazedonien
 
@@ -69,4 +69,4 @@ Seit dem Fahrplanwechsel 2026/2027 besteht eine weitere Verbindung, welche einma
 
 ### Kroatien
 
-Zurzeit verkehren keine Personenzüge zwischen Serbien und Kroatien. Für Februar 2027 wurde jedoch von der [ŽRS)](/operator/zrs) eine neue Verbindung zwischen Bihać und Zagreb mit Umstieg am Grenzbahnhof Volinja angekündigt.
+Aktuell verkehrt nur der private Optima Express saisonal einmal wöchentlich über die Grenze zwischen Serbien und Kroatien. Ein Ein- und Ausstieg ist weder in Kroatien noch in Serbien möglich. Für Februar 2027 wurde jedoch von der [ŽRS)](/operator/zrs) eine neue Verbindung zwischen Bihać und Zagreb mit Umstieg am Grenzbahnhof Volinja angekündigt.
